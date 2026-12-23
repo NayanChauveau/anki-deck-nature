@@ -6,6 +6,7 @@ from nature.sources.inaturalist import (
     API,
     Inat,
     InatPhoto,
+    _photo,
     _taxon,
     photo_page,
     photo_url,
@@ -178,3 +179,9 @@ def test_observations_are_read_by_batches_of_thirty():
     found = Inat(spy).observations(list(range(1, 32)))
     assert len(spy.calls) == 2 and len(found) == 31
     assert found[5][0].id == 50
+
+
+def test_photo_attribution_whitespace_is_normalised():
+    raw_attr = " (c) A\n  B,\t\nC "
+    raw = {"id": 1, "url": "x/square.jpg", "license_code": "cc-by", "attribution": raw_attr}
+    assert _photo(raw).attribution == "(c) A B, C"

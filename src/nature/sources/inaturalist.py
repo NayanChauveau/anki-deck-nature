@@ -59,7 +59,7 @@ def _photo(raw: dict) -> InatPhoto:
         id=raw["id"],
         ext=ext,
         license=(raw.get("license_code") or "").lower(),
-        attribution=raw.get("attribution") or "",
+        attribution=" ".join((raw.get("attribution") or "").split()),
     )
 
 
