@@ -1,6 +1,22 @@
 """Aides communes aux tests et à scripts/record_fixtures.py."""
 
 from nature.base.models import Base, Source
+from nature.sources.http import MissingFixture, RecordedTransport
+
+OBSERVATIONS = "https://api.inaturalist.org/v1/observations"
+
+
+class RecordedWithoutObservations(RecordedTransport):
+    """Recorded responses; the observation-photo fallback (not yet recorded by `make record`)
+    answers "no observation" so that the recorded species keep the photos of their taxon."""
+
+    def get_json(self, url, params=None, headers=None, retries=None):
+        try:
+            return super().get_json(url, params, headers, retries)
+        except MissingFixture:
+            if url == OBSERVATIONS:
+                return {"results": []}
+            raise
 
 
 def with_reachable_sources(base: Base, url: str) -> Base:

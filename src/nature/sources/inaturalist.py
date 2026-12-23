@@ -11,6 +11,8 @@ ALLOWED_LICENSES = frozenset({"cc0", "cc-by", "cc-by-sa"})
 PHOTO_BUCKET = "https://inaturalist-open-data.s3.amazonaws.com/photos"
 TAXA_BATCH = 30
 COUNTS_BATCH = 100
+OBSERVATIONS_BATCH = 30
+OBSERVATION_PHOTOS_PER_TAXON = 10
 
 
 @dataclass(frozen=True)
@@ -61,6 +63,14 @@ def _photo(raw: dict) -> InatPhoto:
     )
 
 
+def observation_page(observation_id: int) -> str:
+    return f"https://www.inaturalist.org/observations/{observation_id}"
+
+
+def _observation_photos(raw: dict) -> tuple[InatPhoto, ...]:
+    return tuple(_photo(p) for p in raw.get("photos") or ())
+
+
 def _taxon(raw: dict) -> InatTaxon:
     return InatTaxon(
         id=raw["id"],
@@ -95,6 +105,36 @@ class Inat:
             data = self._transport.get_json(f"{API}/taxa/{joined}", {"locale": locale})
             for raw in data["results"]:
                 found[raw["id"]] = _taxon(raw)
+        return found
+
+    def taxon_observation_photos(self, taxon_id: int) -> list[tuple[int, InatPhoto]]:
+        """(observation, photo) : première photo sous licence admise de chaque observation
+        research-grade du taxon, les plus votées d'abord. Une seule requête."""
+        params: dict[str, str | int] = {
+            "taxon_id": taxon_id,
+            "quality_grade": "research",
+            "photo_license": ",".join(sorted(ALLOWED_LICENSES)),
+            "order_by": "votes",
+            "per_page": OBSERVATION_PHOTOS_PER_TAXON,
+        }
+        data = self._transport.get_json(f"{API}/observations", params)
+        found: list[tuple[int, InatPhoto]] = []
+        for raw in data["results"]:
+            usable = [p for p in _observation_photos(raw) if p.license in ALLOWED_LICENSES]
+            if usable:
+                found.append((raw["id"], usable[0]))
+        return found
+
+    def observations(self, ids: Sequence[int]) -> dict[int, tuple[InatPhoto, ...]]:
+        """Photos actuelles de chaque observation encore visible ; les absentes manquent."""
+        found: dict[int, tuple[InatPhoto, ...]] = {}
+        for batch in _batches(list(ids), OBSERVATIONS_BATCH):
+            joined = ",".join(str(i) for i in batch)
+            data = self._transport.get_json(
+                f"{API}/observations/{joined}", {"per_page": OBSERVATIONS_BATCH}
+            )
+            for raw in data["results"]:
+                found[raw["id"]] = _observation_photos(raw)
         return found
 
     def species_counts(

@@ -129,6 +129,7 @@ class Photo(Strict):
     ext: str
     license: Literal["cc0", "cc-by", "cc-by-sa"]
     attribution: str
+    observation: int | None = None  # set when the photo comes from an observation, not the taxon
 
 
 class Presence(Strict):

@@ -328,3 +328,11 @@ def test_forbidden_words_ignore_case_and_any_kind_of_space():
     assert any("sans danger" in i.message for i in nbsp)
     narrow = validate(make_base(species=[robur(note=txt("Texte.", "Safe\u202fto  EAT"))]))
     assert any("safe to eat" in i.message for i in narrow)
+
+
+def test_photo_override_naming_an_observation_photo_is_consistent_with_the_catalog():
+    base_taxon = _taxon(1)
+    observed = base_taxon.photos[0].model_copy(update={"id": 70, "observation": 7})
+    catalog = _catalog(**{"sp-000001": base_taxon.model_copy(update={"photos": [observed]})})
+    assert validate(make_base(species=[robur(photos=[70])]), catalog) == []
+    assert validate(make_base(species=[robur(photos=[71])]), catalog) == [Issue("sp-000001", STALE)]

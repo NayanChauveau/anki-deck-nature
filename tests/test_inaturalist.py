@@ -140,3 +140,41 @@ def test_taxon_parser_reads_inactive_taxon_with_synonyms():
     assert taxon.is_active is False
     assert taxon.synonym_ids == (999, 1000)
     assert taxon.ancestors == () and taxon.photos == () and taxon.common_name is None
+
+
+def _raw_observation(oid, *photos):
+    return {
+        "id": oid,
+        "photos": [
+            {"id": pid, "url": f"https://x/{pid}/square.JPG", "license_code": lic}
+            for pid, lic in photos
+        ],
+    }
+
+
+def test_taxon_observation_photos_take_the_first_allowed_photo_of_each_observation():
+    spy = SpyTransport(
+        lambda url, params: [
+            _raw_observation(1, (10, "cc-by-nc"), (11, "CC-BY")),
+            _raw_observation(2, (20, None)),
+            _raw_observation(3, (30, "cc0")),
+        ]
+    )
+    found = Inat(spy).taxon_observation_photos(42)
+    assert [(o, p.id, p.license, p.ext) for o, p in found] == [
+        (1, 11, "cc-by", "JPG"),
+        (3, 30, "cc0", "JPG"),
+    ]
+    assert len(spy.calls) == 1 and spy.calls[0][0] == f"{API}/observations"
+
+
+def test_observations_are_read_by_batches_of_thirty():
+    spy = SpyTransport(
+        lambda url, params: [
+            _raw_observation(int(i), (int(i) * 10, "cc0"))
+            for i in url.rsplit("/", 1)[-1].split(",")
+        ]
+    )
+    found = Inat(spy).observations(list(range(1, 32)))
+    assert len(spy.calls) == 2 and len(found) == 31
+    assert found[5][0].id == 50

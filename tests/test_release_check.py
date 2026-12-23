@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-from support import with_reachable_sources
+from support import RecordedWithoutObservations, with_reachable_sources
 
 from nature.base.load import load_base
 from nature.base.models import Base, Catalog, Habitat, Presence, Source
@@ -42,8 +42,19 @@ class StubTransport:
         self.statuses: dict[str, int] = {}
         self.get_statuses: dict[str, int] = {}
         self.heads: list[str] = []
+        self.observations: dict[int, dict] = {}  # id -> raw observation, as iNaturalist shows now
+        self.observation_error: NetworkError | None = None
+        self.observation_calls: list[str] = []
 
     def get_json(self, url, params=None, headers=None, retries=None):
+        if url.endswith("/v1/observations"):  # photos of a taxon: none here
+            return {"results": []}
+        if "/observations/" in url and "species_counts" not in url:
+            if self.observation_error:
+                raise self.observation_error
+            self.observation_calls.append(url)
+            ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
+            return {"results": [self.observations[i] for i in ids if i in self.observations]}
         if "/taxa/" in url:
             return {"results": [self.taxon]}
         if "species_counts" in url:
@@ -90,7 +101,7 @@ def test_kinds_are_split_between_blocking_and_warning():
 
 def test_recorded_responses_give_a_clean_report():
     base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
-    transport = RecordedTransport(HTTP)
+    transport = RecordedWithoutObservations(HTTP)
     catalog = fetch_catalog(base, transport, date(2026, 12, 23))
     report = release_check(base, catalog, transport)
     assert report.problems == ()
@@ -248,7 +259,7 @@ def test_markdown_lists_blocking_first_then_warnings_then_counters(tmp_path):
 
 def test_missing_recording_is_not_swallowed():
     base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
-    catalog = fetch_catalog(base, RecordedTransport(HTTP), date(2026, 12, 23))
+    catalog = fetch_catalog(base, RecordedWithoutObservations(HTTP), date(2026, 12, 23))
     with pytest.raises(MissingFixture):
         release_check(base, catalog, RecordedTransport(HTTP / "nowhere"))
 
@@ -355,3 +366,65 @@ def test_taxref_id_unknown_to_taxref_is_a_warning():
     assert "116744" in report.problems[0].detail
     assert "taxref-missing" in WARNING
     assert report.checked["species"] == 1
+
+
+def observation(observation_id, photo_id, license_code="cc0"):
+    photo = {
+        "id": photo_id,
+        "url": f"https://x/{photo_id}/square.jpg",
+        "license_code": license_code,
+    }
+    return {"id": observation_id, "photos": [photo]}
+
+
+def observed_catalog(catalog):
+    taxon = catalog.taxa[ROBUR]
+    extra = taxon.photos[0].model_copy(update={"id": 70, "observation": 500})
+    catalog.taxa[ROBUR] = taxon.model_copy(update={"photos": [*taxon.photos, extra]})
+
+
+def test_observation_photo_still_attached_is_clean():
+    stub = StubTransport()
+    stub.observations = {500: observation(500, 70)}
+    report = run(stub, mutate=observed_catalog)
+    assert report.problems == () and report.checked["photos"] == 2
+    assert stub.observation_calls == ["https://api.inaturalist.org/v1/observations/500"]
+    assert "https://inaturalist-open-data.s3.amazonaws.com/photos/70/medium.jpg" in stub.heads
+
+
+def test_observation_photo_removed_or_observation_gone_is_photo_missing():
+    stub = StubTransport()
+    stub.observations = {500: observation(500, 71)}  # photo 70 replaced
+    assert kinds(run(stub, mutate=observed_catalog)) == ["photo-missing"]
+    stub.observations = {}  # observation hidden or deleted
+    assert kinds(run(stub, mutate=observed_catalog)) == ["photo-missing"]
+
+
+def test_observation_photo_relicensed_is_photo_license():
+    stub = StubTransport()
+    stub.observations = {500: observation(500, 70, "cc-by-nc")}
+    report = run(stub, mutate=observed_catalog)
+    assert kinds(report) == ["photo-license"] and "cc-by-nc" in report.problems[0].detail
+
+
+def test_observations_are_read_in_batches_of_thirty():
+    def many(catalog):
+        taxon = catalog.taxa[ROBUR]
+        photos = [
+            taxon.photos[0].model_copy(update={"id": 1000 + n, "observation": 2000 + n})
+            for n in range(31)
+        ]
+        catalog.taxa[ROBUR] = taxon.model_copy(update={"photos": photos})
+
+    stub = StubTransport()
+    stub.observations = {2000 + n: observation(2000 + n, 1000 + n) for n in range(31)}
+    assert run(stub, mutate=many).problems == ()
+    assert len(stub.observation_calls) == 2
+    assert len(stub.observation_calls[0].rsplit("/", 1)[-1].split(",")) == 30
+
+
+def test_observation_network_failure_is_check_failed():
+    stub = StubTransport()
+    stub.observation_error = NetworkError("down")
+    report = run(stub, mutate=observed_catalog)
+    assert kinds(report) == ["check-failed"] and report.checked["species"] == 0

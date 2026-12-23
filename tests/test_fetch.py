@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+from support import RecordedWithoutObservations
 
 from nature import fetch as fetch_module
 from nature.base.load import load_base
@@ -26,7 +27,7 @@ from nature.fetch import (
     load_catalog,
     save_catalog,
 )
-from nature.sources.http import NetworkError, RecordedTransport
+from nature.sources.http import NetworkError
 
 HTTP = Path(__file__).parent / "fixtures" / "http"
 FIXTURE_BASE = Path(__file__).parent / "fixtures" / "base"
@@ -37,8 +38,9 @@ ROBUR = "sp-000001"
 class StubTransport:
     """Answers the iNaturalist, Wikidata and TAXREF calls of fetch_catalog from plain dicts."""
 
-    def __init__(self, taxa, counts=None):
+    def __init__(self, taxa, counts=None, observations=None):
         self.taxa = taxa  # inat id -> raw /taxa result
+        self.observations = observations or {}  # taxon id -> raw /observations results
         self.counts = counts or {}  # (place, introduced) -> {taxon id: count}
         self.calls = []
 
@@ -47,6 +49,8 @@ class StubTransport:
         if "/taxa/" in url:
             ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
             return {"results": [self.taxa[i] for i in ids]}
+        if url.endswith("/v1/observations"):
+            return {"results": self.observations.get(params["taxon_id"], [])}
         if "species_counts" in url:
             key = (params["place_id"], params.get("introduced") == "true")
             rows = self.counts.get(key, {})
@@ -83,6 +87,22 @@ def raw_photo(photo_id, license_code):
     }
 
 
+def raw_observation(observation_id, *photos):
+    """An /observations result; photos are (id, license) pairs."""
+    return {
+        "id": observation_id,
+        "photos": [
+            {
+                "id": pid,
+                "url": f"https://static.inaturalist.org/photos/{pid}/square.jpg",
+                "license_code": lic,
+                "attribution": f"photo {pid}",
+            }
+            for pid, lic in photos
+        ],
+    }
+
+
 def raw_taxon(taxon_id=1, photos=(), **kw):
     data = {
         "id": taxon_id,
@@ -106,7 +126,7 @@ def one_species_base(**species_kw) -> Base:
 
 
 def test_fetch_builds_entries_with_names_family_photos_countries():
-    cat = fetch_catalog(load_base(FIXTURE_BASE), RecordedTransport(HTTP), TODAY)
+    cat = fetch_catalog(load_base(FIXTURE_BASE), RecordedWithoutObservations(HTTP), TODAY)
     assert set(cat.taxa) == {"sp-000001", "sp-000002", "sp-000003"}
     robur = cat.taxa["sp-000001"]
     assert robur.inat_id == 56133 and robur.name == "Quercus robur" and robur.rank == "species"
@@ -341,3 +361,85 @@ def test_taxref_id_unknown_to_taxref_falls_back_to_the_inat_name():
     cat = fetch_catalog(one_species_base(), StaleTaxref({1: raw_taxon()}), TODAY)
     assert cat.taxa[ROBUR].names["fr"] == "Common"
     assert cat.taxa[ROBUR].taxref == 116744  # gardé : release-check le signale
+
+
+def observation_calls(stub):
+    return [params for url, params in stub.calls if url.endswith("/v1/observations")]
+
+
+def test_observation_photos_complete_missing_taxon_photos():
+    stub = StubTransport(
+        {1: raw_taxon(photos=[raw_photo(1, "cc0")])},
+        observations={
+            1: [
+                raw_observation(100, (50, "cc-by-nc"), (51, "cc-by")),
+                raw_observation(101, (1, "cc0")),  # already a taxon photo
+                raw_observation(102, (52, "cc0"), (53, "cc0")),
+            ]
+        },
+    )
+    photos = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR].photos
+    assert [(p.id, p.observation) for p in photos] == [(1, None), (51, 100)]
+    assert observation_calls(stub) == [
+        {
+            "taxon_id": 1,
+            "quality_grade": "research",
+            "photo_license": "cc-by,cc-by-sa,cc0",
+            "order_by": "votes",
+            "per_page": 10,
+        }
+    ]
+
+
+def test_observation_photos_give_a_photo_to_a_taxon_without_free_photos():
+    stub = StubTransport(
+        {1: raw_taxon(photos=[raw_photo(5, "cc-by-nc")])},
+        observations={1: [raw_observation(7, (70, "cc0")), raw_observation(8, (80, "cc-by-sa"))]},
+    )
+    photos = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR].photos
+    assert [(p.id, p.observation) for p in photos] == [(70, 7), (80, 8)]
+
+
+def test_observations_are_not_requested_when_the_taxon_has_enough_photos():
+    stub = StubTransport({1: raw_taxon(photos=[raw_photo(1, "cc0"), raw_photo(2, "cc0")])})
+    cat = fetch_catalog(one_species_base(), stub, TODAY)
+    assert [p.observation for p in cat.taxa[ROBUR].photos] == [None, None]
+    assert observation_calls(stub) == []
+
+
+def test_override_found_in_taxon_photos_needs_no_observation_request():
+    stub = StubTransport({1: raw_taxon(photos=[raw_photo(1, "cc0")])})
+    fetch_catalog(one_species_base(photos=[1]), stub, TODAY)
+    assert observation_calls(stub) == []
+
+
+def test_photo_override_may_name_an_observation_photo():
+    stub = StubTransport(
+        {1: raw_taxon(photos=[raw_photo(1, "cc0")])},
+        observations={1: [raw_observation(7, (70, "cc0"))]},
+    )
+    cat = fetch_catalog(one_species_base(photos=[70, 1]), stub, TODAY)
+    assert [(p.id, p.observation) for p in cat.taxa[ROBUR].photos] == [(70, 7), (1, None)]
+    assert len(observation_calls(stub)) == 1
+
+
+def test_photo_override_absent_from_both_sources_is_an_error():
+    stub = StubTransport(
+        {1: raw_taxon(photos=[raw_photo(1, "cc0")])},
+        observations={1: [raw_observation(7, (70, "cc0"))]},
+    )
+    with pytest.raises(FetchError, match="999"):
+        fetch_catalog(one_species_base(photos=[999]), stub, TODAY)
+
+
+def test_observation_field_is_saved_only_when_set(tmp_path):
+    stub = StubTransport(
+        {1: raw_taxon(photos=[raw_photo(1, "cc0")])},
+        observations={1: [raw_observation(7, (70, "cc0"))]},
+    )
+    cat = fetch_catalog(one_species_base(), stub, TODAY)
+    path = tmp_path / "catalog.yml"
+    save_catalog(cat, path)
+    text = path.read_text(encoding="utf-8")
+    assert text.count("observation:") == 1
+    assert load_catalog(path) == cat

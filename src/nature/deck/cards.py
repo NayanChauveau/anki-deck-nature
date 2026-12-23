@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from nature.base.models import Base, Catalog, Photo, Species, Taxon, Text
 from nature.base.review import toxicity_state
 from nature.deck.texts import TEXTS
-from nature.sources.inaturalist import photo_page, photo_url
+from nature.sources.inaturalist import observation_page, photo_page, photo_url
 
 KINDS = ("identify", "family", "recognize", "habitat", "danger", "pair")
 INAT_TAXA = "https://www.inaturalist.org/taxa"
@@ -49,7 +49,8 @@ def _sort_key(label: str) -> str:
 
 
 def _credit(photo: Photo) -> str:
-    return f"{photo.attribution} · {photo.license.upper()} · {photo_page(photo)}"
+    link = observation_page(photo.observation) if photo.observation else photo_page(photo)
+    return f"{photo.attribution} · {photo.license.upper()} · {link}"
 
 
 class _Generator:

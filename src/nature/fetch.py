@@ -51,21 +51,45 @@ def _usable(photos: Sequence[InatPhoto]) -> list[InatPhoto]:
     return [p for p in photos if p.license in ALLOWED_LICENSES]
 
 
-def _photos(species: Species, taxon: InatTaxon) -> list[Photo]:
+def _photos(species: Species, taxon: InatTaxon, inat: Inat) -> list[Photo]:
+    """Photos du taxon d'abord ; observations research-grade seulement si elles manquent."""
+    observed: list[tuple[int, InatPhoto]] | None = None
+
+    def from_observations() -> list[tuple[int, InatPhoto]]:
+        nonlocal observed
+        if observed is None:  # une seule requête par espèce
+            observed = inat.taxon_observation_photos(taxon.id)
+        return observed
+
+    chosen: list[tuple[InatPhoto, int | None]] = []
     if species.photos is not None:
         by_id = {p.id: p for p in taxon.photos}
-        chosen = []
         for photo_id in species.photos:
-            photo = by_id.get(photo_id)
-            if photo is None or photo.license not in ALLOWED_LICENSES:
+            found: tuple[InatPhoto, int | None] | None = None
+            if photo_id in by_id:
+                found = (by_id[photo_id], None)
+            else:
+                found = next(((p, o) for o, p in from_observations() if p.id == photo_id), None)
+            if found is None or found[0].license not in ALLOWED_LICENSES:
                 raise FetchError(
                     f"{species.id} : photo {photo_id} absente de {taxon.name} "
                     "ou sous une licence non admise"
                 )
-            chosen.append(photo)
+            chosen.append(found)
     else:
-        chosen = _usable(taxon.photos)[:PHOTOS_PER_TAXON]
-    return [Photo(id=p.id, ext=p.ext, license=p.license, attribution=p.attribution) for p in chosen]
+        chosen = [(p, None) for p in _usable(taxon.photos)[:PHOTOS_PER_TAXON]]
+        if len(chosen) < PHOTOS_PER_TAXON:
+            have = {p.id for p, _ in chosen}
+            for observation, photo in from_observations():
+                if len(chosen) == PHOTOS_PER_TAXON:
+                    break
+                if photo.id not in have:
+                    have.add(photo.id)
+                    chosen.append((photo, observation))
+    return [
+        Photo(id=p.id, ext=p.ext, license=p.license, attribution=p.attribution, observation=obs)
+        for p, obs in chosen
+    ]
 
 
 def _ancestor(taxon: InatTaxon, rank: str) -> tuple[str, str | None]:
@@ -180,7 +204,7 @@ def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
             names=_names(
                 s, {lang: by_lang[lang][s.inat_taxon] for lang in LANGS}, ext.taxref, transport
             ),
-            photos=_photos(s, fr),
+            photos=_photos(s, fr, inat),
             wikidata=ext.wikidata,
             gbif=ext.gbif,
             taxref=ext.taxref,
@@ -194,6 +218,10 @@ def save_catalog(catalog: Catalog, path: Path) -> None:
     """Écriture atomique : un fichier temporaire, puis remplacement."""
     data = catalog.model_dump(mode="json")
     data["taxa"] = dict(sorted(data["taxa"].items()))
+    for taxon in data["taxa"].values():
+        for photo in taxon["photos"]:
+            if photo["observation"] is None:  # absent from the file unless it applies
+                del photo["observation"]
     tmp = path.with_suffix(".tmp")
     try:
         with tmp.open("w", encoding="utf-8") as out:

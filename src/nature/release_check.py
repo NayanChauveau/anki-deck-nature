@@ -5,10 +5,17 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
-from nature.base.models import Base, Catalog
+from nature.base.models import Base, Catalog, Species
 from nature.fetch import is_retired, observations, replaced_by
 from nature.sources.http import NetworkError, Transport
-from nature.sources.inaturalist import ALLOWED_LICENSES, TAXA_BATCH, Inat, photo_url
+from nature.sources.inaturalist import (
+    ALLOWED_LICENSES,
+    OBSERVATIONS_BATCH,
+    TAXA_BATCH,
+    Inat,
+    InatPhoto,
+    photo_url,
+)
 from nature.sources.taxref import TaxrefMissing, french_name
 
 BLOCKING = frozenset(
@@ -80,6 +87,29 @@ def _failed(species_id: str, error: NetworkError) -> Problem:
     return Problem(species_id, "check-failed", str(error))
 
 
+def _observation_photos(
+    inat: Inat, batch: list[Species], catalog: Catalog
+) -> tuple[dict[int, tuple[InatPhoto, ...]], dict[str, str]]:
+    """Photos actuelles des observations citées par le catalogue ; échecs par espèce."""
+    wanted: dict[int, list[str]] = {}
+    for s in batch:
+        for photo in catalog.taxa[s.id].photos:
+            if photo.observation is not None:
+                wanted.setdefault(photo.observation, []).append(s.id)
+    found: dict[int, tuple[InatPhoto, ...]] = {}
+    failed: dict[str, str] = {}
+    ids = list(wanted)
+    for start in range(0, len(ids), OBSERVATIONS_BATCH):
+        chunk = ids[start : start + OBSERVATIONS_BATCH]
+        try:
+            found.update(inat.observations(chunk))
+        except NetworkError as error:
+            for observation in chunk:
+                for species_id in wanted[observation]:
+                    failed.setdefault(species_id, str(error))
+    return found, failed
+
+
 def release_check(
     base: Base,
     catalog: Catalog,
@@ -109,6 +139,7 @@ def release_check(
             problems += [_failed(s.id, error) for s in batch]
             failed.update(s.id for s in batch)
             continue
+        observation_photos, observation_failed = _observation_photos(inat, batch, catalog)
         for s in batch:
             old = catalog.taxa[s.id]
             now = current.get(s.inat_taxon)
@@ -124,8 +155,18 @@ def release_check(
 
             by_id = {p.id: p for p in now.photos}
             head_errors: list[str] = []
+            if s.id in observation_failed:
+                problems.append(Problem(s.id, "check-failed", observation_failed[s.id]))
+                failed.add(s.id)
             for photo in old.photos:
-                live = by_id.get(photo.id)
+                if photo.observation is not None:
+                    if s.id in observation_failed:
+                        continue
+                    live = {p.id: p for p in observation_photos.get(photo.observation, ())}.get(
+                        photo.id
+                    )
+                else:
+                    live = by_id.get(photo.id)
                 if live is None:
                     problems.append(Problem(s.id, "photo-missing", f"photo {photo.id}"))
                 elif live.license not in ALLOWED_LICENSES:

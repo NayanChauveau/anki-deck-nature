@@ -401,3 +401,12 @@ def test_pair_level_tie_goes_to_the_smallest_id():
     b = sp(2, group="birds")
     base, cat = make([a, b])
     assert by_kind(generate(base, cat, "fr"), "pair")[0].group == "trees"
+
+
+def test_credit_of_an_observation_photo_links_to_the_observation():
+    from nature.deck.cards import _credit
+
+    taxon_photo = Photo(id=10, ext="jpg", license="cc0", attribution="(c) A")
+    observed = taxon_photo.model_copy(update={"observation": 77})
+    assert _credit(taxon_photo).endswith("https://www.inaturalist.org/photos/10")
+    assert _credit(observed) == "(c) A · CC0 · https://www.inaturalist.org/observations/77"
