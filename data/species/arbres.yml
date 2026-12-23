@@ -97,6 +97,7 @@ species:
 
   - id: sp-000009
     inat_taxon: 55801 # Carpinus betulus
+    photos: [438655198, 493772983] # photos d'observations : feuilles, puis tronc cannelé
     level: 1
     region: europe
     group: arbres
@@ -137,13 +138,14 @@ species:
 
   - id: sp-000011
     inat_taxon: 125440 # Fraxinus excelsior
+    photos: [379278246, 117458227] # photos d'observations : feuille composée, puis bourgeon noir
     level: 1
     region: europe
     group: arbres
     status: reviewed
     note:
-      fr: "Bourgeons noirs, bien visibles en hiver.\nFeuilles opposées, composées de 9 à 13 folioles finement dentées (4 à 6 paires et une au bout).\nFruits ailés en grappes pendantes, qui restent sur l'arbre en hiver."
-      en: "Black buds, easy to see in winter.\nOpposite leaves made of 9 to 13 finely toothed leaflets (4 to 6 pairs plus one at the tip).\nWinged seeds in hanging bunches that stay on the tree through winter."
+      fr: "Bourgeons noirs, bien visibles en hiver.\nFeuilles opposées, faites d'une dizaine de folioles pointues disposées en plume, avec une foliole au bout.\nFruits ailés en grappes pendantes, qui restent sur l'arbre en hiver."
+      en: "Black buds, easy to see in winter.\nOpposite, feather-like leaves of about ten pointed leaflets, with one leaflet at the tip.\nWinged seeds in hanging bunches that stay on the tree through winter."
     habitat:
       milieus: [broadleaf-forest, wetland, hedges-edges]
       text:
@@ -154,14 +156,15 @@ species:
 
   - id: sp-000012
     inat_taxon: 83992 # Betula pendula
+    photos: [114260890, 175067773] # troncs blancs d'abord ; aucune photo par défaut ne montrait l'écorce
     level: 1
     region: europe
     group: arbres
     status: reviewed
     names: { fr: "Bouleau verruqueux" }
     note:
-      fr: "Écorce blanche et lisse en haut du tronc, noire et crevassée à la base.\nRameaux fins et retombants, couverts de petites verrues blanchâtres.\nFeuilles triangulaires à losangiques, pointues, doublement dentées."
-      en: "Smooth white bark on the upper trunk, black and fissured at the base.\nThin, drooping twigs dotted with small whitish warts.\nTriangular to diamond-shaped, pointed, double-toothed leaves."
+      fr: "Tronc blanc qui se détache en fines bandes ; le pied devient noir, épais et fendu en losanges.\nFines branches pendantes, rugueuses au toucher à cause de petites verrues claires.\nFeuilles triangulaires à losangiques, pointues, doublement dentées."
+      en: "White trunk peeling in thin strips; the base turns black, thick and cracked into diamonds.\nThin hanging twigs, rough to the touch from small pale warts.\nTriangular to diamond-shaped, pointed, double-toothed leaves."
     habitat:
       milieus: [broadleaf-forest, wetland, mountain]
       text:
@@ -189,6 +192,7 @@ species:
 
   - id: sp-000014
     inat_taxon: 84298 # Aesculus hippocastanum
+    photos: [279347951, 564266991] # photos d'observations : feuilles et fleurs, puis bogue et marron
     level: 1
     region: europe
     group: arbres
@@ -200,8 +204,8 @@ species:
     habitat:
       milieus: [towns-gardens]
       text:
-        fr: "Arbre des parcs, des avenues et des places, planté en Europe depuis le XVIe siècle ; il ne se ressème que rarement, surtout dans les forêts humides."
-        en: "A tree of parks, avenues and squares, planted across Europe since the 16th century; it only rarely seeds itself, mostly into damp woods."
+        fr: "Originaire du sud-est de l'Europe (Balkans) ; ailleurs, planté dans les parcs, les avenues et sur les places depuis le XVIe siècle, et ne se ressème que rarement, surtout dans les forêts humides."
+        en: "Native to south-eastern Europe (the Balkans); elsewhere planted in parks, avenues and squares since the 16th century, and only rarely seeds itself, mostly into damp woods."
       sources:
         - { title: "Info Flora : Aesculus hippocastanum L.", url: "https://www.infoflora.ch/fr/flore/aesculus-hippocastanum.html" }
     toxicity:
@@ -216,13 +220,15 @@ species:
       sources:
         - { title: "Santé.fr (information de l'Anses) : Marrons et châtaignes, comment éviter les confusions ?", url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions" }
         - { title: "ASPCA Animal Poison Control : Horse Chestnut", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/horse-chestnut" }
+        - { title: "The Royal Kennel Club : Conkers", url: "https://www.royalkennelclub.com/health-and-dog-care/health/health-and-care/a-z-of-health-and-care-issues/conkers" }
 
   - id: sp-000015
     inat_taxon: 121763 # Castanea sativa
+    photos: [445410264, 458554452] # photos d'observations : feuilles, puis bogue ouverte
     level: 1
     region: europe
     group: arbres
-    status: draft # aucune photo du taxon iNaturalist sous licence admise : à débloquer (voir rapport arbres)
+    status: reviewed
     names: { fr: "Châtaignier", en: "Sweet chestnut" }
     note:
       fr: "Longues feuilles lancéolées (15 à 25 cm), bordées de dents aiguës et raides.\nBogue ronde hérissée de longues épines serrées, contenant en général 2 ou 3 châtaignes aplaties.\nÉcorce brune, lisse sur les jeunes arbres, creusée de sillons profonds sur les vieux."
@@ -259,13 +265,13 @@ species:
         - { title: "Info Flora : Sorbus aucuparia L.", url: "https://www.infoflora.ch/fr/flore/sorbus-aucuparia.html" }
     toxicity:
       parts:
-        fr: "Les fruits crus, mangés en grande quantité."
-        en: "The raw berries, eaten in large amounts."
+        fr: "Les fruits (baies rouges)."
+        en: "The berries."
       targets: [humans, children]
-      severity: toxic
+      severity: irritant
       text:
-        fr: "Les fruits crus contiennent de l'acide parasorbique et un peu d'acide cyanhydrique : en grande quantité, ils causent nausées, vomissements et diarrhée, parfois une éruption cutanée, des pupilles dilatées et de la somnolence. En cas d'ingestion, appeler un centre antipoison."
-        en: "The raw berries contain parasorbic acid and a little hydrogen cyanide: in large amounts they cause nausea, vomiting and diarrhoea, sometimes a skin rash, dilated pupils and drowsiness. If any is swallowed, call a poison control centre."
+        fr: "Les fruits contiennent de l'acide parasorbique et un peu d'acide cyanhydrique : en grande quantité, ils causent nausées, vomissements et diarrhée, parfois une éruption cutanée, des pupilles dilatées et de la somnolence. En cas d'ingestion, appeler un centre antipoison."
+        en: "The berries contain parasorbic acid and a little hydrogen cyanide: in large amounts they cause nausea, vomiting and diarrhoea, sometimes a skin rash, dilated pupils and drowsiness. If any is swallowed, call a poison control centre."
       sources:
         - { title: "Centre antipoison de Lille (CHU de Lille) : Sorbier", url: "https://www.cap.chu-lille.fr/2021/01/20/sorbier/" }
 
@@ -276,8 +282,8 @@ species:
     group: arbres
     status: reviewed
     note:
-      fr: "Aiguilles groupées par 2, longues de 4 à 8 cm, bleutées sur la face interne.\nHaut du tronc et grosses branches orange-brun ; bas du tronc brun-violet et crevassé.\nCônes ovoïdes de 2,5 à 7 cm, pendants à maturité."
-      en: "Needles in pairs, 4–8 cm long, bluish on the inner face.\nUpper trunk and main branches orange-brown; lower trunk purplish-brown and fissured.\nEgg-shaped cones 2.5–7 cm long, hanging when ripe."
+      fr: "Aiguilles vert bleuté, par paires, souvent un peu tordues, de la longueur d'un doigt environ.\nEn hauteur, le tronc et les branches prennent une couleur orange vif ; le bas du tronc est brun et crevassé.\nCônes ovoïdes de 2,5 à 7 cm, pendants à maturité."
+      en: "Blue-green needles in pairs, often slightly twisted, about a finger long.\nHigh up, the trunk and branches turn bright orange; the lower trunk is brown and furrowed.\nEgg-shaped cones 2.5–7 cm long, hanging when ripe."
     habitat:
       milieus: [conifer-forest, mountain]
       text:
@@ -293,8 +299,8 @@ species:
     group: arbres
     status: reviewed
     note:
-      fr: "Aiguilles vertes, piquantes, à 4 faces, insérées tout autour du rameau.\nLongs cônes de 10 à 15 cm, pendants, qui tombent entiers.\nÉcorce brun rougeâtre ou grisâtre."
-      en: "Green, prickly, four-sided needles set all around the twig.\nLong cones, 10–15 cm, hanging down and falling whole.\nReddish-brown or greyish bark."
+      fr: "Aiguilles piquantes, de section carrée, disposées tout autour du rameau.\nGrands cônes de 10 à 15 cm qui pendent sous les branches et tombent d'un seul tenant.\nRameaux rugueux : chaque aiguille tombée laisse un petit socle saillant."
+      en: "Prickly needles, square in section, set all around the twig.\nLarge cones, 10–15 cm, hanging below the branches and dropping in one piece.\nRough twigs: each fallen needle leaves a small raised peg."
     habitat:
       milieus: [conifer-forest, mountain]
       text:
@@ -302,6 +308,11 @@ species:
         en: "Forests on acid soils, mainly in the mountains up to the subalpine belt; in the lowlands it is mostly planted."
       sources:
         - { title: "Info Flora : Picea abies (L.) H. Karst.", url: "https://www.infoflora.ch/fr/flore/picea-abies.html" }
+    confusions:
+      - with: sp-000027
+        criterion:
+          fr: "Épicéa : aiguilles piquantes, de section carrée, tout autour du rameau ; cônes pendants qui tombent entiers.\nSapin blanc : aiguilles plates, échancrées au bout, sur deux rangs, avec deux bandes blanches dessous ; cônes dressés qui se défont sur l'arbre."
+          en: "Norway spruce: prickly needles, square in section, all around the twig; hanging cones that fall whole.\nSilver fir: flat needles, notched at the tip, in two rows, with two white bands underneath; upright cones that fall apart on the tree."
 
   - id: sp-000019
     inat_taxon: 58725 # Juniperus communis
@@ -328,8 +339,8 @@ species:
     group: arbres
     status: reviewed
     note:
-      fr: "Feuilles presque rondes, pointues au bout, doublement dentées.\nChatons mâles jaunes pendants, de 4 à 10 cm, qui s'ouvrent avant les feuilles.\nNoisettes entourées d'une enveloppe verte découpée en dents."
-      en: "Almost round leaves with a pointed tip and double-toothed edge.\nHanging yellow male catkins, 4–10 cm long, opening before the leaves.\nHazelnuts wrapped in a green husk with a toothed edge."
+      fr: "Feuilles presque rondes, pointues au bout, doublement dentées.\nDès la fin de l'hiver, avant les feuilles, longs chatons jaunes qui pendent par petits groupes.\nNoisettes entourées d'une enveloppe verte découpée en dents."
+      en: "Almost round leaves with a pointed tip and double-toothed edge.\nFrom late winter, before the leaves, long yellow catkins hanging in small groups.\nHazelnuts wrapped in a green husk with a toothed edge."
     habitat:
       milieus: [hedges-edges, broadleaf-forest]
       text:
@@ -345,8 +356,8 @@ species:
     group: arbres
     status: reviewed
     note:
-      fr: "Rameaux garnis d'épines.\nFeuilles profondément découpées en 3 à 5 lobes écartés.\nFleurs blanches au printemps, avec un seul style, puis petits fruits rouges contenant un seul noyau."
-      en: "Twigs armed with thorns.\nLeaves deeply cut into 3 to 5 spreading lobes.\nWhite flowers in spring, each with a single style, then small red fruits (haws) holding a single stone."
+      fr: "Rameaux garnis d'épines.\nFeuilles profondément découpées en 3 à 5 lobes écartés.\nAu printemps, bouquets de fleurs blanches ; en automne, petits fruits rouge sombre (cenelles) qui ne contiennent qu'un seul noyau."
+      en: "Twigs armed with thorns.\nLeaves deeply cut into 3 to 5 spreading lobes.\nIn spring, clusters of white flowers; in autumn, small dark wine-red fruits (haws), each holding a single stone."
     habitat:
       milieus: [hedges-edges]
       text:
@@ -363,8 +374,8 @@ species:
     status: reviewed
     names: { fr: "Prunellier" }
     note:
-      fr: "Arbuste très épineux aux rameaux écartés, à l'écorce brun noir.\nFleurs blanches isolées qui couvrent les rameaux avant les feuilles, au début du printemps.\nPetits fruits ronds bleu-noir couverts de pruine, de 6 à 12 mm : les prunelles."
-      en: "Very thorny shrub with spreading twigs and blackish-brown bark.\nSingle white flowers covering the bare twigs before the leaves, in early spring.\nSmall round blue-black fruits with a waxy bloom, 6–12 mm: the sloes."
+      fr: "Buisson dense, hérissé d'épines, à l'écorce très sombre.\nAu début du printemps, les rameaux encore nus se couvrent de petites fleurs blanches.\nEn automne, petites prunes rondes bleu-noir, comme poudrées de blanc : les prunelles."
+      en: "Dense, spiny shrub with very dark bark.\nIn early spring the still-bare twigs are covered in small white flowers.\nIn autumn, small round blue-black plums that look dusted with white: the sloes."
     habitat:
       milieus: [hedges-edges]
       text:
@@ -392,15 +403,20 @@ species:
         - { title: "Info Flora : Sambucus nigra L.", url: "https://www.infoflora.ch/fr/flore/sambucus-nigra.html" }
     toxicity:
       parts:
-        fr: "Les feuilles, les tiges et les baies encore vertes ; les baies mûres, crues, sont laxatives."
-        en: "Leaves, stems and unripe green berries; ripe berries eaten raw are laxative."
+        fr: "Les feuilles, les tiges et les baies vertes ; les baies mûres aussi donnent des troubles digestifs."
+        en: "Leaves, stems and green berries; ripe berries also upset the stomach and gut."
       targets: [humans, children]
-      severity: toxic
+      severity: irritant
       text:
         fr: "La plante contient un glucoside cyanogène, la sambunigrine. Avalés, les feuilles, les tiges et les fruits verts peuvent causer des diarrhées sévères. Le centre antipoison de Lille juge le risque faible et conseille de bien faire boire les jeunes enfants. En cas d'ingestion, appeler un centre antipoison."
         en: "The plant contains a cyanogenic glucoside, sambunigrin. Swallowed, the leaves, stems and green berries can cause severe diarrhoea. The Lille poison centre rates the risk as low and advises giving young children plenty to drink. If any is swallowed, call a poison control centre."
       sources:
         - { title: "Centre antipoison de Lille (CHU de Lille) : Sureau noir", url: "https://www.cap.chu-lille.fr/2021/01/05/sureau-noir" }
+    confusions:
+      - with: sp-000028
+        criterion:
+          fr: "Sureau noir : arbuste à bois dur ; anthères jaunes ; grappes de baies noires qui pendent.\nSureau yèble : grande plante herbacée qui disparaît l'hiver ; feuilles à 7 à 9 folioles avec de petites stipules à la base ; anthères pourpres ; grappes de baies noires qui restent dressées. Ses baies sont toxiques : vomissements, douleurs abdominales."
+          en: "Elder: woody shrub; yellow anthers; bunches of black berries that hang down.\nDwarf elder: tall herbaceous plant that dies back in winter; leaves of 7 to 9 leaflets with small stipules at the base; purple anthers; bunches of black berries that stay upright. Its berries are poisonous: vomiting, stomach pain."
 
   - id: sp-000024
     inat_taxon: 55882 # Hedera helix
@@ -409,7 +425,7 @@ species:
     group: arbres
     status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
     note:
-      fr: "Liane toujours verte qui rampe au sol ou grimpe aux arbres et aux murs, accrochée par de petits crampons.\nFeuilles coriaces et luisantes : à 3 à 5 lobes sur les tiges sans fleurs, entières et ovales sur les rameaux fleuris.\nFleurit en automne ; baies noires mûres à la fin de l'hiver et au printemps."
+      fr: "Liane toujours verte qui rampe au sol ou grimpe aux arbres et aux murs, accrochée par de petits crampons.\nFeuilles coriaces et luisantes : à 3 ou 5 lobes sur les tiges sans fleurs, entières et ovales sur les rameaux fleuris.\nFleurit en automne ; baies noires mûres à la fin de l'hiver et au printemps."
       en: "Evergreen climber that creeps on the ground or climbs trees and walls, gripping with tiny rootlets.\nTough, glossy leaves: 3 to 5 lobes on non-flowering stems, whole and oval on flowering shoots.\nFlowers in autumn; black berries ripen in late winter and spring."
     habitat:
       milieus: [broadleaf-forest, towns-gardens]
@@ -438,8 +454,8 @@ species:
     group: arbres
     status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
     note:
-      fr: "Jeunes rameaux verts, souvent marqués de 4 côtes liégeuses.\nFeuilles opposées, ovales à lancéolées, de 3 à 5 cm.\nEn automne, fruits rose violacé à 4 lobes, qui s'ouvrent sur des graines orange vif."
-      en: "Green young twigs, often with 4 corky ridges.\nOpposite, oval to lance-shaped leaves, 3–5 cm long.\nIn autumn, pinkish-purple four-lobed fruits that split open to show bright orange seeds."
+      fr: "Rameaux verts, souvent carrés, bordés de petites crêtes de liège.\nPetites feuilles opposées, ovales et pointues, finement dentées.\nEn automne, fruits rose violacé à 4 lobes, qui s'ouvrent sur des graines orange vif."
+      en: "Green twigs, often square, edged with small corky ridges.\nSmall opposite leaves, oval and pointed, finely toothed.\nIn autumn, pinkish-purple four-lobed fruits that split open to show bright orange seeds."
     habitat:
       milieus: [hedges-edges, broadleaf-forest]
       text:
@@ -454,14 +470,15 @@ species:
       targets: [humans, children, dogs, cats, horses, livestock]
       severity: toxic
       text:
-        fr: "Les troubles arrivent toujours après un délai : nausées, vomissements, fortes douleurs abdominales, diarrhée parfois sanglante. Une intoxication massive peut aller jusqu'au choc, aux convulsions et au coma. Chez l'animal, des décès sont décrits ; à forte dose, le cœur peut être touché. En cas d'ingestion, appeler un centre antipoison."
-        en: "Symptoms always come after a delay: nausea, vomiting, severe stomach pain, diarrhoea that is sometimes bloody. Massive poisoning can lead to shock, seizures and coma. Deaths are on record in animals; at high doses the heart can be affected. If any is swallowed, call a poison control centre."
+        fr: "Les troubles arrivent toujours après un délai : nausées, vomissements, fortes douleurs abdominales, diarrhée parfois sanglante. Une intoxication massive peut aller jusqu'au choc, aux convulsions et au coma. Chez l'animal, des décès sont décrits, et un risque cardiaque est possible à forte dose. En cas d'ingestion, appeler un centre antipoison."
+        en: "Symptoms always come after a delay: nausea, vomiting, severe stomach pain, diarrhoea that is sometimes bloody. Massive poisoning can lead to shock, seizures and coma. Deaths are on record in animals, and heart problems are possible at high doses. If any is swallowed, call a poison control centre."
       sources:
         - { title: "Centre antipoison de Lille (CHU de Lille) : Fusain", url: "https://www.cap.chu-lille.fr/2021/01/26/fusain/" }
         - { title: "ASPCA Animal Poison Control : Burning Bush (genre Euonymus)", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/burning-bush" }
 
   - id: sp-000026
     inat_taxon: 53856 # Ilex aquifolium
+    photos: [448990835, 607817763] # photos d'observations : baies, puis fleurs
     level: 1
     region: europe
     group: arbres
@@ -479,8 +496,8 @@ species:
         - { title: "Info Flora : Ilex aquifolium L.", url: "https://www.infoflora.ch/fr/flore/ilex-aquifolium.html" }
     toxicity:
       parts:
-        fr: "Surtout les baies ; les feuilles sont peu toxiques."
-        en: "Above all the berries; the leaves are only slightly toxic."
+        fr: "Surtout les baies ; les feuilles beaucoup moins."
+        en: "Above all the berries; the leaves much less so."
       targets: [humans, children, dogs, cats, horses]
       severity: toxic
       text:
@@ -489,3 +506,39 @@ species:
       sources:
         - { title: "Centre antipoison de Lille (CHU de Lille) : Houx", url: "https://www.cap.chu-lille.fr/2021/01/26/houx" }
         - { title: "ASPCA Animal Poison Control : Holly (genre Ilex)", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/holly" }
+
+  - id: sp-000029
+    inat_taxon: 78805 # Quercus ilex
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Feuillage toujours vert : feuilles dures, vert sombre et brillantes dessus, couvertes dessous d'un feutre gris.\nSur les jeunes arbres et les rejets, feuilles bordées de piquants, comme du houx ; sur les arbres adultes, bord lisse.\nGlands portés par une courte queue, d'environ 1 cm."
+      en: "Evergreen foliage: tough leaves, dark and glossy above, covered beneath with grey felt.\nOn young trees and shoots, leaves edged with spines like holly; on mature trees, smooth-edged.\nAcorns on a short stalk, about 1 cm long."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Arbre des pays méditerranéens : forme les chênaies vertes, sur pentes rocheuses chaudes et sèches, souvent sur calcaire ; il supporte les fortes chaleurs comme le gel."
+        en: "A tree of Mediterranean countries: it forms holm-oak woods on hot, dry rocky slopes, often on limestone; it copes with strong heat as well as frost."
+      sources:
+        - { title: "Parc national des Calanques : Chêne vert", url: "https://calanques-parcnational.fr/explorer-comprendre/flore/flore-vasculaire/chene-vert" }
+        - { title: "Info Flora : Quercus ilex L.", url: "https://www.infoflora.ch/fr/flore/quercus-ilex.html" }
+
+  - id: sp-000030
+    inat_taxon: 82689 # Arbutus unedo
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Arbuste toujours vert aux feuilles coriaces, vert moyen, et à l'écorce brun rouge qui part en lanières.\nEn automne et en hiver, grappes de petites fleurs blanches en forme de clochette.\nFruits ronds et granuleux, rouges à orangés, qui mûrissent en même temps que les fleurs de l'année suivante."
+      en: "Evergreen shrub with leathery mid-green leaves and red-brown bark that peels in strips.\nIn autumn and winter, clusters of small white bell-shaped flowers.\nRound, knobbly red to orange fruits that ripen at the same time as the next year's flowers."
+    habitat:
+      milieus: [hedges-edges]
+      text:
+        fr: "Garrigues et maquis : les broussailles toujours vertes des pays méditerranéens."
+        en: "Garrigue and maquis: the evergreen scrubland of Mediterranean countries."
+      sources:
+        - { title: "Parc national des Calanques : Arbousier", url: "https://calanques-parcnational.fr/explorer-comprendre/flore/flore-vasculaire/arbousier" }
+        - { title: "RHS : Arbutus unedo", url: "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details" }

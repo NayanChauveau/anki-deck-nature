@@ -18,16 +18,21 @@ taxa:
       ext: jpeg
       license: cc0
       attribution: no rights reserved, uploaded by Stephen James McWilliam
+    - id: 10407529
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Natalya Ivanova, some rights reserved (CC BY)
+      observation: 7891944
     wikidata: Q165145
     gbif: 2878688
     taxref: 116759
-    europe_observations: 69024
+    europe_observations: 69025
     countries:
       al:
         observations: 25
         introduced: false
       at:
-        observations: 1207
+        observations: 1208
         introduced: false
       ba:
         observations: 21
@@ -133,6 +138,11 @@ taxa:
       ext: jpg
       license: cc-by
       attribution: (c) Arjan Haverkamp, some rights reserved (CC BY)
+    - id: 30476100
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)
+      observation: 19776476
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
@@ -539,6 +549,11 @@ taxa:
       ext: jpeg
       license: cc0
       attribution: no rights reserved, uploaded by Stephen James McWilliam
+    - id: 398772095
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Jo Roberts, some rights reserved (CC BY)
+      observation: 224955820
     wikidata: Q158608
     gbif: 2880130
     taxref: 116744
@@ -622,7 +637,7 @@ taxa:
     - id: 542450548
       ext: jpg
       license: cc-by-sa
-      attribution: "(c) \n\nAyotte, Gilles, 1948-, some rights reserved (CC BY-SA)"
+      attribution: (c) Ayotte, Gilles, 1948-, some rights reserved (CC BY-SA)
     - id: 5641125
       ext: jpg
       license: cc-by
@@ -630,7 +645,7 @@ taxa:
     wikidata: Q26745
     gbif: 3189846
     taxref: 79779
-    europe_observations: 66689
+    europe_observations: 66690
     countries:
       am:
         observations: 20
@@ -675,7 +690,7 @@ taxa:
         observations: 2024
         introduced: false
       gb:
-        observations: 5499
+        observations: 5500
         introduced: true
       hr:
         observations: 184
@@ -748,7 +763,7 @@ taxa:
     - id: 590577
       ext: jpg
       license: cc-by
-      attribution: (c) Radio  Tonreg, some rights reserved (CC BY)
+      attribution: (c) Radio Tonreg, some rights reserved (CC BY)
     wikidata: Q156944
     gbif: 3189870
     taxref: 79783
@@ -878,6 +893,11 @@ taxa:
       ext: jpg
       license: cc-by-sa
       attribution: (c) Peter O'Connor, some rights reserved (CC BY-SA)
+    - id: 94501396
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 59157295
     wikidata: Q158785
     gbif: 3189863
     taxref: 79734
@@ -985,15 +1005,16 @@ taxa:
       fr: Charme commun
       en: Hornbeam
     photos:
-    - id: 171859554
-      ext: jpg
-      license: cc-by
-      attribution: (c) Zo Clark, some rights reserved (CC BY), uploaded by Zo Clark
-    - id: 50638873
+    - id: 438655198
       ext: jpeg
-      license: cc-by-sa
-      attribution: (c) Grzegorz Grzejszczak, some rights reserved (CC BY-SA), uploaded
-        by Grzegorz Grzejszczak
+      license: cc0
+      attribution: no rights reserved
+      observation: 245795854
+    - id: 493772983
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Justin Cormack, some rights reserved (CC BY)
+      observation: 274696004
     wikidata: Q158776
     gbif: 2875818
     taxref: 89200
@@ -1098,6 +1119,11 @@ taxa:
       license: cc-by
       attribution: (c) Rebecca Gimenez Husted, some rights reserved (CC BY), uploaded
         by Rebecca Gimenez Husted
+    - id: 408459425
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 230066466
     wikidata: Q146149
     gbif: 2882316
     taxref: 97947
@@ -1218,14 +1244,20 @@ taxa:
       fr: Frêne élevé
       en: European ash
     photos:
-    - id: 238335512
+    - id: 379278246
+      ext: jpg
+      license: cc-by
+      attribution: (c) Kieran Roy Powell, some rights reserved (CC BY)
+      observation: 214570194
+    - id: 117458227
       ext: jpeg
       license: cc0
-      attribution: no rights reserved, uploaded by agbelliveau
+      attribution: no rights reserved
+      observation: 72079020
     wikidata: Q156907
     gbif: 3172358
     taxref: 98921
-    europe_observations: 47059
+    europe_observations: 47060
     countries:
       am:
         observations: 30
@@ -1270,7 +1302,7 @@ taxa:
         observations: 2611
         introduced: false
       gb:
-        observations: 15255
+        observations: 15256
         introduced: false
       hr:
         observations: 52
@@ -1335,20 +1367,20 @@ taxa:
       fr: Bouleau verruqueux
       en: silver birch
     photos:
+    - id: 114260890
+      ext: jpg
+      license: cc-by
+      attribution: (c) Oleg Kosterin, some rights reserved (CC BY), uploaded by Oleg
+        Kosterin
     - id: 175067773
       ext: jpg
       license: cc-by-sa
       attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
         by Douglas Goldman
-    - id: 4734583
-      ext: jpeg
-      license: cc-by-sa
-      attribution: (c) Fabien Piednoir, some rights reserved (CC BY-SA), uploaded
-        by Fabien Piednoir
     wikidata: Q156895
     gbif: 5331916
     taxref: 85903
-    europe_observations: 32968
+    europe_observations: 32965
     countries:
       at:
         observations: 1183
@@ -1561,11 +1593,21 @@ taxa:
     names:
       fr: Marronnier d'Inde
       en: Horse chestnut
-    photos: []
+    photos:
+    - id: 279347951
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 161605943
+    - id: 564266991
+      ext: jpg
+      license: cc-by
+      attribution: (c) Paul Lewis, some rights reserved (CC BY)
+      observation: 312523282
     wikidata: Q26899
     gbif: 3189815
     taxref: 80334
-    europe_observations: 26694
+    europe_observations: 26695
     countries:
       at:
         observations: 1005
@@ -1607,7 +1649,7 @@ taxa:
         observations: 1447
         introduced: true
       gb:
-        observations: 10607
+        observations: 10608
         introduced: true
       gr:
         observations: 80
@@ -1675,7 +1717,17 @@ taxa:
     names:
       fr: Châtaignier
       en: Sweet chestnut
-    photos: []
+    photos:
+    - id: 445410264
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Connor McInerney, some rights reserved (CC BY)
+      observation: 249196089
+    - id: 458554452
+      ext: jpeg
+      license: cc-by
+      attribution: (c) zebedeugalinha, some rights reserved (CC BY)
+      observation: 255829926
     wikidata: Q22699
     gbif: 5333294
     taxref: 89304
@@ -1780,7 +1832,7 @@ taxa:
     wikidata: Q146198
     gbif: 3012167
     taxref: 124308
-    europe_observations: 69479
+    europe_observations: 69477
     countries:
       ad:
         observations: 29
@@ -1913,7 +1965,7 @@ taxa:
     wikidata: Q133128
     gbif: 5285637
     taxref: 113703
-    europe_observations: 64932
+    europe_observations: 64944
     countries:
       ad:
         observations: 20
@@ -2033,7 +2085,7 @@ taxa:
     wikidata: Q145992
     gbif: 5284884
     taxref: 113432
-    europe_observations: 38505
+    europe_observations: 38504
     countries:
       at:
         observations: 4426
@@ -2066,7 +2118,7 @@ taxa:
         observations: 41
         introduced: true
       fi:
-        observations: 2385
+        observations: 2386
         introduced: false
       fr:
         observations: 977
@@ -2144,7 +2196,7 @@ taxa:
     wikidata: Q26325
     gbif: 2684709
     taxref: 104397
-    europe_observations: 34754
+    europe_observations: 34938
     countries:
       ad:
         observations: 56
@@ -2168,7 +2220,7 @@ taxa:
         observations: 47
         introduced: false
       by:
-        observations: 681
+        observations: 687
         introduced: false
       ch:
         observations: 650
@@ -2237,13 +2289,13 @@ taxa:
         observations: 1778
         introduced: false
       pl:
-        observations: 1309
+        observations: 1349
         introduced: false
       pt:
         observations: 134
         introduced: false
       ro:
-        observations: 83
+        observations: 87
         introduced: false
       rs:
         observations: 52
@@ -2258,7 +2310,7 @@ taxa:
         observations: 334
         introduced: false
       ua:
-        observations: 764
+        observations: 902
         introduced: false
   sp-000020:
     inat_id: 54491
@@ -2276,10 +2328,15 @@ taxa:
       ext: jpeg
       license: cc0
       attribution: no rights reserved, uploaded by Paul Dubery
+    - id: 202451959
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 119747827
     wikidata: Q124969
     gbif: 2875979
     taxref: 92606
-    europe_observations: 71190
+    europe_observations: 71189
     countries:
       ad:
         observations: 21
@@ -2517,6 +2574,11 @@ taxa:
       license: cc-by
       attribution: (c) Pavel Kacl, some rights reserved (CC BY), uploaded by Pavel
         Kacl
+    - id: 51235476
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 32656302
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
@@ -2888,6 +2950,11 @@ taxa:
       license: cc-by
       attribution: (c) Vedran Lastovčić, some rights reserved (CC BY), uploaded by
         Vedran Lastovčić
+    - id: 168782024
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Patrick Hacker, some rights reserved (CC BY)
+      observation: 101087629
     wikidata: Q161379
     gbif: 3169131
     taxref: 609982
@@ -3000,11 +3067,21 @@ taxa:
     names:
       fr: Houx commun
       en: Holly
-    photos: []
+    photos:
+    - id: 448990835
+      ext: jpeg
+      license: cc-by
+      attribution: (c) zebedeugalinha, some rights reserved (CC BY)
+      observation: 250983210
+    - id: 607817763
+      ext: jpg
+      license: cc-by
+      attribution: (c) zebedeugalinha, some rights reserved (CC BY)
+      observation: 334675234
     wikidata: Q192190
     gbif: 5414222
     taxref: 103514
-    europe_observations: 44472
+    europe_observations: 44473
     countries:
       at:
         observations: 522
@@ -3025,7 +3102,7 @@ taxa:
         observations: 1193
         introduced: false
       es:
-        observations: 4144
+        observations: 4145
         introduced: false
       fr:
         observations: 5244
@@ -3071,4 +3148,322 @@ taxa:
         introduced: false
       si:
         observations: 83
+        introduced: false
+  sp-000027:
+    inat_id: 136319
+    name: Abies alba
+    rank: species
+    family: Pinaceae
+    family_names:
+      fr: pinacées
+      en: pine family
+    order: Pinales
+    names:
+      fr: Sapin blanc
+      en: silver fir
+    photos:
+    - id: 10907663
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) böhringer friedrich, some rights reserved (CC BY-SA)
+    - id: 10907667
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Jerzy Opioła, some rights reserved (CC BY-SA)
+    wikidata: Q146992
+    gbif: 2685484
+    taxref: 79319
+    europe_observations: 7181
+    countries:
+      at:
+        observations: 1779
+        introduced: false
+      ba:
+        observations: 56
+        introduced: false
+      be:
+        observations: 23
+        introduced: false
+      ch:
+        observations: 428
+        introduced: false
+      cz:
+        observations: 577
+        introduced: false
+      de:
+        observations: 715
+        introduced: false
+      dk:
+        observations: 50
+        introduced: false
+      es:
+        observations: 501
+        introduced: false
+      fr:
+        observations: 784
+        introduced: false
+      hr:
+        observations: 102
+        introduced: false
+      it:
+        observations: 523
+        introduced: false
+      me:
+        observations: 35
+        introduced: false
+      'no':
+        observations: 27
+        introduced: false
+      pl:
+        observations: 670
+        introduced: false
+      ro:
+        observations: 68
+        introduced: false
+      se:
+        observations: 20
+        introduced: false
+      si:
+        observations: 236
+        introduced: false
+      sk:
+        observations: 121
+        introduced: false
+      ua:
+        observations: 326
+        introduced: false
+  sp-000028:
+    inat_id: 59979
+    name: Sambucus ebulus
+    rank: species
+    family: Viburnaceae
+    family_names:
+      fr: Viburnacées
+      en: elder family
+    order: Dipsacales
+    names:
+      fr: Sureau yèble
+      en: Dwarf Elder
+    photos:
+    - id: 289646369
+      ext: jpg
+      license: cc-by
+      attribution: (c) Felix Seebauer, some rights reserved (CC BY)
+      observation: 167216140
+    wikidata: Q158515
+    gbif: 2888722
+    taxref: 120712
+    europe_observations: 14231
+    countries:
+      al:
+        observations: 90
+        introduced: false
+      am:
+        observations: 39
+        introduced: false
+      at:
+        observations: 1400
+        introduced: false
+      ba:
+        observations: 130
+        introduced: false
+      be:
+        observations: 88
+        introduced: false
+      bg:
+        observations: 185
+        introduced: false
+      ch:
+        observations: 240
+        introduced: false
+      cz:
+        observations: 441
+        introduced: false
+      de:
+        observations: 913
+        introduced: false
+      es:
+        observations: 1680
+        introduced: false
+      fr:
+        observations: 2294
+        introduced: false
+      gb:
+        observations: 176
+        introduced: false
+      gr:
+        observations: 173
+        introduced: false
+      hr:
+        observations: 280
+        introduced: false
+      hu:
+        observations: 414
+        introduced: false
+      it:
+        observations: 1685
+        introduced: false
+      lu:
+        observations: 112
+        introduced: false
+      md:
+        observations: 39
+        introduced: false
+      me:
+        observations: 75
+        introduced: false
+      mk:
+        observations: 54
+        introduced: false
+      nl:
+        observations: 32
+        introduced: false
+      pl:
+        observations: 134
+        introduced: false
+      pt:
+        observations: 53
+        introduced: false
+      ro:
+        observations: 400
+        introduced: false
+      rs:
+        observations: 152
+        introduced: false
+      si:
+        observations: 171
+        introduced: false
+      sk:
+        observations: 238
+        introduced: false
+      ua:
+        observations: 1328
+        introduced: false
+  sp-000029:
+    inat_id: 78805
+    name: Quercus ilex
+    rank: species
+    family: Fagaceae
+    family_names:
+      fr: Fagacées
+      en: beech family
+    order: Fagales
+    names:
+      fr: Chêne vert
+      en: Holm oak
+    photos:
+    - id: 27341505
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Gianni Del Bufalo bygdb, some rights reserved (CC BY), uploaded
+        by Gianni Del Bufalo bygdb
+    - id: 55228021
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) Grzegorz Grzejszczak, some rights reserved (CC BY-SA)
+      observation: 35040468
+    wikidata: Q218155
+    gbif: 2879098
+    taxref: 116704
+    europe_observations: 14862
+    countries:
+      es:
+        observations: 2394
+        introduced: false
+      fr:
+        observations: 3776
+        introduced: false
+      gb:
+        observations: 4101
+        introduced: true
+      gg:
+        observations: 22
+        introduced: false
+      gr:
+        observations: 205
+        introduced: false
+      hr:
+        observations: 1256
+        introduced: false
+      ie:
+        observations: 140
+        introduced: false
+      it:
+        observations: 2772
+        introduced: false
+      je:
+        observations: 26
+        introduced: false
+      me:
+        observations: 33
+        introduced: false
+      mt:
+        observations: 30
+        introduced: false
+      pt:
+        observations: 35
+        introduced: true
+      si:
+        observations: 27
+        introduced: false
+      ua:
+        observations: 53
+        introduced: false
+  sp-000030:
+    inat_id: 82689
+    name: Arbutus unedo
+    rank: species
+    family: Ericaceae
+    family_names:
+      fr: Éricacées
+      en: heath family
+    order: Ericales
+    names:
+      fr: Arbousier commun
+      en: strawberry tree
+    photos:
+    - id: 508704
+      ext: JPG
+      license: cc-by
+      attribution: (c) Duarte Frade, some rights reserved (CC BY), uploaded by Duarte
+        Frade
+    - id: 203203936
+      ext: jpeg
+      license: cc-by
+      attribution: (c) B. Phalan, some rights reserved (CC BY)
+      observation: 120168175
+    wikidata: Q329046
+    gbif: 2882803
+    taxref: 83481
+    europe_observations: 16402
+    countries:
+      al:
+        observations: 45
+        introduced: false
+      es:
+        observations: 4340
+        introduced: false
+      fr:
+        observations: 3298
+        introduced: false
+      gb:
+        observations: 114
+        introduced: true
+      gr:
+        observations: 652
+        introduced: false
+      hr:
+        observations: 712
+        introduced: false
+      ie:
+        observations: 63
+        introduced: false
+      it:
+        observations: 2361
+        introduced: false
+      me:
+        observations: 73
+        introduced: false
+      pt:
+        observations: 4745
         introduced: false

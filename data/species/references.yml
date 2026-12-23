@@ -7,3 +7,12 @@ species:
   - id: sp-000006
     inat_taxon: 54763 # Acer platanoides, sosie d'Acer pseudoplatanus
     role: reference
+
+  - id: sp-000027
+    inat_taxon: 136319 # Abies alba, sosie de Picea abies
+    role: reference
+
+  - id: sp-000028
+    inat_taxon: 59979 # Sambucus ebulus, sosie toxique de Sambucus nigra
+    photos: [289646369] # fleurs et feuilles ; la 1re photo par défaut était un paysage
+    role: reference
