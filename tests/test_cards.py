@@ -1,0 +1,256 @@
+from datetime import date
+
+from nature.base.models import (
+    Base,
+    Catalog,
+    Confusion,
+    Group,
+    Habitat,
+    Level,
+    Photo,
+    Presence,
+    Species,
+    Taxon,
+    Text,
+    Toxicity,
+    ToxicityReview,
+)
+from nature.base.review import toxicity_hash
+from nature.deck.cards import generate
+from nature.deck.texts import TEXTS
+
+SOURCE = [{"title": "S", "url": "https://example.org/a"}]
+
+
+def txt(fr: str, en: str) -> Text:
+    return Text(fr=fr, en=en)
+
+
+def tox() -> Toxicity:
+    return Toxicity(
+        parts=txt("Baies.", "Berries."),
+        targets=["humans", "dogs"],
+        severity="deadly",
+        text=txt("Très dangereuse.", "Very dangerous."),
+        sources=SOURCE,
+    )
+
+
+def sp(n: int, **kw) -> Species:
+    data = {
+        "id": f"sp-{n:06d}",
+        "inat_taxon": n,
+        "level": 1,
+        "region": "europe",
+        "group": "trees",
+        "status": "reviewed",
+        "note": txt("Écorce lisse.\n\nFeuille ovale.", "Smooth bark.\n\nOval leaf."),
+        "habitat": Habitat(
+            milieus=["broadleaf-forest", "hedges-edges"],
+            text=txt("En forêt.", "In forests."),
+            sources=SOURCE,
+        ),
+    }
+    return Species(**{**data, **kw})
+
+
+def taxon(n: int, name: str = "Latinus", vernacular: bool = True, **kw) -> Taxon:
+    data = {
+        "inat_id": n,
+        "name": f"{name} {n}",
+        "rank": "species",
+        "family": "Fagaceae",
+        "family_names": {"fr": "hêtres", "en": "beeches"},
+        "order": "Fagales",
+        "names": {"fr": f"Nom{n}", "en": f"Name{n}"} if vernacular else {},
+        "photos": [Photo(id=n * 10, ext="jpg", license="cc-by", attribution=f"(c) Auteur{n}")],
+        "wikidata": None,
+        "gbif": None,
+        "taxref": None,
+        "europe_observations": 100,
+        "countries": {"fr": Presence(observations=50, introduced=False)},
+    }
+    return Taxon(**{**data, **kw})
+
+
+def make(species, taxa=None, reviews=None):
+    base = Base(
+        levels=[Level(number=1, name=txt("N1", "L1"))],
+        regions=[],
+        groups=[
+            Group(id="trees", name=txt("Arbres", "Trees"), inat_taxa=[1]),
+            Group(id="birds", name=txt("Oiseaux", "Birds"), inat_taxa=[2]),
+        ],
+        species=species,
+        toxicity_reviews=reviews or {},
+        retired_species=frozenset(),
+        retired_cards=frozenset(),
+    )
+    taxa = taxa or {s.id: taxon(s.inat_taxon) for s in species}
+    return base, Catalog(fetched_on=date(2026, 12, 1), taxa=taxa)
+
+
+def by_kind(cards, kind):
+    return [c for c in cards if c.kind == kind]
+
+
+def test_identify_card():
+    base, cat = make([sp(1)])
+    card = by_kind(generate(base, cat, "fr"), "identify")[0]
+    assert card.id == "identify::sp-000001"
+    assert card.prompt == "Quelle est cette espèce ?"
+    assert card.answer == "Nom1"
+    assert card.images == ("https://inaturalist-open-data.s3.amazonaws.com/photos/10/medium.jpg",)
+    assert card.details == (
+        "Latinus 1",
+        "Fagaceae",
+        "Écorce lisse.",
+        "Feuille ovale.",
+        "Pays : FR",
+    )
+    assert card.credits == ("(c) Auteur1 · CC-BY · https://www.inaturalist.org/photos/10",)
+    assert card.sources == ("https://www.inaturalist.org/taxa/1",)
+    assert card.level == 1 and card.region == "europe" and card.group == "trees"
+
+
+def test_family_card_lists_other_deck_species():
+    base, cat = make([sp(1), sp(2), sp(3), sp(4)])
+    card = by_kind(generate(base, cat, "fr"), "family")[0]
+    assert card.id == "family::sp-000001"
+    assert card.prompt == "Nom1 : de quelle famille ?"
+    assert card.answer == "Fagaceae (hêtres)"
+    assert card.details == ("Nom2", "Nom3")
+
+
+def test_family_unknown_omits_card_and_tag():
+    base, cat = make([sp(1)], {"sp-000001": taxon(1, family="", family_names={})})
+    cards = generate(base, cat, "fr")
+    assert by_kind(cards, "family") == []
+    assert not any(t.startswith("family::") for c in cards for t in c.tags)
+
+
+def test_recognize_card_has_photo_in_details_only():
+    base, cat = make([sp(1)])
+    card = by_kind(generate(base, cat, "fr"), "recognize")[0]
+    assert card.id == "recognize::sp-000001"
+    assert card.prompt == "Nom1 : comment la reconnaître ?"
+    assert card.answer == "Écorce lisse.\nFeuille ovale."
+    assert card.images == ()
+    assert card.details == (
+        "img:https://inaturalist-open-data.s3.amazonaws.com/photos/10/medium.jpg",
+    )
+    assert len(card.credits) == 1
+
+
+def test_habitat_card():
+    base, cat = make([sp(1)])
+    card = by_kind(generate(base, cat, "fr"), "habitat")[0]
+    assert card.id == "habitat::sp-000001"
+    assert card.prompt == "Nom1 : où la trouve-t-on ?"
+    assert card.answer == "forêt de feuillus · haies et lisières"
+    assert card.details == ("En forêt.",)
+    assert "https://example.org/a" in card.sources
+
+
+def test_danger_only_when_approved_and_pending_drops_species():
+    t = tox()
+    approved = sp(1, toxicity=t)
+    review = {approved.id: ToxicityReview(by="n", on=date(2026, 12, 1), hash=toxicity_hash(t))}
+    base, cat = make([approved, sp(2), sp(3, toxicity=t)], reviews=review)
+    cards = generate(base, cat, "fr")
+    danger = by_kind(cards, "danger")
+    assert [c.id for c in danger] == ["danger::sp-000001"]
+    assert danger[0].prompt == "Nom1 : est-elle dangereuse, et pour qui ?"
+    assert danger[0].answer == "mortelle — pour : humains, chiens"
+    assert danger[0].details == ("Baies.", "Très dangereuse.")
+    assert "toxic" in danger[0].tags
+    ids = {c.id.split("::")[1] for c in cards if c.kind != "pair"}
+    assert ids == {"sp-000001", "sp-000002"}  # sp-3 pending: whole species absent
+    assert "toxic" not in by_kind(cards, "identify")[1].tags
+
+
+def test_pair_cited_both_sides_gives_one_card():
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("Critère A.", "A."))])
+    b = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("Critère B.", "B."))])
+    base, cat = make([b, a])
+    pairs = by_kind(generate(base, cat, "fr"), "pair")
+    assert len(pairs) == 1
+    card = pairs[0]
+    assert card.id == "pair::sp-000001--sp-000002"
+    assert card.prompt == "Nom1 ou Nom2 : laquelle est laquelle ?"
+    assert card.answer == "À gauche : Nom1. À droite : Nom2."
+    assert card.details == ("Critère A.",)
+    assert len(card.images) == 2 and "/10/" in card.images[0] and "/20/" in card.images[1]
+    assert len(card.credits) == 2
+
+
+def test_pair_with_reference_takes_deck_species_level():
+    a = sp(
+        5,
+        level=2,
+        group="birds",
+        confusions=[Confusion(with_="sp-000001", criterion=txt("Critère.", "C."))],
+    )
+    ref = sp(1, role="reference", level=None, region=None, group=None, status="draft", note=None)
+    base, cat = make([ref, a])
+    cards = generate(base, cat, "fr")
+    assert [c.kind for c in cards if c.id.startswith("identify")] == ["identify"]
+    pair = by_kind(cards, "pair")[0]
+    assert pair.id == "pair::sp-000001--sp-000005"
+    assert (pair.level, pair.group) == (2, "birds")
+
+
+def test_pair_skipped_without_photo():
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("C.", "C."))])
+    ref = sp(2, role="reference", level=None, region=None, group=None, status="draft")
+    base, cat = make([a, ref], {"sp-000001": taxon(1), "sp-000002": taxon(2, photos=[])})
+    assert by_kind(generate(base, cat, "fr"), "pair") == []
+
+
+def test_no_vernacular_name_uses_latin():
+    base, cat = make([sp(1)], {"sp-000001": taxon(1, vernacular=False)})
+    cards = generate(base, cat, "fr")
+    identify = by_kind(cards, "identify")[0]
+    assert identify.answer == "Latinus 1"
+    assert "Latinus 1" not in identify.details
+    assert by_kind(cards, "habitat")[0].prompt == "Latinus 1 : où la trouve-t-on ?"
+
+
+def test_tags_countries_and_introduced():
+    cat_taxon = taxon(
+        1,
+        countries={
+            "fr": Presence(observations=50, introduced=False),
+            "be": Presence(observations=30, introduced=True),
+        },
+    )
+    base, cat = make([sp(1)], {"sp-000001": cat_taxon})
+    card = by_kind(generate(base, cat, "en"), "identify")[0]
+    assert {
+        "nature",
+        "language::en",
+        "level::1",
+        "region::europe",
+        "group::trees",
+        "family::fagaceae",
+        "kind::identify",
+        "country::fr",
+        "introduced::be",
+        "id::identify::sp-000001",
+    } <= set(card.tags)
+    assert "country::be" not in card.tags
+    assert card.details[-2:] == ("Countries: FR", "Introduced in: BE")
+
+
+def test_order_by_level_group_species_kind():
+    base, cat = make(
+        [sp(1, group="birds"), sp(2, level=1, group="trees"), sp(3, level=2, group="trees")]
+    )
+    ids = [c.id for c in generate(base, cat, "fr") if c.kind == "identify"]
+    assert ids == ["identify::sp-000002", "identify::sp-000001", "identify::sp-000003"]
+    first = [c.kind for c in generate(base, cat, "fr")][:4]
+    assert first == ["identify", "family", "recognize", "habitat"]
+
+
+def test_texts_have_same_keys():
+    assert set(TEXTS["fr"]) == set(TEXTS["en"])

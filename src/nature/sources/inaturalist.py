@@ -2,6 +2,7 @@
 
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
+from typing import Protocol
 
 from nature.sources.http import Transport
 
@@ -32,11 +33,21 @@ class InatTaxon:
     photos: tuple[InatPhoto, ...]
 
 
-def photo_url(photo: InatPhoto, size: str = "medium") -> str:
+class PhotoRef(Protocol):
+    """Toute photo identifiée par id et extension (InatPhoto ou photo du catalogue)."""
+
+    @property
+    def id(self) -> int: ...
+
+    @property
+    def ext(self) -> str: ...
+
+
+def photo_url(photo: PhotoRef, size: str = "medium") -> str:
     return f"{PHOTO_BUCKET}/{photo.id}/{size}.{photo.ext}"
 
 
-def photo_page(photo: InatPhoto) -> str:
+def photo_page(photo: PhotoRef) -> str:
     return f"https://www.inaturalist.org/photos/{photo.id}"
 
 
