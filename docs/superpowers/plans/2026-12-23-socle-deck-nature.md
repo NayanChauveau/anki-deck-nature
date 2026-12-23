@@ -91,7 +91,7 @@ tests/test_*.py
 
 ---
 
-### Tâche 1 : dépôt et transport HTTP
+### Task 1: dépôt et transport HTTP
 
 **Files :**
 - Create : `pyproject.toml`, `Makefile`, `.gitignore` (`dist/`, `build/`, `.venv/`), `README.md` (court, renvoie à la spec), `AGENTS.md`, `CLAUDE.md`, `src/nature/__init__.py`, `src/nature/sources/__init__.py`, `src/nature/sources/http.py`
@@ -151,7 +151,7 @@ def test_recorded_transport_missing_names_the_url(tmp_path):
 
 ---
 
-### Tâche 2 : modèles et lecture de la base
+### Task 2: modèles et lecture de la base
 
 **Files :**
 - Create : `src/nature/base/__init__.py`, `src/nature/base/models.py`, `src/nature/base/load.py`, `data/levels.yml`, `data/groups.yml`, `data/regions.yml` (Europe seule, `countries: []` pour l'instant, rempli à la tâche 13), `data/species/` (vide), `data/toxicity-reviews.yml` (`{}`), `data/retired-species.txt`, `data/retired-cards.txt`, `data/taxonomy-log.md` (en-tête expliquant le format), `schema/base.schema.json`
@@ -199,7 +199,7 @@ def test_schema_file_is_up_to_date(): assert json.loads(Path("schema/base.schema
 
 ---
 
-### Tâche 3 : règles de la base et validation de la toxicité
+### Task 3: règles de la base et validation de la toxicité
 
 **Files :**
 - Create : `src/nature/base/review.py`, `src/nature/base/validate.py`
@@ -247,7 +247,7 @@ def test_reviewed_species_without_photo_is_refused(): ... catalog with photos=[]
 
 ---
 
-### Tâche 4 : client iNaturalist et réponses enregistrées
+### Task 4: client iNaturalist et réponses enregistrées
 
 **Files :**
 - Create : `src/nature/sources/inaturalist.py`, `scripts/record_fixtures.py`, `tests/fixtures/http/*.json`
@@ -287,7 +287,7 @@ def test_taxa_batches_by_30(): spy = SpyTransport(); Inat(spy).taxa(range(1, 62)
 
 ---
 
-### Tâche 5 : correspondances Wikidata et nom français TAXREF
+### Task 5: correspondances Wikidata et nom français TAXREF
 
 **Files :**
 - Create : `src/nature/sources/wikidata.py`, `src/nature/sources/taxref.py`
@@ -307,7 +307,7 @@ def test_taxa_batches_by_30(): spy = SpyTransport(); Inat(spy).taxa(range(1, 62)
 
 ---
 
-### Tâche 6 : catalogue importé (`make fetch`)
+### Task 6: catalogue importé (`make fetch`)
 
 **Files :**
 - Create : `src/nature/fetch.py`
@@ -358,7 +358,7 @@ def test_save_load_round_trip(tmp_path): ...
 
 ---
 
-### Tâche 7 : proposition de classement (`make propose`)
+### Task 7: proposition de classement (`make propose`)
 
 **Files :**
 - Create : `src/nature/propose.py`, `docs/classement.md`
@@ -379,7 +379,7 @@ def test_save_load_round_trip(tmp_path): ...
 
 ---
 
-### Tâche 8 : génération des cartes
+### Task 8: génération des cartes
 
 **Files :**
 - Create : `src/nature/deck/__init__.py`, `src/nature/deck/texts.py`, `src/nature/deck/cards.py`
@@ -416,7 +416,7 @@ Sources (`Card.sources`) : URLs de `habitat.sources` pour `habitat`, de `toxicit
 
 ---
 
-### Tâche 9 : éditions et sorties (`make build`)
+### Task 9: éditions et sorties (`make build`)
 
 **Files :**
 - Create : `src/nature/deck/editions.py`, `src/nature/deck/build.py`, `templates/anki/front.html`, `templates/anki/back.html`, `templates/anki/style.css`
@@ -454,7 +454,7 @@ def test_deck_ids_are_deterministic(): assert anki_deck_id(EDITIONS["fr"], "1::e
 
 ---
 
-### Tâche 10 : relecture des toxicités (`make review`, `approve-toxicity`)
+### Task 10: relecture des toxicités (`make review`, `approve-toxicity`)
 
 **Files :**
 - Create : (dans `src/nature/base/review.py`) les fonctions ci-dessous
@@ -471,7 +471,7 @@ def test_deck_ids_are_deterministic(): assert anki_deck_id(EDITIONS["fr"], "1::e
 
 ---
 
-### Tâche 11 : contrôles de release (`make release-check`)
+### Task 11: contrôles de release (`make release-check`)
 
 **Files :**
 - Create : `src/nature/release_check.py`
@@ -500,7 +500,7 @@ Contrôles, pour chaque espèce (deck et références) :
 
 ---
 
-### Tâche 12 : commandes et CI
+### Task 12: commandes et CI
 
 **Files :**
 - Create : `src/nature/cli.py`, `.github/workflows/check.yml`, `.github/workflows/release.yml`, `.github/workflows/weekly.yml`
@@ -531,7 +531,7 @@ CI :
 
 ---
 
-### Tâche 13 : données réelles et démonstration de bout en bout
+### Task 13: données réelles et démonstration de bout en bout
 
 **Files :**
 - Modify : `data/regions.yml` (pays d'Europe), `README.md` (guide d'utilisation)
