@@ -213,3 +213,16 @@ def test_toxicity_review_for_unknown_species_is_refused():
     review = ToxicityReview(by="Nayan", on=date(2026, 12, 23), hash="x")
     issues = validate(make_base(toxicity_reviews={"sp-123456": review}))
     assert "sp-123456" in paths(issues)
+
+
+def test_toxicity_hash_golden_vector():
+    # Hashes are persisted in data/toxicity-reviews.yml: this digest must never change.
+    # Computed independently with `python3 -c "hashlib.sha256(s.encode()).hexdigest()"` on the
+    # literal JSON string (sorted keys, ensure_ascii=False, default ", " / ": " separators):
+    # {"parts": {"en": "Berries.", "fr": "Baies à noyau."}, "severity": "toxic",
+    #  "sources": [{"title": "Source", "url": "https://example.org/"}], "targets": ["humans"],
+    #  "text": {"en": "Toxic.", "fr": "Toxique."}}
+    t = toxicity(
+        parts=txt("Baies à noyau.", "Berries."), severity="toxic", text=txt("Toxique.", "Toxic.")
+    )
+    assert toxicity_hash(t) == "a9f4baa9c27ac8b8789a3e2b60a0146b4dbe6c89bb30ee03f7513ff7333aea65"
