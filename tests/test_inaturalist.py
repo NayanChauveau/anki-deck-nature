@@ -3,8 +3,10 @@ from pathlib import Path
 from nature.sources.http import RecordedTransport
 from nature.sources.inaturalist import (
     ALLOWED_LICENSES,
+    API,
     Inat,
     InatPhoto,
+    _taxon,
     photo_page,
     photo_url,
 )
@@ -18,12 +20,17 @@ inat = Inat(RecordedTransport(FIXTURES))
 
 
 class SpyTransport:
-    def __init__(self):
-        self.urls = []
+    def __init__(self, results=None):
+        self.calls = []
+        self._results = results or (lambda url, params: [])
+
+    @property
+    def urls(self):
+        return [url for url, _ in self.calls]
 
     def get_json(self, url, params=None):
-        self.urls.append(url)
-        return {"results": []}
+        self.calls.append((url, dict(params or {})))
+        return {"results": self._results(url, params)}
 
     def head(self, url):
         return 200
@@ -76,4 +83,60 @@ def test_species_counts_in_europe():
 def test_taxa_batches_by_30():
     spy = SpyTransport()
     Inat(spy).taxa(range(1, 62), "fr")
-    assert len(spy.urls) == 3
+    sizes = [len(url.rsplit("/", 1)[1].split(",")) for url in spy.urls]
+    assert sizes == [30, 30, 1]
+    assert spy.calls[0][0] == f"{API}/taxa/" + ",".join(str(i) for i in range(1, 31))
+    assert all(params == {"locale": "fr"} for _, params in spy.calls)
+
+
+def _count_rows(url, params):
+    return [{"taxon": {"id": int(i)}, "count": int(i) * 2} for i in params["taxon_id"].split(",")]
+
+
+def test_species_counts_sends_the_fixed_params_and_omits_introduced():
+    spy = SpyTransport(_count_rows)
+    Inat(spy).species_counts(place_id=7, taxon_ids=[1, 2])
+    assert spy.calls == [
+        (
+            f"{API}/observations/species_counts",
+            {
+                "place_id": 7,
+                "taxon_id": "1,2",
+                "quality_grade": "research",
+                "captive": "false",
+                "rank": "species",
+                "per_page": 500,
+            },
+        )
+    ]
+
+
+def test_species_counts_introduced_and_per_page():
+    spy = SpyTransport(_count_rows)
+    Inat(spy).species_counts(place_id=7, taxon_ids=[1], introduced=True, per_page=50)
+    params = spy.calls[0][1]
+    assert params["introduced"] == "true" and params["per_page"] == 50
+    Inat(spy).species_counts(place_id=7, taxon_ids=[1], introduced=False)
+    assert "introduced" not in spy.calls[1][1]
+
+
+def test_species_counts_batches_by_100_and_merges():
+    spy = SpyTransport(_count_rows)
+    counts = Inat(spy).species_counts(place_id=7, taxon_ids=range(1, 251))
+    assert [len(p["taxon_id"].split(",")) for _, p in spy.calls] == [100, 100, 50]
+    assert counts == {i: i * 2 for i in range(1, 251)}
+
+
+def test_taxon_parser_reads_inactive_taxon_with_synonyms():
+    taxon = _taxon(
+        {
+            "id": 5,
+            "name": "Old name",
+            "rank": "species",
+            "is_active": False,
+            "current_synonymous_taxon_ids": [999, 1000],
+        }
+    )
+    assert taxon.is_active is False
+    assert taxon.synonym_ids == (999, 1000)
+    assert taxon.ancestors == () and taxon.photos == () and taxon.common_name is None
