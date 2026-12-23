@@ -38,16 +38,26 @@ def pending_toxicity(base: Base) -> list[Species]:
     return sorted(pending, key=lambda s: s.id)
 
 
-def approve_toxicity(root: Path, species_id: str, by: str, on: date) -> None:
-    """Record that `by` reviewed the current toxicity block of `species_id`."""
+HASH_PREFIX_LEN = 12
+
+
+def approve_toxicity(root: Path, species_id: str, by: str, on: date, expected_hash: str) -> None:
+    """Record that `by` reviewed the toxicity block of `species_id` whose hash starts with
+    `expected_hash` (the prefix shown on the review page); refuse if it changed since."""
     base = load_base(root)
     species = base.species_by_id().get(species_id)
     if species is None:
         raise ValueError(f"{species_id}: unknown species")
     if species.toxicity is None:
         raise ValueError(f"{species_id}: no toxicity to approve")
+    current = toxicity_hash(species.toxicity)
+    if len(expected_hash) < HASH_PREFIX_LEN or not current.startswith(expected_hash):
+        raise ValueError(
+            f"{species_id}: the toxicity changed since the review page was generated "
+            f"(or the hash is shorter than {HASH_PREFIX_LEN} characters); re-run `make review`"
+        )
     reviews = {k: v.model_dump(mode="json") for k, v in base.toxicity_reviews.items()}
-    reviews[species_id] = {"by": by, "on": on.isoformat(), "hash": toxicity_hash(species.toxicity)}
+    reviews[species_id] = {"by": by, "on": on.isoformat(), "hash": current}
     text = yaml.safe_dump(dict(sorted(reviews.items())), allow_unicode=True, sort_keys=False)
     path = root / "data" / "toxicity-reviews.yml"
     tmp = path.with_name(path.name + ".tmp")
@@ -102,7 +112,9 @@ def _article(species: Species, toxicity: Toxicity, catalog: Catalog | None) -> s
         )
     sources = "".join(f"<li>{_source(s)}</li>" for s in toxicity.sources)
     parts.append(f"<p>Sources :</p><ul>{sources}</ul>")
-    command = f"uv run nature approve-toxicity {species.id} --by Nayan"
+    prefix = toxicity_hash(toxicity)[:HASH_PREFIX_LEN]
+    command = f"uv run nature approve-toxicity {species.id} --hash {prefix} --by Nayan"
+    parts.append(f"<p>Empreinte : <code>{prefix}</code></p>")
     parts.append(f"<p>Pour valider, lancer :</p><pre>{escape(command)}</pre></article>")
     return "\n".join(parts)
 

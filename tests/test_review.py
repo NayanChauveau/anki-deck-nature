@@ -68,6 +68,15 @@ def catalog_for(base) -> Catalog:
     return Catalog(fetched_on=date(2026, 1, 1), taxa=taxa)
 
 
+def pref(base, species_id: str) -> str:
+    return toxicity_hash(base.species_by_id()[species_id].toxicity)[:12]
+
+
+def approve(root, species_id, on=date(2026, 12, 23), expected=None):
+    expected = expected or pref(load_base(root), species_id)
+    approve_toxicity(root, species_id, "Nayan", on, expected)
+
+
 def pending_ids(base) -> list[str]:
     return [s.id for s in base.species if toxicity_state(base, s) == "pending"]
 
@@ -79,7 +88,10 @@ def test_page_lists_exactly_pending_deck_species(tmp_path):
     out = write_review_page(base, catalog_for(base), tmp_path / "toxicity.html")
     html = out.read_text(encoding="utf-8")
     assert out == tmp_path / "toxicity.html"
-    assert "uv run nature approve-toxicity sp-000001 --by Nayan" in html
+    assert (
+        f"uv run nature approve-toxicity sp-000001 --hash {pref(base, 'sp-000001')} --by Nayan"
+        in html
+    )
     for sp in base.species:
         pending = toxicity_state(base, sp) == "pending"
         assert (f"approve-toxicity {sp.id} " in html) is pending
@@ -109,7 +121,7 @@ def test_page_without_pending_says_so_and_skips_references(tmp_path):
     root = copy_root(tmp_path)
     add_toxicity(root, "sp-000001")
     for sp_id in ("sp-000001", "sp-000002"):
-        approve_toxicity(root, sp_id, "Nayan", date(2026, 12, 23))
+        approve(root, sp_id)
     base = load_base(root)
     reference = Species(id="sp-000099", inat_taxon=99, role="reference")
     base = base.model_copy(update={"species": [*base.species, reference]})
@@ -132,9 +144,9 @@ def test_approve_then_state_is_approved_and_idempotent(tmp_path):
     root = copy_root(tmp_path)
     add_toxicity(root, "sp-000001")
     add_toxicity(root, "sp-000002", severity="deadly")
-    approve_toxicity(root, "sp-000002", "Nayan", date(2026, 12, 23))
-    approve_toxicity(root, "sp-000001", "Nayan", date(2026, 12, 24))
-    approve_toxicity(root, "sp-000001", "Nayan", date(2026, 12, 25))
+    approve(root, "sp-000002")
+    approve(root, "sp-000001", date(2026, 12, 24))
+    approve(root, "sp-000001", date(2026, 12, 25))
     base = load_base(root)
     by_id = base.species_by_id()
     assert toxicity_state(base, by_id["sp-000001"]) == "approved"
@@ -152,7 +164,24 @@ def test_approve_refuses_species_without_toxicity_and_unknown_id(tmp_path):
     root = copy_root(tmp_path)
     before = (root / "data" / "toxicity-reviews.yml").read_text(encoding="utf-8")
     with pytest.raises(ValueError, match="sp-000001"):
-        approve_toxicity(root, "sp-000001", "Nayan", date(2026, 12, 23))
+        approve(root, "sp-000001", expected="a" * 12)
     with pytest.raises(ValueError, match="sp-424242"):
-        approve_toxicity(root, "sp-424242", "Nayan", date(2026, 12, 23))
+        approve(root, "sp-424242", expected="a" * 12)
     assert (root / "data" / "toxicity-reviews.yml").read_text(encoding="utf-8") == before
+
+
+def test_approve_refuses_changed_or_short_hash_and_writes_nothing(tmp_path):
+    root = copy_root(tmp_path)
+    add_toxicity(root, "sp-000001")
+    shown = pref(load_base(root), "sp-000001")
+    add_toxicity(root, "sp-000001", severity="deadly")  # edited after the page was generated
+    path = root / "data" / "toxicity-reviews.yml"
+    before = path.read_text(encoding="utf-8")
+    with pytest.raises(ValueError, match="make review"):
+        approve(root, "sp-000001", expected=shown)
+    current = pref(load_base(root), "sp-000001")
+    with pytest.raises(ValueError, match="make review"):
+        approve(root, "sp-000001", expected=current[:11])
+    assert path.read_text(encoding="utf-8") == before
+    approve(root, "sp-000001", expected=current)
+    assert "sp-000001" in path.read_text(encoding="utf-8")
