@@ -1,0 +1,19 @@
+# Journal des décisions
+
+Décisions prises par Claude en autonomie (nuit du 23 au 24 décembre 2026), à revoir avec Nayan.
+Chaque entrée : la décision, pourquoi, ce que ça coûte si c'est faux.
+
+## Avant la nuit (pendant la construction du socle)
+
+- **Numéros iNaturalist corrigés.** Le plan citait 47851/12716/55745 ; les vrais sont Quercus robur 56133, Erithacus rubecula 13094, Bellis perennis 55563 (vérifiés sur l'API).
+- **Licences des photos** : seules CC0, CC-BY, CC-BY-SA ; les photos « tous droits réservés » ou NC sont écartées à l'import.
+- **Paires de confusion** : une paire n'utilise que des fiches relues ou des fiches « référence » ; une fiche en brouillon ou dont la toxicité attend ta validation n'apparaît dans aucune paire.
+- **Validation de toxicité liée au texte lu** : la page `make review` affiche une empreinte de 12 caractères ; `approve-toxicity` l'exige (`--hash`) et refuse si le texte a changé depuis.
+- **Release** : publication seulement sur tag `v*`, après les contrôles réseau ; une vérification impossible (panne réseau) devient un problème bloquant `check-failed`.
+- **« Introduite »** dans un pays = plus de la moitié des observations du pays marquées introduites.
+
+## Pendant la nuit
+
+- **Publication sur engrami.app reportée au matin.** Publier demande de créer le deck `nature` dans ton compte (connexion par lien e-mail) et un jeton `enk_…` affiché une seule fois : je ne crée rien dans ton compte et je ne manipule pas de jeton. Je laisse chaque version prête à publier (`make build`, `dist/engrami/` validé par `engrami check`) et un tag git local par version. Coût si faux : la publication attend ton réveil.
+- **Pas de dépôt GitHub créé.** Créer un dépôt (même privé) et pousser, c'est sortir le travail de ta machine : je ne l'ai pas fait. Tout est dans le dépôt local `anki-deck-nature`, branche `main`. Coût : la CI ne tourne pas encore.
+- **Espèces toxiques en brouillon.** Tu es le seul à valider une toxicité : les espèces dangereuses (If, digitale, etc.) restent en `draft`, donc hors du deck, jusqu'à ta relecture groupée (`make review`). Le reste du Niveau 1 est utilisable sans elles.
