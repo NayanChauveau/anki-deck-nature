@@ -101,7 +101,7 @@ def _article(species: Species, toxicity: Toxicity, catalog: Catalog | None) -> s
             parts.append(f'<img src="{escape(photo_url(taxon.photos[0]))}" alt="">')
     parts.append(f"<div>{escape(species.id)} · statut : {escape(species.status)}</div>")
     severity = fr[f"severity.{toxicity.severity}"]
-    parts.append(f'<p>Gravité : <span class="sev">{escape(severity)}</span></p>')
+    parts.append(f'<p>Danger : <span class="sev">{escape(severity)}</span></p>')
     targets = ", ".join(fr[f"target.{t}"] for t in toxicity.targets)
     parts.append(f"<p>Cibles : {escape(targets)}</p>")
     for lang in ("fr", "en"):

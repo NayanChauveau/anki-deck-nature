@@ -1,17 +1,21 @@
-"""Textes fixes des cartes, par langue. Les deux langues ont exactement les mêmes clés."""
+"""Textes fixes des cartes, par langue. Les deux langues ont exactement les mêmes clés.
+
+En français, aucune question ne reprend l'espèce par un pronom genré (« la », « il »…) : les noms
+sont masculins (chêne) ou féminins (pâquerette). Les gravités s'accordent avec « danger ».
+"""
 
 _FR = {
     "identify": "Quelle est cette espèce ?",
     "family": "{name} : de quelle famille ?",
-    "recognize": "{name} : comment la reconnaître ?",
-    "habitat": "{name} : où la trouve-t-on ?",
-    "danger": "{name} : est-elle dangereuse, et pour qui ?",
-    "pair": "{a} ou {b} : laquelle est laquelle ?",
+    "recognize": "{name} : comment l'identifier ?",
+    "habitat": "{name} : quel est son habitat ?",
+    "danger": "{name} : quel danger, et pour qui ?",
+    "pair": "{a} ou {b} : qui est qui ?",
     "pair_answer": "À gauche : {a}. À droite : {b}.",
     "for": "pour :",
     "photo_credit": "Photo",
     "countries": "Pays :",
-    "introduced": "Introduite en :",
+    "introduced": "Espèce introduite en :",
     "milieu.broadleaf-forest": "forêt de feuillus",
     "milieu.conifer-forest": "forêt de conifères",
     "milieu.hedges-edges": "haies et lisières",
@@ -22,10 +26,10 @@ _FR = {
     "milieu.coast": "littoral",
     "milieu.mountain": "montagne",
     "milieu.towns-gardens": "villes et jardins",
-    "severity.irritant": "irritante",
+    "severity.irritant": "irritant",
     "severity.toxic": "toxique",
     "severity.very-toxic": "très toxique",
-    "severity.deadly": "mortelle",
+    "severity.deadly": "mortel",
     "target.humans": "humains",
     "target.children": "enfants",
     "target.dogs": "chiens",

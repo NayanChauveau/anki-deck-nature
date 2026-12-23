@@ -1,5 +1,6 @@
 """Génération des cartes (textes en clair, non échappés) depuis la base et le catalogue."""
 
+import unicodedata
 from dataclasses import dataclass
 
 from nature.base.models import Base, Catalog, Photo, Species, Taxon, Text
@@ -36,6 +37,17 @@ def _text(text: Text, lang: str) -> str:
     return text.fr if lang == "fr" else text.en
 
 
+def _display(label: str) -> str:
+    """Nom vernaculaire ou libellé de famille affiché : majuscule initiale, reste inchangé."""
+    return label[:1].upper() + label[1:]
+
+
+def _sort_key(label: str) -> str:
+    """Ordre alphabétique sans les accents (Île de Man entre Hongrie et Irlande)."""
+    plain = unicodedata.normalize("NFKD", label)
+    return "".join(ch for ch in plain if not unicodedata.combining(ch)).casefold()
+
+
 def _credit(photo: Photo) -> str:
     return f"{photo.attribution} · {photo.license.upper()} · {photo_page(photo)}"
 
@@ -55,6 +67,9 @@ class _Generator:
             if s.role == "deck" and s.status == "reviewed" and toxicity_state(base, s) != "pending"
         ]
         self.kept_ids = {s.id for s in self.kept}
+        self.country_names = {
+            c.code: _text(c.name, lang) for region in base.regions for c in region.countries
+        }
 
     # -- helpers -----------------------------------------------------------------------------
 
@@ -62,12 +77,19 @@ class _Generator:
         return self.catalog.taxa.get(species_id)
 
     def name(self, species_id: str) -> str:
+        """Nom vernaculaire (majuscule initiale), sinon nom latin tel quel."""
         taxon = self.catalog.taxa[species_id]
-        return taxon.names.get(self.lang) or taxon.name
+        vernacular = taxon.names.get(self.lang)
+        return _display(vernacular) if vernacular else taxon.name
 
     def species_name(self, species: Species) -> str:
         override = (species.names or {}).get(self.lang)
-        return override or self.name(species.id)
+        return _display(override) if override else self.name(species.id)
+
+    def countries(self, codes) -> str:
+        """Noms des pays dans la langue de la carte, triés ; code en majuscules si inconnu."""
+        names = (self.country_names.get(c, c.upper()) for c in codes)
+        return ", ".join(sorted(names, key=_sort_key))
 
     def tags(self, species: Species, kind: str, card_id: str) -> tuple[str, ...]:
         taxon = self.catalog.taxa[species.id]
@@ -112,12 +134,12 @@ class _Generator:
             details.append(taxon.family)
         if sp.note:
             details += _lines(sp.note, self.lang)
-        current = sorted(c.upper() for c, p in taxon.countries.items() if not p.introduced)
-        introduced = sorted(c.upper() for c, p in taxon.countries.items() if p.introduced)
+        current = [c for c, p in taxon.countries.items() if not p.introduced]
+        introduced = [c for c, p in taxon.countries.items() if p.introduced]
         if current:
-            details.append(f"{self.t['countries']} {', '.join(current)}")
+            details.append(f"{self.t['countries']} {self.countries(current)}")
         if introduced:
-            details.append(f"{self.t['introduced']} {', '.join(introduced)}")
+            details.append(f"{self.t['introduced']} {self.countries(introduced)}")
         return self.card(
             sp,
             "identify",
@@ -135,7 +157,7 @@ class _Generator:
         if not taxon.family:
             return None
         common = taxon.family_names.get(self.lang)
-        answer = f"{taxon.family} ({common})" if common else taxon.family
+        answer = f"{taxon.family} ({_display(common)})" if common else taxon.family
         others = [
             self.species_name(o)
             for o in self.kept

@@ -4,11 +4,13 @@ from nature.base.models import (
     Base,
     Catalog,
     Confusion,
+    Country,
     Group,
     Habitat,
     Level,
     Photo,
     Presence,
+    Region,
     Species,
     Taxon,
     Text,
@@ -76,7 +78,19 @@ def taxon(n: int, name: str = "Latinus", vernacular: bool = True, **kw) -> Taxon
 def make(species, taxa=None, reviews=None):
     base = Base(
         levels=[Level(number=1, name=txt("N1", "L1"))],
-        regions=[],
+        regions=[
+            Region(
+                id="europe",
+                name=txt("Europe", "Europe"),
+                inat_place_id=97391,
+                countries=[
+                    Country(code="fr", name=txt("France", "France"), inat_place_id=6753),
+                    Country(code="be", name=txt("Belgique", "Belgium"), inat_place_id=7008),
+                    Country(code="ax", name=txt("Åland", "Åland Islands"), inat_place_id=1),
+                    Country(code="im", name=txt("Île de Man", "Isle of Man"), inat_place_id=2),
+                ],
+            )
+        ],
         groups=[
             Group(id="trees", name=txt("Arbres", "Trees"), inat_taxa=[1]),
             Group(id="birds", name=txt("Oiseaux", "Birds"), inat_taxa=[2]),
@@ -106,7 +120,7 @@ def test_identify_card():
         "Fagaceae",
         "Écorce lisse.",
         "Feuille ovale.",
-        "Pays : FR",
+        "Pays : France",
     )
     assert card.credits == ("(c) Auteur1 · CC-BY · https://www.inaturalist.org/photos/10",)
     assert card.sources == ("https://www.inaturalist.org/taxa/1",)
@@ -118,7 +132,7 @@ def test_family_card_lists_other_deck_species():
     card = by_kind(generate(base, cat, "fr"), "family")[0]
     assert card.id == "family::sp-000001"
     assert card.prompt == "Nom1 : de quelle famille ?"
-    assert card.answer == "Fagaceae (hêtres)"
+    assert card.answer == "Fagaceae (Hêtres)"  # libellé iNaturalist, majuscule initiale
     assert card.details == ("Nom2", "Nom3")
 
 
@@ -133,7 +147,7 @@ def test_recognize_card_has_photo_in_details_only():
     base, cat = make([sp(1)])
     card = by_kind(generate(base, cat, "fr"), "recognize")[0]
     assert card.id == "recognize::sp-000001"
-    assert card.prompt == "Nom1 : comment la reconnaître ?"
+    assert card.prompt == "Nom1 : comment l'identifier ?"
     assert card.answer == "Écorce lisse.\nFeuille ovale."
     assert card.images == ()
     assert card.details == (
@@ -146,7 +160,7 @@ def test_habitat_card():
     base, cat = make([sp(1)])
     card = by_kind(generate(base, cat, "fr"), "habitat")[0]
     assert card.id == "habitat::sp-000001"
-    assert card.prompt == "Nom1 : où la trouve-t-on ?"
+    assert card.prompt == "Nom1 : quel est son habitat ?"
     assert card.answer == "forêt de feuillus · haies et lisières"
     assert card.details == ("En forêt.",)
     assert "https://example.org/a" in card.sources
@@ -160,8 +174,8 @@ def test_danger_only_when_approved_and_pending_drops_species():
     cards = generate(base, cat, "fr")
     danger = by_kind(cards, "danger")
     assert [c.id for c in danger] == ["danger::sp-000001"]
-    assert danger[0].prompt == "Nom1 : est-elle dangereuse, et pour qui ?"
-    assert danger[0].answer == "mortelle — pour : humains, chiens"
+    assert danger[0].prompt == "Nom1 : quel danger, et pour qui ?"
+    assert danger[0].answer == "mortel — pour : humains, chiens"
     assert danger[0].details == ("Baies.", "Très dangereuse.")
     assert "toxic" in danger[0].tags
     ids = {c.id.split("::")[1] for c in cards if c.kind != "pair"}
@@ -177,7 +191,7 @@ def test_pair_cited_both_sides_gives_one_card():
     assert len(pairs) == 1
     card = pairs[0]
     assert card.id == "pair::sp-000001--sp-000002"
-    assert card.prompt == "Nom1 ou Nom2 : laquelle est laquelle ?"
+    assert card.prompt == "Nom1 ou Nom2 : qui est qui ?"
     assert card.answer == "À gauche : Nom1. À droite : Nom2."
     assert card.details == ("Critère A.",)
     assert len(card.images) == 2 and "/10/" in card.images[0] and "/20/" in card.images[1]
@@ -213,7 +227,7 @@ def test_no_vernacular_name_uses_latin():
     identify = by_kind(cards, "identify")[0]
     assert identify.answer == "Latinus 1"
     assert "Latinus 1" not in identify.details
-    assert by_kind(cards, "habitat")[0].prompt == "Latinus 1 : où la trouve-t-on ?"
+    assert by_kind(cards, "habitat")[0].prompt == "Latinus 1 : quel est son habitat ?"
 
 
 def test_tags_countries_and_introduced():
@@ -239,7 +253,7 @@ def test_tags_countries_and_introduced():
         "id::identify::sp-000001",
     } <= set(card.tags)
     assert "country::be" not in card.tags
-    assert card.details[-2:] == ("Countries: FR", "Introduced in: BE")
+    assert card.details[-2:] == ("Countries: France", "Introduced in: Belgium")
 
 
 def test_order_by_level_group_species_kind():
@@ -299,3 +313,40 @@ def test_pair_with_reference_partner_still_works():
 def test_cards_use_taxon_photos_only():
     base, cat = make([sp(1, photos=[999])])
     assert by_kind(generate(base, cat, "fr"), "identify")[0].images != ()
+
+
+def test_vernacular_names_get_a_capital_first_letter_but_latin_names_never_change():
+    lower = taxon(
+        1, names={"fr": "if à baies", "en": "common yew"}, family_names={"en": "yew family"}
+    )
+    base, cat = make([sp(1)], {"sp-000001": lower})
+    cards = generate(base, cat, "en")
+    assert by_kind(cards, "identify")[0].answer == "Common yew"
+    assert by_kind(cards, "family")[0].answer == "Fagaceae (Yew family)"
+    assert by_kind(cards, "habitat")[0].prompt == "Common yew: where is it found?"
+    assert by_kind(generate(base, cat, "fr"), "identify")[0].answer == "If à baies"
+    latin = taxon(1, name="genus", vernacular=False)  # nom latin tel quel, même en minuscule
+    base, cat = make([sp(1)], {"sp-000001": latin})
+    assert by_kind(generate(base, cat, "fr"), "identify")[0].answer == "genus 1"
+
+
+def test_country_unknown_to_the_regions_shows_its_code():
+    unknown = taxon(1, countries={"zz": Presence(observations=50, introduced=False)})
+    base, cat = make([sp(1)], {"sp-000001": unknown})
+    assert by_kind(generate(base, cat, "fr"), "identify")[0].details[-1] == "Pays : ZZ"
+
+
+def test_french_prompts_carry_no_gendered_pronoun():
+    fr = TEXTS["fr"]
+    for key in ("family", "recognize", "habitat", "danger", "pair"):
+        words = fr[key].replace("'", " ").split()
+        assert not {"la", "le", "elle", "il", "laquelle", "lequel", "-elle", "-il"} & set(words)
+        assert not any(w.endswith(("-elle", "-il", "-t-on")) for w in words), fr[key]
+
+
+def test_country_names_are_sorted_ignoring_accents():
+    present = Presence(observations=50, introduced=False)
+    many = taxon(1, countries={c: present for c in ("fr", "im", "be", "ax")})
+    base, cat = make([sp(1)], {"sp-000001": many})
+    card = by_kind(generate(base, cat, "fr"), "identify")[0]
+    assert card.details[-1] == "Pays : Åland, Belgique, France, Île de Man"
