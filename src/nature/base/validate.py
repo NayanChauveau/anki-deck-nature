@@ -2,13 +2,9 @@
 
 from collections import Counter
 from dataclasses import dataclass
-from typing import TYPE_CHECKING
 
-from nature.base.models import Base, Species, Text
+from nature.base.models import Base, Catalog, Species, Text
 from nature.base.review import toxicity_state
-
-if TYPE_CHECKING:
-    from nature.base.models import Catalog
 
 FORBIDDEN_WORDS = ("comestible", "sans danger", "inoffensi", "edible", "safe to eat", "harmless")
 REFERENCE_FORBIDDEN_FIELDS = ("level", "region", "group", "note", "habitat", "toxicity")
@@ -110,8 +106,19 @@ def _confusions(base: Base, s: Species) -> list[Issue]:
     return issues
 
 
-def validate(base: Base, catalog: "Catalog | None" = None) -> list[Issue]:
-    """All rule violations of the base; `catalog` is reserved for the photo rules (later task)."""
+def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
+    issues: list[Issue] = []
+    for s in base.species:
+        taxon = catalog.taxa.get(s.id)
+        if taxon is None:
+            issues.append(Issue(s.id, "absente du catalogue, lancer make fetch"))
+        elif s.role == "deck" and s.status == "reviewed" and not taxon.photos:
+            issues.append(Issue(s.id, "aucune photo utilisable"))
+    return issues
+
+
+def validate(base: Base, catalog: Catalog | None = None) -> list[Issue]:
+    """All rule violations of the base, plus the catalog rules when a catalog is given."""
     issues = _unique_and_retired(base)
     for s in base.species:
         issues += _role(base, s)
@@ -122,4 +129,6 @@ def validate(base: Base, catalog: "Catalog | None" = None) -> list[Issue]:
     for sp_id in base.toxicity_reviews:
         if sp_id not in known:
             issues.append(Issue(sp_id, "validation de toxicité pour une espèce inconnue"))
+    if catalog is not None:
+        issues += _catalog_issues(base, catalog)
     return issues

@@ -6,14 +6,19 @@ sa fonction d'enregistrement à STEPS ; ne jamais écrire de fausses réponses �
 
 import sys
 from collections.abc import Callable
+from datetime import date
 from pathlib import Path
 
+from nature.base.load import load_base
+from nature.fetch import fetch_catalog
 from nature.sources.http import LiveTransport, RecordingTransport
 from nature.sources.inaturalist import Inat
 from nature.sources.taxref import french_name
 from nature.sources.wikidata import external_ids
 
-FIXTURES = Path(__file__).resolve().parent.parent / "tests" / "fixtures" / "http"
+ROOT = Path(__file__).resolve().parent.parent
+FIXTURES = ROOT / "tests" / "fixtures" / "http"
+FIXTURE_BASE = ROOT / "tests" / "fixtures" / "base"
 
 QUERCUS_ROBUR = 56133
 ERITHACUS_RUBECULA = 13094
@@ -39,9 +44,15 @@ def record_wikidata_taxref(transport: RecordingTransport) -> None:
     french_name(transport, taxref)
 
 
+def record_fetch(transport: RecordingTransport) -> None:
+    """Tâche 6 : tout ce que `fetch_catalog` demande pour la base de test (fr 6753, be 7008)."""
+    fetch_catalog(load_base(FIXTURE_BASE), transport, date(2026, 12, 23))
+
+
 STEPS: dict[str, Callable[[RecordingTransport], None]] = {
     "inat": record_inat,
     "wikidata_taxref": record_wikidata_taxref,
+    "fetch": record_fetch,
 }
 
 

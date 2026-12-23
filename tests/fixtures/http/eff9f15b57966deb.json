@@ -1,0 +1,79 @@
+{
+ "params": {
+  "query": "PREFIX wdt: <http://www.wikidata.org/prop/direct/>\nSELECT ?item ?inat ?gbif ?taxref WHERE {\n  VALUES ?inat { \"56133\" \"55563\" \"13094\" }\n  ?item wdt:P3151 ?inat .\n  OPTIONAL { ?item wdt:P846 ?gbif }\n  OPTIONAL { ?item wdt:P3186 ?taxref }\n}"
+ },
+ "response": {
+  "head": {
+   "vars": [
+    "item",
+    "inat",
+    "gbif",
+    "taxref"
+   ]
+  },
+  "meta": {
+   "query-time-ms": 94,
+   "result-size-total": 3,
+   "warnings": []
+  },
+  "results": {
+   "bindings": [
+    {
+     "gbif": {
+      "type": "literal",
+      "value": "2878688"
+     },
+     "inat": {
+      "type": "literal",
+      "value": "56133"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q165145"
+     },
+     "taxref": {
+      "type": "literal",
+      "value": "116759"
+     }
+    },
+    {
+     "gbif": {
+      "type": "literal",
+      "value": "2492462"
+     },
+     "inat": {
+      "type": "literal",
+      "value": "13094"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25334"
+     },
+     "taxref": {
+      "type": "literal",
+      "value": "4001"
+     }
+    },
+    {
+     "gbif": {
+      "type": "literal",
+      "value": "3117424"
+     },
+     "inat": {
+      "type": "literal",
+      "value": "55563"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26158"
+     },
+     "taxref": {
+      "type": "literal",
+      "value": "85740"
+     }
+    }
+   ]
+  }
+ },
+ "url": "https://qlever.dev/api/wikidata"
+}

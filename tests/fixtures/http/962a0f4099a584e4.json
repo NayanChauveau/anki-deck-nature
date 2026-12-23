@@ -1,0 +1,110 @@
+{
+ "params": {},
+ "response": {
+  "_links": {
+   "children": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/children"
+   },
+   "classification": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/classification"
+   },
+   "externalIds": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/externalIds"
+   },
+   "habitat": {
+    "href": "https://taxref.mnhn.fr/api/habitats/3"
+   },
+   "inpnWebpage": {
+    "href": "https://inpn.mnhn.fr/espece/cd_nom/4001"
+   },
+   "interactions": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/interactions"
+   },
+   "media": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/media"
+   },
+   "originalName": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4003"
+   },
+   "parent": {
+    "href": "https://taxref.mnhn.fr/api/taxa/192311"
+   },
+   "reference": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001"
+   },
+   "self": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001"
+   },
+   "source": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/sources"
+   },
+   "status": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/status/lines"
+   },
+   "synonyms": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/synonyms"
+   },
+   "taxonomicRank": {
+    "href": "https://taxref.mnhn.fr/api/taxonomicRanks/ES"
+   },
+   "taxrefHistory": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/taxrefHistory"
+   },
+   "taxrefUri": {
+    "href": "http://taxref.mnhn.fr/lod/taxon/4001"
+   },
+   "vernacularNames": {
+    "href": "https://taxref.mnhn.fr/api/taxa/4001/vernacularNames"
+   }
+  },
+  "authority": "(Linnaeus, 1758)",
+  "className": "Aves",
+  "cli": null,
+  "englishVernacularName": "European Robin",
+  "epa": null,
+  "familyName": "Muscicapidae",
+  "fr": "P",
+  "frenchVernacularName": "Rougegorge familier",
+  "fullName": "Erithacus rubecula (Linnaeus, 1758)",
+  "fullNameHtml": "<i>Erithacus rubecula</i> (Linnaeus, 1758)",
+  "genusName": "Erithacus",
+  "gf": null,
+  "gua": null,
+  "habitat": "3",
+  "id": 4001,
+  "kingdomName": "Animalia",
+  "mar": null,
+  "may": null,
+  "nc": null,
+  "nomenclaturalComments": null,
+  "orderName": "Passeriformes",
+  "originalNameId": 4003,
+  "parentId": 192311,
+  "pf": null,
+  "phylumName": "Chordata",
+  "rankId": "ES",
+  "rankName": "Espèce",
+  "referenceId": 4001,
+  "referenceName": "Erithacus rubecula (Linnaeus, 1758)",
+  "referenceNameHtml": "<i>Erithacus rubecula</i> (Linnaeus, 1758)",
+  "reu": null,
+  "sa": null,
+  "sb": null,
+  "scientificName": "Erithacus rubecula",
+  "sm": null,
+  "spm": null,
+  "ta": null,
+  "taxrefVersion": "18.0",
+  "vernacularClassName": "Oiseaux",
+  "vernacularFamilyName": "Fauvettes, Gobes-mouches",
+  "vernacularGenusName": null,
+  "vernacularGroup1": "Chordés",
+  "vernacularGroup2": "Oiseaux",
+  "vernacularGroup3": null,
+  "vernacularKingdomName": "Animaux",
+  "vernacularOrderName": "Passereaux",
+  "vernacularPhylumName": "Chordés",
+  "wf": null
+ },
+ "url": "https://taxref.mnhn.fr/api/taxa/4001"
+}

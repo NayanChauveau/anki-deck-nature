@@ -124,6 +124,39 @@ class Base(Strict):
         return {s.id: s for s in self.species}
 
 
+class Photo(Strict):
+    id: int
+    ext: str
+    license: Literal["cc0", "cc-by", "cc-by-sa"]
+    attribution: str
+
+
+class Presence(Strict):
+    observations: int
+    introduced: bool
+
+
+class Taxon(Strict):
+    inat_id: int
+    name: str
+    rank: str
+    family: str
+    family_names: dict[str, str]
+    order: str
+    names: dict[str, str]
+    photos: list[Photo]
+    wikidata: str | None
+    gbif: int | None
+    taxref: int | None
+    europe_observations: int
+    countries: dict[str, Presence]
+
+
+class Catalog(Strict):
+    fetched_on: date
+    taxa: dict[str, Taxon]
+
+
 def base_json_schema() -> dict:
     """JSON Schema of the hand-edited files, keyed by file, for editors."""
     parts = {

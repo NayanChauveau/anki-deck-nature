@@ -1,6 +1,12 @@
-# L'id de lieu iNaturalist d'Europe est à confirmer à la tâche 13 ; les pays y seront ajoutés.
+# Europe est la seule région ; ses pays servent à lister où vit l'espèce.
 regions:
   - id: europe
     name: { fr: "Europe", en: "Europe" }
     inat_place_id: 97391
-    countries: []
+    countries:
+      - code: fr
+        name: { fr: "France", en: "France" }
+        inat_place_id: 6753
+      - code: be
+        name: { fr: "Belgique", en: "Belgium" }
+        inat_place_id: 7008

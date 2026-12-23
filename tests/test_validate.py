@@ -2,12 +2,15 @@ from datetime import date
 
 from nature.base.models import (
     Base,
+    Catalog,
     Confusion,
     Group,
     Habitat,
     Level,
+    Photo,
     Region,
     Species,
+    Taxon,
     Text,
     Toxicity,
     ToxicityReview,
@@ -226,3 +229,53 @@ def test_toxicity_hash_golden_vector():
         parts=txt("Baies à noyau.", "Berries."), severity="toxic", text=txt("Toxique.", "Toxic.")
     )
     assert toxicity_hash(t) == "a9f4baa9c27ac8b8789a3e2b60a0146b4dbe6c89bb30ee03f7513ff7333aea65"
+
+
+def _taxon(photos: int) -> Taxon:
+    return Taxon(
+        inat_id=1,
+        name="Genus species",
+        rank="species",
+        family="Familia",
+        family_names={},
+        order="Ordo",
+        names={},
+        photos=[Photo(id=i, ext="jpg", license="cc0", attribution="x") for i in range(photos)],
+        wikidata=None,
+        gbif=None,
+        taxref=None,
+        europe_observations=0,
+        countries={},
+    )
+
+
+def _catalog(**taxa: Taxon) -> Catalog:
+    return Catalog(fetched_on=date(2026, 12, 23), taxa=taxa)
+
+
+def test_species_missing_from_catalog_is_reported():
+    issues = validate(make_base(), _catalog())
+    assert issues == [Issue("sp-000001", "absente du catalogue, lancer make fetch")]
+
+
+def test_catalog_is_not_required():
+    assert validate(make_base(species=[robur(status="reviewed")])) == []
+
+
+def test_reviewed_deck_species_needs_a_photo():
+    base = make_base(species=[robur(status="reviewed")])
+    assert validate(base, _catalog(**{"sp-000001": _taxon(0)})) == [
+        Issue("sp-000001", "aucune photo utilisable")
+    ]
+    assert validate(base, _catalog(**{"sp-000001": _taxon(1)})) == []
+
+
+def test_draft_and_reference_species_need_no_photo():
+    base = make_base(
+        species=[
+            robur(),
+            Species(id="sp-000002", inat_taxon=1002, role="reference", status="reviewed"),
+        ]
+    )
+    catalog = _catalog(**{"sp-000001": _taxon(0), "sp-000002": _taxon(0)})
+    assert validate(base, catalog) == []

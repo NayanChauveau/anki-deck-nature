@@ -1,0 +1,200 @@
+"""Catalogue importé : iNaturalist, Wikidata et TAXREF réunis dans `data/catalog.yml`."""
+
+import os
+from collections.abc import Sequence
+from datetime import date
+from pathlib import Path
+
+import yaml
+from pydantic import ValidationError
+
+from nature.base.models import Base, Catalog, Country, Photo, Presence, Region, Species, Taxon
+from nature.sources.http import Transport
+from nature.sources.inaturalist import ALLOWED_LICENSES, Inat, InatPhoto, InatTaxon
+from nature.sources.taxref import french_name
+from nature.sources.wikidata import ExternalIds, external_ids
+
+COMMON_THRESHOLD = 20  # observations minimales pour qu'un pays compte comme lieu de vie courant
+PHOTOS_PER_TAXON = 3
+LANGS = ("fr", "en")
+HEADER = "# Généré par make fetch le {day}. Ne pas modifier à la main.\n"
+
+
+class FetchError(ValueError):
+    """Le catalogue ne peut pas être construit ou lu ; rien n'a été écrit."""
+
+
+def _problems(base: Base, found: dict[int, InatTaxon]) -> list[str]:
+    lines = []
+    for s in base.species:
+        taxon = found.get(s.inat_taxon)
+        if taxon is None:
+            lines.append(f"{s.id} : taxon {s.inat_taxon} introuvable chez iNaturalist")
+        elif not taxon.is_active or taxon.synonym_ids:
+            replaced = ", ".join(str(i) for i in taxon.synonym_ids) or "aucun taxon"
+            lines.append(
+                f"{s.id} ({taxon.name}) : taxon {taxon.id} inactif, remplacé par {replaced}"
+            )
+    return lines
+
+
+def _usable(photos: Sequence[InatPhoto]) -> list[InatPhoto]:
+    return [p for p in photos if p.license in ALLOWED_LICENSES]
+
+
+def _photos(species: Species, taxon: InatTaxon) -> list[Photo]:
+    if species.photos is not None:
+        by_id = {p.id: p for p in taxon.photos}
+        chosen = []
+        for photo_id in species.photos:
+            photo = by_id.get(photo_id)
+            if photo is None or photo.license not in ALLOWED_LICENSES:
+                raise FetchError(
+                    f"{species.id} : photo {photo_id} absente de {taxon.name} "
+                    "ou sous une licence non admise"
+                )
+            chosen.append(photo)
+    else:
+        chosen = _usable(taxon.photos)[:PHOTOS_PER_TAXON]
+    return [Photo(id=p.id, ext=p.ext, license=p.license, attribution=p.attribution) for p in chosen]
+
+
+def _ancestor(taxon: InatTaxon, rank: str) -> tuple[str, str | None]:
+    for ancestor_rank, latin, _, common in taxon.ancestors:
+        if ancestor_rank == rank:
+            return latin, common
+    return "", None
+
+
+def _names(
+    species: Species, by_lang: dict[str, InatTaxon], taxref: int | None, transport: Transport
+) -> dict[str, str]:
+    overrides = species.names or {}
+    names: dict[str, str] = {}
+    for lang in LANGS:
+        name = overrides.get(lang)
+        if not name and lang == "fr" and taxref is not None:
+            name = french_name(transport, taxref)
+        name = name or by_lang[lang].common_name
+        if name:
+            names[lang] = name
+    return names
+
+
+def _regions_of(base: Base) -> dict[str, list[Region]]:
+    """Régions de chaque espèce ; une référence prend celle de la première fiche qui la cite."""
+    regions = {r.id: r for r in base.regions}
+    cited_by: dict[str, str] = {}
+    for s in base.species:
+        if s.role == "deck" and s.region in regions:
+            for confusion in s.confusions:
+                cited_by.setdefault(confusion.with_, s.region)
+    result: dict[str, list[Region]] = {}
+    for s in base.species:
+        region_id = s.region if s.role == "deck" else cited_by.get(s.id)
+        result[s.id] = [regions[region_id]] if region_id in regions else list(base.regions)
+    return result
+
+
+def _observations(
+    inat: Inat, base: Base, taxon_of: dict[str, int]
+) -> tuple[dict[str, int], dict[str, dict[str, Presence]]]:
+    """Total sur la région (première région de l'espèce) et présence par pays."""
+    regions_of = _regions_of(base)
+    europe: dict[str, int] = {}
+    countries: dict[str, dict[str, Presence]] = {s.id: {} for s in base.species}
+    for region in base.regions:
+        members = [sp for sp, rs in regions_of.items() if region in rs]
+        if not members:
+            continue
+        ids = [taxon_of[sp] for sp in members]
+        totals = inat.species_counts(place_id=region.inat_place_id, taxon_ids=ids)
+        for sp in members:
+            if sp not in europe:  # première région de l'espèce
+                europe[sp] = totals.get(taxon_of[sp], 0)
+        for country in region.countries:
+            for sp, presence in _presence(inat, country, members, taxon_of).items():
+                countries[sp][country.code] = presence
+    return europe, countries
+
+
+def _presence(
+    inat: Inat, country: Country, members: list[str], taxon_of: dict[str, int]
+) -> dict[str, Presence]:
+    ids = [taxon_of[sp] for sp in members]
+    seen = inat.species_counts(place_id=country.inat_place_id, taxon_ids=ids)
+    introduced = inat.species_counts(place_id=country.inat_place_id, taxon_ids=ids, introduced=True)
+    found = {}
+    for sp in members:
+        total = seen.get(taxon_of[sp], 0)
+        if total >= COMMON_THRESHOLD:
+            # « introduite » : plus de la moitié des observations du pays le sont.
+            found[sp] = Presence(
+                observations=total, introduced=introduced.get(taxon_of[sp], 0) * 2 > total
+            )
+    return found
+
+
+def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
+    """Interroge les sources ; lève FetchError ou NetworkError avant toute écriture."""
+    inat = Inat(transport)
+    ids = [s.inat_taxon for s in base.species]
+    by_lang = {lang: inat.taxa(ids, lang) for lang in LANGS}
+    problems = _problems(base, by_lang["fr"])
+    if problems:
+        raise FetchError("\n".join(problems))
+    externals: dict[int, ExternalIds] = external_ids(transport, ids)
+    taxon_of = {s.id: s.inat_taxon for s in base.species}
+    europe, countries = _observations(inat, base, taxon_of)
+
+    taxa: dict[str, Taxon] = {}
+    for s in sorted(base.species, key=lambda sp: sp.id):
+        fr = by_lang["fr"][s.inat_taxon]
+        ext = externals[s.inat_taxon]
+        family, _ = _ancestor(fr, "family")
+        order, _ = _ancestor(fr, "order")
+        family_names = {}
+        for lang in LANGS:
+            _, common = _ancestor(by_lang[lang][s.inat_taxon], "family")
+            if common:
+                family_names[lang] = common
+        taxa[s.id] = Taxon(
+            inat_id=fr.id,
+            name=fr.name,
+            rank=fr.rank,
+            family=family,
+            family_names=family_names,
+            order=order,
+            names=_names(
+                s, {lang: by_lang[lang][s.inat_taxon] for lang in LANGS}, ext.taxref, transport
+            ),
+            photos=_photos(s, fr),
+            wikidata=ext.wikidata,
+            gbif=ext.gbif,
+            taxref=ext.taxref,
+            europe_observations=europe.get(s.id, 0),
+            countries=countries[s.id],
+        )
+    return Catalog(fetched_on=today, taxa=taxa)
+
+
+def save_catalog(catalog: Catalog, path: Path) -> None:
+    """Écriture atomique : un fichier temporaire, puis remplacement."""
+    data = catalog.model_dump(mode="json")
+    data["taxa"] = dict(sorted(data["taxa"].items()))
+    tmp = path.with_suffix(".tmp")
+    try:
+        with tmp.open("w", encoding="utf-8") as out:
+            out.write(HEADER.format(day=catalog.fetched_on.isoformat()))
+            yaml.safe_dump(data, out, allow_unicode=True, sort_keys=False)
+        os.replace(tmp, path)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
+
+
+def load_catalog(path: Path) -> Catalog:
+    try:
+        return Catalog.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")))
+    except (OSError, yaml.YAMLError, ValidationError) as exc:
+        raise FetchError(f"{path.name} : {exc}") from exc

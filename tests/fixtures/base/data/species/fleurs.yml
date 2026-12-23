@@ -1,6 +1,6 @@
 species:
   - id: sp-000002
-    inat_taxon: 55745
+    inat_taxon: 55563
     level: 2
     region: europe
     group: fleurs

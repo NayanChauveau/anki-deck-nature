@@ -1,0 +1,326 @@
+from datetime import date
+from pathlib import Path
+
+import pytest
+import yaml
+
+from nature import fetch as fetch_module
+from nature.base.load import load_base
+from nature.base.models import (
+    Base,
+    Catalog,
+    Confusion,
+    Photo,
+    Presence,
+    Region,
+    Species,
+    Taxon,
+    Text,
+)
+from nature.fetch import (
+    COMMON_THRESHOLD,
+    FetchError,
+    fetch_catalog,
+    load_catalog,
+    save_catalog,
+)
+from nature.sources.http import NetworkError, RecordedTransport
+
+HTTP = Path(__file__).parent / "fixtures" / "http"
+FIXTURE_BASE = Path(__file__).parent / "fixtures" / "base"
+TODAY = date(2026, 12, 23)
+ROBUR = "sp-000001"
+
+
+class StubTransport:
+    """Answers the iNaturalist, Wikidata and TAXREF calls of fetch_catalog from plain dicts."""
+
+    def __init__(self, taxa, counts=None):
+        self.taxa = taxa  # inat id -> raw /taxa result
+        self.counts = counts or {}  # (place, introduced) -> {taxon id: count}
+        self.calls = []
+
+    def get_json(self, url, params=None, headers=None):
+        self.calls.append((url, dict(params or {})))
+        if "/taxa/" in url:
+            ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
+            return {"results": [self.taxa[i] for i in ids]}
+        if "species_counts" in url:
+            key = (params["place_id"], params.get("introduced") == "true")
+            rows = self.counts.get(key, {})
+            wanted = {int(i) for i in str(params["taxon_id"]).split(",")}
+            return {
+                "results": [
+                    {"taxon": {"id": i}, "count": n} for i, n in rows.items() if i in wanted
+                ]
+            }
+        if "qlever" in url:
+            return {"results": {"bindings": []}}
+        raise AssertionError(f"unexpected call {url}")
+
+    def head(self, url):
+        return 200
+
+
+class DownTransport:
+    def get_json(self, url, params=None, headers=None):
+        raise NetworkError(f"{url} : down")
+
+    def head(self, url):
+        return 0
+
+
+def raw_photo(photo_id, license_code):
+    return {
+        "photo": {
+            "id": photo_id,
+            "url": f"https://static.inaturalist.org/photos/{photo_id}/square.jpg",
+            "license_code": license_code,
+            "attribution": f"photo {photo_id}",
+        }
+    }
+
+
+def raw_taxon(taxon_id=1, photos=(), **kw):
+    data = {
+        "id": taxon_id,
+        "name": "Genus species",
+        "rank": "species",
+        "is_active": True,
+        "ancestors": [
+            {"rank": "order", "name": "Ordo", "id": 9, "preferred_common_name": "Ordo order"},
+            {"rank": "family", "name": "Familia", "id": 10, "preferred_common_name": "The family"},
+        ],
+        "taxon_photos": list(photos),
+        "preferred_common_name": "Common",
+    }
+    return {**data, **kw}
+
+
+def two_species(base: Base) -> list[Species]:
+    pairs = zip((1, 2), base.species[:2], strict=True)
+    return [s.model_copy(update={"inat_taxon": i}) for i, s in pairs]
+
+
+def one_species_base(**species_kw) -> Base:
+    base = load_base(FIXTURE_BASE)
+    robur = base.species_by_id()[ROBUR].model_copy(update={"inat_taxon": 1, **species_kw})
+    return base.model_copy(update={"species": [robur]})
+
+
+def test_fetch_builds_entries_with_names_family_photos_countries():
+    cat = fetch_catalog(load_base(FIXTURE_BASE), RecordedTransport(HTTP), TODAY)
+    assert set(cat.taxa) == {"sp-000001", "sp-000002", "sp-000003"}
+    robur = cat.taxa["sp-000001"]
+    assert robur.inat_id == 56133 and robur.name == "Quercus robur" and robur.rank == "species"
+    assert robur.family == "Fagaceae" and robur.order == "Fagales"
+    assert robur.names["fr"] == "Chêne pédonculé" and robur.names["en"] == "English oak"
+    assert set(robur.family_names) == {"fr", "en"}
+    assert 1 <= len(robur.photos) <= 3
+    assert {p.license for p in robur.photos} <= {"cc0", "cc-by", "cc-by-sa"}
+    assert robur.taxref == 116759 and robur.wikidata and robur.gbif
+    assert robur.europe_observations > 0
+    assert "fr" in robur.countries
+    assert all(p.observations >= COMMON_THRESHOLD for p in robur.countries.values())
+    assert cat.fetched_on == TODAY
+
+
+def test_each_locale_is_fetched_once_for_all_species():
+    spy = StubTransport({1: raw_taxon(), 2: raw_taxon(2)})
+    base = load_base(FIXTURE_BASE)
+    species = [
+        s.model_copy(update={"inat_taxon": i})
+        for i, s in zip((1, 2), base.species[:2], strict=True)
+    ]
+    fetch_catalog(base.model_copy(update={"species": species}), spy, TODAY)
+    taxa_calls = [(url, p) for url, p in spy.calls if "/taxa/" in url]
+    assert sorted(p["locale"] for _, p in taxa_calls) == ["en", "fr"]
+    assert all(url.endswith("/1,2") for url, _ in taxa_calls)
+
+
+def test_inactive_taxon_stops_fetch():
+    stub = StubTransport({1: raw_taxon(is_active=False, current_synonymous_taxon_ids=[999])})
+    with pytest.raises(FetchError, match=r"sp-000001.*Genus species.*999"):
+        fetch_catalog(one_species_base(), stub, TODAY)
+
+
+def test_taxon_with_synonyms_stops_fetch_and_lists_every_species():
+    stub = StubTransport(
+        {
+            1: raw_taxon(1, current_synonymous_taxon_ids=[999]),
+            2: raw_taxon(2, is_active=False, current_synonymous_taxon_ids=[888]),
+        }
+    )
+    base = load_base(FIXTURE_BASE)
+    species = [
+        s.model_copy(update={"inat_taxon": i})
+        for i, s in zip((1, 2), base.species[:2], strict=True)
+    ]
+    with pytest.raises(FetchError) as error:
+        fetch_catalog(base.model_copy(update={"species": species}), stub, TODAY)
+    message = str(error.value)
+    assert "sp-000001" in message and "999" in message
+    assert "sp-000002" in message and "888" in message
+
+
+def test_no_allowed_photo_gives_empty_list():
+    stub = StubTransport({1: raw_taxon(photos=[raw_photo(5, "cc-by-nc"), raw_photo(6, None)])})
+    cat = fetch_catalog(one_species_base(), stub, TODAY)
+    assert cat.taxa[ROBUR].photos == []
+
+
+def test_first_three_allowed_photos_are_kept_in_order():
+    photos = [
+        raw_photo(1, "cc-by-nc"),
+        raw_photo(2, "CC-BY"),
+        raw_photo(3, "cc0"),
+        raw_photo(4, "cc-by-sa"),
+        raw_photo(5, "cc0"),
+    ]
+    cat = fetch_catalog(one_species_base(), StubTransport({1: raw_taxon(photos=photos)}), TODAY)
+    assert [(p.id, p.license, p.ext) for p in cat.taxa[ROBUR].photos] == [
+        (2, "cc-by", "jpg"),
+        (3, "cc0", "jpg"),
+        (4, "cc-by-sa", "jpg"),
+    ]
+
+
+def test_photo_override_picks_given_ids_in_given_order():
+    photos = [raw_photo(1, "cc0"), raw_photo(2, "cc0"), raw_photo(3, "cc-by")]
+    stub = StubTransport({1: raw_taxon(photos=photos)})
+    cat = fetch_catalog(one_species_base(photos=[3, 1]), stub, TODAY)
+    assert [p.id for p in cat.taxa[ROBUR].photos] == [3, 1]
+
+
+def test_photo_override_must_exist():
+    stub = StubTransport({1: raw_taxon(photos=[raw_photo(1, "cc0")])})
+    with pytest.raises(FetchError, match="123456789"):
+        fetch_catalog(one_species_base(photos=[123456789]), stub, TODAY)
+
+
+def test_photo_override_must_have_an_allowed_license():
+    stub = StubTransport({1: raw_taxon(photos=[raw_photo(1, "cc-by-nc")])})
+    with pytest.raises(FetchError, match="sp-000001"):
+        fetch_catalog(one_species_base(photos=[1]), stub, TODAY)
+
+
+def test_name_override_wins_and_missing_names_are_absent():
+    stub = StubTransport({1: raw_taxon(preferred_common_name=None)})
+    cat = fetch_catalog(one_species_base(names={"en": "Custom oak"}), stub, TODAY)
+    assert cat.taxa[ROBUR].names == {"en": "Custom oak"}
+
+
+def test_french_name_falls_back_to_inat_common_name_without_taxref():
+    cat = fetch_catalog(one_species_base(), StubTransport({1: raw_taxon()}), TODAY)
+    assert cat.taxa[ROBUR].names == {"fr": "Common", "en": "Common"}
+    assert cat.taxa[ROBUR].taxref is None  # no TAXREF id, so no TAXREF call was made
+
+
+def test_countries_keep_only_common_ones_and_flag_introduced():
+    counts = {
+        (97391, False): {1: 500},
+        (6753, False): {1: 100},
+        (7008, False): {1: COMMON_THRESHOLD - 1},
+        (6753, True): {1: 80},
+    }
+    cat = fetch_catalog(one_species_base(), StubTransport({1: raw_taxon()}, counts), TODAY)
+    taxon = cat.taxa[ROBUR]
+    assert taxon.europe_observations == 500
+    assert taxon.countries == {"fr": Presence(observations=100, introduced=True)}
+
+
+def test_reference_takes_the_region_of_the_deck_species_citing_it():
+    base = load_base(FIXTURE_BASE)
+    north = Region(
+        id="north",
+        name=base.regions[0].name,
+        inat_place_id=555,
+        countries=base.regions[0].countries,
+    )
+    deck = base.species_by_id()[ROBUR].model_copy(
+        update={
+            "inat_taxon": 1,
+            "region": "north",
+            "confusions": [Confusion(with_="sp-000002", criterion=Text(fr="a", en="b"))],
+        }
+    )
+    ref = Species(id="sp-000002", inat_taxon=2, role="reference")
+    base = base.model_copy(update={"species": [deck, ref], "regions": [base.regions[0], north]})
+    counts = {(555, False): {1: 7, 2: 9}, (97391, False): {1: 1, 2: 1}}
+    stub = StubTransport({1: raw_taxon(), 2: raw_taxon(2)}, counts)
+    cat = fetch_catalog(base, stub, TODAY)
+    assert cat.taxa["sp-000002"].europe_observations == 9
+    places = {p["place_id"] for url, p in stub.calls if "species_counts" in url}
+    assert places == {555, 6753, 7008}  # europe (97391) is never queried
+
+
+def sample_catalog() -> Catalog:
+    taxon = Taxon(
+        inat_id=1,
+        name="Quercus robur",
+        rank="species",
+        family="Fagaceae",
+        family_names={"fr": "Fagacées"},
+        order="Fagales",
+        names={"fr": "Chêne pédonculé"},
+        photos=[Photo(id=7, ext="JPG", license="cc0", attribution="(c) Léa")],
+        wikidata="Q165145",
+        gbif=None,
+        taxref=116759,
+        europe_observations=10,
+        countries={"fr": Presence(observations=30, introduced=False)},
+    )
+    return Catalog(fetched_on=TODAY, taxa={"sp-000002": taxon, "sp-000001": taxon})
+
+
+def test_save_load_round_trip(tmp_path):
+    path = tmp_path / "catalog.yml"
+    catalog = sample_catalog()
+    save_catalog(catalog, path)
+    assert load_catalog(path) == catalog
+    text = path.read_text(encoding="utf-8")
+    assert text.startswith("# Généré par make fetch le 2026-12-23. Ne pas modifier à la main.\n")
+    assert text.index("sp-000001") < text.index("sp-000002")
+    assert "Chêne pédonculé" in text and "ext: JPG" in text
+    assert not path.with_suffix(".tmp").exists()
+
+
+def test_save_is_atomic(tmp_path, monkeypatch):
+    path = tmp_path / "catalog.yml"
+    save_catalog(sample_catalog(), path)
+    before = path.read_bytes()
+
+    def boom(*args, **kwargs):
+        args[1].write("fetched_on: ")  # half-written output
+        raise RuntimeError("disk full")
+
+    monkeypatch.setattr(fetch_module.yaml, "safe_dump", boom)
+    other = sample_catalog().model_copy(update={"fetched_on": date(2027, 1, 1)})
+    with pytest.raises(RuntimeError):
+        save_catalog(other, path)
+    assert path.read_bytes() == before
+    assert not path.with_suffix(".tmp").exists()
+
+
+def test_network_failure_leaves_catalog_untouched(tmp_path):
+    path = tmp_path / "catalog.yml"
+    save_catalog(sample_catalog(), path)
+    before = path.read_bytes()
+    with pytest.raises(NetworkError):
+        save_catalog(fetch_catalog(load_base(FIXTURE_BASE), DownTransport(), TODAY), path)
+    assert path.read_bytes() == before
+    assert not path.with_suffix(".tmp").exists()
+
+
+def test_network_failure_writes_nothing_when_no_catalog_exists(tmp_path):
+    path = tmp_path / "catalog.yml"
+    with pytest.raises(NetworkError):
+        save_catalog(fetch_catalog(load_base(FIXTURE_BASE), DownTransport(), TODAY), path)
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_load_catalog_rejects_invalid_files(tmp_path):
+    path = tmp_path / "catalog.yml"
+    path.write_text(yaml.safe_dump({"fetched_on": "2026-12-23", "taxa": {"sp-000001": {}}}))
+    with pytest.raises(FetchError, match="catalog.yml"):
+        load_catalog(path)
