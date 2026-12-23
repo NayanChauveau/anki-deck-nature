@@ -1,13 +1,20 @@
 """Editorial rules of the base that the schema alone cannot express."""
 
+import re
 from collections import Counter
 from dataclasses import dataclass
 
-from nature.base.models import Base, Catalog, Species, Text
+from nature.base.models import Base, Catalog, Species, Taxon, Text
 from nature.base.review import toxicity_state
 
 FORBIDDEN_WORDS = ("comestible", "sans danger", "inoffensi", "edible", "safe to eat", "harmless")
 REFERENCE_FORBIDDEN_FIELDS = ("level", "region", "group", "note", "habitat", "toxicity")
+
+
+def forbidden_in(text: str) -> list[str]:
+    """Forbidden words found in a text (casefolded, any whitespace incl. NBSP collapsed)."""
+    folded = re.sub(r"\s+", " ", text.casefold())
+    return [word for word in FORBIDDEN_WORDS if word in folded]
 
 
 @dataclass(frozen=True)
@@ -87,10 +94,11 @@ def _forbidden_words(s: Species) -> list[Issue]:
     issues: list[Issue] = []
     for path, text in _texts(s):
         for lang in ("fr", "en"):
-            lowered = getattr(text, lang).lower()
-            for word in FORBIDDEN_WORDS:
-                if word in lowered:
-                    issues.append(Issue(f"{s.id}.{path}", f"mot interdit « {word} » ({lang})"))
+            for word in forbidden_in(getattr(text, lang)):
+                issues.append(Issue(f"{s.id}.{path}", f"mot interdit « {word} » ({lang})"))
+    for lang, name in (s.names or {}).items():
+        for word in forbidden_in(name):
+            issues.append(Issue(f"{s.id}.names.{lang}", f"mot interdit « {word} » ({lang})"))
     return issues
 
 
@@ -112,9 +120,25 @@ def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
         taxon = catalog.taxa.get(s.id)
         if taxon is None:
             issues.append(Issue(s.id, "absente du catalogue, lancer make fetch"))
-        elif s.role == "deck" and s.status == "reviewed" and not taxon.photos:
+            continue
+        if s.role == "deck" and taxon.rank != "species":
+            issues.append(Issue(s.id, f"le rang doit être « species », pas « {taxon.rank} »"))
+        if s.role == "deck" and s.status == "reviewed" and not taxon.photos:
             issues.append(Issue(s.id, "aucune photo utilisable"))
+        issues += _drift(s, taxon)
     return issues
+
+
+def _drift(s: Species, taxon: Taxon) -> list[Issue]:
+    """The catalog no longer matches what the species file asks for."""
+    stale = Issue(s.id, "catalogue périmé, lancer make fetch")
+    if taxon.inat_id != s.inat_taxon:
+        return [stale]
+    if s.photos is not None and s.photos != [p.id for p in taxon.photos]:
+        return [stale]
+    if any(taxon.names.get(lang) != name for lang, name in (s.names or {}).items()):
+        return [stale]
+    return []
 
 
 def validate(base: Base, catalog: Catalog | None = None) -> list[Issue]:

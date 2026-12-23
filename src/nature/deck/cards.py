@@ -179,7 +179,7 @@ class _Generator:
         if not sp.note:
             return None
         taxon = self.catalog.taxa[sp.id]
-        photos = taxon.photos[:1]
+        photos = taxon.photos[1:2] or taxon.photos[:1]  # another photo than identify when possible
         return self.card(
             sp,
             "recognize",

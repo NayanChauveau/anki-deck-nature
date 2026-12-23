@@ -9,11 +9,12 @@ from pathlib import Path
 import pytest
 from support import with_reachable_sources
 from test_build import make_base
+from test_cards import make, sp, taxon
 
 from nature import cli
 from nature.base.load import load_base
 from nature.base.models import Habitat, Source, Text
-from nature.deck.cards import Card
+from nature.deck.cards import Card, generate
 from nature.fetch import fetch_catalog, save_catalog
 from nature.release_check import release_check
 from nature.sources.http import NetworkError, RecordedTransport
@@ -272,3 +273,17 @@ def test_check_runs_validate_last_and_returns_its_code(root, monkeypatch):
     assert run("check", "--root", root) == 0
     (root / "data" / "retired-species.txt").write_text("sp-000001\n", encoding="utf-8")
     assert run("check", "--root", root) == 1
+
+
+def test_cards_with_a_forbidden_word_are_reported_with_the_names_hint():
+    base, cat = make(
+        [sp(1)], {"sp-000001": taxon(1, names={"fr": "Grenouille", "en": "Edible Frog"})}
+    )
+    cards = {lang: generate(base, cat, lang) for lang in ("fr", "en")}
+    issues = cli._card_issues(cards, base)
+    assert any("edible" in i and "identify::sp-000001" in i and "names" in i for i in issues)
+    assert all(i.startswith("en:") for i in issues)
+
+    base, cat = make([sp(1)], {"sp-000001": taxon(1, names={"fr": "Plante sans danger"})})
+    cards = {"fr": generate(base, cat, "fr")}
+    assert any("sans danger" in i for i in cli._card_issues(cards, base))

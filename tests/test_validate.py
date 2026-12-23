@@ -231,15 +231,15 @@ def test_toxicity_hash_golden_vector():
     assert toxicity_hash(t) == "a9f4baa9c27ac8b8789a3e2b60a0146b4dbe6c89bb30ee03f7513ff7333aea65"
 
 
-def _taxon(photos: int) -> Taxon:
+def _taxon(photos: int, inat_id: int = 1001, rank: str = "species", names=None) -> Taxon:
     return Taxon(
-        inat_id=1,
+        inat_id=inat_id,
         name="Genus species",
-        rank="species",
+        rank=rank,
         family="Familia",
         family_names={},
         order="Ordo",
-        names={},
+        names=names or {},
         photos=[Photo(id=i, ext="jpg", license="cc0", attribution="x") for i in range(photos)],
         wikidata=None,
         gbif=None,
@@ -277,5 +277,54 @@ def test_draft_and_reference_species_need_no_photo():
             Species(id="sp-000002", inat_taxon=1002, role="reference", status="reviewed"),
         ]
     )
-    catalog = _catalog(**{"sp-000001": _taxon(0), "sp-000002": _taxon(0)})
+    catalog = _catalog(**{"sp-000001": _taxon(0), "sp-000002": _taxon(0, 1002)})
     assert validate(base, catalog) == []
+
+
+STALE = "catalogue périmé, lancer make fetch"
+
+
+def test_catalog_taxon_id_differing_from_the_file_is_stale():
+    base = make_base()
+    assert validate(base, _catalog(**{"sp-000001": _taxon(1, inat_id=999)})) == [
+        Issue("sp-000001", STALE)
+    ]
+
+
+def test_photo_override_differing_from_the_catalog_is_stale():
+    catalog = _catalog(**{"sp-000001": _taxon(2)})  # photos 0 and 1
+    assert validate(make_base(species=[robur(photos=[0, 1])]), catalog) == []
+    assert validate(make_base(species=[robur(photos=[1, 0])]), catalog) == [
+        Issue("sp-000001", STALE)
+    ]
+
+
+def test_name_override_differing_from_the_catalog_is_stale():
+    catalog = _catalog(**{"sp-000001": _taxon(1, names={"fr": "Chêne"})})
+    assert validate(make_base(species=[robur(names={"fr": "Chêne"})]), catalog) == []
+    assert validate(make_base(species=[robur(names={"fr": "Rouvre"})]), catalog) == [
+        Issue("sp-000001", STALE)
+    ]
+    assert validate(make_base(species=[robur(names={"en": "Oak"})]), catalog) == [
+        Issue("sp-000001", STALE)
+    ]
+
+
+def test_deck_species_must_be_of_rank_species():
+    catalog = _catalog(**{"sp-000001": _taxon(1, rank="genus")})
+    issues = validate(make_base(), catalog)
+    assert [i.path for i in issues] == ["sp-000001"] and "genus" in issues[0].message
+    ref = Species(id="sp-000001", inat_taxon=1001, role="reference", status="reviewed")
+    assert validate(make_base(species=[ref]), catalog) == []
+
+
+def test_forbidden_word_in_a_names_override_is_reported():
+    issues = validate(make_base(species=[robur(names={"fr": "Rainette sans danger"})]))
+    assert Issue("sp-000001.names.fr", "mot interdit « sans danger » (fr)") in issues
+
+
+def test_forbidden_words_ignore_case_and_any_kind_of_space():
+    nbsp = validate(make_base(species=[robur(note=txt("Plante sans\u00a0danger.", "Text."))]))
+    assert any("sans danger" in i.message for i in nbsp)
+    narrow = validate(make_base(species=[robur(note=txt("Texte.", "Safe\u202fto  EAT"))]))
+    assert any("safe to eat" in i.message for i in narrow)

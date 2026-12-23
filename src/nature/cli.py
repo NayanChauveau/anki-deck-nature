@@ -11,7 +11,7 @@ from pathlib import Path
 from nature.base.load import load_base
 from nature.base.models import Base, Catalog
 from nature.base.review import approve_toxicity, pending_toxicity, write_review_page
-from nature.base.validate import validate
+from nature.base.validate import forbidden_in, validate
 from nature.deck.build import build_apkg, build_engrami, build_preview
 from nature.deck.cards import Card, generate
 from nature.deck.editions import EDITIONS
@@ -50,6 +50,13 @@ def _card_issues(cards: dict[str, list[Card]], base: Base) -> list[str]:
             for i in sorted(counts)
             if i in base.retired_cards
         ]
+        for card in lang_cards:
+            shown = "\n".join((card.prompt, card.answer, *card.details))
+            issues += [
+                f"{lang}: mot interdit « {word} » dans la carte {card.id} "
+                "(définir un override `names` dans la fiche)"
+                for word in forbidden_in(shown)
+            ]
     return issues
 
 

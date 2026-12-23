@@ -350,3 +350,54 @@ def test_country_names_are_sorted_ignoring_accents():
     base, cat = make([sp(1)], {"sp-000001": many})
     card = by_kind(generate(base, cat, "fr"), "identify")[0]
     assert card.details[-1] == "Pays : Åland, Belgique, France, Île de Man"
+
+
+def two_photos(n: int) -> list[Photo]:
+    return [
+        Photo(id=n * 10 + i, ext="jpg", license="cc-by", attribution=f"(c) Auteur{n}")
+        for i in (0, 1)
+    ]
+
+
+def test_recognize_shows_the_second_photo_and_identify_the_first():
+    base, cat = make([sp(1)], {"sp-000001": taxon(1, photos=two_photos(1))})
+    cards = generate(base, cat, "fr")
+    assert "/10/" in by_kind(cards, "identify")[0].images[0]
+    recognize = by_kind(cards, "recognize")[0]
+    assert recognize.details == (
+        "img:https://inaturalist-open-data.s3.amazonaws.com/photos/11/medium.jpg",
+    )
+    assert recognize.credits[0].endswith("/photos/11")
+
+
+def test_family_others_exclude_draft_and_pending_species():
+    draft = sp(2, status="draft")
+    pending = sp(3, toxicity=tox())
+    base, cat = make([sp(1), draft, pending, sp(4)])
+    card = by_kind(generate(base, cat, "fr"), "family")[0]
+    assert card.id == "family::sp-000001"
+    assert card.details == ("Nom4",)
+
+
+def pair_between(level_a: int, level_b: int):
+    a = sp(1, level=level_a, confusions=[Confusion(with_="sp-000002", criterion=txt("C.", "C."))])
+    b = sp(2, level=level_b)
+    base, cat = make([a, b])
+    base = base.model_copy(
+        update={"levels": [Level(number=n, name=txt(f"N{n}", f"L{n}")) for n in (1, 2)]}
+    )
+    return by_kind(generate(base, cat, "fr"), "pair")[0]
+
+
+def test_pair_between_retained_species_goes_to_the_higher_level():
+    assert pair_between(1, 2).level == 2
+    assert pair_between(2, 1).level == 2
+
+
+def test_pair_level_tie_goes_to_the_smallest_id():
+    pair = pair_between(1, 1)
+    assert "level::1" in pair.tags
+    a = sp(1, group="trees", confusions=[Confusion(with_="sp-000002", criterion=txt("C.", "C."))])
+    b = sp(2, group="birds")
+    base, cat = make([a, b])
+    assert by_kind(generate(base, cat, "fr"), "pair")[0].group == "trees"
