@@ -1,0 +1,27 @@
+name: Weekly checks
+"on":
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.9.4'
+          enable-cache: true
+      - run: uv sync --frozen --extra dev --python 3.13
+      # A failure fails the job: GitHub then notifies the repository owner. Never publishes.
+      - name: Release checks
+        run: make release-check
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-report
+          path: build/release/
+          if-no-files-found: ignore
