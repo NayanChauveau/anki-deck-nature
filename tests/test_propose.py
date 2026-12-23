@@ -32,24 +32,34 @@ def make_base(species=()):
     )
 
 
+SOUTH = 33
+
+
 class StubTransport:
     def __init__(self):
+        self.calls = []
         self.counts = {REGION_PLACE: {WIDE: 1000, LOCAL: 100_000}}
         for n in range(10):
             self.counts[100 + n] = {WIDE: 100}
         self.counts[100][LOCAL] = 100_000
-        self.names = {WIDE: ("Quercus robur", "Chêne pédonculé"), LOCAL: ("Pinus local", None)}
+        self.names = {
+            WIDE: ("Quercus robur", "Chêne pédonculé"),
+            LOCAL: ("Pinus local", None),
+            SOUTH: ("Quercus ilex", "Chêne vert"),
+        }
 
     def get_json(self, url, params=None, headers=None, retries=None):
+        self.calls.append((url, params))
         if "species_counts" in url:
             wanted = {int(i) for i in str(params["taxon_id"]).split(",")}
             rows = self.counts[params["place_id"]]
+            ranked = sorted(rows.items(), key=lambda kv: -kv[1])  # like iNaturalist: by count
             return {
                 "results": [
                     {"taxon": {"id": i}, "count": n}
-                    for i, n in rows.items()
+                    for i, n in ranked
                     if wanted == {47126} or i in wanted
-                ]
+                ][: params["per_page"]]
             }
         if "/taxa/" in url:
             ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
@@ -101,8 +111,39 @@ def test_species_id_filled_when_already_in_base():
 
 
 def test_limit_keeps_most_observed():
-    result = propose(make_base(), StubTransport(), "europe", "arbres", limit=1)
+    result = propose(make_base(), StubTransport(), "europe", "arbres", limit=1, per_country=0)
     assert [c.inat_id for c in result] == [LOCAL]
+
+
+def test_limit_alone_does_not_hide_the_countries_top():
+    result = propose(make_base(), StubTransport(), "europe", "arbres", limit=1, per_country=5)
+    assert {c.inat_id for c in result} == {LOCAL, WIDE}
+
+
+def test_species_in_a_country_top_but_not_in_the_region_top_is_proposed():
+    stub = StubTransport()
+    stub.counts[REGION_PLACE][SOUTH] = 400
+    stub.counts[105][SOUTH] = 300  # abundant in one country, absent from the region's top 2
+    result = propose(make_base(), stub, "europe", "arbres", limit=2, per_country=2)
+    by_id = {c.inat_id: c for c in result}
+    assert SOUTH in by_id
+    assert by_id[SOUTH].europe_observations == 400  # Europe count fetched for the extra species
+    assert by_id[SOUTH].common_countries == 1
+
+
+def test_country_tops_are_one_bounded_request_per_country():
+    stub = StubTransport()
+    propose(make_base(), stub, "europe", "arbres", limit=2, per_country=2)
+    tops = [p for _, p in stub.calls if p and p.get("taxon_id") == "47126" and p["per_page"] == 2]
+    assert sorted(p["place_id"] for p in tops if p["place_id"] != REGION_PLACE) == list(
+        range(100, 110)
+    )
+
+
+def test_a_species_is_proposed_once_even_if_in_both_pools():
+    result = propose(make_base(), StubTransport(), "europe", "arbres", per_country=5)
+    ids = [c.inat_id for c in result]
+    assert len(ids) == len(set(ids))
 
 
 def test_write_proposals_csv(tmp_path):

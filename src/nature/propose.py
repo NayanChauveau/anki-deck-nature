@@ -38,15 +38,37 @@ def score(europe_observations: int, common_countries: int) -> float:
 
 
 def propose(
-    base: Base, transport: Transport, region_id: str, group_id: str, limit: int = 200
+    base: Base,
+    transport: Transport,
+    region_id: str,
+    group_id: str,
+    limit: int = 200,
+    per_country: int = 30,
 ) -> list[Candidate]:
+    """Candidats = top `limit` de la région + top `per_country` de chaque pays de la région.
+
+    Le haut de la région seul écarte les espèces très communes dans le sud mais moins
+    photographiées au total (biais nord-ouest) ; les hauts par pays les remettent dans le lot.
+    """
     region = next(r for r in base.regions if r.id == region_id)
     group = next(g for g in base.groups if g.id == group_id)
     inat = Inat(transport)
     europe = inat.species_counts(
         place_id=region.inat_place_id, taxon_ids=group.inat_taxa, per_page=limit
     )
-    top = sorted(europe, key=lambda i: -europe[i])[:limit]
+    pool = sorted(europe, key=lambda i: -europe[i])[:limit]
+    europe = {i: europe[i] for i in pool}
+    extra: set[int] = set()
+    for country in region.countries if per_country > 0 else ():
+        tops = inat.species_counts(
+            place_id=country.inat_place_id, taxon_ids=group.inat_taxa, per_page=per_country
+        )
+        extra.update(sorted(tops, key=lambda i: -tops[i])[:per_country])
+    missing = sorted(extra - europe.keys())
+    if missing:  # une requête groupée pour les totaux Europe des espèces ajoutées
+        counts = inat.species_counts(place_id=region.inat_place_id, taxon_ids=missing)
+        europe.update({i: counts.get(i, 0) for i in missing})
+    top = pool + missing
     common = dict.fromkeys(top, 0)
     for country in region.countries:
         counts = inat.species_counts(place_id=country.inat_place_id, taxon_ids=top)
