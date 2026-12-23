@@ -36,13 +36,6 @@ def _text(text: Text, lang: str) -> str:
     return text.fr if lang == "fr" else text.en
 
 
-def _photos(species: Species, taxon: Taxon) -> list[Photo]:
-    if species.photos:
-        by_id = {p.id: p for p in taxon.photos}
-        return [by_id[i] for i in species.photos if i in by_id]
-    return list(taxon.photos)
-
-
 def _credit(photo: Photo) -> str:
     return f"{photo.attribution} · {photo.license.upper()} · {photo_page(photo)}"
 
@@ -111,7 +104,7 @@ class _Generator:
 
     def identify(self, sp: Species) -> Card:
         taxon = self.catalog.taxa[sp.id]
-        photos = _photos(sp, taxon)[:1]
+        photos = taxon.photos[:1]
         details: list[str] = []
         if self.species_name(sp) != taxon.name:
             details.append(taxon.name)
@@ -164,7 +157,7 @@ class _Generator:
         if not sp.note:
             return None
         taxon = self.catalog.taxa[sp.id]
-        photos = _photos(sp, taxon)[:1]
+        photos = taxon.photos[:1]
         return self.card(
             sp,
             "recognize",
@@ -216,11 +209,14 @@ class _Generator:
 
     def pairs(self) -> list[tuple[tuple[int, int, int], Card]]:
         criteria: dict[tuple[str, str], Text] = {}
-        for sp in sorted(self.base.species, key=lambda s: s.id):  # smallest id first wins
+        for sp in sorted(self.kept, key=lambda s: s.id):  # smallest retained id wins
             for conf in sp.confusions:
-                other = conf.with_
-                if other == sp.id or other not in self.by_id:
+                other = self.by_id.get(conf.with_)
+                if other is None or other.id == sp.id:
                     continue
+                if other.role == "deck" and other.id not in self.kept_ids:
+                    continue  # draft or pending deck species never appear
+                other = other.id
                 key = (min(sp.id, other), max(sp.id, other))
                 criteria.setdefault(key, conf.criterion)
         found = []
@@ -231,7 +227,7 @@ class _Generator:
             taxa = [self.taxon(a), self.taxon(b)]
             if any(t is None for t in taxa):
                 continue
-            photos = [_photos(self.by_id[i], t)[:1] for i, t in zip((a, b), taxa, strict=True) if t]
+            photos = [t.photos[:1] for t in taxa if t]
             if not all(photos):
                 continue
             carrier = min(deck, key=lambda s: (-(s.level or 0), s.id))

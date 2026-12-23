@@ -254,3 +254,48 @@ def test_order_by_level_group_species_kind():
 
 def test_texts_have_same_keys():
     assert set(TEXTS["fr"]) == set(TEXTS["en"])
+
+
+def test_pair_criterion_ignores_draft_species():
+    draft = sp(
+        1,
+        status="draft",
+        confusions=[Confusion(with_="sp-000002", criterion=txt("Brouillon.", "D."))],
+    )
+    kept = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("Relu.", "R."))])
+    base, cat = make([draft, kept])
+    # the draft species is a deck species that is not retained: no pair at all
+    assert by_kind(generate(base, cat, "fr"), "pair") == []
+    ref = sp(
+        1,
+        role="reference",
+        level=None,
+        region=None,
+        group=None,
+        status="draft",
+        note=None,
+        confusions=[Confusion(with_="sp-000002", criterion=txt("Réf.", "R."))],
+    )
+    base, cat = make([ref, kept])
+    assert by_kind(generate(base, cat, "fr"), "pair")[0].details == ("Relu.",)
+
+
+def test_pair_partner_pending_toxicity_is_skipped():
+    pending = sp(1, toxicity=tox())
+    kept = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("C.", "C."))])
+    base, cat = make([pending, kept])
+    assert by_kind(generate(base, cat, "fr"), "pair") == []
+
+
+def test_pair_with_reference_partner_still_works():
+    ref = sp(1, role="reference", level=None, region=None, group=None, status="draft", note=None)
+    kept = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("C.", "C."))])
+    base, cat = make([ref, kept])
+    assert [c.id for c in by_kind(generate(base, cat, "fr"), "pair")] == [
+        "pair::sp-000001--sp-000002"
+    ]
+
+
+def test_cards_use_taxon_photos_only():
+    base, cat = make([sp(1, photos=[999])])
+    assert by_kind(generate(base, cat, "fr"), "identify")[0].images != ()
