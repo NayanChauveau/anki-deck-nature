@@ -1,0 +1,125 @@
+"""Editorial rules of the base that the schema alone cannot express."""
+
+from collections import Counter
+from dataclasses import dataclass
+from typing import TYPE_CHECKING
+
+from nature.base.models import Base, Species, Text
+from nature.base.review import toxicity_state
+
+if TYPE_CHECKING:
+    from nature.base.models import Catalog
+
+FORBIDDEN_WORDS = ("comestible", "sans danger", "inoffensi", "edible", "safe to eat", "harmless")
+REFERENCE_FORBIDDEN_FIELDS = ("level", "region", "group", "note", "habitat", "toxicity")
+
+
+@dataclass(frozen=True)
+class Issue:
+    path: str
+    message: str
+
+
+def _texts(species: Species) -> list[tuple[str, Text]]:
+    found: list[tuple[str, Text]] = []
+    if species.note:
+        found.append(("note", species.note))
+    if species.habitat:
+        found.append(("habitat.text", species.habitat.text))
+    if species.toxicity:
+        found.append(("toxicity.parts", species.toxicity.parts))
+        found.append(("toxicity.text", species.toxicity.text))
+    for i, confusion in enumerate(species.confusions):
+        found.append((f"confusions[{i}].criterion", confusion.criterion))
+    return found
+
+
+def _unique_and_retired(base: Base) -> list[Issue]:
+    issues: list[Issue] = []
+    ids = Counter(s.id for s in base.species)
+    taxa = Counter(s.inat_taxon for s in base.species)
+    for s in base.species:
+        if ids[s.id] > 1:
+            issues.append(Issue(s.id, "identifiant d'espèce en double"))
+        if s.id in base.retired_species:
+            issues.append(
+                Issue(s.id, "identifiant retiré (retired-species.txt), jamais réutilisable")
+            )
+        if taxa[s.inat_taxon] > 1:
+            issues.append(Issue(s.id, f"taxon iNaturalist {s.inat_taxon} en double"))
+    return issues
+
+
+def _role(base: Base, s: Species) -> list[Issue]:
+    issues: list[Issue] = []
+    if s.role == "reference":
+        for field in REFERENCE_FORBIDDEN_FIELDS:
+            if getattr(s, field) is not None:
+                issues.append(Issue(f"{s.id}.{field}", "interdit pour une espèce de référence"))
+        return issues
+    if s.level is None:
+        issues.append(Issue(f"{s.id}.level", "niveau manquant"))
+    elif s.level not in {lv.number for lv in base.levels}:
+        issues.append(Issue(f"{s.id}.level", f"niveau inconnu : {s.level}"))
+    if s.region is None:
+        issues.append(Issue(f"{s.id}.region", "région manquante"))
+    elif s.region not in {r.id for r in base.regions}:
+        issues.append(Issue(f"{s.id}.region", f"région inconnue : {s.region}"))
+    if s.group is None:
+        issues.append(Issue(f"{s.id}.group", "groupe manquant"))
+    elif s.group not in {g.id for g in base.groups}:
+        issues.append(Issue(f"{s.id}.group", f"groupe inconnu : {s.group}"))
+    return issues
+
+
+def _reviewed(base: Base, s: Species) -> list[Issue]:
+    issues: list[Issue] = []
+    if s.role != "deck" or s.status != "reviewed":
+        return issues
+    if s.note is None:
+        issues.append(Issue(f"{s.id}.note", "note manquante pour une fiche relue"))
+    if s.habitat is None:
+        issues.append(Issue(f"{s.id}.habitat", "habitat manquant pour une fiche relue"))
+    if s.toxicity is not None and toxicity_state(base, s) != "approved":
+        issues.append(
+            Issue(f"{s.id}.toxicity", "toxicité en attente de la validation de Nayan (make review)")
+        )
+    return issues
+
+
+def _forbidden_words(s: Species) -> list[Issue]:
+    issues: list[Issue] = []
+    for path, text in _texts(s):
+        for lang in ("fr", "en"):
+            lowered = getattr(text, lang).lower()
+            for word in FORBIDDEN_WORDS:
+                if word in lowered:
+                    issues.append(Issue(f"{s.id}.{path}", f"mot interdit « {word} » ({lang})"))
+    return issues
+
+
+def _confusions(base: Base, s: Species) -> list[Issue]:
+    issues: list[Issue] = []
+    known = {sp.id for sp in base.species}
+    for i, confusion in enumerate(s.confusions):
+        path = f"{s.id}.confusions[{i}].with"
+        if confusion.with_ == s.id:
+            issues.append(Issue(path, "une espèce ne peut pas être confondue avec elle-même"))
+        elif confusion.with_ not in known:
+            issues.append(Issue(path, f"espèce inconnue : {confusion.with_}"))
+    return issues
+
+
+def validate(base: Base, catalog: "Catalog | None" = None) -> list[Issue]:
+    """All rule violations of the base; `catalog` is reserved for the photo rules (later task)."""
+    issues = _unique_and_retired(base)
+    for s in base.species:
+        issues += _role(base, s)
+        issues += _reviewed(base, s)
+        issues += _forbidden_words(s)
+        issues += _confusions(base, s)
+    known = {s.id for s in base.species}
+    for sp_id in base.toxicity_reviews:
+        if sp_id not in known:
+            issues.append(Issue(sp_id, "validation de toxicité pour une espèce inconnue"))
+    return issues
