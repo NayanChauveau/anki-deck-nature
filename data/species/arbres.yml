@@ -29,13 +29,13 @@ species:
     group: arbres
     status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
     note:
-      fr: "Aiguilles plates et souples, vert sombre, sur deux rangs ; dessous mat, sans lignes blanches.\nPas de cônes : chaque graine est entourée d'une coupe charnue rouge, l'arille.\nÉcorce brun rougeâtre qui s'écaille."
-      en: "Flat, soft, dark green needles in two rows; dull underneath, with no white lines.\nNo cones: each seed sits in a fleshy red cup, the aril.\nReddish-brown bark that peels off in flakes."
+      fr: "Aiguilles plates et souples, vert sombre, sur deux rangs ; dessous mat, sans lignes blanches.\nPas de cône écailleux : chaque graine est entourée d'une coupe charnue rouge, l'arille.\nÉcorce brun rougeâtre qui s'écaille."
+      en: "Flat, soft, dark green needles in two rows; dull underneath, with no white lines.\nNo scaly cone: each seed sits in a fleshy red cup, the aril.\nReddish-brown bark that peels off in flakes."
     habitat:
       milieus: [broadleaf-forest, towns-gardens]
       text:
-        fr: "Sous-bois ombragés des forêts de feuillus, surtout des hêtraies, sur pentes et dans les gorges ; souvent planté dans les parcs et jardins."
-        en: "Shady understorey of broadleaf forests, above all beech woods, on slopes and in gorges; often planted in parks and gardens."
+        fr: "Sous-bois ombragés des forêts de feuillus, notamment des hêtraies, sur pentes et dans les gorges ; souvent planté dans les parcs et jardins."
+        en: "Shady understorey of broadleaf forests, notably beech woods, on slopes and in gorges; often planted in parks and gardens."
       sources:
         - { title: "Info Flora : Taxus baccata L.", url: "https://www.infoflora.ch/fr/flore/taxus-baccata.html" }
     toxicity:

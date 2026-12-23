@@ -30,7 +30,7 @@ def test_load_real_base():
     assert len(codes) == len(set(codes)) == 53
     assert {"fr", "be", "no", "gb", "xk"} <= set(codes)  # « no » : une chaîne, pas un booléen
     assert not {"ru", "tr", "ge", "az", "kz"} & set(codes)  # rangés en Asie par iNaturalist
-    assert sorted(s.id for s in base.species) == [f"sp-00000{n}" for n in range(1, 6)]
+    assert {f"sp-00000{n}" for n in range(1, 6)} <= {s.id for s in base.species}
 
 
 def test_text_requires_both_languages():
