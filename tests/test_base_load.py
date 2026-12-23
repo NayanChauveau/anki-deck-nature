@@ -24,8 +24,13 @@ def test_load_real_base():
     base = load_base(ROOT)
     assert [g.id for g in base.groups][:3] == ["arbres", "fleurs", "oiseaux"]
     assert [lvl.number for lvl in base.levels] == [1, 2, 3]
-    assert base.regions[0].countries == []
-    assert base.species == []
+    europe = base.regions[0]
+    codes = [c.code for c in europe.countries]
+    assert europe.inat_place_id == 97391
+    assert len(codes) == len(set(codes)) == 53
+    assert {"fr", "be", "no", "gb", "xk"} <= set(codes)  # « no » : une chaîne, pas un booléen
+    assert not {"ru", "tr", "ge", "az", "kz"} & set(codes)  # rangés en Asie par iNaturalist
+    assert sorted(s.id for s in base.species) == [f"sp-00000{n}" for n in range(1, 6)]
 
 
 def test_text_requires_both_languages():

@@ -1,0 +1,55 @@
+species:
+  - id: sp-000001
+    inat_taxon: 56133 # Quercus robur
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Feuilles presque sans pétiole (moins de 7 mm), avec deux petites oreillettes à la base.\nGlands groupés au bout d'un long pédoncule.\n5 à 7 lobes arrondis de chaque côté de la feuille."
+      en: "Leaves almost stalkless (under 7 mm), with two small ear-like lobes at the base.\nAcorns clustered at the end of a long stalk.\n5 to 7 rounded lobes on each side of the leaf."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text:
+        fr: "Forêts de feuillus de plaine et de colline, sur sols frais à humides ; souvent isolé dans les haies et le bocage."
+        en: "Lowland and hill broadleaf forests on moist to damp soils; often stands alone in hedgerows and farmland hedges."
+      sources:
+        - { title: "Info Flora : Quercus robur L.", url: "https://www.infoflora.ch/fr/flore/quercus-robur.html" }
+        - { title: "Wikipédia : Chêne pédonculé", url: "https://fr.wikipedia.org/wiki/Ch%C3%AAne_p%C3%A9doncul%C3%A9" }
+    confusions:
+      - with: sp-000005
+        criterion:
+          fr: "Chêne pédonculé : glands au bout d'un long pédoncule ; feuilles presque sans pétiole, avec deux oreillettes à la base.\nChêne sessile : glands presque sans pédoncule ; feuilles à pétiole de 1 à 2,5 cm, à base en coin, sans oreillettes."
+          en: "English oak: acorns at the end of a long stalk; almost stalkless leaves with two ear-like lobes at the base.\nSessile oak: nearly stalkless acorns; leaves on a 1–2.5 cm stalk, with a wedge-shaped base and no ear-like lobes."
+
+  - id: sp-000004
+    inat_taxon: 47553 # Taxus baccata
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    note:
+      fr: "Aiguilles plates et souples, vert sombre, sur deux rangs ; dessous mat, sans lignes blanches.\nPas de cônes : chaque graine est entourée d'une coupe charnue rouge, l'arille.\nÉcorce brun rougeâtre qui s'écaille."
+      en: "Flat, soft, dark green needles in two rows; dull underneath, with no white lines.\nNo cones: each seed sits in a fleshy red cup, the aril.\nReddish-brown bark that peels off in flakes."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Sous-bois ombragés des forêts de feuillus, surtout des hêtraies, sur pentes et dans les gorges ; souvent planté dans les parcs et jardins."
+        en: "Shady understorey of broadleaf forests, above all beech woods, on slopes and in gorges; often planted in parks and gardens."
+      sources:
+        - { title: "Info Flora : Taxus baccata L.", url: "https://www.infoflora.ch/fr/flore/taxus-baccata.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante (aiguilles, rameaux, écorce, bois, graine), sauf la chair rouge de l'arille. La graine, au cœur de l'arille, est toxique, surtout mâchée."
+        en: "The whole plant (needles, twigs, bark, wood, seed), except the red flesh of the aril. The seed inside the aril is poisonous, above all when chewed."
+      targets: [humans, children, dogs, cats, horses, livestock]
+      severity: deadly
+      text:
+        fr: "Les taxines atteignent le cœur (troubles graves du rythme cardiaque) ; des décès sont décrits chez l'humain et une petite quantité d'aiguilles peut tuer un cheval. Les déchets de taille restent toxiques, frais ou secs. En cas d'ingestion, appeler un centre antipoison."
+        en: "Taxines act on the heart (severe heart rhythm disorders); human deaths are on record and a small amount of needles can kill a horse. Hedge clippings stay poisonous, fresh or dried. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : If", url: "https://www.cap.chu-lille.fr/2021/01/26/if" }
+        - { title: "BfR (Institut fédéral allemand d'évaluation des risques) : European yew", url: "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/european-yew/" }
+        - { title: "Ontario, ministère de l'Agriculture : Empoisonnement par l'if chez les chevaux et les ruminants", url: "https://www.ontario.ca/fr/page/empoisonnement-par-lif-chez-les-chevaux-et-les-ruminants" }
+        - { title: "ASPCA Animal Poison Control : English Yew", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-yew" }
+        - { title: "Info Flora : Taxus baccata L.", url: "https://www.infoflora.ch/fr/flore/taxus-baccata.html" }

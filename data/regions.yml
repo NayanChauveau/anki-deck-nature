@@ -1,6 +1,64 @@
-# L'id de lieu iNaturalist d'Europe est à confirmer à la tâche 13 ; les pays y seront ajoutés.
+# Europe = le lieu « Europe » d'iNaturalist (97391), frontière figée avant la première publication.
+# Pays = tous les lieux iNaturalist de niveau administratif 0 dont l'ancêtre est 97391 (relevé du
+# 2026-12-23, méthode dans le rapport de la tâche 13 : lecture des lieux par lots d'ids, recoupée
+# par /v1/places/autocomplete). Russie, Türkiye, Géorgie, Azerbaïdjan et Kazakhstan sont rangés
+# par iNaturalist en Asie, donc absents. Écartés faute de code ISO 3166-1 : Chypre du Nord (96773),
+# Akrotiri et Dhekelia (96774). Kosovo : code « xk », attribué par l'usage (pas encore ISO).
 regions:
   - id: europe
     name: { fr: "Europe", en: "Europe" }
     inat_place_id: 97391
-    countries: []
+    countries:
+      - { code: "ad", name: { fr: "Andorre", en: "Andorra" }, inat_place_id: 8226 }
+      - { code: "al", name: { fr: "Albanie", en: "Albania" }, inat_place_id: 8505 }
+      - { code: "am", name: { fr: "Arménie", en: "Armenia" }, inat_place_id: 8433 }
+      - { code: "at", name: { fr: "Autriche", en: "Austria" }, inat_place_id: 8057 }
+      - { code: "ax", name: { fr: "Åland", en: "Åland Islands" }, inat_place_id: 10282 }
+      - { code: "ba", name: { fr: "Bosnie-Herzégovine", en: "Bosnia and Herzegovina" }, inat_place_id: 8268 }
+      - { code: "be", name: { fr: "Belgique", en: "Belgium" }, inat_place_id: 7008 }
+      - { code: "bg", name: { fr: "Bulgarie", en: "Bulgaria" }, inat_place_id: 8241 }
+      - { code: "by", name: { fr: "Biélorussie", en: "Belarus" }, inat_place_id: 7578 }
+      - { code: "ch", name: { fr: "Suisse", en: "Switzerland" }, inat_place_id: 7236 }
+      - { code: "cy", name: { fr: "Chypre", en: "Cyprus" }, inat_place_id: 10289 }
+      - { code: "cz", name: { fr: "Tchéquie", en: "Czechia" }, inat_place_id: 8264 }
+      - { code: "de", name: { fr: "Allemagne", en: "Germany" }, inat_place_id: 7207 }
+      - { code: "dk", name: { fr: "Danemark", en: "Denmark" }, inat_place_id: 8051 }
+      - { code: "ee", name: { fr: "Estonie", en: "Estonia" }, inat_place_id: 8265 }
+      - { code: "es", name: { fr: "Espagne", en: "Spain" }, inat_place_id: 6774 }
+      - { code: "fi", name: { fr: "Finlande", en: "Finland" }, inat_place_id: 7020 }
+      - { code: "fo", name: { fr: "Îles Féroé", en: "Faroe Islands" }, inat_place_id: 10290 }
+      - { code: "fr", name: { fr: "France", en: "France" }, inat_place_id: 6753 }
+      - { code: "gb", name: { fr: "Royaume-Uni", en: "United Kingdom" }, inat_place_id: 6857 }
+      - { code: "gg", name: { fr: "Guernesey", en: "Guernsey" }, inat_place_id: 10291 }
+      - { code: "gi", name: { fr: "Gibraltar", en: "Gibraltar" }, inat_place_id: 10292 }
+      - { code: "gr", name: { fr: "Grèce", en: "Greece" }, inat_place_id: 7094 }
+      - { code: "hr", name: { fr: "Croatie", en: "Croatia" }, inat_place_id: 8196 }
+      - { code: "hu", name: { fr: "Hongrie", en: "Hungary" }, inat_place_id: 7399 }
+      - { code: "ie", name: { fr: "Irlande", en: "Ireland" }, inat_place_id: 6718 }
+      - { code: "im", name: { fr: "Île de Man", en: "Isle of Man" }, inat_place_id: 10294 }
+      - { code: "is", name: { fr: "Islande", en: "Iceland" }, inat_place_id: 7278 }
+      - { code: "it", name: { fr: "Italie", en: "Italy" }, inat_place_id: 6973 }
+      - { code: "je", name: { fr: "Jersey", en: "Jersey" }, inat_place_id: 10296 }
+      - { code: "li", name: { fr: "Liechtenstein", en: "Liechtenstein" }, inat_place_id: 8263 }
+      - { code: "lt", name: { fr: "Lituanie", en: "Lithuania" }, inat_place_id: 8266 }
+      - { code: "lu", name: { fr: "Luxembourg", en: "Luxembourg" }, inat_place_id: 8147 }
+      - { code: "lv", name: { fr: "Lettonie", en: "Latvia" }, inat_place_id: 8050 }
+      - { code: "mc", name: { fr: "Monaco", en: "Monaco" }, inat_place_id: 8227 }
+      - { code: "md", name: { fr: "Moldavie", en: "Moldova" }, inat_place_id: 10302 }
+      - { code: "me", name: { fr: "Monténégro", en: "Montenegro" }, inat_place_id: 8859 }
+      - { code: "mk", name: { fr: "Macédoine du Nord", en: "North Macedonia" }, inat_place_id: 10303 }
+      - { code: "mt", name: { fr: "Malte", en: "Malta" }, inat_place_id: 8240 }
+      - { code: "nl", name: { fr: "Pays-Bas", en: "Netherlands" }, inat_place_id: 7506 }
+      - { code: "no", name: { fr: "Norvège", en: "Norway" }, inat_place_id: 7016 }
+      - { code: "pl", name: { fr: "Pologne", en: "Poland" }, inat_place_id: 7800 }
+      - { code: "pt", name: { fr: "Portugal", en: "Portugal" }, inat_place_id: 7122 }
+      - { code: "ro", name: { fr: "Roumanie", en: "Romania" }, inat_place_id: 8858 }
+      - { code: "rs", name: { fr: "Serbie", en: "Serbia" }, inat_place_id: 7147 }
+      - { code: "se", name: { fr: "Suède", en: "Sweden" }, inat_place_id: 7599 }
+      - { code: "si", name: { fr: "Slovénie", en: "Slovenia" }, inat_place_id: 8228 }
+      - { code: "sj", name: { fr: "Svalbard et Jan Mayen", en: "Svalbard and Jan Mayen" }, inat_place_id: 7353 }
+      - { code: "sk", name: { fr: "Slovaquie", en: "Slovakia" }, inat_place_id: 8267 }
+      - { code: "sm", name: { fr: "Saint-Marin", en: "San Marino" }, inat_place_id: 10310 }
+      - { code: "ua", name: { fr: "Ukraine", en: "Ukraine" }, inat_place_id: 8860 }
+      - { code: "va", name: { fr: "Vatican", en: "Vatican City" }, inat_place_id: 9213 }
+      - { code: "xk", name: { fr: "Kosovo", en: "Kosovo" }, inat_place_id: 10298 }

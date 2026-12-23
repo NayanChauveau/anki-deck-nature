@@ -1,0 +1,17 @@
+species:
+  - id: sp-000003
+    inat_taxon: 55563 # Bellis perennis
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Rosette de feuilles en spatule, plaquée au sol.\nTige sans feuille, haute de 5 à 15 cm, portant une seule tête fleurie.\nLanguettes blanches souvent teintées de rose ou de pourpre, autour d'un cœur jaune."
+      en: "Rosette of spoon-shaped leaves pressed to the ground.\nLeafless stem, 5–15 cm tall, carrying a single flower head.\nWhite rays often tinged pink or purple, around a yellow centre."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Prairies, pâturages et pelouses tondues, de la plaine à la montagne."
+        en: "Meadows, pastures and mown lawns, from the lowlands up into the mountains."
+      sources:
+        - { title: "Info Flora : Bellis perennis L.", url: "https://www.infoflora.ch/fr/flore/bellis-perennis.html" }
