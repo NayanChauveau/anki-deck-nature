@@ -1,0 +1,88 @@
+"""Proposition de classement : candidats d'un groupe, triés par étendue en Europe."""
+
+import csv
+import math
+from dataclasses import dataclass
+from pathlib import Path
+
+from nature.base.models import Base
+from nature.fetch import COMMON_THRESHOLD
+from nature.sources.http import Transport
+from nature.sources.inaturalist import Inat
+
+HEADER = [
+    "rang",
+    "score",
+    "nom latin",
+    "nom français",
+    "observations europe",
+    "pays courants",
+    "id existant",
+]
+
+
+@dataclass(frozen=True)
+class Candidate:
+    inat_id: int
+    name: str
+    common_name_fr: str | None
+    europe_observations: int
+    common_countries: int
+    score: float
+    species_id: str | None  # déjà dans la base
+
+
+def score(europe_observations: int, common_countries: int) -> float:
+    return common_countries * math.log10(1 + europe_observations)
+
+
+def propose(
+    base: Base, transport: Transport, region_id: str, group_id: str, limit: int = 200
+) -> list[Candidate]:
+    region = next(r for r in base.regions if r.id == region_id)
+    group = next(g for g in base.groups if g.id == group_id)
+    inat = Inat(transport)
+    europe = inat.species_counts(
+        place_id=region.inat_place_id, taxon_ids=group.inat_taxa, per_page=limit
+    )
+    top = sorted(europe, key=lambda i: -europe[i])[:limit]
+    common = dict.fromkeys(top, 0)
+    for country in region.countries:
+        counts = inat.species_counts(place_id=country.inat_place_id, taxon_ids=top)
+        for taxon_id, n in counts.items():
+            if n >= COMMON_THRESHOLD:
+                common[taxon_id] += 1
+    taxa = inat.taxa(top, "fr")
+    known = {s.inat_taxon: s.id for s in base.species}
+    candidates = [
+        Candidate(
+            inat_id=i,
+            name=taxa[i].name if i in taxa else str(i),
+            common_name_fr=taxa[i].common_name if i in taxa else None,
+            europe_observations=europe[i],
+            common_countries=common[i],
+            score=score(europe[i], common[i]),
+            species_id=known.get(i),
+        )
+        for i in top
+    ]
+    return sorted(candidates, key=lambda c: (-c.score, c.name))
+
+
+def write_proposals(candidates: list[Candidate], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as out:
+        writer = csv.writer(out)
+        writer.writerow(HEADER)
+        for rank, c in enumerate(candidates, start=1):
+            writer.writerow(
+                [
+                    rank,
+                    f"{c.score:.2f}",
+                    c.name,
+                    c.common_name_fr or "",
+                    c.europe_observations,
+                    c.common_countries,
+                    c.species_id or "",
+                ]
+            )
