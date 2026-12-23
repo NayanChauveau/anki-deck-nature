@@ -1,4 +1,5 @@
 import json
+import sqlite3
 import zipfile
 from datetime import date
 from pathlib import Path
@@ -189,3 +190,56 @@ def test_preview_shows_both_sides(tmp_path):
     text = path.read_text(encoding="utf-8")
     assert path == tmp_path / "fr" / "index.html"
     assert "Quelle est cette espèce ?" in text and 'id="answer"' in text and "{{" not in text
+
+
+def test_preview_never_rescans_inserted_values(tmp_path):
+    base, _ = make_base()
+    c = card(
+        prompt="P {{Answer}} {{#Sources}}X{{/Sources}}",
+        answer="ANSWER",
+        details=("d {{/Credits}} {{#Credits}}", "z"),
+        sources=("https://x.org/s",),
+    )
+    text = build_preview([c], base, ROOT, tmp_path, EDITIONS["fr"]).read_text(encoding="utf-8")
+    assert "P {{Answer}} {{#Sources}}X{{/Sources}}" in text
+    assert "d {{/Credits}} {{#Credits}}" in text
+    assert "<!--" not in text and "-->" not in text
+    assert text.count("ANSWER") == 1 and "z" in text
+
+
+def test_attributes_and_texts_are_escaped():
+    c = card(
+        prompt='a<b&"c',
+        images=('https://x.org/a.jpg?x="1"&y=<2>',),
+        details=('d<&"', 'img:https://x.org/c.jpg?q="1"&r=<'),
+        credits=('(c) <A> & "B" · CC-BY · https://x.org/p?a=1&b="2"',),
+        sources=('https://x.org/s?a=1&b="2"<',),
+    )
+    f = fields(c)
+    assert '"1"' not in f[2] and "&quot;1&quot;&amp;y=&lt;2&gt;" in f[2]
+    assert 'alt="a&lt;b&amp;&quot;c"' in f[2]
+    assert f[4].startswith("d&lt;&amp;&quot;<br>") and 'q=&quot;1&quot;&amp;r=&lt;"' in f[4]
+    assert f[5].startswith("(c) &lt;A&gt; &amp; &quot;B&quot; · CC-BY · ")
+    assert 'href="https://x.org/p?a=1&amp;b=&quot;2&quot;"' in f[5]
+    assert 'href="https://x.org/s?a=1&amp;b=&quot;2&quot;&lt;"' in f[6]
+
+
+def test_apkg_content(tmp_path):
+    base, catalog = make_base()
+    ed = EDITIONS["fr"]
+    cards = generate(base, catalog, "fr")
+    path = build_apkg(cards, base, ROOT, tmp_path, ed)
+    with zipfile.ZipFile(path) as z:
+        z.extract("collection.anki2", tmp_path)
+    con = sqlite3.connect(tmp_path / "collection.anki2")
+    decks = json.loads(con.execute("select decks from col").fetchone()[0])
+    deck = next(d for d in decks.values() if d["name"].startswith("Nature::"))
+    assert deck["name"] == "Nature::1 · Incontournables::Europe::Arbres et arbustes"
+    assert deck["id"] == anki_deck_id(ed, "1::europe::trees")
+    rows = con.execute("select guid, flds from notes").fetchall()
+    assert {r[0] for r in rows} == {genanki.guid_for(ed.namespace, c.id) for c in cards}
+    for guid_, flds in rows:
+        card_ = next(c for c in cards if genanki.guid_for(ed.namespace, c.id) == guid_)
+        assert flds.split("\x1f") == fields(card_)
+        assert len(flds.split("\x1f")) == len(FIELDS) and flds.split("\x1f")[0] == card_.id
+    con.close()

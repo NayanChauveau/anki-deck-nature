@@ -3,6 +3,7 @@
 import html
 import json
 import os
+import re
 import shutil
 from hashlib import sha256
 from pathlib import Path
@@ -182,6 +183,23 @@ def build_engrami(cards: list[Card], base: Base, root: Path, out: Path, edition:
     return path
 
 
+_TOKEN = re.compile(r"\{\{#(\w+)\}\}(.*?)\{\{/\1\}\}|\{\{(\w+)\}\}", re.DOTALL)
+
+
+def _render(template: str, values: dict[str, str]) -> str:
+    """One pass over the template only: inserted values are never scanned for tags again."""
+
+    def replace(match: re.Match) -> str:
+        section, inner, name = match.groups()
+        if section:
+            return _render(inner, values) if values.get(section) else ""
+        if name == "FrontSide":
+            return ""
+        return values[name]
+
+    return _TOKEN.sub(replace, template)
+
+
 def build_preview(cards: list[Card], base: Base, root: Path, out: Path, edition: Edition) -> Path:
     """`<out>/<langue>/index.html` : recto puis verso de chaque carte."""
     articles = []
@@ -189,13 +207,7 @@ def build_preview(cards: list[Card], base: Base, root: Path, out: Path, edition:
         values = dict(zip(FIELDS, fields(card), strict=True))
         sides = []
         for side in ("front", "back"):
-            text = _template(root, side)
-            if side == "back":
-                text = text.replace("{{FrontSide}}", "")
-            for name, value in values.items():
-                text = text.replace("{{#" + name + "}}", "" if value else "<!--")
-                text = text.replace("{{/" + name + "}}", "" if value else "-->")
-                text = text.replace("{{" + name + "}}", value)
+            text = _render(_template(root, side), values)
             sides.append(f'<div class="card side">{text}</div>')
         articles.append(f'<article><p class="id">{_esc(card.id)}</p>{"".join(sides)}</article>')
     heading = _esc(f"{edition.root_deck} ({edition.language}) · {len(cards)}")
