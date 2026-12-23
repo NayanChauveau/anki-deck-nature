@@ -1,3 +1,4 @@
+import http.client
 import io
 import json
 import urllib.error
@@ -186,3 +187,29 @@ def test_fixture_key_is_stable_and_order_independent():
     assert forward == fixture_key("https://x/y", {"a": 1, "b": 2})
     assert fixture_key("https://x/y", None) != fixture_key("https://x/y", {"a": 1})
     assert len(fixture_key("https://x/y", None)) == 16
+
+
+def test_live_transport_retries_a_truncated_body():
+    clock = FakeClock()
+    opener = fake_opener(
+        [http.client.IncompleteRead(b"{"), http.client.HTTPException("bad"), ok([1])]
+    )
+    t = LiveTransport(sleep=clock.sleep, opener=opener, now=clock.now)
+    assert t.get_json("https://x/1") == [1]
+    assert len(opener.seen) == 3
+
+
+def test_live_transport_gives_up_on_a_truncated_body():
+    opener = fake_opener([http.client.IncompleteRead(b"{")] * 6)
+    t = LiveTransport(retries=5, sleep=lambda s: None, opener=opener)
+    with pytest.raises(NetworkError):
+        t.get_json("https://x/1")
+    assert len(opener.seen) == 6
+
+
+def test_live_transport_raises_network_error_on_invalid_json():
+    opener = fake_opener([_Response(b"<html>oops</html>"), ok({})])
+    t = LiveTransport(sleep=lambda s: None, opener=opener)
+    with pytest.raises(NetworkError, match="https://x/1"):
+        t.get_json("https://x/1")
+    assert len(opener.seen) == 1

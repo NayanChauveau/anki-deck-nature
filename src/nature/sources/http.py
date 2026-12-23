@@ -1,6 +1,7 @@
 """Transport HTTP : limité en débit en direct, rejouable depuis des réponses enregistrées."""
 
 import hashlib
+import http.client
 import json
 import time
 import urllib.error
@@ -47,7 +48,9 @@ def _head_key(url: str) -> str:
 def _retryable(error: BaseException) -> bool:
     if isinstance(error, urllib.error.HTTPError):
         return error.code == 429 or error.code >= 500
-    return isinstance(error, urllib.error.URLError | TimeoutError | ConnectionError)
+    return isinstance(
+        error, urllib.error.URLError | TimeoutError | ConnectionError | http.client.HTTPException
+    )
 
 
 class LiveTransport:
@@ -79,7 +82,14 @@ class LiveTransport:
             try:
                 with self._opener(request, timeout=TIMEOUT) as response:
                     return read(response)
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            except ValueError as error:  # corps qui n'est pas du JSON valide
+                raise NetworkError(f"{request.full_url} : réponse illisible ({error})") from error
+            except (
+                urllib.error.URLError,
+                TimeoutError,
+                ConnectionError,
+                http.client.HTTPException,  # dont IncompleteRead : corps tronqué
+            ) as error:
                 if not _retryable(error) or attempt == self._retries:
                     raise NetworkError(f"{request.full_url} : {error}") from error
                 self._sleep(BACKOFF_BASE * 2**attempt)
