@@ -268,6 +268,7 @@ def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked(
 
     report = run(stub, mutate=with_taxref)
     assert sorted(kinds(report)) == ["check-failed", "source-offline"]
+    assert report.checked == {"species": 0, "photos": 1, "sources": 1}
     assert "check-failed" in BLOCKING
 
 
@@ -287,5 +288,41 @@ def test_failed_taxa_batch_marks_each_of_its_species_and_the_report_is_written(t
     failed = [p for p in report.problems if p.kind == "check-failed"]
     assert [p.species_id for p in failed] == [ROBUR, "sp-000009"]
     assert all("down" in p.detail for p in failed)
+    assert report.checked == {"species": 0, "photos": 0, "sources": 1}
     _, md = write_report(report, tmp_path)
     assert "check-failed" in md.read_text(encoding="utf-8")
+
+
+def test_photo_head_errors_give_one_check_failed_per_species_and_are_not_counted():
+    class Raising(StubTransport):
+        def head(self, url):
+            if "amazonaws" in url:
+                raise NetworkError(f"{url} : reset")
+            return super().head(url)
+
+    stub = Raising()
+    stub.taxon["taxon_photos"].append(
+        {"photo": {"id": 8, "url": "https://x/8/square.jpg", "license_code": "cc0"}}
+    )
+
+    def two_photos(catalog):
+        taxon = catalog.taxa[ROBUR]
+        extra = taxon.photos[0].model_copy(update={"id": 8})
+        catalog.taxa[ROBUR] = taxon.model_copy(update={"photos": [*taxon.photos, extra]})
+
+    report = run(stub, mutate=two_photos)
+    assert kinds(report) == ["check-failed"]
+    assert report.problems[0].detail.count("reset") == 2
+    assert report.checked == {"species": 0, "photos": 0, "sources": 1}
+
+
+def test_unreachable_source_check_is_not_counted():
+    class Raising(StubTransport):
+        def head(self, url):
+            if url == OK_URL:
+                raise NetworkError("source : reset")
+            return super().head(url)
+
+    report = run(Raising())
+    assert kinds(report) == ["check-failed"]
+    assert report.checked == {"species": 1, "photos": 1, "sources": 0}

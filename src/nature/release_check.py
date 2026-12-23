@@ -85,6 +85,8 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
     species = sorted(base.species, key=lambda sp: sp.id)
     problems: list[Problem] = []
     photos_checked = 0
+    sources_checked = 0
+    failed: set[str] = set()  # espèces dont un contrôle propre n'a pas abouti
     healthy = []  # espèces dont le taxon est valide : les contrôles suivants ont un sens
 
     for start in range(0, len(species), TAXA_BATCH):
@@ -93,6 +95,7 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             current = inat.taxa([s.inat_taxon for s in batch], "fr")
         except NetworkError as error:
             problems += [_failed(s.id, error) for s in batch]
+            failed.update(s.id for s in batch)
             continue
         for s in batch:
             old = catalog.taxa[s.id]
@@ -108,8 +111,8 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             healthy.append(s)
 
             by_id = {p.id: p for p in now.photos}
+            head_errors: list[str] = []
             for photo in old.photos:
-                photos_checked += 1
                 live = by_id.get(photo.id)
                 if live is None:
                     problems.append(Problem(s.id, "photo-missing", f"photo {photo.id}"))
@@ -121,10 +124,14 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
                     try:
                         status = transport.head(url)
                     except NetworkError as error:
-                        problems.append(_failed(s.id, error))
+                        head_errors.append(str(error))
                         continue
                     if status != 200:
                         problems.append(Problem(s.id, "photo-offline", f"{url} → {status}"))
+                photos_checked += 1
+            if head_errors:
+                problems.append(Problem(s.id, "check-failed", " ; ".join(head_errors)))
+                failed.add(s.id)
 
     if healthy:
         taxon_of = {s.id: s.inat_taxon for s in base.species}
@@ -132,6 +139,7 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             _, countries = observations(inat, base, taxon_of)
         except NetworkError as error:
             problems += [_failed(s.id, error) for s in healthy]
+            failed.update(s.id for s in healthy)
         else:
             for s in healthy:
                 detail = _countries_detail(set(catalog.taxa[s.id].countries), set(countries[s.id]))
@@ -146,6 +154,7 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             name = french_name(transport, old.taxref)
         except NetworkError as error:
             problems.append(_failed(s.id, error))
+            failed.add(s.id)
             continue
         if name and name != old.names.get("fr"):
             problems.append(Problem(s.id, "french-name-differs", f"{old.names.get('fr')} → {name}"))
@@ -157,10 +166,15 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
         except NetworkError as error:
             problems.append(_failed(species_id, error))
             continue
+        sources_checked += 1
         if not 200 <= status < 400:
             problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
 
-    checked = {"species": len(species), "photos": photos_checked, "sources": len(urls)}
+    checked = {
+        "species": len(species) - len(failed),
+        "photos": photos_checked,
+        "sources": sources_checked,
+    }
     return Report(problems=tuple(problems), checked=checked)
 
 
