@@ -7,7 +7,7 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-from support import RecordedWithoutObservations, with_reachable_sources
+from support import with_reachable_sources
 from test_build import make_base
 from test_cards import make, sp, taxon
 
@@ -17,7 +17,7 @@ from nature.base.models import Habitat, Source, Text
 from nature.deck.cards import Card, generate
 from nature.fetch import fetch_catalog, save_catalog
 from nature.release_check import release_check
-from nature.sources.http import NetworkError
+from nature.sources.http import NetworkError, RecordedTransport
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -30,14 +30,14 @@ def root(tmp_path) -> Path:
     shutil.copytree(FIXTURES / "base" / "data", tmp_path / "data")
     shutil.copytree(ROOT / "templates", tmp_path / "templates")
     base = load_base(tmp_path)
-    catalog = fetch_catalog(base, RecordedWithoutObservations(HTTP), date(2026, 12, 23))
+    catalog = fetch_catalog(base, RecordedTransport(HTTP), date(2026, 12, 23))
     save_catalog(catalog, tmp_path / "data" / "catalog.yml")
     return tmp_path
 
 
 @pytest.fixture(autouse=True)
 def recorded(monkeypatch):
-    monkeypatch.setattr(cli, "TRANSPORT_FACTORY", lambda: RecordedWithoutObservations(HTTP))
+    monkeypatch.setattr(cli, "TRANSPORT_FACTORY", lambda: RecordedTransport(HTTP))
 
 
 def run(*argv) -> int:

@@ -62,8 +62,8 @@ class ReplayFirst:
         except MissingFixture:
             return getattr(self._recording, method)(*args)
 
-    def get_json(self, url, params=None, headers=None):
-        return self._either("get_json", url, params, headers)
+    def get_json(self, url, params=None, headers=None, retries=None):
+        return self._either("get_json", url, params, headers, retries)
 
     def head(self, url):
         return self._either("head", url)

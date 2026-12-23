@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-from support import RecordedWithoutObservations, with_reachable_sources
+from support import with_reachable_sources
 
 from nature.base.load import load_base
 from nature.base.models import Base, Catalog, Habitat, Presence, Source
@@ -101,7 +101,7 @@ def test_kinds_are_split_between_blocking_and_warning():
 
 def test_recorded_responses_give_a_clean_report():
     base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
-    transport = RecordedWithoutObservations(HTTP)
+    transport = RecordedTransport(HTTP)
     catalog = fetch_catalog(base, transport, date(2026, 12, 23))
     report = release_check(base, catalog, transport)
     assert report.problems == ()
@@ -259,7 +259,7 @@ def test_markdown_lists_blocking_first_then_warnings_then_counters(tmp_path):
 
 def test_missing_recording_is_not_swallowed():
     base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
-    catalog = fetch_catalog(base, RecordedWithoutObservations(HTTP), date(2026, 12, 23))
+    catalog = fetch_catalog(base, RecordedTransport(HTTP), date(2026, 12, 23))
     with pytest.raises(MissingFixture):
         release_check(base, catalog, RecordedTransport(HTTP / "nowhere"))
 

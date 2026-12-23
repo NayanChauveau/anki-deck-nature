@@ -5,7 +5,6 @@ from pathlib import Path
 
 import pytest
 import yaml
-from support import RecordedWithoutObservations
 
 from nature import fetch as fetch_module
 from nature.base.load import load_base
@@ -27,7 +26,7 @@ from nature.fetch import (
     load_catalog,
     save_catalog,
 )
-from nature.sources.http import NetworkError
+from nature.sources.http import NetworkError, RecordedTransport
 
 HTTP = Path(__file__).parent / "fixtures" / "http"
 FIXTURE_BASE = Path(__file__).parent / "fixtures" / "base"
@@ -126,7 +125,7 @@ def one_species_base(**species_kw) -> Base:
 
 
 def test_fetch_builds_entries_with_names_family_photos_countries():
-    cat = fetch_catalog(load_base(FIXTURE_BASE), RecordedWithoutObservations(HTTP), TODAY)
+    cat = fetch_catalog(load_base(FIXTURE_BASE), RecordedTransport(HTTP), TODAY)
     assert set(cat.taxa) == {"sp-000001", "sp-000002", "sp-000003"}
     robur = cat.taxa["sp-000001"]
     assert robur.inat_id == 56133 and robur.name == "Quercus robur" and robur.rank == "species"
