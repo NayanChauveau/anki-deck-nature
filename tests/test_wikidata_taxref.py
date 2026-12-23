@@ -1,8 +1,12 @@
+import io
+import urllib.error
 from pathlib import Path
 
-from nature.sources.http import RecordedTransport
-from nature.sources.taxref import french_name
-from nature.sources.wikidata import ExternalIds, external_ids
+import pytest
+
+from nature.sources.http import NetworkError, RecordedTransport
+from nature.sources.taxref import TaxrefMissing, french_name
+from nature.sources.wikidata import ENDPOINT, FALLBACK, ExternalIds, external_ids
 
 FIXTURES = Path(__file__).parent / "fixtures" / "http"
 QUERCUS_ROBUR, ERITHACUS_RUBECULA, BELLIS_PERENNIS = 56133, 13094, 55563
@@ -93,3 +97,68 @@ def test_french_name_requests_hal_json_and_handles_missing_field():
     assert url == "https://taxref.mnhn.fr/api/taxa/1"
     assert headers["Accept"] == "application/hal+json;version=1"
     assert french_name(SpyTransport(payload={"id": 1}), 1) is None
+
+
+def http_error(code):
+    cause = urllib.error.HTTPError("https://x", code, "err", {}, io.BytesIO(b""))
+    error = NetworkError(f"https://x : {code}")
+    error.__cause__ = cause
+    return error
+
+
+class FailingFirst(SpyTransport):
+    """Le premier point d'accès échoue (après les reprises du transport)."""
+
+    def __init__(self, failure, bindings=None):
+        super().__init__(bindings)
+        self.failure = failure
+
+    def get_json(self, url, params=None, headers=None):
+        if url == ENDPOINT:
+            self.calls.append((url, dict(params or {}), dict(headers or {})))
+            raise self.failure
+        return super().get_json(url, params, headers)
+
+
+@pytest.mark.parametrize("code", [429, 503])
+def test_external_ids_fall_back_to_wikidata_query_service(code):
+    spy = FailingFirst(http_error(code), [binding(5, "Q1", gbif=2, taxref=3)])
+    assert external_ids(spy, [5])[5] == ExternalIds("Q1", 2, 3)
+    (first, _, _), (second, params, headers) = spy.calls
+    assert first == ENDPOINT and second == FALLBACK == "https://query.wikidata.org/sparql"
+    assert spy.calls[0][1] == params  # même requête
+    assert headers["Accept"] == "application/sparql-results+json"
+
+
+def test_external_ids_fall_back_when_qlever_is_unreachable():
+    spy = FailingFirst(NetworkError("https://qlever.dev : timed out"))
+    assert external_ids(spy, [5]) == {5: ExternalIds(None, None, None)}
+    assert [url for url, _, _ in spy.calls] == [ENDPOINT, FALLBACK]
+
+
+def test_external_ids_raise_when_both_endpoints_fail():
+    class Down(SpyTransport):
+        def get_json(self, url, params=None, headers=None):
+            raise http_error(429)
+
+    with pytest.raises(NetworkError):
+        external_ids(Down(), [5])
+
+
+def test_french_name_of_an_id_unknown_to_taxref_raises_taxref_missing():
+    class Gone(SpyTransport):
+        def get_json(self, url, params=None, headers=None):
+            raise http_error(404)
+
+    with pytest.raises(TaxrefMissing, match="116744"):
+        french_name(Gone(), 116744)
+
+
+def test_french_name_lets_other_failures_through():
+    class Down(SpyTransport):
+        def get_json(self, url, params=None, headers=None):
+            raise http_error(503)
+
+    with pytest.raises(NetworkError) as raised:
+        french_name(Down(), 1)
+    assert not isinstance(raised.value, TaxrefMissing)

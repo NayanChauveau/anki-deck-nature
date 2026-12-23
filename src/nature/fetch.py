@@ -11,7 +11,7 @@ from pydantic import ValidationError
 from nature.base.models import Base, Catalog, Country, Photo, Presence, Region, Species, Taxon
 from nature.sources.http import Transport
 from nature.sources.inaturalist import ALLOWED_LICENSES, Inat, InatPhoto, InatTaxon
-from nature.sources.taxref import french_name
+from nature.sources.taxref import TaxrefMissing, french_name
 from nature.sources.wikidata import ExternalIds, external_ids
 
 COMMON_THRESHOLD = 20  # observations minimales pour qu'un pays compte comme lieu de vie courant
@@ -83,7 +83,10 @@ def _names(
     for lang in LANGS:
         name = overrides.get(lang)
         if not name and lang == "fr" and taxref is not None:
-            name = french_name(transport, taxref)
+            try:
+                name = french_name(transport, taxref)
+            except TaxrefMissing:  # id périmé côté Wikidata : nom iNaturalist, signalé en release
+                name = None
         name = name or by_lang[lang].common_name
         if name:
             names[lang] = name

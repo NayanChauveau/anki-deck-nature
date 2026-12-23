@@ -17,8 +17,8 @@ from nature.sources.http import (
 BACKOFF = (2, 4, 8, 16, 32)
 
 
-def HTTPError(code):
-    return urllib.error.HTTPError("https://x", code, "err", {}, io.BytesIO(b""))
+def HTTPError(code, headers=None):
+    return urllib.error.HTTPError("https://x", code, "err", headers or {}, io.BytesIO(b""))
 
 
 class _Response:
@@ -123,6 +123,17 @@ def test_live_transport_gives_up_after_retries():
         t.get_json("https://api.inaturalist.org/v1/taxa/1")
     assert len(opener.seen) == 6
     assert backoffs(waits) == [2, 4, 8, 16, 32]
+
+
+@pytest.mark.parametrize(
+    ("retry_after", "expected"), [("30", 30), ("600", 120), ("1", 2), ("soon", 2)]
+)
+def test_live_transport_honours_retry_after_capped(retry_after, expected):
+    waits = []
+    opener = fake_opener([HTTPError(429, {"Retry-After": retry_after}), ok({})])
+    t = LiveTransport(sleep=waits.append, opener=opener, now=lambda: 0.0, per_minute=10**9)
+    assert t.get_json("https://x/1") == {}
+    assert max(waits) == expected  # jamais moins que la reprise normale, jamais plus de 120 s
 
 
 def test_live_transport_retries_on_timeout_and_url_error():

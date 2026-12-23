@@ -8,7 +8,7 @@ from nature.base.models import Base, Catalog
 from nature.fetch import is_retired, observations, replaced_by
 from nature.sources.http import NetworkError, Transport
 from nature.sources.inaturalist import ALLOWED_LICENSES, TAXA_BATCH, Inat, photo_url
-from nature.sources.taxref import french_name
+from nature.sources.taxref import TaxrefMissing, french_name
 
 BLOCKING = frozenset(
     {
@@ -22,7 +22,9 @@ BLOCKING = frozenset(
         "check-failed",
     }
 )
-WARNING = frozenset({"countries-changed", "french-name-differs"})
+# taxref-missing : l'id TAXREF donné par Wikidata n'existe plus (404) ; le nom français vient
+# alors d'iNaturalist. À corriger dans Wikidata ou par un `names.fr` dans la fiche.
+WARNING = frozenset({"countries-changed", "french-name-differs", "taxref-missing"})
 HEAD_REFUSED = (403, 405)
 
 
@@ -152,6 +154,9 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             continue
         try:
             name = french_name(transport, old.taxref)
+        except TaxrefMissing as missing:
+            problems.append(Problem(s.id, "taxref-missing", str(missing)))
+            continue
         except NetworkError as error:
             problems.append(_failed(s.id, error))
             failed.add(s.id)

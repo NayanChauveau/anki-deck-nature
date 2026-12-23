@@ -14,6 +14,7 @@ from typing import Any, Protocol
 USER_AGENT = "nature-deck/0.1 (+https://github.com/NayanChauveau/anki-deck-nature)"
 TIMEOUT = 60
 BACKOFF_BASE = 2
+RETRY_AFTER_MAX = 120  # secondes : une attente demandée par le serveur, plafonnée
 
 
 class NetworkError(Exception):
@@ -56,6 +57,18 @@ def _head_key(url: str) -> str:
 
 def _status_key(url: str) -> str:
     return fixture_key("GET-STATUS " + url, None)
+
+
+def _retry_after(error: BaseException) -> float:
+    """Attente demandée par l'en-tête Retry-After (en secondes), plafonnée ; 0 si absente."""
+    if not isinstance(error, urllib.error.HTTPError) or error.headers is None:
+        return 0
+    value = error.headers.get("Retry-After", "")
+    try:
+        seconds = float(value)
+    except (TypeError, ValueError):
+        return 0
+    return min(max(seconds, 0), RETRY_AFTER_MAX)
 
 
 def _retryable(error: BaseException) -> bool:
@@ -105,7 +118,7 @@ class LiveTransport:
             ) as error:
                 if not _retryable(error) or attempt == self._retries:
                     raise NetworkError(f"{request.full_url} : {error}") from error
-                self._sleep(BACKOFF_BASE * 2**attempt)
+                self._sleep(max(BACKOFF_BASE * 2**attempt, _retry_after(error)))
         raise AssertionError("unreachable")
 
     def get_json(

@@ -4,9 +4,12 @@ from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass
 
-from nature.sources.http import Transport
+from nature.sources.http import NetworkError, Transport
 
 ENDPOINT = "https://qlever.dev/api/wikidata"
+# Point d'accès officiel, utilisé quand QLever reste indisponible (429 : budget de requêtes par
+# adresse IP épuisé, 5xx, panne) après les reprises du transport.
+FALLBACK = "https://query.wikidata.org/sparql"
 BATCH = 200
 HEADERS = {"Accept": "application/sparql-results+json"}
 
@@ -34,12 +37,19 @@ def _smallest(values: set[int]) -> int | None:
     return min(values) if values else None
 
 
+def _ask(transport: Transport, query: str) -> dict:
+    try:
+        return transport.get_json(ENDPOINT, {"query": query}, HEADERS)
+    except NetworkError:
+        return transport.get_json(FALLBACK, {"query": query}, HEADERS)
+
+
 def external_ids(transport: Transport, inat_ids: Sequence[int]) -> dict[int, ExternalIds]:
     result = {inat_id: ExternalIds(None, None, None) for inat_id in inat_ids}
     for start in range(0, len(inat_ids), BATCH):
         batch = inat_ids[start : start + BATCH]
         query = QUERY.format(values=" ".join(f'"{inat_id}"' for inat_id in batch))
-        data = transport.get_json(ENDPOINT, {"query": query}, HEADERS)
+        data = _ask(transport, query)
         # inat -> Q-id -> (gbif possibles, taxref possibles)
         items: dict[int, dict[str, tuple[set[int], set[int]]]] = defaultdict(dict)
         for row in data["results"]["bindings"]:

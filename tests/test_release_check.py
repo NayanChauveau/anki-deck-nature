@@ -1,4 +1,6 @@
+import io
 import json
+import urllib.error
 from datetime import date
 from pathlib import Path
 
@@ -326,3 +328,22 @@ def test_unreachable_source_check_is_not_counted():
     report = run(Raising())
     assert kinds(report) == ["check-failed"]
     assert report.checked == {"species": 1, "photos": 1, "sources": 0}
+
+
+def test_taxref_id_unknown_to_taxref_is_a_warning():
+    class Stale(StubTransport):
+        def get_json(self, url, params=None, headers=None):
+            if "taxref" in url:
+                cause = urllib.error.HTTPError(url, 404, "Not Found", {}, io.BytesIO(b""))
+                raise NetworkError(f"{url} : 404") from cause
+            return super().get_json(url, params, headers)
+
+    def with_taxref(catalog):
+        taxon = catalog.taxa[ROBUR]
+        catalog.taxa[ROBUR] = taxon.model_copy(update={"taxref": 116744})
+
+    report = run(Stale(), mutate=with_taxref)
+    assert kinds(report) == ["taxref-missing"] and report.blocking() == []
+    assert "116744" in report.problems[0].detail
+    assert "taxref-missing" in WARNING
+    assert report.checked["species"] == 1

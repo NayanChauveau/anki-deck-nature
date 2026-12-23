@@ -1,3 +1,5 @@
+import io
+import urllib.error
 from datetime import date
 from pathlib import Path
 
@@ -324,3 +326,23 @@ def test_load_catalog_rejects_invalid_files(tmp_path):
     path.write_text(yaml.safe_dump({"fetched_on": "2026-12-23", "taxa": {"sp-000001": {}}}))
     with pytest.raises(FetchError, match="catalog.yml"):
         load_catalog(path)
+
+
+def test_taxref_id_unknown_to_taxref_falls_back_to_the_inat_name():
+    class StaleTaxref(StubTransport):
+        def get_json(self, url, params=None, headers=None):
+            if "qlever" in url:
+                row = {
+                    "item": {"value": "http://www.wikidata.org/entity/Q1"},
+                    "inat": {"value": "1"},
+                    "taxref": {"value": "116744"},
+                }
+                return {"results": {"bindings": [row]}}
+            if "taxref" in url:
+                cause = urllib.error.HTTPError(url, 404, "Not Found", {}, io.BytesIO(b""))
+                raise NetworkError(f"{url} : 404") from cause
+            return super().get_json(url, params, headers)
+
+    cat = fetch_catalog(one_species_base(), StaleTaxref({1: raw_taxon()}), TODAY)
+    assert cat.taxa[ROBUR].names["fr"] == "Common"
+    assert cat.taxa[ROBUR].taxref == 116744  # gardé : release-check le signale
