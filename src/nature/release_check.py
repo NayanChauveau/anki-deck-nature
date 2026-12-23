@@ -5,9 +5,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from nature.base.models import Base, Catalog
-from nature.fetch import observations
-from nature.sources.http import Transport
-from nature.sources.inaturalist import ALLOWED_LICENSES, Inat, photo_url
+from nature.fetch import is_retired, observations, replaced_by
+from nature.sources.http import NetworkError, Transport
+from nature.sources.inaturalist import ALLOWED_LICENSES, TAXA_BATCH, Inat, photo_url
 from nature.sources.taxref import french_name
 
 BLOCKING = frozenset(
@@ -19,6 +19,7 @@ BLOCKING = frozenset(
         "photo-license",
         "photo-offline",
         "source-offline",
+        "check-failed",
     }
 )
 WARNING = frozenset({"countries-changed", "french-name-differs"})
@@ -71,64 +72,91 @@ def _source_urls(base: Base) -> dict[str, str]:
     return urls
 
 
+def _failed(species_id: str, error: NetworkError) -> Problem:
+    return Problem(species_id, "check-failed", str(error))
+
+
 def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
+    """Contrôle chaque espèce ; une panne d'une source donne `check-failed`, jamais un arrêt."""
+    absent = sorted(s.id for s in base.species if s.id not in catalog.taxa)
+    if absent:
+        raise ValueError(f"{', '.join(absent)} : absente du catalogue, lancer make fetch")
     inat = Inat(transport)
-    species = [s for s in sorted(base.species, key=lambda sp: sp.id) if s.id in catalog.taxa]
-    current = inat.taxa([s.inat_taxon for s in species], "fr")
+    species = sorted(base.species, key=lambda sp: sp.id)
     problems: list[Problem] = []
     photos_checked = 0
     healthy = []  # espèces dont le taxon est valide : les contrôles suivants ont un sens
 
-    for s in species:
-        old = catalog.taxa[s.id]
-        now = current.get(s.inat_taxon)
-        if now is None or not now.is_active or now.synonym_ids:
-            replaced = ", ".join(str(i) for i in now.synonym_ids) if now else ""
-            problems.append(
-                Problem(s.id, "taxon-inactive", f"{old.name} → {replaced or 'aucun taxon'}")
-            )
+    for start in range(0, len(species), TAXA_BATCH):
+        batch = species[start : start + TAXA_BATCH]
+        try:
+            current = inat.taxa([s.inat_taxon for s in batch], "fr")
+        except NetworkError as error:
+            problems += [_failed(s.id, error) for s in batch]
             continue
-        if now.name != old.name:
-            problems.append(Problem(s.id, "taxon-renamed", f"{old.name} → {now.name}"))
-        if now.rank != old.rank:
-            problems.append(Problem(s.id, "taxon-rank", f"{old.rank} → {now.rank}"))
-        healthy.append(s)
+        for s in batch:
+            old = catalog.taxa[s.id]
+            now = current.get(s.inat_taxon)
+            if now is None or is_retired(now):
+                replaced = replaced_by(now) if now else "aucun taxon"
+                problems.append(Problem(s.id, "taxon-inactive", f"{old.name} → {replaced}"))
+                continue
+            if now.name != old.name:
+                problems.append(Problem(s.id, "taxon-renamed", f"{old.name} → {now.name}"))
+            if now.rank != old.rank:
+                problems.append(Problem(s.id, "taxon-rank", f"{old.rank} → {now.rank}"))
+            healthy.append(s)
 
-        by_id = {p.id: p for p in now.photos}
-        for photo in old.photos:
-            photos_checked += 1
-            live = by_id.get(photo.id)
-            if live is None:
-                problems.append(Problem(s.id, "photo-missing", f"photo {photo.id}"))
-            elif live.license not in ALLOWED_LICENSES:
-                problems.append(
-                    Problem(s.id, "photo-license", f"photo {photo.id} : {live.license or 'aucune'}")
-                )
-            else:
-                url = photo_url(photo)
-                status = transport.head(url)
-                if status != 200:
-                    problems.append(Problem(s.id, "photo-offline", f"{url} → {status}"))
+            by_id = {p.id: p for p in now.photos}
+            for photo in old.photos:
+                photos_checked += 1
+                live = by_id.get(photo.id)
+                if live is None:
+                    problems.append(Problem(s.id, "photo-missing", f"photo {photo.id}"))
+                elif live.license not in ALLOWED_LICENSES:
+                    detail = f"photo {photo.id} : {live.license or 'aucune'}"
+                    problems.append(Problem(s.id, "photo-license", detail))
+                else:
+                    url = photo_url(photo)
+                    try:
+                        status = transport.head(url)
+                    except NetworkError as error:
+                        problems.append(_failed(s.id, error))
+                        continue
+                    if status != 200:
+                        problems.append(Problem(s.id, "photo-offline", f"{url} → {status}"))
 
     if healthy:
         taxon_of = {s.id: s.inat_taxon for s in base.species}
-        _, countries = observations(inat, base, taxon_of)
-        for s in healthy:
-            detail = _countries_detail(set(catalog.taxa[s.id].countries), set(countries[s.id]))
-            if detail:
-                problems.append(Problem(s.id, "countries-changed", detail))
+        try:
+            _, countries = observations(inat, base, taxon_of)
+        except NetworkError as error:
+            problems += [_failed(s.id, error) for s in healthy]
+        else:
+            for s in healthy:
+                detail = _countries_detail(set(catalog.taxa[s.id].countries), set(countries[s.id]))
+                if detail:
+                    problems.append(Problem(s.id, "countries-changed", detail))
 
     for s in healthy:
         old = catalog.taxa[s.id]
         if old.taxref is None or (s.names or {}).get("fr"):  # nom forcé à la main : rien à comparer
             continue
-        name = french_name(transport, old.taxref)
+        try:
+            name = french_name(transport, old.taxref)
+        except NetworkError as error:
+            problems.append(_failed(s.id, error))
+            continue
         if name and name != old.names.get("fr"):
             problems.append(Problem(s.id, "french-name-differs", f"{old.names.get('fr')} → {name}"))
 
     urls = _source_urls(base)
     for url, species_id in urls.items():
-        status = _source_status(transport, url)
+        try:
+            status = _source_status(transport, url)
+        except NetworkError as error:
+            problems.append(_failed(species_id, error))
+            continue
         if not 200 <= status < 400:
             problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
 

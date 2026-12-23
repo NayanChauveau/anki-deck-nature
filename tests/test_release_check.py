@@ -3,31 +3,18 @@ from datetime import date
 from pathlib import Path
 
 import pytest
+from support import with_reachable_sources
 
 from nature.base.load import load_base
 from nature.base.models import Base, Catalog, Habitat, Presence, Source
 from nature.fetch import COMMON_THRESHOLD, fetch_catalog
 from nature.release_check import BLOCKING, WARNING, Problem, Report, release_check, write_report
-from nature.sources.http import MissingFixture, RecordedTransport
+from nature.sources.http import MissingFixture, NetworkError, RecordedTransport
 
 HTTP = Path(__file__).parent / "fixtures" / "http"
 FIXTURE_BASE = Path(__file__).parent / "fixtures" / "base"
 ROBUR = "sp-000001"
 OK_URL = "https://www.inaturalist.org/"
-
-
-def with_reachable_sources(base: Base) -> Base:
-    """Les URL d'exemple de la base de test ne sont pas de vraies pages : on les remplace."""
-    sources = [Source(title="Exemple", url=OK_URL)]
-    species = []
-    for s in base.species:
-        update = {
-            part: getattr(s, part).model_copy(update={"sources": sources})
-            for part in ("habitat", "toxicity")
-            if getattr(s, part)
-        }
-        species.append(s.model_copy(update=update))
-    return base.model_copy(update={"species": species})
 
 
 class StubTransport:
@@ -73,7 +60,7 @@ class StubTransport:
 
 
 def one_species_base() -> Base:
-    base = with_reachable_sources(load_base(FIXTURE_BASE))
+    base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
     robur = base.species_by_id()[ROBUR].model_copy(update={"inat_taxon": 1, "toxicity": None})
     return base.model_copy(update={"species": [robur]})
 
@@ -100,11 +87,11 @@ def test_kinds_are_split_between_blocking_and_warning():
 
 
 def test_recorded_responses_give_a_clean_report():
-    base = with_reachable_sources(load_base(FIXTURE_BASE))
+    base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
     transport = RecordedTransport(HTTP)
     catalog = fetch_catalog(base, transport, date(2026, 12, 23))
     report = release_check(base, catalog, transport)
-    assert report.blocking() == []
+    assert report.problems == ()
     assert report.checked["species"] == 3 and report.checked["photos"] >= 3
 
 
@@ -250,7 +237,55 @@ def test_markdown_lists_blocking_first_then_warnings_then_counters(tmp_path):
 
 
 def test_missing_recording_is_not_swallowed():
-    base = with_reachable_sources(load_base(FIXTURE_BASE))
+    base = with_reachable_sources(load_base(FIXTURE_BASE), OK_URL)
     catalog = fetch_catalog(base, RecordedTransport(HTTP), date(2026, 12, 23))
     with pytest.raises(MissingFixture):
         release_check(base, catalog, RecordedTransport(HTTP / "nowhere"))
+
+
+def test_species_absent_from_the_catalog_stop_the_run_before_any_call():
+    stub = StubTransport()
+    base = one_species_base()
+    empty = Catalog(fetched_on=date(2026, 12, 23), taxa={})
+    with pytest.raises(ValueError, match=r"sp-000001.*absente du catalogue, lancer make fetch"):
+        release_check(base, empty, stub)
+    assert stub.heads == []
+
+
+def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked():
+    class Flaky(StubTransport):
+        def get_json(self, url, params=None, headers=None):
+            if "taxref" in url:
+                raise NetworkError(f"{url} : 404")
+            return super().get_json(url, params, headers)
+
+    stub = Flaky()
+    stub.statuses[OK_URL] = 404
+
+    def with_taxref(catalog):
+        taxon = catalog.taxa[ROBUR]
+        catalog.taxa[ROBUR] = taxon.model_copy(update={"taxref": 42})
+
+    report = run(stub, mutate=with_taxref)
+    assert sorted(kinds(report)) == ["check-failed", "source-offline"]
+    assert "check-failed" in BLOCKING
+
+
+def test_failed_taxa_batch_marks_each_of_its_species_and_the_report_is_written(tmp_path):
+    class Down(StubTransport):
+        def get_json(self, url, params=None, headers=None):
+            if "/taxa/" in url:
+                raise NetworkError("taxa : down")
+            return super().get_json(url, params, headers)
+
+    base = one_species_base()
+    twin = base.species[0].model_copy(update={"id": "sp-000009"})
+    base = base.model_copy(update={"species": [*base.species, twin]})
+    catalog = stub_catalog(StubTransport(), base.model_copy(update={"species": base.species[:1]}))
+    taxa = {**catalog.taxa, "sp-000009": catalog.taxa[ROBUR]}
+    report = release_check(base, catalog.model_copy(update={"taxa": taxa}), Down())
+    failed = [p for p in report.problems if p.kind == "check-failed"]
+    assert [p.species_id for p in failed] == [ROBUR, "sp-000009"]
+    assert all("down" in p.detail for p in failed)
+    _, md = write_report(report, tmp_path)
+    assert "check-failed" in md.read_text(encoding="utf-8")

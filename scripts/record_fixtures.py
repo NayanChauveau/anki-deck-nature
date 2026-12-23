@@ -10,7 +10,6 @@ from datetime import date
 from pathlib import Path
 
 from nature.base.load import load_base
-from nature.base.models import Base, Source
 from nature.fetch import fetch_catalog
 from nature.release_check import release_check
 from nature.sources.http import LiveTransport, MissingFixture, RecordedTransport, RecordingTransport
@@ -73,23 +72,12 @@ class ReplayFirst:
         return self._either("get_status", url)
 
 
-def reachable_sources(base: Base) -> Base:
-    """Les URL d'exemple de la base de test sont remplacées par une page qui existe."""
-    sources = [Source(title="Exemple", url="https://www.inaturalist.org/")]
-    species = []
-    for s in base.species:
-        update = {
-            part: getattr(s, part).model_copy(update={"sources": sources})
-            for part in ("habitat", "toxicity")
-            if getattr(s, part)
-        }
-        species.append(s.model_copy(update=update))
-    return base.model_copy(update={"species": species})
-
-
 def record_release_check(transport: RecordingTransport) -> None:
     """Tâche 11 : photos (HEAD) et source de la base de test ; le reste est déjà enregistré."""
-    base = reachable_sources(load_base(FIXTURE_BASE))
+    sys.path.insert(0, str(ROOT / "tests"))
+    from support import with_reachable_sources
+
+    base = with_reachable_sources(load_base(FIXTURE_BASE), "https://www.inaturalist.org/")
     replay = ReplayFirst(RecordedTransport(FIXTURES), transport)
     catalog = fetch_catalog(base, replay, date(2026, 12, 23))
     report = release_check(base, catalog, replay)

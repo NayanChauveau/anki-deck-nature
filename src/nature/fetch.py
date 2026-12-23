@@ -24,16 +24,25 @@ class FetchError(ValueError):
     """Le catalogue ne peut pas être construit ou lu ; rien n'a été écrit."""
 
 
+def is_retired(taxon: InatTaxon) -> bool:
+    """Taxon inactif ou fusionné : la base doit pointer vers un autre taxon."""
+    return not taxon.is_active or bool(taxon.synonym_ids)
+
+
+def replaced_by(taxon: InatTaxon) -> str:
+    return ", ".join(str(i) for i in taxon.synonym_ids) or "aucun taxon"
+
+
 def _problems(base: Base, found: dict[int, InatTaxon]) -> list[str]:
     lines = []
     for s in base.species:
         taxon = found.get(s.inat_taxon)
         if taxon is None:
             lines.append(f"{s.id} : taxon {s.inat_taxon} introuvable chez iNaturalist")
-        elif not taxon.is_active or taxon.synonym_ids:
-            replaced = ", ".join(str(i) for i in taxon.synonym_ids) or "aucun taxon"
+        elif is_retired(taxon):
             lines.append(
-                f"{s.id} ({taxon.name}) : taxon {taxon.id} inactif, remplacé par {replaced}"
+                f"{s.id} ({taxon.name}) : taxon {taxon.id} inactif, "
+                f"remplacé par {replaced_by(taxon)}"
             )
     return lines
 
