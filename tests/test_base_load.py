@@ -76,3 +76,54 @@ def test_retired_files_ignore_comments_and_blank_lines():
 def test_schema_file_is_up_to_date():
     on_disk = json.loads((ROOT / "schema" / "base.schema.json").read_text(encoding="utf-8"))
     assert on_disk == base_json_schema()
+
+
+def _refs(node):
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if key == "$ref":
+                yield value
+            else:
+                yield from _refs(value)
+    elif isinstance(node, list):
+        for item in node:
+            yield from _refs(item)
+
+
+def test_every_schema_ref_resolves_against_the_root():
+    schema = base_json_schema()
+    refs = set(_refs(schema))
+    assert refs
+    for ref in refs:
+        node = schema
+        for part in ref.removeprefix("#/").split("/"):
+            node = node[part]
+
+
+def _copy(tmp_path):
+    root = tmp_path / "base"
+    shutil.copytree(FIXTURE, root)
+    return root
+
+
+@pytest.mark.parametrize(
+    ("relative", "content"),
+    [
+        ("toxicity-reviews.yml", "[]\n"),
+        ("species/arbres.yml", "- id: sp-000001\n"),
+        ("levels.yml", "just a string\n"),
+    ],
+)
+def test_non_mapping_root_is_a_base_error(tmp_path, relative, content):
+    root = _copy(tmp_path)
+    (root / "data" / relative).write_text(content)
+    with pytest.raises(BaseError, match=f"{relative}: expected a mapping"):
+        load_base(root)
+
+
+def test_missing_required_key_reports_file_name(tmp_path):
+    root = _copy(tmp_path)
+    path = root / "data" / "species" / "arbres.yml"
+    path.write_text(path.read_text().replace(', en: "Forests and hedges."', ""))
+    with pytest.raises(BaseError, match="species/arbres.yml"):
+        load_base(root)

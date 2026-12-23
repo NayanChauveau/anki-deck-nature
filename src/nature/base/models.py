@@ -126,15 +126,20 @@ class Base(Strict):
 
 def base_json_schema() -> dict:
     """JSON Schema of the hand-edited files, keyed by file, for editors."""
+    parts = {
+        "levels": TypeAdapter(list[Level]).json_schema(),
+        "regions": TypeAdapter(list[Region]).json_schema(),
+        "groups": TypeAdapter(list[Group]).json_schema(),
+        "species": TypeAdapter(list[Species]).json_schema(),
+        "toxicity-reviews": TypeAdapter(dict[str, ToxicityReview]).json_schema(),
+    }
+    defs: dict = {}
+    for part in parts.values():
+        defs.update(part.pop("$defs", {}))  # refs are root-relative: hoist to the root
     return {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
         "title": "Nature base",
         "type": "object",
-        "properties": {
-            "levels": TypeAdapter(list[Level]).json_schema(),
-            "regions": TypeAdapter(list[Region]).json_schema(),
-            "groups": TypeAdapter(list[Group]).json_schema(),
-            "species": TypeAdapter(list[Species]).json_schema(),
-            "toxicity-reviews": TypeAdapter(dict[str, ToxicityReview]).json_schema(),
-        },
+        "properties": parts,
+        "$defs": defs,
     }
