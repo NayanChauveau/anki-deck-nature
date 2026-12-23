@@ -1,0 +1,1 @@
+# Espèces retirées (un id par ligne, jamais réutilisé).

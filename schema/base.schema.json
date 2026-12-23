@@ -1,0 +1,529 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nature base",
+  "type": "object",
+  "properties": {
+    "levels": {
+      "$defs": {
+        "Level": {
+          "additionalProperties": false,
+          "properties": {
+            "number": {
+              "title": "Number",
+              "type": "integer"
+            },
+            "name": {
+              "$ref": "#/$defs/Text"
+            }
+          },
+          "required": [
+            "number",
+            "name"
+          ],
+          "title": "Level",
+          "type": "object"
+        },
+        "Text": {
+          "additionalProperties": false,
+          "properties": {
+            "fr": {
+              "title": "Fr",
+              "type": "string"
+            },
+            "en": {
+              "title": "En",
+              "type": "string"
+            }
+          },
+          "required": [
+            "fr",
+            "en"
+          ],
+          "title": "Text",
+          "type": "object"
+        }
+      },
+      "items": {
+        "$ref": "#/$defs/Level"
+      },
+      "type": "array"
+    },
+    "regions": {
+      "$defs": {
+        "Country": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "pattern": "^[a-z]{2}$",
+              "title": "Code",
+              "type": "string"
+            },
+            "name": {
+              "$ref": "#/$defs/Text"
+            },
+            "inat_place_id": {
+              "title": "Inat Place Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "code",
+            "name",
+            "inat_place_id"
+          ],
+          "title": "Country",
+          "type": "object"
+        },
+        "Region": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "title": "Id",
+              "type": "string"
+            },
+            "name": {
+              "$ref": "#/$defs/Text"
+            },
+            "inat_place_id": {
+              "title": "Inat Place Id",
+              "type": "integer"
+            },
+            "countries": {
+              "items": {
+                "$ref": "#/$defs/Country"
+              },
+              "title": "Countries",
+              "type": "array"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "inat_place_id",
+            "countries"
+          ],
+          "title": "Region",
+          "type": "object"
+        },
+        "Text": {
+          "additionalProperties": false,
+          "properties": {
+            "fr": {
+              "title": "Fr",
+              "type": "string"
+            },
+            "en": {
+              "title": "En",
+              "type": "string"
+            }
+          },
+          "required": [
+            "fr",
+            "en"
+          ],
+          "title": "Text",
+          "type": "object"
+        }
+      },
+      "items": {
+        "$ref": "#/$defs/Region"
+      },
+      "type": "array"
+    },
+    "groups": {
+      "$defs": {
+        "Group": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "title": "Id",
+              "type": "string"
+            },
+            "name": {
+              "$ref": "#/$defs/Text"
+            },
+            "inat_taxa": {
+              "items": {
+                "type": "integer"
+              },
+              "minItems": 1,
+              "title": "Inat Taxa",
+              "type": "array"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "inat_taxa"
+          ],
+          "title": "Group",
+          "type": "object"
+        },
+        "Text": {
+          "additionalProperties": false,
+          "properties": {
+            "fr": {
+              "title": "Fr",
+              "type": "string"
+            },
+            "en": {
+              "title": "En",
+              "type": "string"
+            }
+          },
+          "required": [
+            "fr",
+            "en"
+          ],
+          "title": "Text",
+          "type": "object"
+        }
+      },
+      "items": {
+        "$ref": "#/$defs/Group"
+      },
+      "type": "array"
+    },
+    "species": {
+      "$defs": {
+        "Confusion": {
+          "additionalProperties": false,
+          "properties": {
+            "with": {
+              "title": "With",
+              "type": "string"
+            },
+            "criterion": {
+              "$ref": "#/$defs/Text"
+            }
+          },
+          "required": [
+            "with",
+            "criterion"
+          ],
+          "title": "Confusion",
+          "type": "object"
+        },
+        "Habitat": {
+          "additionalProperties": false,
+          "properties": {
+            "milieus": {
+              "items": {
+                "enum": [
+                  "broadleaf-forest",
+                  "conifer-forest",
+                  "hedges-edges",
+                  "grassland",
+                  "farmland",
+                  "wetland",
+                  "fresh-water",
+                  "coast",
+                  "mountain",
+                  "towns-gardens"
+                ],
+                "type": "string"
+              },
+              "minItems": 1,
+              "title": "Milieus",
+              "type": "array"
+            },
+            "text": {
+              "$ref": "#/$defs/Text"
+            },
+            "sources": {
+              "items": {
+                "$ref": "#/$defs/Source"
+              },
+              "minItems": 1,
+              "title": "Sources",
+              "type": "array"
+            }
+          },
+          "required": [
+            "milieus",
+            "text",
+            "sources"
+          ],
+          "title": "Habitat",
+          "type": "object"
+        },
+        "Source": {
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "title": "Title",
+              "type": "string"
+            },
+            "url": {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "title": "Url",
+              "type": "string"
+            }
+          },
+          "required": [
+            "title",
+            "url"
+          ],
+          "title": "Source",
+          "type": "object"
+        },
+        "Species": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^sp-\\d{6}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "inat_taxon": {
+              "title": "Inat Taxon",
+              "type": "integer"
+            },
+            "role": {
+              "default": "deck",
+              "enum": [
+                "deck",
+                "reference"
+              ],
+              "title": "Role",
+              "type": "string"
+            },
+            "level": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Level"
+            },
+            "region": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Region"
+            },
+            "group": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Group"
+            },
+            "status": {
+              "default": "draft",
+              "enum": [
+                "draft",
+                "reviewed"
+              ],
+              "title": "Status",
+              "type": "string"
+            },
+            "note": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Text"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "habitat": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Habitat"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "toxicity": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Toxicity"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "confusions": {
+              "items": {
+                "$ref": "#/$defs/Confusion"
+              },
+              "title": "Confusions",
+              "type": "array"
+            },
+            "photos": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "integer"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Photos"
+            },
+            "names": {
+              "anyOf": [
+                {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Names"
+            }
+          },
+          "required": [
+            "id",
+            "inat_taxon"
+          ],
+          "title": "Species",
+          "type": "object"
+        },
+        "Text": {
+          "additionalProperties": false,
+          "properties": {
+            "fr": {
+              "title": "Fr",
+              "type": "string"
+            },
+            "en": {
+              "title": "En",
+              "type": "string"
+            }
+          },
+          "required": [
+            "fr",
+            "en"
+          ],
+          "title": "Text",
+          "type": "object"
+        },
+        "Toxicity": {
+          "additionalProperties": false,
+          "properties": {
+            "parts": {
+              "$ref": "#/$defs/Text"
+            },
+            "targets": {
+              "items": {
+                "enum": [
+                  "humans",
+                  "children",
+                  "dogs",
+                  "cats",
+                  "horses",
+                  "livestock"
+                ],
+                "type": "string"
+              },
+              "minItems": 1,
+              "title": "Targets",
+              "type": "array"
+            },
+            "severity": {
+              "enum": [
+                "irritant",
+                "toxic",
+                "very-toxic",
+                "deadly"
+              ],
+              "title": "Severity",
+              "type": "string"
+            },
+            "text": {
+              "$ref": "#/$defs/Text"
+            },
+            "sources": {
+              "items": {
+                "$ref": "#/$defs/Source"
+              },
+              "minItems": 1,
+              "title": "Sources",
+              "type": "array"
+            }
+          },
+          "required": [
+            "parts",
+            "targets",
+            "severity",
+            "text",
+            "sources"
+          ],
+          "title": "Toxicity",
+          "type": "object"
+        }
+      },
+      "items": {
+        "$ref": "#/$defs/Species"
+      },
+      "type": "array"
+    },
+    "toxicity-reviews": {
+      "$defs": {
+        "ToxicityReview": {
+          "additionalProperties": false,
+          "properties": {
+            "by": {
+              "title": "By",
+              "type": "string"
+            },
+            "on": {
+              "format": "date",
+              "title": "On",
+              "type": "string"
+            },
+            "hash": {
+              "title": "Hash",
+              "type": "string"
+            }
+          },
+          "required": [
+            "by",
+            "on",
+            "hash"
+          ],
+          "title": "ToxicityReview",
+          "type": "object"
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/ToxicityReview"
+      },
+      "type": "object"
+    }
+  }
+}

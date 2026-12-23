@@ -1,0 +1,7 @@
+levels:
+  - number: 1
+    name: { fr: "1 · Incontournables", en: "1 · Essentials" }
+  - number: 2
+    name: { fr: "2 · Amateur", en: "2 · Enthusiast" }
+  - number: 3
+    name: { fr: "3 · Amateur éclairé", en: "3 · Expert amateur" }

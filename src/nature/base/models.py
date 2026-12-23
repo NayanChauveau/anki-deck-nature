@@ -1,0 +1,140 @@
+"""Editorial models of the naturalist base (species fiches, levels, groups, regions)."""
+
+from datetime import date
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, TypeAdapter, field_validator
+
+LANGS = ("fr", "en")
+HABITATS = (
+    "broadleaf-forest",
+    "conifer-forest",
+    "hedges-edges",
+    "grassland",
+    "farmland",
+    "wetland",
+    "fresh-water",
+    "coast",
+    "mountain",
+    "towns-gardens",
+)
+
+Severity = Literal["irritant", "toxic", "very-toxic", "deadly"]
+Target = Literal["humans", "children", "dogs", "cats", "horses", "livestock"]
+
+
+class Strict(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+
+class Text(Strict):
+    fr: str
+    en: str
+
+    @field_validator("fr", "en")
+    @classmethod
+    def _not_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("text must not be empty")
+        return value
+
+
+class Source(Strict):
+    title: str
+    url: HttpUrl
+
+
+class Habitat(Strict):
+    milieus: list[Literal[*HABITATS]] = Field(min_length=1)
+    text: Text
+    sources: list[Source] = Field(min_length=1)
+
+
+class Toxicity(Strict):
+    parts: Text
+    targets: list[Target] = Field(min_length=1)
+    severity: Severity
+    text: Text
+    sources: list[Source] = Field(min_length=1)
+
+
+class Confusion(Strict):
+    model_config = ConfigDict(extra="forbid", frozen=True, populate_by_name=True)
+
+    with_: str = Field(alias="with")
+    criterion: Text
+
+
+class Species(Strict):
+    id: str = Field(pattern=r"^sp-\d{6}$")
+    inat_taxon: int
+    role: Literal["deck", "reference"] = "deck"
+    level: int | None = None
+    region: str | None = None
+    group: str | None = None
+    status: Literal["draft", "reviewed"] = "draft"
+    note: Text | None = None  # "à retenir": 2 or 3 clues, one sentence per line
+    habitat: Habitat | None = None
+    toxicity: Toxicity | None = None
+    confusions: list[Confusion] = Field(default_factory=list)
+    photos: list[int] | None = None
+    names: dict[str, str] | None = None
+
+
+class Country(Strict):
+    code: str = Field(pattern=r"^[a-z]{2}$")
+    name: Text
+    inat_place_id: int
+
+
+class Region(Strict):
+    id: str
+    name: Text
+    inat_place_id: int
+    countries: list[Country]
+
+
+class Group(Strict):
+    id: str
+    name: Text
+    inat_taxa: list[int] = Field(min_length=1)
+
+
+class Level(Strict):
+    number: int
+    name: Text
+
+
+class ToxicityReview(Strict):
+    by: str
+    on: date
+    hash: str
+
+
+class Base(Strict):
+    levels: list[Level]
+    regions: list[Region]
+    groups: list[Group]
+    species: list[Species]
+    toxicity_reviews: dict[str, ToxicityReview]
+    retired_species: frozenset[str]
+    retired_cards: frozenset[str]
+
+    def species_by_id(self) -> dict[str, Species]:
+        return {s.id: s for s in self.species}
+
+
+def base_json_schema() -> dict:
+    """JSON Schema of the hand-edited files, keyed by file, for editors."""
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "Nature base",
+        "type": "object",
+        "properties": {
+            "levels": TypeAdapter(list[Level]).json_schema(),
+            "regions": TypeAdapter(list[Region]).json_schema(),
+            "groups": TypeAdapter(list[Group]).json_schema(),
+            "species": TypeAdapter(list[Species]).json_schema(),
+            "toxicity-reviews": TypeAdapter(dict[str, ToxicityReview]).json_schema(),
+        },
+    }

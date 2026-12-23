@@ -1,0 +1,23 @@
+# Arbres et fleurs partent du même taxon (plantes vasculaires) : le groupe est éditorial.
+groups:
+  - id: arbres
+    name: { fr: "Arbres et arbustes", en: "Trees and shrubs" }
+    inat_taxa: [211194]
+  - id: fleurs
+    name: { fr: "Fleurs sauvages", en: "Wild flowers" }
+    inat_taxa: [211194]
+  - id: oiseaux
+    name: { fr: "Oiseaux", en: "Birds" }
+    inat_taxa: [3]
+  - id: mammiferes
+    name: { fr: "Mammifères", en: "Mammals" }
+    inat_taxa: [40151]
+  - id: reptiles-amphibiens
+    name: { fr: "Reptiles et amphibiens", en: "Reptiles and amphibians" }
+    inat_taxa: [26036, 20978]
+  - id: papillons
+    name: { fr: "Papillons", en: "Butterflies and moths" }
+    inat_taxa: [47157]
+  - id: champignons
+    name: { fr: "Champignons", en: "Fungi" }
+    inat_taxa: [47170]

@@ -1,0 +1,6 @@
+# L'id de lieu iNaturalist d'Europe est à confirmer à la tâche 13 ; les pays y seront ajoutés.
+regions:
+  - id: europe
+    name: { fr: "Europe", en: "Europe" }
+    inat_place_id: 97391
+    countries: []

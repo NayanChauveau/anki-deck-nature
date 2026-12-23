@@ -1,0 +1,6 @@
+species:
+  - id: sp-000003
+    inat_taxon: 12716
+    level: 1
+    region: europe
+    group: oiseaux

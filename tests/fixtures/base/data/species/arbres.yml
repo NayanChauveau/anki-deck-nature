@@ -1,0 +1,17 @@
+species:
+  - id: sp-000001
+    inat_taxon: 47851
+    level: 1
+    region: europe
+    group: arbres
+    note:
+      fr: "Feuilles lobées.\nGland sur pédoncule."
+      en: "Lobed leaves.\nAcorn on a stalk."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text: { fr: "Forêts et haies.", en: "Forests and hedges." }
+      sources:
+        - { title: "Exemple", url: "https://example.org/chene" }
+    confusions:
+      - with: sp-000003
+        criterion: { fr: "Gland sur pédoncule.", en: "Acorn on a stalk." }
