@@ -112,9 +112,10 @@ def test_write_proposals_csv(tmp_path):
     lines = path.read_text(encoding="utf-8").splitlines()
     assert (
         lines[0]
-        == "rang,score,nom latin,nom français,observations europe,pays courants,id existant"
+        == "rang,score,nom latin,inat_id,nom français,observations europe,pays courants,id existant"
     )
     rows = list(csv.reader(lines))
     assert rows[0] == HEADER
-    assert rows[1][0] == "1" and rows[1][2] == "Quercus robur" and rows[1][3] == "Chêne pédonculé"
-    assert rows[2][3] == ""
+    assert rows[1][0] == "1" and rows[1][2] == "Quercus robur" and rows[1][3] == str(WIDE)
+    assert rows[1][4] == "Chêne pédonculé"
+    assert rows[2][4] == ""

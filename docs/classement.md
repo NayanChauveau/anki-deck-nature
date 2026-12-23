@@ -15,4 +15,4 @@ Le simple nombre d'observations favorise les espèces très photographiées dans
 
 ## Ce que la proposition ne décide pas
 
-Le fichier CSV n'est qu'une aide. La sélection reste humaine et se fait dans `data/species/` : rien n'est ajouté ni retiré automatiquement. La colonne « id existant » signale les espèces déjà dans la base.
+Le fichier CSV n'est qu'une aide. La sélection reste humaine et se fait dans `data/species/` : rien n'est ajouté ni retiré automatiquement. La colonne `inat_id` donne l'identifiant iNaturalist du taxon (à reporter dans `inat_taxon` de la fiche). La colonne « id existant » signale les espèces déjà dans la base.
