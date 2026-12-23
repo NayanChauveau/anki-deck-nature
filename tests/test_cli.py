@@ -1,13 +1,18 @@
 import json
 import shutil
+import sqlite3
+import subprocess
+import zipfile
 from datetime import date
 from pathlib import Path
 
 import pytest
 from support import with_reachable_sources
+from test_build import make_base
 
 from nature import cli
 from nature.base.load import load_base
+from nature.base.models import Habitat, Source, Text
 from nature.deck.cards import Card
 from nature.fetch import fetch_catalog, save_catalog
 from nature.release_check import release_check
@@ -152,9 +157,16 @@ def test_release_check_blocking_problem_exits_1(root, monkeypatch):
     assert run("release-check", "--root", root) == 1
 
 
-def test_propose_writes_a_csv(root, monkeypatch):
-    monkeypatch.setattr(cli, "propose", lambda *a: [])
-    assert run("propose", "--group", "arbres", "--root", root) == 0
+def test_propose_passes_region_group_and_limit(root, monkeypatch):
+    seen = {}
+
+    def fake(base, transport, region_id, group_id, limit):
+        seen.update(region=region_id, group=group_id, limit=limit)
+        return []
+
+    monkeypatch.setattr(cli, "propose", fake)
+    assert run("propose", "--group", "arbres", "--limit", "7", "--root", root) == 0
+    assert seen == {"region": "europe", "group": "arbres", "limit": 7}
     assert (root / "build" / "proposals" / "europe-arbres.csv").is_file()
 
 
@@ -186,5 +198,77 @@ def test_fetch_writes_the_catalog(root):
     assert (root / "data" / "catalog.yml").is_file()
 
 
-def test_commands_work_on_the_real_empty_base(tmp_path):
+def test_commands_work_on_the_real_empty_base():
     assert run("validate", "--root", ROOT) == 0
+
+
+@pytest.mark.parametrize("command", ["validate", "build", "release-check"])
+def test_missing_catalog_is_an_error_when_the_base_has_species(root, capsys, command):
+    (root / "data" / "catalog.yml").unlink()
+    assert run(command, "--root", root) == 1
+    assert "Erreur : data/catalog.yml absent : lancer `make fetch`" in capsys.readouterr().err
+
+
+def test_approve_toxicity_rejects_a_blank_reviewer(root, capsys):
+    code = run("approve-toxicity", "sp-000002", "--hash", "a" * 12, "--by", "  ", "--root", root)
+    assert code == 1 and "--by" in capsys.readouterr().err
+
+
+def test_build_with_real_cards(tmp_path, monkeypatch):
+    base, catalog = make_base()
+    habitat = Habitat(
+        milieus=["broadleaf-forest"],
+        text=Text(fr="Forêts.", en="Forests."),
+        sources=[Source(title="Ex", url=OK_URL)],
+    )
+    species = [s.model_copy(update={"habitat": habitat}) for s in base.species]
+    base = base.model_copy(update={"species": species})
+    shutil.copytree(ROOT / "templates", tmp_path / "templates")
+    (tmp_path / "data").mkdir()
+    save_catalog(catalog, tmp_path / "data" / "catalog.yml")
+    monkeypatch.setattr(cli, "load_base", lambda _root: base)
+    assert run("build", "--root", tmp_path) == 0
+    deck = (tmp_path / "dist" / "engrami" / "fr" / "deck.json").read_text(encoding="utf-8")
+    assert "Nom1" in deck and "Nom2" in deck
+    with zipfile.ZipFile(tmp_path / "dist" / "nature-fr.apkg") as z:
+        collection = z.read("collection.anki2")
+    db = tmp_path / "c.sqlite"
+    db.write_bytes(collection)
+    with sqlite3.connect(db) as conn:
+        notes = " ".join(r[0] for r in conn.execute("select flds from notes"))
+    assert "Nom1" in notes and "Nom2" in notes
+    assert (tmp_path / "build" / "preview" / "fr" / "index.html").is_file()
+
+
+class Steps:
+    """Remplace subprocess.run : échoue à l'étape donnée et note les commandes lancées."""
+
+    def __init__(self, failing: str | None = None):
+        self.failing, self.ran = failing, []
+
+    def __call__(self, command, **kwargs):
+        name = next(n for n in ("pytest", "format", "check") if n in command)
+        self.ran.append(name)
+        return subprocess.CompletedProcess(command, 1 if name == self.failing else 0)
+
+
+@pytest.mark.parametrize(
+    ("failing", "ran"),
+    [
+        ("check", ["check"]),
+        ("format", ["check", "format"]),
+        ("pytest", ["check", "format", "pytest"]),
+    ],
+)
+def test_check_stops_at_the_first_failing_step(root, monkeypatch, failing, ran):
+    steps = Steps(failing)
+    monkeypatch.setattr(cli.subprocess, "run", steps)
+    assert run("check", "--root", root) == 1
+    assert steps.ran == ran
+
+
+def test_check_runs_validate_last_and_returns_its_code(root, monkeypatch):
+    monkeypatch.setattr(cli.subprocess, "run", Steps())
+    assert run("check", "--root", root) == 0
+    (root / "data" / "retired-species.txt").write_text("sp-000001\n", encoding="utf-8")
+    assert run("check", "--root", root) == 1

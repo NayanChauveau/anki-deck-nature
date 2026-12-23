@@ -25,13 +25,19 @@ ID_DIGITS = 6
 TRANSPORT_FACTORY: Callable[[], Transport] = LiveTransport
 
 
-def _catalog(root: Path, base: Base, required: bool) -> Catalog | None:
+def _catalog(root: Path, base: Base) -> Catalog:
+    """Le catalogue du dépôt ; absent, il n'est toléré que pour une base sans espèce."""
     path = root / CATALOG
     if path.exists():
         return load_catalog(path)
-    if base.species and required:
+    if base.species:
         raise ValueError(f"{CATALOG} absent : lancer `make fetch`")
-    return Catalog(fetched_on=date.today(), taxa={}) if required else None
+    return Catalog(fetched_on=date.today(), taxa={})
+
+
+def _catalog_or_none(root: Path) -> Catalog | None:
+    path = root / CATALOG
+    return load_catalog(path) if path.exists() else None
 
 
 def _card_issues(cards: dict[str, list[Card]], base: Base) -> list[str]:
@@ -47,12 +53,12 @@ def _card_issues(cards: dict[str, list[Card]], base: Base) -> list[str]:
     return issues
 
 
-def _validated(root: Path, base: Base) -> tuple[Catalog | None, dict[str, list[Card]]]:
+def _validated(root: Path, base: Base) -> tuple[Catalog, dict[str, list[Card]]]:
     """Valide la base et les cartes ; lève ValueError listant tous les problèmes."""
-    catalog = _catalog(root, base, required=False)
+    catalog = _catalog(root, base)
     problems = [f"{i.path} : {i.message}" for i in validate(base, catalog)]
     cards: dict[str, list[Card]] = {}
-    if catalog is not None and not problems:
+    if not problems:
         cards = {lang: generate(base, catalog, lang) for lang in EDITIONS}
         problems += _card_issues(cards, base)
     if problems:
@@ -85,9 +91,7 @@ def cmd_propose(args) -> int:
 
 def cmd_validate(args) -> int:
     base = load_base(args.root)
-    catalog, cards = _validated(args.root, base)
-    if catalog is None:
-        print(f"{CATALOG} absent : base validée, cartes non générées")
+    _, cards = _validated(args.root, base)
     for lang, lang_cards in cards.items():
         print(f"{lang} : {len(lang_cards)} cartes")
     print(f"{len(base.species)} espèces, aucun problème")
@@ -96,10 +100,9 @@ def cmd_validate(args) -> int:
 
 def cmd_build(args) -> int:
     base = load_base(args.root)
-    _validated(args.root, base)
-    catalog = _catalog(args.root, base, required=True)
+    _, all_cards = _validated(args.root, base)
     for lang, edition in EDITIONS.items():
-        cards = generate(base, catalog, lang)
+        cards = all_cards[lang]
         build_apkg(cards, base, args.root, args.root / "dist", edition)
         build_engrami(cards, base, args.root, args.root / "dist" / "engrami", edition)
         build_preview(cards, base, args.root, args.root / "build" / "preview", edition)
@@ -121,7 +124,7 @@ def cmd_check(args) -> int:
 
 def cmd_review(args) -> int:
     base = load_base(args.root)
-    catalog = _catalog(args.root, base, required=False)
+    catalog = _catalog_or_none(args.root)
     out = write_review_page(base, catalog, args.root / "build" / "review" / "toxicity.html")
     pending = pending_toxicity(base)
     for species in pending:
@@ -131,6 +134,8 @@ def cmd_review(args) -> int:
 
 
 def cmd_approve(args) -> int:
+    if not args.by.strip():
+        raise ValueError("--by ne peut pas être vide")
     approve_toxicity(args.root, args.species_id, args.by, date.today(), expected_hash=args.hash)
     print(f"{args.species_id} : toxicité validée par {args.by}")
     return 0
@@ -146,7 +151,7 @@ def cmd_new_id(args) -> int:
 
 def cmd_release_check(args) -> int:
     base = load_base(args.root)
-    catalog = _catalog(args.root, base, required=True)
+    catalog = _catalog(args.root, base)
     report = release_check(base, catalog, TRANSPORT_FACTORY())
     write_report(report, args.root / "build" / "release")
     for problem in report.problems:
