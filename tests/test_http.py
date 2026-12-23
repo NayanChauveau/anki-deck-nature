@@ -87,6 +87,9 @@ class StubTransport:
     def head(self, url):
         return self.status
 
+    def get_status(self, url):
+        return self.status + 1
+
 
 def backoffs(waits):
     return [w for w in waits if w in BACKOFF]
@@ -175,6 +178,20 @@ def test_recorded_head_round_trip(tmp_path):
     rec = RecordingTransport(StubTransport({}, status=404), tmp_path)
     assert rec.head("https://x/p.jpg") == 404
     assert RecordedTransport(tmp_path).head("https://x/p.jpg") == 404
+
+
+def test_get_status_uses_get_and_is_recorded_apart_from_head(tmp_path):
+    opener = fake_opener([_Response(status=200)])
+    assert LiveTransport(sleep=lambda s: None, opener=opener).get_status("https://x/p") == 200
+    assert opener.seen[0][0].get_method() == "GET"
+    gone = fake_opener([HTTPError(404)])
+    assert LiveTransport(sleep=lambda s: None, opener=gone).get_status("https://x/p") == 404
+    down = fake_opener([urllib.error.URLError("down")] * 6)
+    assert LiveTransport(sleep=lambda s: None, opener=down).get_status("https://x/p") == 0
+    rec = RecordingTransport(StubTransport({}, status=404), tmp_path)
+    assert rec.head("https://x/p") == 404 and rec.get_status("https://x/p") == 405
+    replay = RecordedTransport(tmp_path)
+    assert replay.head("https://x/p") == 404 and replay.get_status("https://x/p") == 405
 
 
 def test_recorded_transport_missing_names_the_url(tmp_path):

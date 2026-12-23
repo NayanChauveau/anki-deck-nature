@@ -96,7 +96,7 @@ def _regions_of(base: Base) -> dict[str, list[Region]]:
     return result
 
 
-def _observations(
+def observations(
     inat: Inat, base: Base, taxon_of: dict[str, int]
 ) -> tuple[dict[str, int], dict[str, dict[str, Presence]]]:
     """Total sur la région (première région de l'espèce) et présence par pays."""
@@ -145,7 +145,7 @@ def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
         raise FetchError("\n".join(problems))
     externals: dict[int, ExternalIds] = external_ids(transport, ids)
     taxon_of = {s.id: s.inat_taxon for s in base.species}
-    europe, countries = _observations(inat, base, taxon_of)
+    europe, countries = observations(inat, base, taxon_of)
 
     taxa: dict[str, Taxon] = {}
     for s in sorted(base.species, key=lambda sp: sp.id):

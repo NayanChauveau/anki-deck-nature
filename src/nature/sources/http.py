@@ -40,6 +40,10 @@ class Transport(Protocol):
         """Code HTTP, 0 si injoignable."""
         ...
 
+    def get_status(self, url: str) -> int:
+        """Code HTTP d'un GET (pour les sites qui refusent HEAD), 0 si injoignable."""
+        ...
+
 
 def fixture_key(url: str, params: Mapping | None) -> str:
     query = urllib.parse.urlencode(sorted((params or {}).items()))
@@ -48,6 +52,10 @@ def fixture_key(url: str, params: Mapping | None) -> str:
 
 def _head_key(url: str) -> str:
     return fixture_key("HEAD " + url, None)
+
+
+def _status_key(url: str) -> str:
+    return fixture_key("GET-STATUS " + url, None)
 
 
 def _retryable(error: BaseException) -> bool:
@@ -112,7 +120,13 @@ class LiveTransport:
         return self._send(request, json.load)
 
     def head(self, url: str) -> int:
-        request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+        return self._status(url, "HEAD")
+
+    def get_status(self, url: str) -> int:
+        return self._status(url, "GET")
+
+    def _status(self, url: str, method: str) -> int:
+        request = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})
         try:
             return self._send(request, lambda response: response.getcode())
         except NetworkError as error:
@@ -143,6 +157,9 @@ class RecordedTransport:
     def head(self, url: str) -> int:
         return self._load(_head_key(url), url)["status"]
 
+    def get_status(self, url: str) -> int:
+        return self._load(_status_key(url), url)["status"]
+
 
 class RecordingTransport:
     def __init__(self, live: Transport, directory: Path):
@@ -168,4 +185,9 @@ class RecordingTransport:
     def head(self, url: str) -> int:
         status = self._live.head(url)
         self._save(_head_key(url), {"url": url, "status": status})
+        return status
+
+    def get_status(self, url: str) -> int:
+        status = self._live.get_status(url)
+        self._save(_status_key(url), {"url": url, "status": status})
         return status
