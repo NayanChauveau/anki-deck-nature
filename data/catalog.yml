@@ -1,5 +1,5 @@
-# Généré par make fetch le 2026-12-23. Ne pas modifier à la main.
-fetched_on: '2026-12-23'
+# Généré par make fetch le 2026-12-24. Ne pas modifier à la main.
+fetched_on: '2026-12-24'
 taxa:
   sp-000001:
     inat_id: 56133
@@ -21,7 +21,7 @@ taxa:
     wikidata: Q165145
     gbif: 2878688
     taxref: 116759
-    europe_observations: 69023
+    europe_observations: 69024
     countries:
       al:
         observations: 25
@@ -136,7 +136,7 @@ taxa:
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
-    europe_observations: 167160
+    europe_observations: 167166
     countries:
       ad:
         observations: 68
@@ -154,7 +154,7 @@ taxa:
         observations: 36
         introduced: false
       be:
-        observations: 2530
+        observations: 2531
         introduced: false
       bg:
         observations: 366
@@ -172,7 +172,7 @@ taxa:
         observations: 2007
         introduced: false
       de:
-        observations: 19420
+        observations: 19423
         introduced: false
       dk:
         observations: 1576
@@ -190,10 +190,10 @@ taxa:
         observations: 39
         introduced: false
       fr:
-        observations: 17433
+        observations: 17434
         introduced: false
       gb:
-        observations: 45813
+        observations: 45814
         introduced: false
       gg:
         observations: 20
@@ -292,11 +292,6 @@ taxa:
       license: cc-by-sa
       attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
         by Douglas Goldman
-    - id: 498715260
-      ext: jpeg
-      license: cc-by
-      attribution: (c) Gianni Del Bufalo bygdb, some rights reserved (CC BY), uploaded
-        by Gianni Del Bufalo bygdb
     wikidata: Q26158
     gbif: 3117424
     taxref: 85740
@@ -444,11 +439,6 @@ taxa:
       license: cc-by
       attribution: (c) Florin Feneru, some rights reserved (CC BY), uploaded by Florin
         Feneru
-    - id: 1203032
-      ext: ''
-      license: cc-by-sa
-      attribution: (c) Colin Meurk, some rights reserved (CC BY-SA), uploaded by Colin
-        Meurk
     wikidata: Q179729
     gbif: 5284517
     taxref: 125816
@@ -616,4 +606,2469 @@ taxa:
         introduced: false
       ua:
         observations: 305
+        introduced: false
+  sp-000006:
+    inat_id: 54763
+    name: Acer platanoides
+    rank: species
+    family: Sapindaceae
+    family_names:
+      en: soapberry family
+    order: Sapindales
+    names:
+      fr: Érable plane
+      en: Norway maple
+    photos:
+    - id: 542450548
+      ext: jpg
+      license: cc-by-sa
+      attribution: "(c) \n\nAyotte, Gilles, 1948-, some rights reserved (CC BY-SA)"
+    - id: 5641125
+      ext: jpg
+      license: cc-by
+      attribution: (c) Katja Schulz, some rights reserved (CC BY)
+    wikidata: Q26745
+    gbif: 3189846
+    taxref: 79779
+    europe_observations: 66689
+    countries:
+      am:
+        observations: 20
+        introduced: false
+      at:
+        observations: 2830
+        introduced: false
+      ba:
+        observations: 33
+        introduced: false
+      be:
+        observations: 712
+        introduced: false
+      bg:
+        observations: 37
+        introduced: false
+      by:
+        observations: 1380
+        introduced: false
+      ch:
+        observations: 478
+        introduced: false
+      cz:
+        observations: 5384
+        introduced: false
+      de:
+        observations: 7265
+        introduced: false
+      dk:
+        observations: 1592
+        introduced: false
+      ee:
+        observations: 205
+        introduced: false
+      es:
+        observations: 229
+        introduced: false
+      fi:
+        observations: 2840
+        introduced: false
+      fr:
+        observations: 2024
+        introduced: false
+      gb:
+        observations: 5499
+        introduced: true
+      hr:
+        observations: 184
+        introduced: false
+      hu:
+        observations: 448
+        introduced: false
+      ie:
+        observations: 164
+        introduced: false
+      it:
+        observations: 512
+        introduced: false
+      lt:
+        observations: 1251
+        introduced: false
+      lu:
+        observations: 356
+        introduced: false
+      lv:
+        observations: 257
+        introduced: false
+      md:
+        observations: 30
+        introduced: false
+      nl:
+        observations: 306
+        introduced: false
+      'no':
+        observations: 471
+        introduced: false
+      pl:
+        observations: 3678
+        introduced: false
+      ro:
+        observations: 199
+        introduced: false
+      rs:
+        observations: 78
+        introduced: false
+      se:
+        observations: 1465
+        introduced: false
+      si:
+        observations: 131
+        introduced: false
+      sk:
+        observations: 271
+        introduced: false
+      ua:
+        observations: 4102
+        introduced: false
+  sp-000007:
+    inat_id: 119791
+    name: Acer pseudoplatanus
+    rank: species
+    family: Sapindaceae
+    family_names:
+      en: soapberry family
+    order: Sapindales
+    names:
+      fr: Érable sycomore
+      en: Sycamore
+    photos:
+    - id: 408626
+      ext: JPG
+      license: cc-by
+      attribution: (c) Vedran Lastovčić, some rights reserved (CC BY), uploaded by
+        Vedran Lastovčić
+    - id: 590577
+      ext: jpg
+      license: cc-by
+      attribution: (c) Radio  Tonreg, some rights reserved (CC BY)
+    wikidata: Q156944
+    gbif: 3189870
+    taxref: 79783
+    europe_observations: 65957
+    countries:
+      at:
+        observations: 4871
+        introduced: false
+      ba:
+        observations: 71
+        introduced: false
+      be:
+        observations: 1624
+        introduced: false
+      bg:
+        observations: 41
+        introduced: false
+      by:
+        observations: 178
+        introduced: false
+      ch:
+        observations: 1250
+        introduced: false
+      cz:
+        observations: 3569
+        introduced: false
+      de:
+        observations: 8895
+        introduced: false
+      dk:
+        observations: 3868
+        introduced: false
+      ee:
+        observations: 24
+        introduced: true
+      es:
+        observations: 1438
+        introduced: false
+      fi:
+        observations: 37
+        introduced: true
+      fr:
+        observations: 4347
+        introduced: false
+      gb:
+        observations: 21003
+        introduced: true
+      gg:
+        observations: 32
+        introduced: false
+      gr:
+        observations: 24
+        introduced: false
+      hr:
+        observations: 318
+        introduced: false
+      hu:
+        observations: 289
+        introduced: false
+      ie:
+        observations: 934
+        introduced: true
+      im:
+        observations: 24
+        introduced: false
+      is:
+        observations: 35
+        introduced: false
+      it:
+        observations: 2334
+        introduced: false
+      je:
+        observations: 22
+        introduced: false
+      lt:
+        observations: 265
+        introduced: false
+      lu:
+        observations: 630
+        introduced: false
+      me:
+        observations: 39
+        introduced: false
+      nl:
+        observations: 1131
+        introduced: false
+      'no':
+        observations: 717
+        introduced: false
+      pl:
+        observations: 3263
+        introduced: false
+      pt:
+        observations: 620
+        introduced: false
+      ro:
+        observations: 178
+        introduced: false
+      rs:
+        observations: 103
+        introduced: false
+      se:
+        observations: 460
+        introduced: true
+      si:
+        observations: 372
+        introduced: false
+      sk:
+        observations: 388
+        introduced: false
+      ua:
+        observations: 1767
+        introduced: false
+  sp-000008:
+    inat_id: 56193
+    name: Acer campestre
+    rank: species
+    family: Sapindaceae
+    family_names:
+      en: soapberry family
+    order: Sapindales
+    names:
+      fr: Érable champêtre
+      en: field maple
+    photos:
+    - id: 10778
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Peter O'Connor, some rights reserved (CC BY-SA)
+    wikidata: Q158785
+    gbif: 3189863
+    taxref: 79734
+    europe_observations: 44529
+    countries:
+      am:
+        observations: 38
+        introduced: false
+      at:
+        observations: 3199
+        introduced: false
+      ba:
+        observations: 110
+        introduced: false
+      be:
+        observations: 682
+        introduced: false
+      bg:
+        observations: 59
+        introduced: false
+      by:
+        observations: 33
+        introduced: false
+      ch:
+        observations: 641
+        introduced: false
+      cz:
+        observations: 2277
+        introduced: false
+      de:
+        observations: 5779
+        introduced: false
+      dk:
+        observations: 1384
+        introduced: false
+      es:
+        observations: 1758
+        introduced: false
+      fr:
+        observations: 4577
+        introduced: false
+      gb:
+        observations: 10789
+        introduced: false
+      gr:
+        observations: 35
+        introduced: false
+      hr:
+        observations: 477
+        introduced: false
+      hu:
+        observations: 982
+        introduced: false
+      ie:
+        observations: 123
+        introduced: false
+      it:
+        observations: 3627
+        introduced: false
+      lu:
+        observations: 373
+        introduced: false
+      md:
+        observations: 23
+        introduced: false
+      me:
+        observations: 20
+        introduced: false
+      nl:
+        observations: 581
+        introduced: false
+      pl:
+        observations: 921
+        introduced: false
+      pt:
+        observations: 31
+        introduced: true
+      ro:
+        observations: 313
+        introduced: false
+      rs:
+        observations: 150
+        introduced: false
+      se:
+        observations: 169
+        introduced: false
+      si:
+        observations: 289
+        introduced: false
+      sk:
+        observations: 452
+        introduced: false
+      ua:
+        observations: 1968
+        introduced: false
+  sp-000009:
+    inat_id: 55801
+    name: Carpinus betulus
+    rank: species
+    family: Betulaceae
+    family_names:
+      en: birch family
+    order: Fagales
+    names:
+      fr: Charme commun
+      en: Hornbeam
+    photos:
+    - id: 171859554
+      ext: jpg
+      license: cc-by
+      attribution: (c) Zo Clark, some rights reserved (CC BY), uploaded by Zo Clark
+    - id: 50638873
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) Grzegorz Grzejszczak, some rights reserved (CC BY-SA), uploaded
+        by Grzegorz Grzejszczak
+    wikidata: Q158776
+    gbif: 2875818
+    taxref: 89200
+    europe_observations: 33733
+    countries:
+      am:
+        observations: 30
+        introduced: false
+      at:
+        observations: 2581
+        introduced: false
+      ba:
+        observations: 67
+        introduced: false
+      be:
+        observations: 997
+        introduced: false
+      bg:
+        observations: 29
+        introduced: false
+      by:
+        observations: 390
+        introduced: false
+      ch:
+        observations: 531
+        introduced: false
+      cz:
+        observations: 2836
+        introduced: false
+      de:
+        observations: 5282
+        introduced: false
+      dk:
+        observations: 584
+        introduced: false
+      es:
+        observations: 27
+        introduced: false
+      fr:
+        observations: 2973
+        introduced: false
+      gb:
+        observations: 5741
+        introduced: false
+      hr:
+        observations: 338
+        introduced: false
+      hu:
+        observations: 447
+        introduced: false
+      ie:
+        observations: 125
+        introduced: false
+      it:
+        observations: 1701
+        introduced: false
+      lt:
+        observations: 189
+        introduced: false
+      lu:
+        observations: 338
+        introduced: false
+      nl:
+        observations: 245
+        introduced: false
+      pl:
+        observations: 2679
+        introduced: false
+      ro:
+        observations: 275
+        introduced: false
+      rs:
+        observations: 65
+        introduced: false
+      se:
+        observations: 171
+        introduced: false
+      si:
+        observations: 370
+        introduced: false
+      sk:
+        observations: 207
+        introduced: false
+      ua:
+        observations: 3467
+        introduced: false
+  sp-000010:
+    inat_id: 54227
+    name: Fagus sylvatica
+    rank: species
+    family: Fagaceae
+    family_names:
+      fr: Fagacées
+      en: beech family
+    order: Fagales
+    names:
+      fr: Hêtre des forêts
+      en: European beech
+    photos:
+    - id: 394535806
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Rebecca Gimenez Husted, some rights reserved (CC BY), uploaded
+        by Rebecca Gimenez Husted
+    wikidata: Q146149
+    gbif: 2882316
+    taxref: 97947
+    europe_observations: 66568
+    countries:
+      al:
+        observations: 51
+        introduced: false
+      at:
+        observations: 4536
+        introduced: false
+      ba:
+        observations: 232
+        introduced: false
+      be:
+        observations: 1294
+        introduced: false
+      bg:
+        observations: 79
+        introduced: false
+      by:
+        observations: 20
+        introduced: false
+      ch:
+        observations: 1426
+        introduced: false
+      cz:
+        observations: 2566
+        introduced: false
+      de:
+        observations: 9844
+        introduced: false
+      dk:
+        observations: 4646
+        introduced: false
+      es:
+        observations: 2888
+        introduced: false
+      fi:
+        observations: 28
+        introduced: false
+      fr:
+        observations: 5089
+        introduced: false
+      gb:
+        observations: 15272
+        introduced: false
+      gr:
+        observations: 129
+        introduced: false
+      hr:
+        observations: 803
+        introduced: false
+      hu:
+        observations: 528
+        introduced: false
+      ie:
+        observations: 1064
+        introduced: false
+      it:
+        observations: 3253
+        introduced: false
+      lt:
+        observations: 145
+        introduced: false
+      lu:
+        observations: 628
+        introduced: false
+      lv:
+        observations: 22
+        introduced: false
+      me:
+        observations: 130
+        introduced: false
+      mk:
+        observations: 53
+        introduced: false
+      nl:
+        observations: 1074
+        introduced: false
+      'no':
+        observations: 369
+        introduced: false
+      pl:
+        observations: 4543
+        introduced: false
+      pt:
+        observations: 206
+        introduced: true
+      ro:
+        observations: 492
+        introduced: false
+      rs:
+        observations: 96
+        introduced: false
+      se:
+        observations: 1011
+        introduced: false
+      si:
+        observations: 1336
+        introduced: false
+      sk:
+        observations: 512
+        introduced: false
+      ua:
+        observations: 1960
+        introduced: false
+  sp-000011:
+    inat_id: 125440
+    name: Fraxinus excelsior
+    rank: species
+    family: Oleaceae
+    family_names:
+      fr: Oleacées
+      en: olive family
+    order: Lamiales
+    names:
+      fr: Frêne élevé
+      en: European ash
+    photos:
+    - id: 238335512
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by agbelliveau
+    wikidata: Q156907
+    gbif: 3172358
+    taxref: 98921
+    europe_observations: 47059
+    countries:
+      am:
+        observations: 30
+        introduced: false
+      at:
+        observations: 3490
+        introduced: false
+      ax:
+        observations: 78
+        introduced: false
+      ba:
+        observations: 27
+        introduced: false
+      be:
+        observations: 868
+        introduced: false
+      by:
+        observations: 297
+        introduced: false
+      ch:
+        observations: 530
+        introduced: false
+      cz:
+        observations: 1640
+        introduced: false
+      de:
+        observations: 5052
+        introduced: false
+      dk:
+        observations: 1826
+        introduced: false
+      ee:
+        observations: 44
+        introduced: false
+      es:
+        observations: 1386
+        introduced: false
+      fi:
+        observations: 899
+        introduced: false
+      fr:
+        observations: 2611
+        introduced: false
+      gb:
+        observations: 15255
+        introduced: false
+      hr:
+        observations: 52
+        introduced: false
+      hu:
+        observations: 140
+        introduced: false
+      ie:
+        observations: 670
+        introduced: false
+      im:
+        observations: 27
+        introduced: false
+      it:
+        observations: 1139
+        introduced: false
+      lt:
+        observations: 349
+        introduced: false
+      lu:
+        observations: 191
+        introduced: false
+      lv:
+        observations: 50
+        introduced: false
+      nl:
+        observations: 418
+        introduced: false
+      'no':
+        observations: 563
+        introduced: false
+      pl:
+        observations: 2201
+        introduced: false
+      pt:
+        observations: 42
+        introduced: false
+      ro:
+        observations: 83
+        introduced: false
+      se:
+        observations: 1192
+        introduced: false
+      si:
+        observations: 133
+        introduced: false
+      sk:
+        observations: 222
+        introduced: false
+      ua:
+        observations: 1688
+        introduced: false
+  sp-000012:
+    inat_id: 83992
+    name: Betula pendula
+    rank: species
+    family: Betulaceae
+    family_names:
+      en: birch family
+    order: Fagales
+    names:
+      fr: Bouleau verruqueux
+      en: silver birch
+    photos:
+    - id: 175067773
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 4734583
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) Fabien Piednoir, some rights reserved (CC BY-SA), uploaded
+        by Fabien Piednoir
+    wikidata: Q156895
+    gbif: 5331916
+    taxref: 85903
+    europe_observations: 32968
+    countries:
+      at:
+        observations: 1183
+        introduced: false
+      ba:
+        observations: 41
+        introduced: false
+      be:
+        observations: 388
+        introduced: false
+      by:
+        observations: 855
+        introduced: false
+      ch:
+        observations: 160
+        introduced: false
+      cz:
+        observations: 1707
+        introduced: false
+      de:
+        observations: 2112
+        introduced: false
+      dk:
+        observations: 287
+        introduced: false
+      es:
+        observations: 241
+        introduced: false
+      fi:
+        observations: 1052
+        introduced: false
+      fr:
+        observations: 563
+        introduced: false
+      gb:
+        observations: 3398
+        introduced: false
+      hr:
+        observations: 141
+        introduced: false
+      hu:
+        observations: 117
+        introduced: false
+      ie:
+        observations: 105
+        introduced: false
+      it:
+        observations: 883
+        introduced: false
+      lt:
+        observations: 257
+        introduced: false
+      lu:
+        observations: 92
+        introduced: false
+      lv:
+        observations: 61
+        introduced: false
+      nl:
+        observations: 111
+        introduced: false
+      'no':
+        observations: 205
+        introduced: false
+      pl:
+        observations: 1827
+        introduced: false
+      pt:
+        observations: 22
+        introduced: false
+      ro:
+        observations: 79
+        introduced: false
+      rs:
+        observations: 21
+        introduced: false
+      se:
+        observations: 949
+        introduced: false
+      si:
+        observations: 117
+        introduced: false
+      sk:
+        observations: 100
+        introduced: false
+      ua:
+        observations: 1666
+        introduced: false
+  sp-000013:
+    inat_id: 966205
+    name: Alnus glutinosa
+    rank: species
+    family: Betulaceae
+    family_names:
+      en: birch family
+    order: Fagales
+    names:
+      fr: Aulne glutineux
+      en: common alder
+    photos:
+    - id: 204625600
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 222311110
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Tom Norton, some rights reserved (CC BY), uploaded by Tom Norton
+    wikidata: Q156904
+    gbif: 2876213
+    taxref: 81569
+    europe_observations: 39945
+    countries:
+      at:
+        observations: 1855
+        introduced: false
+      ba:
+        observations: 32
+        introduced: false
+      be:
+        observations: 582
+        introduced: false
+      by:
+        observations: 588
+        introduced: false
+      ch:
+        observations: 259
+        introduced: false
+      cz:
+        observations: 859
+        introduced: false
+      de:
+        observations: 3381
+        introduced: false
+      dk:
+        observations: 876
+        introduced: false
+      ee:
+        observations: 31
+        introduced: false
+      es:
+        observations: 531
+        introduced: false
+      fi:
+        observations: 1432
+        introduced: false
+      fr:
+        observations: 2404
+        introduced: false
+      gb:
+        observations: 8363
+        introduced: false
+      gr:
+        observations: 20
+        introduced: false
+      hr:
+        observations: 191
+        introduced: false
+      hu:
+        observations: 248
+        introduced: false
+      ie:
+        observations: 478
+        introduced: false
+      it:
+        observations: 1544
+        introduced: false
+      lt:
+        observations: 351
+        introduced: false
+      lu:
+        observations: 153
+        introduced: false
+      lv:
+        observations: 88
+        introduced: false
+      nl:
+        observations: 468
+        introduced: false
+      'no':
+        observations: 314
+        introduced: false
+      pl:
+        observations: 2837
+        introduced: false
+      ro:
+        observations: 77
+        introduced: false
+      se:
+        observations: 1043
+        introduced: false
+      si:
+        observations: 134
+        introduced: false
+      sk:
+        observations: 150
+        introduced: false
+      ua:
+        observations: 2631
+        introduced: false
+  sp-000014:
+    inat_id: 84298
+    name: Aesculus hippocastanum
+    rank: species
+    family: Sapindaceae
+    family_names:
+      en: soapberry family
+    order: Sapindales
+    names:
+      fr: Marronnier d'Inde
+      en: Horse chestnut
+    photos: []
+    wikidata: Q26899
+    gbif: 3189815
+    taxref: 80334
+    europe_observations: 26694
+    countries:
+      at:
+        observations: 1005
+        introduced: true
+      ba:
+        observations: 27
+        introduced: true
+      be:
+        observations: 336
+        introduced: false
+      bg:
+        observations: 24
+        introduced: false
+      by:
+        observations: 323
+        introduced: false
+      ch:
+        observations: 285
+        introduced: true
+      cz:
+        observations: 1157
+        introduced: false
+      de:
+        observations: 4453
+        introduced: true
+      dk:
+        observations: 607
+        introduced: false
+      ee:
+        observations: 61
+        introduced: true
+      es:
+        observations: 191
+        introduced: true
+      fi:
+        observations: 50
+        introduced: false
+      fr:
+        observations: 1447
+        introduced: true
+      gb:
+        observations: 10607
+        introduced: true
+      gr:
+        observations: 80
+        introduced: false
+      hr:
+        observations: 80
+        introduced: true
+      hu:
+        observations: 230
+        introduced: true
+      ie:
+        observations: 473
+        introduced: false
+      it:
+        observations: 80
+        introduced: true
+      lt:
+        observations: 327
+        introduced: false
+      lu:
+        observations: 303
+        introduced: false
+      lv:
+        observations: 93
+        introduced: false
+      nl:
+        observations: 238
+        introduced: false
+      'no':
+        observations: 137
+        introduced: false
+      pl:
+        observations: 885
+        introduced: true
+      pt:
+        observations: 58
+        introduced: true
+      ro:
+        observations: 137
+        introduced: false
+      rs:
+        observations: 62
+        introduced: true
+      se:
+        observations: 147
+        introduced: true
+      si:
+        observations: 77
+        introduced: true
+      sk:
+        observations: 123
+        introduced: false
+      ua:
+        observations: 846
+        introduced: true
+  sp-000015:
+    inat_id: 121763
+    name: Castanea sativa
+    rank: species
+    family: Fagaceae
+    family_names:
+      fr: Fagacées
+      en: beech family
+    order: Fagales
+    names:
+      fr: Châtaignier
+      en: Sweet chestnut
+    photos: []
+    wikidata: Q22699
+    gbif: 5333294
+    taxref: 89304
+    europe_observations: 26197
+    countries:
+      al:
+        observations: 24
+        introduced: false
+      at:
+        observations: 1140
+        introduced: false
+      be:
+        observations: 742
+        introduced: false
+      ch:
+        observations: 355
+        introduced: false
+      cz:
+        observations: 282
+        introduced: false
+      de:
+        observations: 1889
+        introduced: false
+      dk:
+        observations: 575
+        introduced: false
+      es:
+        observations: 3026
+        introduced: false
+      fr:
+        observations: 3923
+        introduced: false
+      gb:
+        observations: 6370
+        introduced: false
+      gr:
+        observations: 294
+        introduced: false
+      hr:
+        observations: 152
+        introduced: false
+      hu:
+        observations: 135
+        introduced: false
+      ie:
+        observations: 254
+        introduced: false
+      it:
+        observations: 3523
+        introduced: false
+      lu:
+        observations: 92
+        introduced: false
+      me:
+        observations: 33
+        introduced: false
+      mk:
+        observations: 48
+        introduced: false
+      nl:
+        observations: 452
+        introduced: false
+      pl:
+        observations: 130
+        introduced: false
+      pt:
+        observations: 2266
+        introduced: false
+      ro:
+        observations: 34
+        introduced: false
+      si:
+        observations: 445
+        introduced: false
+      sk:
+        observations: 64
+        introduced: false
+      ua:
+        observations: 86
+        introduced: false
+  sp-000016:
+    inat_id: 56063
+    name: Sorbus aucuparia
+    rank: species
+    family: Rosaceae
+    family_names:
+      fr: Rosacées
+      en: rose family
+    order: Rosales
+    names:
+      fr: Sorbier des oiseleurs
+      en: Rowan
+    photos:
+    - id: 10450
+      ext: jpg
+      license: cc-by
+      attribution: (c) Hans Kylberg, some rights reserved (CC BY)
+    - id: 10453
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Miika Silfverberg, some rights reserved (CC BY-SA)
+    wikidata: Q146198
+    gbif: 3012167
+    taxref: 124308
+    europe_observations: 69479
+    countries:
+      ad:
+        observations: 29
+        introduced: false
+      at:
+        observations: 2406
+        introduced: false
+      ax:
+        observations: 20
+        introduced: false
+      ba:
+        observations: 38
+        introduced: false
+      be:
+        observations: 1024
+        introduced: false
+      bg:
+        observations: 26
+        introduced: false
+      by:
+        observations: 1161
+        introduced: false
+      ch:
+        observations: 914
+        introduced: false
+      cz:
+        observations: 1956
+        introduced: false
+      de:
+        observations: 4417
+        introduced: false
+      dk:
+        observations: 1907
+        introduced: false
+      ee:
+        observations: 199
+        introduced: false
+      es:
+        observations: 1131
+        introduced: false
+      fi:
+        observations: 4627
+        introduced: false
+      fr:
+        observations: 1792
+        introduced: false
+      gb:
+        observations: 11726
+        introduced: false
+      hr:
+        observations: 46
+        introduced: false
+      hu:
+        observations: 52
+        introduced: false
+      ie:
+        observations: 632
+        introduced: false
+      is:
+        observations: 495
+        introduced: false
+      it:
+        observations: 1589
+        introduced: false
+      lt:
+        observations: 979
+        introduced: false
+      lu:
+        observations: 275
+        introduced: false
+      lv:
+        observations: 207
+        introduced: false
+      me:
+        observations: 23
+        introduced: false
+      nl:
+        observations: 839
+        introduced: false
+      'no':
+        observations: 2278
+        introduced: false
+      pl:
+        observations: 3295
+        introduced: false
+      pt:
+        observations: 159
+        introduced: false
+      ro:
+        observations: 115
+        introduced: false
+      rs:
+        observations: 30
+        introduced: false
+      se:
+        observations: 2376
+        introduced: false
+      si:
+        observations: 155
+        introduced: false
+      sk:
+        observations: 295
+        introduced: false
+      ua:
+        observations: 2376
+        introduced: false
+  sp-000017:
+    inat_id: 58722
+    name: Pinus sylvestris
+    rank: species
+    family: Pinaceae
+    family_names:
+      fr: pinacées
+      en: pine family
+    order: Pinales
+    names:
+      fr: Pin sylvestre
+      en: Scots pine
+    photos:
+    - id: 268451762
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 71529
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) anemoneprojectors (no internet at the moment), some rights
+        reserved (CC BY-SA)
+    wikidata: Q133128
+    gbif: 5285637
+    taxref: 113703
+    europe_observations: 64932
+    countries:
+      ad:
+        observations: 20
+        introduced: false
+      at:
+        observations: 1890
+        introduced: false
+      ax:
+        observations: 21
+        introduced: false
+      ba:
+        observations: 43
+        introduced: false
+      be:
+        observations: 201
+        introduced: false
+      by:
+        observations: 1580
+        introduced: false
+      ch:
+        observations: 209
+        introduced: false
+      cz:
+        observations: 984
+        introduced: false
+      de:
+        observations: 2290
+        introduced: false
+      dk:
+        observations: 316
+        introduced: false
+      ee:
+        observations: 229
+        introduced: false
+      es:
+        observations: 2827
+        introduced: false
+      fi:
+        observations: 3432
+        introduced: false
+      fr:
+        observations: 1135
+        introduced: false
+      gb:
+        observations: 2644
+        introduced: false
+      hr:
+        observations: 39
+        introduced: false
+      hu:
+        observations: 179
+        introduced: false
+      ie:
+        observations: 128
+        introduced: false
+      it:
+        observations: 849
+        introduced: false
+      lt:
+        observations: 919
+        introduced: false
+      lu:
+        observations: 66
+        introduced: false
+      lv:
+        observations: 634
+        introduced: false
+      nl:
+        observations: 223
+        introduced: false
+      'no':
+        observations: 1487
+        introduced: false
+      pl:
+        observations: 3700
+        introduced: false
+      pt:
+        observations: 114
+        introduced: false
+      ro:
+        observations: 64
+        introduced: false
+      se:
+        observations: 2284
+        introduced: false
+      si:
+        observations: 178
+        introduced: false
+      sk:
+        observations: 191
+        introduced: false
+      ua:
+        observations: 5314
+        introduced: false
+  sp-000018:
+    inat_id: 63567
+    name: Picea abies
+    rank: species
+    family: Pinaceae
+    family_names:
+      fr: pinacées
+      en: pine family
+    order: Pinales
+    names:
+      fr: Épicéa commun
+      en: Norway spruce
+    photos:
+    - id: 547109733
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 424612110
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Edward Ricemeyer, some rights reserved (CC BY-SA)
+    wikidata: Q145992
+    gbif: 5284884
+    taxref: 113432
+    europe_observations: 38505
+    countries:
+      at:
+        observations: 4426
+        introduced: false
+      ba:
+        observations: 111
+        introduced: false
+      be:
+        observations: 182
+        introduced: false
+      by:
+        observations: 1378
+        introduced: false
+      ch:
+        observations: 1116
+        introduced: false
+      cz:
+        observations: 1364
+        introduced: false
+      de:
+        observations: 2406
+        introduced: false
+      dk:
+        observations: 215
+        introduced: false
+      ee:
+        observations: 104
+        introduced: false
+      es:
+        observations: 41
+        introduced: true
+      fi:
+        observations: 2385
+        introduced: false
+      fr:
+        observations: 977
+        introduced: false
+      gb:
+        observations: 297
+        introduced: true
+      hr:
+        observations: 111
+        introduced: false
+      hu:
+        observations: 81
+        introduced: true
+      it:
+        observations: 1409
+        introduced: false
+      lt:
+        observations: 838
+        introduced: false
+      lu:
+        observations: 127
+        introduced: false
+      lv:
+        observations: 602
+        introduced: false
+      me:
+        observations: 51
+        introduced: false
+      nl:
+        observations: 37
+        introduced: false
+      'no':
+        observations: 635
+        introduced: false
+      pl:
+        observations: 1800
+        introduced: false
+      ro:
+        observations: 152
+        introduced: false
+      se:
+        observations: 1641
+        introduced: false
+      si:
+        observations: 702
+        introduced: false
+      sk:
+        observations: 471
+        introduced: false
+      ua:
+        observations: 1383
+        introduced: false
+  sp-000019:
+    inat_id: 58725
+    name: Juniperus communis
+    rank: species
+    family: Cupressaceae
+    family_names:
+      en: cypress family
+    order: Pinales
+    names:
+      fr: Genévrier commun
+      en: common juniper
+    photos:
+    - id: 225151318
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Syd Cannings, some rights reserved (CC BY), uploaded by Syd
+        Cannings
+    - id: 112059387
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Andrew Bazdyrev, some rights reserved (CC BY), uploaded by
+        Andrew Bazdyrev
+    wikidata: Q26325
+    gbif: 2684709
+    taxref: 104397
+    europe_observations: 34754
+    countries:
+      ad:
+        observations: 56
+        introduced: false
+      al:
+        observations: 33
+        introduced: false
+      at:
+        observations: 1895
+        introduced: false
+      ax:
+        observations: 46
+        introduced: false
+      ba:
+        observations: 123
+        introduced: false
+      be:
+        observations: 159
+        introduced: false
+      bg:
+        observations: 47
+        introduced: false
+      by:
+        observations: 681
+        introduced: false
+      ch:
+        observations: 650
+        introduced: false
+      cz:
+        observations: 410
+        introduced: false
+      de:
+        observations: 1192
+        introduced: false
+      dk:
+        observations: 751
+        introduced: false
+      ee:
+        observations: 136
+        introduced: false
+      es:
+        observations: 2846
+        introduced: false
+      fi:
+        observations: 3226
+        introduced: false
+      fr:
+        observations: 2489
+        introduced: false
+      gb:
+        observations: 1149
+        introduced: false
+      gr:
+        observations: 30
+        introduced: false
+      hr:
+        observations: 279
+        introduced: false
+      hu:
+        observations: 266
+        introduced: false
+      ie:
+        observations: 88
+        introduced: false
+      is:
+        observations: 311
+        introduced: false
+      it:
+        observations: 2222
+        introduced: false
+      lt:
+        observations: 573
+        introduced: false
+      lu:
+        observations: 32
+        introduced: false
+      lv:
+        observations: 116
+        introduced: false
+      me:
+        observations: 54
+        introduced: false
+      mk:
+        observations: 31
+        introduced: false
+      nl:
+        observations: 98
+        introduced: false
+      'no':
+        observations: 1778
+        introduced: false
+      pl:
+        observations: 1309
+        introduced: false
+      pt:
+        observations: 134
+        introduced: false
+      ro:
+        observations: 83
+        introduced: false
+      rs:
+        observations: 52
+        introduced: false
+      se:
+        observations: 2284
+        introduced: false
+      si:
+        observations: 177
+        introduced: false
+      sk:
+        observations: 334
+        introduced: false
+      ua:
+        observations: 764
+        introduced: false
+  sp-000020:
+    inat_id: 54491
+    name: Corylus avellana
+    rank: species
+    family: Betulaceae
+    family_names:
+      en: birch family
+    order: Fagales
+    names:
+      fr: Noisetier commun
+      en: common hazel
+    photos:
+    - id: 27607570
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by Paul Dubery
+    wikidata: Q124969
+    gbif: 2875979
+    taxref: 92606
+    europe_observations: 71190
+    countries:
+      ad:
+        observations: 21
+        introduced: false
+      at:
+        observations: 3261
+        introduced: false
+      ax:
+        observations: 26
+        introduced: false
+      ba:
+        observations: 119
+        introduced: false
+      be:
+        observations: 1134
+        introduced: false
+      bg:
+        observations: 32
+        introduced: false
+      by:
+        observations: 905
+        introduced: false
+      ch:
+        observations: 1023
+        introduced: false
+      cz:
+        observations: 1422
+        introduced: false
+      de:
+        observations: 5556
+        introduced: false
+      dk:
+        observations: 1132
+        introduced: false
+      ee:
+        observations: 116
+        introduced: false
+      es:
+        observations: 2740
+        introduced: false
+      fi:
+        observations: 1142
+        introduced: false
+      fr:
+        observations: 4776
+        introduced: false
+      gb:
+        observations: 16477
+        introduced: false
+      gr:
+        observations: 31
+        introduced: false
+      hr:
+        observations: 264
+        introduced: false
+      hu:
+        observations: 220
+        introduced: false
+      ie:
+        observations: 506
+        introduced: false
+      it:
+        observations: 3026
+        introduced: false
+      lt:
+        observations: 859
+        introduced: false
+      lu:
+        observations: 966
+        introduced: false
+      lv:
+        observations: 113
+        introduced: false
+      nl:
+        observations: 442
+        introduced: false
+      'no':
+        observations: 638
+        introduced: false
+      pl:
+        observations: 2412
+        introduced: false
+      pt:
+        observations: 192
+        introduced: false
+      ro:
+        observations: 165
+        introduced: false
+      rs:
+        observations: 50
+        introduced: false
+      se:
+        observations: 1217
+        introduced: false
+      si:
+        observations: 376
+        introduced: false
+      sk:
+        observations: 248
+        introduced: false
+      ua:
+        observations: 2630
+        introduced: false
+  sp-000021:
+    inat_id: 51147
+    name: Crataegus monogyna
+    rank: species
+    family: Rosaceae
+    family_names:
+      fr: Rosacées
+      en: rose family
+    order: Rosales
+    names:
+      fr: Aubépine à un style
+      en: common hawthorn
+    photos:
+    - id: 169763327
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by Mirela
+    - id: 269307084
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Hladac, some rights reserved (CC BY-SA)
+    wikidata: Q161511
+    gbif: 9220780
+    taxref: 92876
+    europe_observations: 49435
+    countries:
+      al:
+        observations: 32
+        introduced: false
+      at:
+        observations: 2566
+        introduced: false
+      ba:
+        observations: 61
+        introduced: false
+      be:
+        observations: 1027
+        introduced: false
+      bg:
+        observations: 21
+        introduced: false
+      by:
+        observations: 69
+        introduced: false
+      ch:
+        observations: 286
+        introduced: false
+      cz:
+        observations: 188
+        introduced: false
+      de:
+        observations: 1879
+        introduced: false
+      dk:
+        observations: 407
+        introduced: false
+      es:
+        observations: 7366
+        introduced: false
+      fr:
+        observations: 3218
+        introduced: false
+      gb:
+        observations: 20473
+        introduced: false
+      gr:
+        observations: 51
+        introduced: false
+      hr:
+        observations: 167
+        introduced: false
+      hu:
+        observations: 491
+        introduced: false
+      ie:
+        observations: 814
+        introduced: false
+      it:
+        observations: 3036
+        introduced: false
+      lt:
+        observations: 77
+        introduced: false
+      lu:
+        observations: 286
+        introduced: false
+      md:
+        observations: 29
+        introduced: false
+      nl:
+        observations: 434
+        introduced: false
+      pl:
+        observations: 657
+        introduced: false
+      pt:
+        observations: 3855
+        introduced: false
+      ro:
+        observations: 160
+        introduced: false
+      rs:
+        observations: 23
+        introduced: false
+      se:
+        observations: 50
+        introduced: false
+      si:
+        observations: 172
+        introduced: false
+      sk:
+        observations: 55
+        introduced: false
+      ua:
+        observations: 526
+        introduced: false
+  sp-000022:
+    inat_id: 55811
+    name: Prunus spinosa
+    rank: species
+    family: Rosaceae
+    family_names:
+      fr: Rosacées
+      en: rose family
+    order: Rosales
+    names:
+      fr: Prunellier
+      en: Blackthorn
+    photos:
+    - id: 66373902
+      ext: jpg
+      license: cc-by
+      attribution: (c) Pavel Kacl, some rights reserved (CC BY), uploaded by Pavel
+        Kacl
+    wikidata: Q129018
+    gbif: 3023221
+    taxref: 116142
+    europe_observations: 42137
+    countries:
+      at:
+        observations: 2039
+        introduced: false
+      ba:
+        observations: 77
+        introduced: false
+      be:
+        observations: 645
+        introduced: false
+      bg:
+        observations: 43
+        introduced: false
+      ch:
+        observations: 614
+        introduced: false
+      cz:
+        observations: 1044
+        introduced: false
+      de:
+        observations: 4329
+        introduced: false
+      dk:
+        observations: 1557
+        introduced: false
+      es:
+        observations: 2801
+        introduced: false
+      fr:
+        observations: 4872
+        introduced: false
+      gb:
+        observations: 11272
+        introduced: false
+      gg:
+        observations: 39
+        introduced: false
+      gr:
+        observations: 83
+        introduced: false
+      hr:
+        observations: 263
+        introduced: false
+      hu:
+        observations: 439
+        introduced: false
+      ie:
+        observations: 364
+        introduced: false
+      it:
+        observations: 2493
+        introduced: false
+      lt:
+        observations: 23
+        introduced: false
+      lu:
+        observations: 303
+        introduced: false
+      md:
+        observations: 27
+        introduced: false
+      nl:
+        observations: 393
+        introduced: false
+      'no':
+        observations: 132
+        introduced: false
+      pl:
+        observations: 688
+        introduced: false
+      pt:
+        observations: 309
+        introduced: false
+      ro:
+        observations: 173
+        introduced: false
+      rs:
+        observations: 67
+        introduced: false
+      se:
+        observations: 1220
+        introduced: false
+      si:
+        observations: 143
+        introduced: false
+      sk:
+        observations: 286
+        introduced: false
+      ua:
+        observations: 1709
+        introduced: false
+  sp-000023:
+    inat_id: 765394
+    name: Sambucus nigra
+    rank: species
+    family: Viburnaceae
+    family_names:
+      fr: Viburnacées
+      en: elder family
+    order: Dipsacales
+    names:
+      fr: Sureau noir
+      en: Elder
+    photos:
+    - id: 39872800
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Attila Oláh, some rights reserved (CC BY), uploaded by Attila
+        Oláh
+    - id: 158849858
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by Quentin Groom
+    wikidata: Q22701
+    gbif: 2888728
+    taxref: 120717
+    europe_observations: 82644
+    countries:
+      al:
+        observations: 21
+        introduced: false
+      at:
+        observations: 4766
+        introduced: false
+      ba:
+        observations: 113
+        introduced: false
+      be:
+        observations: 1433
+        introduced: false
+      bg:
+        observations: 88
+        introduced: false
+      by:
+        observations: 414
+        introduced: false
+      ch:
+        observations: 925
+        introduced: false
+      cz:
+        observations: 4404
+        introduced: false
+      de:
+        observations: 10909
+        introduced: false
+      dk:
+        observations: 2975
+        introduced: false
+      es:
+        observations: 3798
+        introduced: false
+      fi:
+        observations: 47
+        introduced: false
+      fr:
+        observations: 4504
+        introduced: false
+      gb:
+        observations: 22600
+        introduced: false
+      gg:
+        observations: 25
+        introduced: false
+      gr:
+        observations: 130
+        introduced: false
+      hr:
+        observations: 579
+        introduced: false
+      hu:
+        observations: 841
+        introduced: false
+      ie:
+        observations: 647
+        introduced: false
+      it:
+        observations: 5380
+        introduced: false
+      lt:
+        observations: 400
+        introduced: false
+      lu:
+        observations: 524
+        introduced: false
+      lv:
+        observations: 39
+        introduced: false
+      md:
+        observations: 24
+        introduced: false
+      nl:
+        observations: 1181
+        introduced: false
+      'no':
+        observations: 103
+        introduced: false
+      pl:
+        observations: 4934
+        introduced: false
+      pt:
+        observations: 1278
+        introduced: false
+      ro:
+        observations: 403
+        introduced: false
+      rs:
+        observations: 186
+        introduced: false
+      se:
+        observations: 741
+        introduced: false
+      si:
+        observations: 413
+        introduced: false
+      sk:
+        observations: 545
+        introduced: false
+      ua:
+        observations: 4486
+        introduced: false
+  sp-000024:
+    inat_id: 55882
+    name: Hedera helix
+    rank: species
+    family: Araliaceae
+    family_names:
+      fr: Araliacées
+      en: ivy family
+    order: Apiales
+    names:
+      fr: Lierre grimpant
+      en: common ivy
+    photos:
+    - id: 38428455
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Marianna Boi, some rights reserved (CC BY), uploaded by Marianna
+        Boi
+    - id: 50733032
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    wikidata: Q26354
+    gbif: 8351737
+    taxref: 100787
+    europe_observations: 66238
+    countries:
+      al:
+        observations: 74
+        introduced: false
+      am:
+        observations: 40
+        introduced: false
+      at:
+        observations: 5558
+        introduced: false
+      ba:
+        observations: 166
+        introduced: false
+      be:
+        observations: 1148
+        introduced: false
+      bg:
+        observations: 90
+        introduced: false
+      by:
+        observations: 195
+        introduced: false
+      ch:
+        observations: 1335
+        introduced: false
+      cz:
+        observations: 2681
+        introduced: false
+      de:
+        observations: 9199
+        introduced: false
+      dk:
+        observations: 1245
+        introduced: false
+      es:
+        observations: 2416
+        introduced: false
+      fr:
+        observations: 8203
+        introduced: false
+      gb:
+        observations: 14613
+        introduced: false
+      gr:
+        observations: 337
+        introduced: false
+      hr:
+        observations: 1473
+        introduced: false
+      hu:
+        observations: 403
+        introduced: false
+      ie:
+        observations: 344
+        introduced: false
+      im:
+        observations: 36
+        introduced: false
+      it:
+        observations: 6349
+        introduced: false
+      lt:
+        observations: 178
+        introduced: false
+      lu:
+        observations: 711
+        introduced: false
+      md:
+        observations: 24
+        introduced: false
+      me:
+        observations: 127
+        introduced: false
+      mk:
+        observations: 28
+        introduced: false
+      nl:
+        observations: 590
+        introduced: false
+      'no':
+        observations: 341
+        introduced: false
+      pl:
+        observations: 2697
+        introduced: false
+      ro:
+        observations: 300
+        introduced: false
+      rs:
+        observations: 216
+        introduced: false
+      se:
+        observations: 493
+        introduced: false
+      si:
+        observations: 564
+        introduced: false
+      sk:
+        observations: 328
+        introduced: false
+      ua:
+        observations: 2244
+        introduced: false
+  sp-000025:
+    inat_id: 55847
+    name: Euonymus europaeus
+    rank: species
+    family: Celastraceae
+    family_names:
+      en: staff-vine family
+    order: Celastrales
+    names:
+      fr: Fusain d'Europe
+      en: Spindle
+    photos:
+    - id: 1021942
+      ext: JPG
+      license: cc-by
+      attribution: (c) Vedran Lastovčić, some rights reserved (CC BY), uploaded by
+        Vedran Lastovčić
+    wikidata: Q161379
+    gbif: 3169131
+    taxref: 609982
+    europe_observations: 36485
+    countries:
+      am:
+        observations: 43
+        introduced: false
+      at:
+        observations: 3507
+        introduced: false
+      ba:
+        observations: 74
+        introduced: false
+      be:
+        observations: 566
+        introduced: false
+      bg:
+        observations: 37
+        introduced: false
+      by:
+        observations: 477
+        introduced: false
+      ch:
+        observations: 823
+        introduced: false
+      cz:
+        observations: 1791
+        introduced: false
+      de:
+        observations: 5169
+        introduced: false
+      dk:
+        observations: 1338
+        introduced: false
+      ee:
+        observations: 26
+        introduced: false
+      es:
+        observations: 1137
+        introduced: false
+      fr:
+        observations: 2971
+        introduced: false
+      gb:
+        observations: 4442
+        introduced: false
+      gr:
+        observations: 78
+        introduced: false
+      hr:
+        observations: 282
+        introduced: false
+      hu:
+        observations: 513
+        introduced: false
+      ie:
+        observations: 156
+        introduced: false
+      it:
+        observations: 3443
+        introduced: false
+      lt:
+        observations: 654
+        introduced: false
+      lu:
+        observations: 238
+        introduced: false
+      lv:
+        observations: 126
+        introduced: false
+      md:
+        observations: 29
+        introduced: false
+      me:
+        observations: 24
+        introduced: false
+      nl:
+        observations: 720
+        introduced: false
+      pl:
+        observations: 1592
+        introduced: false
+      ro:
+        observations: 250
+        introduced: false
+      rs:
+        observations: 77
+        introduced: false
+      se:
+        observations: 190
+        introduced: false
+      si:
+        observations: 288
+        introduced: false
+      sk:
+        observations: 265
+        introduced: false
+      ua:
+        observations: 2570
+        introduced: false
+  sp-000026:
+    inat_id: 53856
+    name: Ilex aquifolium
+    rank: species
+    family: Aquifoliaceae
+    family_names:
+      en: holly family
+    order: Aquifoliales
+    names:
+      fr: Houx commun
+      en: Holly
+    photos: []
+    wikidata: Q192190
+    gbif: 5414222
+    taxref: 103514
+    europe_observations: 44472
+    countries:
+      at:
+        observations: 522
+        introduced: false
+      ba:
+        observations: 26
+        introduced: false
+      be:
+        observations: 1200
+        introduced: false
+      ch:
+        observations: 857
+        introduced: false
+      de:
+        observations: 4010
+        introduced: false
+      dk:
+        observations: 1193
+        introduced: false
+      es:
+        observations: 4144
+        introduced: false
+      fr:
+        observations: 5244
+        introduced: false
+      gb:
+        observations: 20827
+        introduced: false
+      gr:
+        observations: 63
+        introduced: false
+      hr:
+        observations: 136
+        introduced: false
+      hu:
+        observations: 29
+        introduced: true
+      ie:
+        observations: 1225
+        introduced: false
+      im:
+        observations: 30
+        introduced: false
+      it:
+        observations: 2004
+        introduced: false
+      lu:
+        observations: 331
+        introduced: false
+      nl:
+        observations: 1224
+        introduced: false
+      'no':
+        observations: 335
+        introduced: false
+      pl:
+        observations: 28
+        introduced: false
+      pt:
+        observations: 815
+        introduced: false
+      se:
+        observations: 65
+        introduced: false
+      si:
+        observations: 83
         introduced: false

@@ -53,3 +53,439 @@ species:
         - { title: "Ontario, ministère de l'Agriculture : Empoisonnement par l'if chez les chevaux et les ruminants", url: "https://www.ontario.ca/fr/page/empoisonnement-par-lif-chez-les-chevaux-et-les-ruminants" }
         - { title: "ASPCA Animal Poison Control : English Yew", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-yew" }
         - { title: "Info Flora : Taxus baccata L.", url: "https://www.infoflora.ch/fr/flore/taxus-baccata.html" }
+
+  - id: sp-000007
+    inat_taxon: 119791 # Acer pseudoplatanus
+    photos: [408626, 590577] # la 2e photo par défaut ne montrait qu'une fleur en gros plan
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    names: { en: "Sycamore" }
+    note:
+      fr: "Feuilles opposées à 5 lobes triangulaires, à dents irrégulières ; dessous mat, vert blanchâtre.\nSamares par paires, formant un angle presque droit.\nÉcorce des vieux arbres qui se détache en plaques."
+      en: "Opposite leaves with 5 triangular lobes and irregular teeth; underside dull and whitish green.\nWinged seeds in pairs, set at almost a right angle.\nBark of old trees flakes off in plates."
+    habitat:
+      milieus: [broadleaf-forest, mountain, hedges-edges]
+      text:
+        fr: "Forêts de la plaine à la montagne, surtout ravins frais et hêtraies, mais aussi haies et pâturages ; souvent planté."
+        en: "Forests from the lowlands to the mountains, above all cool ravines and beech woods, but also hedgerows and pastures; often planted."
+      sources:
+        - { title: "Info Flora : Acer pseudoplatanus L.", url: "https://www.infoflora.ch/fr/flore/acer-pseudoplatanus.html" }
+    confusions:
+      - with: sp-000006
+        criterion:
+          fr: "Érable plane : lobes terminés par de longues pointes fines, à dents fines et espacées, échancrures arrondies et ouvertes ; dessous luisant ; samares formant un angle très ouvert.\nÉrable sycomore : lobes triangulaires à dents irrégulières, séparés par des échancrures étroites ; dessous de la feuille mat ; samares presque à angle droit."
+          en: "Norway maple: lobes ending in long fine points, with fine, widely spaced teeth and rounded, open notches; shiny underside; seeds spread at a wide angle.\nSycamore: triangular lobes with irregular teeth, separated by narrow notches; dull leaf underside; seeds at almost a right angle."
+
+  - id: sp-000008
+    inat_taxon: 56193 # Acer campestre
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Petites feuilles opposées à 3 ou 5 lobes arrondis, découpées jusqu'à mi-hauteur environ.\nSamares alignées : les deux ailes s'écartent à plat, à 180 degrés.\nSouvent un arbuste de haie, taillé."
+      en: "Small opposite leaves with 3 or 5 rounded lobes, cut about halfway to the middle.\nWinged seeds in a straight line: the two wings spread flat, at 180 degrees.\nOften a clipped hedgerow shrub."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text:
+        fr: "Forêts de feuillus de plaine et de colline, chênaies à charme et hêtraies, et haies ; souvent planté."
+        en: "Lowland and hill broadleaf woods, oak-hornbeam and beech woods, and hedgerows; often planted."
+      sources:
+        - { title: "Info Flora : Acer campestre L.", url: "https://www.infoflora.ch/fr/flore/acer-campestre.html" }
+
+  - id: sp-000009
+    inat_taxon: 55801 # Carpinus betulus
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    names: { en: "Hornbeam" }
+    note:
+      fr: "Feuilles ovales, doublement dentées, aux nervures parallèles bien marquées.\nTronc cannelé, parcouru de côtes, à écorce grise et lisse marbrée de clair.\nFruits en grappes pendantes : chaque akène est posé sur une bractée verte à 3 lobes."
+      en: "Oval, double-toothed leaves with marked parallel veins.\nFluted, ridged trunk with smooth grey bark marbled with paler patches.\nFruits in hanging clusters: each small nut sits on a green three-lobed bract."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Forêts de feuillus de plaine et de colline, surtout les chênaies à charme et les hêtraies de basse altitude."
+        en: "Lowland and hill broadleaf forests, above all oak-hornbeam woods and low-altitude beech woods."
+      sources:
+        - { title: "Info Flora : Carpinus betulus L.", url: "https://www.infoflora.ch/fr/flore/carpinus-betulus.html" }
+
+  - id: sp-000010
+    inat_taxon: 54227 # Fagus sylvatica
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Écorce grise et lisse, même sur les vieux troncs.\nFeuilles ovales à bord entier ou à peine denté, bordées de cils soyeux quand elles sont jeunes.\nCupule hérissée qui s'ouvre en 4 et libère 2 ou 3 faînes brunes, luisantes, à 3 angles."
+      en: "Smooth grey bark, even on old trunks.\nOval leaves with an untoothed or barely toothed edge, fringed with silky hairs when young.\nBristly husk that splits in four, releasing 2 or 3 shiny brown, three-sided nuts (beechnuts)."
+    habitat:
+      milieus: [broadleaf-forest, mountain]
+      text:
+        fr: "Forme de grandes hêtraies, de la colline à la montagne, où il domine souvent la forêt."
+        en: "Forms large beech woods from the hills to the mountains, where it often dominates the forest."
+      sources:
+        - { title: "Info Flora : Fagus sylvatica L.", url: "https://www.infoflora.ch/fr/flore/fagus-sylvatica.html" }
+    confusions:
+      - with: sp-000009
+        criterion:
+          fr: "Charme : feuille nettement doublement dentée, aux nervures très marquées ; tronc cannelé, parcouru de côtes.\nHêtre : feuille à bord entier ou presque, bordée de cils ; tronc rond, lisse et gris uni."
+          en: "Hornbeam: leaf clearly double-toothed, with strongly marked veins; fluted, ridged trunk.\nBeech: leaf edge untoothed or nearly so, fringed with hairs; round, smooth, plain grey trunk."
+
+  - id: sp-000011
+    inat_taxon: 125440 # Fraxinus excelsior
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Bourgeons noirs, bien visibles en hiver.\nFeuilles opposées, composées de 9 à 13 folioles finement dentées (4 à 6 paires et une au bout).\nFruits ailés en grappes pendantes, qui restent sur l'arbre en hiver."
+      en: "Black buds, easy to see in winter.\nOpposite leaves made of 9 to 13 finely toothed leaflets (4 to 6 pairs plus one at the tip).\nWinged seeds in hanging bunches that stay on the tree through winter."
+    habitat:
+      milieus: [broadleaf-forest, wetland, hedges-edges]
+      text:
+        fr: "Forêts humides, notamment les forêts des bords de rivière avec l'aulne, et haies, de la plaine à la montagne."
+        en: "Damp woods, notably riverside forests with alder, and hedgerows, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Fraxinus excelsior L.", url: "https://www.infoflora.ch/fr/flore/fraxinus-excelsior.html" }
+
+  - id: sp-000012
+    inat_taxon: 83992 # Betula pendula
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    names: { fr: "Bouleau verruqueux" }
+    note:
+      fr: "Écorce blanche et lisse en haut du tronc, noire et crevassée à la base.\nRameaux fins et retombants, couverts de petites verrues blanchâtres.\nFeuilles triangulaires à losangiques, pointues, doublement dentées."
+      en: "Smooth white bark on the upper trunk, black and fissured at the base.\nThin, drooping twigs dotted with small whitish warts.\nTriangular to diamond-shaped, pointed, double-toothed leaves."
+    habitat:
+      milieus: [broadleaf-forest, wetland, mountain]
+      text:
+        fr: "Forêts claires, bords de rivières et tourbières, de la plaine jusqu'à l'étage subalpin."
+        en: "Open woods, riversides and peat bogs, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Betula pendula Roth", url: "https://www.infoflora.ch/fr/flore/betula-pendula.html" }
+
+  - id: sp-000013
+    inat_taxon: 966205 # Alnus glutinosa
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Feuilles arrondies, souvent tronquées ou échancrées au bout, collantes quand elles sont jeunes.\nPetits cônes ligneux bruns, portés par de courts pédoncules.\nPresque toujours au bord de l'eau."
+      en: "Rounded leaves, often blunt or notched at the tip, sticky when young.\nSmall brown woody cones on short stalks.\nAlmost always beside water."
+    habitat:
+      milieus: [wetland, fresh-water, broadleaf-forest]
+      text:
+        fr: "Rives des cours d'eau et des lacs, forêts humides et marécageuses, surtout en plaine et en colline."
+        en: "Banks of rivers and lakes, damp and swampy woods, mostly in the lowlands and hills."
+      sources:
+        - { title: "Info Flora : Alnus glutinosa (L.) Gaertn.", url: "https://www.infoflora.ch/fr/flore/alnus-glutinosa.html" }
+
+  - id: sp-000014
+    inat_taxon: 84298 # Aesculus hippocastanum
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    names: { en: "Horse chestnut" }
+    note:
+      fr: "Grandes feuilles composées en éventail, de 5 à 7 folioles.\nFleurs blanches en grandes grappes dressées, en forme de chandelle.\nBogue verte, épaisse, à pointes courtes et espacées, contenant en général un seul gros marron brun et luisant."
+      en: "Large fan-shaped compound leaves with 5 to 7 leaflets.\nWhite flowers in big upright, candle-shaped clusters.\nThick green husk with short, scattered spikes, usually holding a single large, shiny brown conker."
+    habitat:
+      milieus: [towns-gardens]
+      text:
+        fr: "Arbre des parcs, des avenues et des places, planté en Europe depuis le XVIe siècle ; il ne se ressème que rarement, surtout dans les forêts humides."
+        en: "A tree of parks, avenues and squares, planted across Europe since the 16th century; it only rarely seeds itself, mostly into damp woods."
+      sources:
+        - { title: "Info Flora : Aesculus hippocastanum L.", url: "https://www.infoflora.ch/fr/flore/aesculus-hippocastanum.html" }
+    toxicity:
+      parts:
+        fr: "Les graines (marrons d'Inde), qu'on confond avec les châtaignes."
+        en: "The seeds (conkers), which people mistake for sweet chestnuts."
+      targets: [humans, children, dogs, cats, horses]
+      severity: toxic
+      text:
+        fr: "Avalés, les marrons d'Inde provoquent douleurs abdominales, nausées, vomissements et irritation de la gorge. Chez le chien, le chat et le cheval, les saponines causent vomissements et diarrhée sévères, parfois des troubles nerveux. Les confusions avec la châtaigne reviennent chaque automne. En cas d'ingestion, appeler un centre antipoison."
+        en: "Swallowed, conkers cause stomach pain, nausea, vomiting and a sore throat. In dogs, cats and horses their saponins cause severe vomiting and diarrhoea, sometimes nervous signs. Mix-ups with sweet chestnuts happen every autumn. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Santé.fr (information de l'Anses) : Marrons et châtaignes, comment éviter les confusions ?", url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions" }
+        - { title: "ASPCA Animal Poison Control : Horse Chestnut", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/horse-chestnut" }
+
+  - id: sp-000015
+    inat_taxon: 121763 # Castanea sativa
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # aucune photo du taxon iNaturalist sous licence admise : à débloquer (voir rapport arbres)
+    names: { fr: "Châtaignier", en: "Sweet chestnut" }
+    note:
+      fr: "Longues feuilles lancéolées (15 à 25 cm), bordées de dents aiguës et raides.\nBogue ronde hérissée de longues épines serrées, contenant en général 2 ou 3 châtaignes aplaties.\nÉcorce brune, lisse sur les jeunes arbres, creusée de sillons profonds sur les vieux."
+      en: "Long lance-shaped leaves (15–25 cm) edged with sharp, stiff teeth.\nRound husk bristling with long, dense spines, usually holding 2 or 3 flattened chestnuts.\nBrown bark, smooth on young trees and deeply furrowed on old ones."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Forêts chaudes sur sols siliceux (acides), en plaine et en colline ; cultivé depuis longtemps, il s'est naturalisé loin de son aire d'origine."
+        en: "Warm woods on siliceous (acid) soils, in the lowlands and hills; long cultivated, it has gone wild far outside its original range."
+      sources:
+        - { title: "Info Flora : Castanea sativa Mill.", url: "https://www.infoflora.ch/fr/flore/castanea-sativa.html" }
+    confusions:
+      - with: sp-000014
+        criterion:
+          fr: "Marronnier d'Inde : feuille composée de 5 à 7 folioles en éventail ; bogue épaisse à pointes courtes et espacées, avec en général un seul gros fruit rond, toxique.\nChâtaignier : feuille simple, longue et dentée ; bogue aux épines longues et serrées, avec 2 ou 3 fruits aplatis."
+          en: "Horse chestnut: fan of 5 to 7 leaflets; thick husk with short, scattered spikes, usually holding a single large round seed, which is poisonous.\nSweet chestnut: simple, long, toothed leaf; husk with long, dense spines, holding 2 or 3 flattened nuts."
+
+  - id: sp-000016
+    inat_taxon: 56063 # Sorbus aucuparia
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    names: { en: "Rowan" }
+    note:
+      fr: "Feuilles composées de 11 à 19 folioles dentées presque jusqu'à la base.\nFleurs blanches en larges bouquets plats, au printemps.\nPetits fruits ronds rouge écarlate, en grappes, qui restent sur l'arbre en hiver."
+      en: "Compound leaves of 11 to 19 leaflets, toothed almost to the base.\nWhite flowers in broad, flat clusters in spring.\nSmall round scarlet berries in bunches that stay on the tree into winter."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, mountain]
+      text:
+        fr: "Forêts de feuillus et de conifères, de la plaine jusqu'à l'étage subalpin : il monte haut en montagne."
+        en: "Broadleaf and conifer forests, from the lowlands up to the subalpine belt: it climbs high into the mountains."
+      sources:
+        - { title: "Info Flora : Sorbus aucuparia L.", url: "https://www.infoflora.ch/fr/flore/sorbus-aucuparia.html" }
+    toxicity:
+      parts:
+        fr: "Les fruits crus, mangés en grande quantité."
+        en: "The raw berries, eaten in large amounts."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Les fruits crus contiennent de l'acide parasorbique et un peu d'acide cyanhydrique : en grande quantité, ils causent nausées, vomissements et diarrhée, parfois une éruption cutanée, des pupilles dilatées et de la somnolence. En cas d'ingestion, appeler un centre antipoison."
+        en: "The raw berries contain parasorbic acid and a little hydrogen cyanide: in large amounts they cause nausea, vomiting and diarrhoea, sometimes a skin rash, dilated pupils and drowsiness. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : Sorbier", url: "https://www.cap.chu-lille.fr/2021/01/20/sorbier/" }
+
+  - id: sp-000017
+    inat_taxon: 58722 # Pinus sylvestris
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Aiguilles groupées par 2, longues de 4 à 8 cm, bleutées sur la face interne.\nHaut du tronc et grosses branches orange-brun ; bas du tronc brun-violet et crevassé.\nCônes ovoïdes de 2,5 à 7 cm, pendants à maturité."
+      en: "Needles in pairs, 4–8 cm long, bluish on the inner face.\nUpper trunk and main branches orange-brown; lower trunk purplish-brown and fissured.\nEgg-shaped cones 2.5–7 cm long, hanging when ripe."
+    habitat:
+      milieus: [conifer-forest, mountain]
+      text:
+        fr: "Forêts, rochers et alluvions, de la plaine jusqu'à l'étage subalpin ; pionnier des sols pauvres."
+        en: "Forests, rocks and river gravels, from the lowlands up to the subalpine belt; a pioneer on poor soils."
+      sources:
+        - { title: "Info Flora : Pinus sylvestris L.", url: "https://www.infoflora.ch/fr/flore/pinus-sylvestris.html" }
+
+  - id: sp-000018
+    inat_taxon: 63567 # Picea abies
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Aiguilles vertes, piquantes, à 4 faces, insérées tout autour du rameau.\nLongs cônes de 10 à 15 cm, pendants, qui tombent entiers.\nÉcorce brun rougeâtre ou grisâtre."
+      en: "Green, prickly, four-sided needles set all around the twig.\nLong cones, 10–15 cm, hanging down and falling whole.\nReddish-brown or greyish bark."
+    habitat:
+      milieus: [conifer-forest, mountain]
+      text:
+        fr: "Forêts sur sols acides, surtout en montagne jusqu'à l'étage subalpin ; en plaine, il est surtout planté."
+        en: "Forests on acid soils, mainly in the mountains up to the subalpine belt; in the lowlands it is mostly planted."
+      sources:
+        - { title: "Info Flora : Picea abies (L.) H. Karst.", url: "https://www.infoflora.ch/fr/flore/picea-abies.html" }
+
+  - id: sp-000019
+    inat_taxon: 58725 # Juniperus communis
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Aiguilles raides et piquantes, par verticilles de 3, avec une bande blanchâtre sur la face supérieure.\nFruits ronds en forme de baie, de 5 à 8 mm, bleutés et couverts de pruine.\nArbuste dressé, ou couché au ras du sol en haute montagne."
+      en: "Stiff, prickly needles in whorls of 3, with a whitish band on the upper face.\nRound, berry-like cones 5–8 mm across, bluish with a waxy bloom.\nUpright shrub, or creeping flat on the ground high in the mountains."
+    habitat:
+      milieus: [grassland, mountain]
+      text:
+        fr: "Pelouses sèches, pentes ensoleillées et forêts claires, de la plaine à la montagne."
+        en: "Dry grassland, sunny slopes and open woods, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Juniperus communis subsp. communis", url: "https://www.infoflora.ch/fr/flore/juniperus-communis-subsp-communis.html" }
+        - { title: "Info Flora : Juniperus communis L.", url: "https://www.infoflora.ch/fr/flore/juniperus-communis.html" }
+
+  - id: sp-000020
+    inat_taxon: 54491 # Corylus avellana
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Feuilles presque rondes, pointues au bout, doublement dentées.\nChatons mâles jaunes pendants, de 4 à 10 cm, qui s'ouvrent avant les feuilles.\nNoisettes entourées d'une enveloppe verte découpée en dents."
+      en: "Almost round leaves with a pointed tip and double-toothed edge.\nHanging yellow male catkins, 4–10 cm long, opening before the leaves.\nHazelnuts wrapped in a green husk with a toothed edge."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest]
+      text:
+        fr: "Taillis, lisières et sous-bois des forêts de feuillus, de la plaine jusqu'à l'étage subalpin."
+        en: "Coppices, woodland edges and the understorey of broadleaf woods, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Corylus avellana L.", url: "https://www.infoflora.ch/fr/flore/corylus-avellana.html" }
+
+  - id: sp-000021
+    inat_taxon: 51147 # Crataegus monogyna
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    note:
+      fr: "Rameaux garnis d'épines.\nFeuilles profondément découpées en 3 à 5 lobes écartés.\nFleurs blanches au printemps, avec un seul style, puis petits fruits rouges contenant un seul noyau."
+      en: "Twigs armed with thorns.\nLeaves deeply cut into 3 to 5 spreading lobes.\nWhite flowers in spring, each with a single style, then small red fruits (haws) holding a single stone."
+    habitat:
+      milieus: [hedges-edges]
+      text:
+        fr: "Haies, lisières et fourrés, dans des endroits plus chauds et plus secs que l'aubépine à deux styles, de la plaine à la montagne."
+        en: "Hedgerows, woodland edges and scrub, in warmer, drier spots than Midland hawthorn, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Crataegus monogyna Jacq.", url: "https://www.infoflora.ch/fr/flore/crataegus-monogyna.html" }
+
+  - id: sp-000022
+    inat_taxon: 55811 # Prunus spinosa
+    level: 1
+    region: europe
+    group: arbres
+    status: reviewed
+    names: { fr: "Prunellier" }
+    note:
+      fr: "Arbuste très épineux aux rameaux écartés, à l'écorce brun noir.\nFleurs blanches isolées qui couvrent les rameaux avant les feuilles, au début du printemps.\nPetits fruits ronds bleu-noir couverts de pruine, de 6 à 12 mm : les prunelles."
+      en: "Very thorny shrub with spreading twigs and blackish-brown bark.\nSingle white flowers covering the bare twigs before the leaves, in early spring.\nSmall round blue-black fruits with a waxy bloom, 6–12 mm: the sloes."
+    habitat:
+      milieus: [hedges-edges]
+      text:
+        fr: "Haies, lisières et fourrés, de la plaine à la montagne."
+        en: "Hedgerows, woodland edges and scrub, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Prunus spinosa L.", url: "https://www.infoflora.ch/fr/flore/prunus-spinosa.html" }
+
+  - id: sp-000023
+    inat_taxon: 765394 # Sambucus nigra
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    names: { en: "Elder" }
+    note:
+      fr: "Feuilles opposées, composées en général de 5 folioles dentées.\nRameaux à moelle blanche, qui sentent mauvais quand on les froisse.\nLarges bouquets plats de petites fleurs blanc crème parfumées, puis baies noires en grappes pendantes."
+      en: "Opposite leaves, usually made of 5 toothed leaflets.\nTwigs with white pith, foul-smelling when crushed.\nBroad flat clusters of small, scented creamy-white flowers, then black berries in drooping bunches."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest]
+      text:
+        fr: "Coupes forestières, haies et broussailles, de la plaine à la montagne ; souvent planté."
+        en: "Forest clearings, hedgerows and scrub, from the lowlands to the mountains; often planted."
+      sources:
+        - { title: "Info Flora : Sambucus nigra L.", url: "https://www.infoflora.ch/fr/flore/sambucus-nigra.html" }
+    toxicity:
+      parts:
+        fr: "Les feuilles, les tiges et les baies encore vertes ; les baies mûres, crues, sont laxatives."
+        en: "Leaves, stems and unripe green berries; ripe berries eaten raw are laxative."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "La plante contient un glucoside cyanogène, la sambunigrine. Avalés, les feuilles, les tiges et les fruits verts peuvent causer des diarrhées sévères. Le centre antipoison de Lille juge le risque faible et conseille de bien faire boire les jeunes enfants. En cas d'ingestion, appeler un centre antipoison."
+        en: "The plant contains a cyanogenic glucoside, sambunigrin. Swallowed, the leaves, stems and green berries can cause severe diarrhoea. The Lille poison centre rates the risk as low and advises giving young children plenty to drink. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : Sureau noir", url: "https://www.cap.chu-lille.fr/2021/01/05/sureau-noir" }
+
+  - id: sp-000024
+    inat_taxon: 55882 # Hedera helix
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    note:
+      fr: "Liane toujours verte qui rampe au sol ou grimpe aux arbres et aux murs, accrochée par de petits crampons.\nFeuilles coriaces et luisantes : à 3 à 5 lobes sur les tiges sans fleurs, entières et ovales sur les rameaux fleuris.\nFleurit en automne ; baies noires mûres à la fin de l'hiver et au printemps."
+      en: "Evergreen climber that creeps on the ground or climbs trees and walls, gripping with tiny rootlets.\nTough, glossy leaves: 3 to 5 lobes on non-flowering stems, whole and oval on flowering shoots.\nFlowers in autumn; black berries ripen in late winter and spring."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Forêts de feuillus, rochers et vieux murs, de la plaine à la montagne."
+        en: "Broadleaf woods, rocks and old walls, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Hedera helix L.", url: "https://www.infoflora.ch/fr/flore/hedera-helix.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout les baies et les feuilles ; la sève irrite la peau."
+        en: "The whole plant, above all the berries and leaves; the sap irritates the skin."
+      targets: [humans, children, dogs, cats, horses, livestock]
+      severity: toxic
+      text:
+        fr: "Avalées, les saponines du lierre causent brûlure de la bouche, salivation, nausées, vomissements, douleurs abdominales et diarrhée. Couper ou arracher du lierre à mains nues peut donner une dermatite (rougeurs, cloques). Des intoxications sont décrites chez le chat, le chien, le cheval et le mouton. En cas d'ingestion, appeler un centre antipoison."
+        en: "Swallowed, ivy saponins cause a burning mouth, drooling, nausea, vomiting, stomach pain and diarrhoea. Cutting or pulling ivy bare-handed can cause dermatitis (redness, blisters). Poisonings are on record in cats, dogs, horses and sheep. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "IPCS INCHEM (OMS) : Hedera helix L., monographie PIM 258", url: "https://inchem.org/documents/pims/plant/pim258fr.htm" }
+        - { title: "ASPCA Animal Poison Control : English Ivy", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/english-ivy" }
+
+  - id: sp-000025
+    inat_taxon: 55847 # Euonymus europaeus
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    note:
+      fr: "Jeunes rameaux verts, souvent marqués de 4 côtes liégeuses.\nFeuilles opposées, ovales à lancéolées, de 3 à 5 cm.\nEn automne, fruits rose violacé à 4 lobes, qui s'ouvrent sur des graines orange vif."
+      en: "Green young twigs, often with 4 corky ridges.\nOpposite, oval to lance-shaped leaves, 3–5 cm long.\nIn autumn, pinkish-purple four-lobed fruits that split open to show bright orange seeds."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest]
+      text:
+        fr: "Haies, lisières et forêts de feuillus, de la plaine à la montagne."
+        en: "Hedgerows, woodland edges and broadleaf woods, from the lowlands to the mountains."
+      sources:
+        - { title: "Info Flora : Euonymus europaeus L.", url: "https://www.infoflora.ch/fr/flore/euonymus-europaeus.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante au printemps, et surtout les fruits et les graines à l'automne."
+        en: "The whole plant in spring, and above all the fruits and seeds in autumn."
+      targets: [humans, children, dogs, cats, horses, livestock]
+      severity: toxic
+      text:
+        fr: "Les troubles arrivent toujours après un délai : nausées, vomissements, fortes douleurs abdominales, diarrhée parfois sanglante. Une intoxication massive peut aller jusqu'au choc, aux convulsions et au coma. Chez l'animal, des décès sont décrits ; à forte dose, le cœur peut être touché. En cas d'ingestion, appeler un centre antipoison."
+        en: "Symptoms always come after a delay: nausea, vomiting, severe stomach pain, diarrhoea that is sometimes bloody. Massive poisoning can lead to shock, seizures and coma. Deaths are on record in animals; at high doses the heart can be affected. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : Fusain", url: "https://www.cap.chu-lille.fr/2021/01/26/fusain/" }
+        - { title: "ASPCA Animal Poison Control : Burning Bush (genre Euonymus)", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/burning-bush" }
+
+  - id: sp-000026
+    inat_taxon: 53856 # Ilex aquifolium
+    level: 1
+    region: europe
+    group: arbres
+    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    names: { en: "Holly" }
+    note:
+      fr: "Feuilles persistantes, coriaces, vert foncé luisant, ondulées et bordées de dents épineuses ; souvent sans épines en haut des vieux arbres.\nBaies rouge écarlate en hiver, seulement sur les pieds femelles.\nPetites fleurs blanches à 4 pétales, groupées à l'aisselle des feuilles."
+      en: "Evergreen, leathery, glossy dark green leaves, wavy and edged with spiny teeth; often spineless high up on old trees.\nScarlet berries in winter, only on female plants.\nSmall white four-petalled flowers, clustered where the leaves meet the stem."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Sous-bois des forêts de feuillus, surtout hêtraies et chênaies, dans des endroits abrités."
+        en: "Understorey of broadleaf forests, above all beech and oak woods, in sheltered spots."
+      sources:
+        - { title: "Info Flora : Ilex aquifolium L.", url: "https://www.infoflora.ch/fr/flore/ilex-aquifolium.html" }
+    toxicity:
+      parts:
+        fr: "Surtout les baies ; les feuilles sont peu toxiques."
+        en: "Above all the berries; the leaves are only slightly toxic."
+      targets: [humans, children, dogs, cats, horses]
+      severity: toxic
+      text:
+        fr: "Quelques baies suffisent à donner vomissements et diarrhée ; plusieurs dizaines peuvent causer une gastro-entérite aiguë avec déshydratation et justifient une hospitalisation. Chez le chien, le chat et le cheval : vomissements, diarrhée, abattement. En cas d'ingestion, appeler un centre antipoison."
+        en: "A few berries are enough to cause vomiting and diarrhoea; several dozen can bring on acute gastroenteritis with dehydration and call for a hospital stay. In dogs, cats and horses: vomiting, diarrhoea, lethargy. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : Houx", url: "https://www.cap.chu-lille.fr/2021/01/26/houx" }
+        - { title: "ASPCA Animal Poison Control : Holly (genre Ilex)", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/holly" }
