@@ -81,7 +81,7 @@ class StubTransport:
     def __init__(self, payload, status=200):
         self.payload, self.status = payload, status
 
-    def get_json(self, url, params=None):
+    def get_json(self, url, params=None, headers=None):
         return self.payload
 
     def head(self, url):
@@ -213,3 +213,13 @@ def test_live_transport_raises_network_error_on_invalid_json():
     with pytest.raises(NetworkError, match="https://x/1"):
         t.get_json("https://x/1")
     assert len(opener.seen) == 1
+
+
+def test_live_transport_sends_custom_headers():
+    opener = fake_opener([ok({})])
+    LiveTransport(sleep=lambda s: None, opener=opener).get_json(
+        "https://x/y", headers={"Accept": "application/sparql-results+json"}
+    )
+    request, _ = opener.seen[0]
+    assert request.get_header("Accept") == "application/sparql-results+json"
+    assert request.get_header("User-agent").startswith("nature-deck/0.1")

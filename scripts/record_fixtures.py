@@ -10,6 +10,8 @@ from pathlib import Path
 
 from nature.sources.http import LiveTransport, RecordingTransport
 from nature.sources.inaturalist import Inat
+from nature.sources.taxref import french_name
+from nature.sources.wikidata import external_ids
 
 FIXTURES = Path(__file__).resolve().parent.parent / "tests" / "fixtures" / "http"
 
@@ -29,8 +31,17 @@ def record_inat(transport: RecordingTransport) -> None:
     inat.species_counts(place_id=EUROPE_PLACE, taxon_ids=ids)
 
 
+def record_wikidata_taxref(transport: RecordingTransport) -> None:
+    """Tâche 5 : correspondances Wikidata/GBIF/TAXREF et nom français TAXREF de Quercus robur."""
+    ids = external_ids(transport, [QUERCUS_ROBUR, ERITHACUS_RUBECULA, BELLIS_PERENNIS])
+    taxref = ids[QUERCUS_ROBUR].taxref
+    assert taxref is not None, "Wikidata ne donne pas de TAXREF pour Quercus robur"
+    french_name(transport, taxref)
+
+
 STEPS: dict[str, Callable[[RecordingTransport], None]] = {
     "inat": record_inat,
+    "wikidata_taxref": record_wikidata_taxref,
 }
 
 

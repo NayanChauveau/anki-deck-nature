@@ -29,7 +29,12 @@ class MissingFixture(Exception):
 
 
 class Transport(Protocol):
-    def get_json(self, url: str, params: Mapping[str, str | int] | None = None) -> Any: ...
+    def get_json(
+        self,
+        url: str,
+        params: Mapping[str, str | int] | None = None,
+        headers: Mapping[str, str] | None = None,
+    ) -> Any: ...
 
     def head(self, url: str) -> int:
         """Code HTTP, 0 si injoignable."""
@@ -95,10 +100,15 @@ class LiveTransport:
                 self._sleep(BACKOFF_BASE * 2**attempt)
         raise AssertionError("unreachable")
 
-    def get_json(self, url: str, params: Mapping[str, str | int] | None = None) -> Any:
+    def get_json(
+        self,
+        url: str,
+        params: Mapping[str, str | int] | None = None,
+        headers: Mapping[str, str] | None = None,
+    ) -> Any:
         if params:
             url = f"{url}?{urllib.parse.urlencode(sorted(params.items()))}"
-        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
         return self._send(request, json.load)
 
     def head(self, url: str) -> int:
@@ -122,7 +132,12 @@ class RecordedTransport:
             raise MissingFixture(url)
         return json.loads(path.read_text(encoding="utf-8"))
 
-    def get_json(self, url: str, params: Mapping[str, str | int] | None = None) -> Any:
+    def get_json(
+        self,
+        url: str,
+        params: Mapping[str, str | int] | None = None,
+        headers: Mapping[str, str] | None = None,
+    ) -> Any:
         return self._load(fixture_key(url, params), url)["response"]
 
     def head(self, url: str) -> int:
@@ -139,8 +154,13 @@ class RecordingTransport:
         text = json.dumps(record, ensure_ascii=False, indent=1, sort_keys=True)
         (self._directory / f"{key}.json").write_text(text + "\n", encoding="utf-8")
 
-    def get_json(self, url: str, params: Mapping[str, str | int] | None = None) -> Any:
-        response = self._live.get_json(url, params)
+    def get_json(
+        self,
+        url: str,
+        params: Mapping[str, str | int] | None = None,
+        headers: Mapping[str, str] | None = None,
+    ) -> Any:
+        response = self._live.get_json(url, params, headers)
         record = {"url": url, "params": dict(params or {}), "response": response}
         self._save(fixture_key(url, params), record)
         return response
