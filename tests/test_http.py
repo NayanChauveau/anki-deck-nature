@@ -81,7 +81,7 @@ class StubTransport:
     def __init__(self, payload, status=200):
         self.payload, self.status = payload, status
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         return self.payload
 
     def head(self, url):
@@ -251,3 +251,21 @@ def test_live_transport_sends_custom_headers():
     request, _ = opener.seen[0]
     assert request.get_header("Accept") == "application/sparql-results+json"
     assert request.get_header("User-agent").startswith("nature-deck/0.1")
+
+
+def test_user_agent_has_no_personal_handle_and_cannot_be_overridden():
+    opener = fake_opener([ok({})])
+    LiveTransport(sleep=lambda s: None, opener=opener).get_json(
+        "https://x/y", headers={"User-Agent": "someone-else"}
+    )
+    request, _ = opener.seen[0]
+    assert request.get_header("User-agent") == "nature-deck/0.1"
+    assert "github" not in request.get_header("User-agent").lower()
+
+
+def test_live_transport_retries_argument_overrides_the_default():
+    opener = fake_opener([HTTPError(429)] * 6)
+    t = LiveTransport(retries=5, sleep=lambda s: None, opener=opener)
+    with pytest.raises(NetworkError):
+        t.get_json("https://x/y", retries=1)
+    assert len(opener.seen) == 2

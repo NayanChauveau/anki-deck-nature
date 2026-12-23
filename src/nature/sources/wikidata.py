@@ -10,6 +10,7 @@ ENDPOINT = "https://qlever.dev/api/wikidata"
 # Point d'accès officiel, utilisé quand QLever reste indisponible (429 : budget de requêtes par
 # adresse IP épuisé, 5xx, panne) après les reprises du transport.
 FALLBACK = "https://query.wikidata.org/sparql"
+QLEVER_RETRIES = 1  # un verrou QLever coûte quelques secondes, pas des minutes de reprises
 BATCH = 200
 HEADERS = {"Accept": "application/sparql-results+json"}
 
@@ -39,7 +40,7 @@ def _smallest(values: set[int]) -> int | None:
 
 def _ask(transport: Transport, query: str) -> dict:
     try:
-        return transport.get_json(ENDPOINT, {"query": query}, HEADERS)
+        return transport.get_json(ENDPOINT, {"query": query}, HEADERS, QLEVER_RETRIES)
     except NetworkError:
         return transport.get_json(FALLBACK, {"query": query}, HEADERS)
 

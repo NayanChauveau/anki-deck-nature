@@ -43,7 +43,7 @@ class StubTransport:
         self.get_statuses: dict[str, int] = {}
         self.heads: list[str] = []
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         if "/taxa/" in url:
             return {"results": [self.taxon]}
         if "species_counts" in url:
@@ -164,10 +164,10 @@ def test_countries_detail_lists_gained_and_lost_sorted():
 
 def test_french_name_differing_from_taxref_is_a_warning_only_when_taxref_answers():
     class Taxref(StubTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             if "taxref" in url:
                 return self.taxref_answer
-            return super().get_json(url, params, headers)
+            return super().get_json(url, params, headers, retries)
 
     stub = Taxref()
     stub.taxref_answer = {"frenchVernacularName": "Chêne"}
@@ -256,10 +256,10 @@ def test_species_absent_from_the_catalog_stop_the_run_before_any_call():
 
 def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked():
     class Flaky(StubTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             if "taxref" in url:
                 raise NetworkError(f"{url} : 404")
-            return super().get_json(url, params, headers)
+            return super().get_json(url, params, headers, retries)
 
     stub = Flaky()
     stub.statuses[OK_URL] = 404
@@ -276,10 +276,10 @@ def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked(
 
 def test_failed_taxa_batch_marks_each_of_its_species_and_the_report_is_written(tmp_path):
     class Down(StubTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             if "/taxa/" in url:
                 raise NetworkError("taxa : down")
-            return super().get_json(url, params, headers)
+            return super().get_json(url, params, headers, retries)
 
     base = one_species_base()
     twin = base.species[0].model_copy(update={"id": "sp-000009"})
@@ -332,11 +332,11 @@ def test_unreachable_source_check_is_not_counted():
 
 def test_taxref_id_unknown_to_taxref_is_a_warning():
     class Stale(StubTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             if "taxref" in url:
                 cause = urllib.error.HTTPError(url, 404, "Not Found", {}, io.BytesIO(b""))
                 raise NetworkError(f"{url} : 404") from cause
-            return super().get_json(url, params, headers)
+            return super().get_json(url, params, headers, retries)
 
     def with_taxref(catalog):
         taxon = catalog.taxa[ROBUR]

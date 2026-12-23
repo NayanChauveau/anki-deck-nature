@@ -11,7 +11,7 @@ from collections.abc import Callable, Mapping
 from pathlib import Path
 from typing import Any, Protocol
 
-USER_AGENT = "nature-deck/0.1 (+https://github.com/NayanChauveau/anki-deck-nature)"
+USER_AGENT = "nature-deck/0.1"
 TIMEOUT = 60
 BACKOFF_BASE = 2
 RETRY_AFTER_MAX = 120  # secondes : une attente demandée par le serveur, plafonnée
@@ -35,6 +35,7 @@ class Transport(Protocol):
         url: str,
         params: Mapping[str, str | int] | None = None,
         headers: Mapping[str, str] | None = None,
+        retries: int | None = None,
     ) -> Any: ...
 
     def head(self, url: str) -> int:
@@ -102,8 +103,14 @@ class LiveTransport:
                 self._sleep(remaining)
         self._last = self._now()
 
-    def _send(self, request: urllib.request.Request, read: Callable[[Any], Any]) -> Any:
-        for attempt in range(self._retries + 1):
+    def _send(
+        self,
+        request: urllib.request.Request,
+        read: Callable[[Any], Any],
+        retries: int | None = None,
+    ) -> Any:
+        retries = self._retries if retries is None else retries
+        for attempt in range(retries + 1):
             self._wait_turn()
             try:
                 with self._opener(request, timeout=TIMEOUT) as response:
@@ -116,7 +123,7 @@ class LiveTransport:
                 ConnectionError,
                 http.client.HTTPException,  # dont IncompleteRead : corps tronqué
             ) as error:
-                if not _retryable(error) or attempt == self._retries:
+                if not _retryable(error) or attempt == retries:
                     raise NetworkError(f"{request.full_url} : {error}") from error
                 self._sleep(max(BACKOFF_BASE * 2**attempt, _retry_after(error)))
         raise AssertionError("unreachable")
@@ -126,11 +133,12 @@ class LiveTransport:
         url: str,
         params: Mapping[str, str | int] | None = None,
         headers: Mapping[str, str] | None = None,
+        retries: int | None = None,
     ) -> Any:
         if params:
             url = f"{url}?{urllib.parse.urlencode(sorted(params.items()))}"
-        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-        return self._send(request, json.load)
+        request = urllib.request.Request(url, headers={**(headers or {}), "User-Agent": USER_AGENT})
+        return self._send(request, json.load, retries)
 
     def head(self, url: str) -> int:
         return self._status(url, "HEAD")
@@ -164,6 +172,7 @@ class RecordedTransport:
         url: str,
         params: Mapping[str, str | int] | None = None,
         headers: Mapping[str, str] | None = None,
+        retries: int | None = None,
     ) -> Any:
         return self._load(fixture_key(url, params), url)["response"]
 
@@ -189,8 +198,9 @@ class RecordingTransport:
         url: str,
         params: Mapping[str, str | int] | None = None,
         headers: Mapping[str, str] | None = None,
+        retries: int | None = None,
     ) -> Any:
-        response = self._live.get_json(url, params, headers)
+        response = self._live.get_json(url, params, headers, retries)
         record = {"url": url, "params": dict(params or {}), "response": response}
         self._save(fixture_key(url, params), record)
         return response

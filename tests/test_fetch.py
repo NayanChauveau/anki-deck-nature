@@ -42,7 +42,7 @@ class StubTransport:
         self.counts = counts or {}  # (place, introduced) -> {taxon id: count}
         self.calls = []
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         self.calls.append((url, dict(params or {})))
         if "/taxa/" in url:
             ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
@@ -65,7 +65,7 @@ class StubTransport:
 
 
 class DownTransport:
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         raise NetworkError(f"{url} : down")
 
     def head(self, url):
@@ -99,11 +99,6 @@ def raw_taxon(taxon_id=1, photos=(), **kw):
     return {**data, **kw}
 
 
-def two_species(base: Base) -> list[Species]:
-    pairs = zip((1, 2), base.species[:2], strict=True)
-    return [s.model_copy(update={"inat_taxon": i}) for i, s in pairs]
-
-
 def one_species_base(**species_kw) -> Base:
     base = load_base(FIXTURE_BASE)
     robur = base.species_by_id()[ROBUR].model_copy(update={"inat_taxon": 1, **species_kw})
@@ -118,7 +113,7 @@ def test_fetch_builds_entries_with_names_family_photos_countries():
     assert robur.family == "Fagaceae" and robur.order == "Fagales"
     assert robur.names["fr"] == "Chêne pédonculé" and robur.names["en"] == "English oak"
     assert set(robur.family_names) == {"fr", "en"}
-    assert 1 <= len(robur.photos) <= 3
+    assert 1 <= len(robur.photos) <= 2
     assert {p.license for p in robur.photos} <= {"cc0", "cc-by", "cc-by-sa"}
     assert robur.taxref == 116759 and robur.wikidata and robur.gbif
     assert robur.europe_observations > 0
@@ -163,6 +158,7 @@ def test_taxon_with_synonyms_stops_fetch_and_lists_every_species():
     message = str(error.value)
     assert "sp-000001" in message and "999" in message
     assert "sp-000002" in message and "888" in message
+    assert "inactif ou fusionné" in message
 
 
 def test_no_allowed_photo_gives_empty_list():
@@ -171,7 +167,7 @@ def test_no_allowed_photo_gives_empty_list():
     assert cat.taxa[ROBUR].photos == []
 
 
-def test_first_three_allowed_photos_are_kept_in_order():
+def test_first_two_allowed_photos_are_kept_in_order():
     photos = [
         raw_photo(1, "cc-by-nc"),
         raw_photo(2, "CC-BY"),
@@ -183,7 +179,6 @@ def test_first_three_allowed_photos_are_kept_in_order():
     assert [(p.id, p.license, p.ext) for p in cat.taxa[ROBUR].photos] == [
         (2, "cc-by", "jpg"),
         (3, "cc0", "jpg"),
-        (4, "cc-by-sa", "jpg"),
     ]
 
 
@@ -330,7 +325,7 @@ def test_load_catalog_rejects_invalid_files(tmp_path):
 
 def test_taxref_id_unknown_to_taxref_falls_back_to_the_inat_name():
     class StaleTaxref(StubTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             if "qlever" in url:
                 row = {
                     "item": {"value": "http://www.wikidata.org/entity/Q1"},
@@ -341,7 +336,7 @@ def test_taxref_id_unknown_to_taxref_falls_back_to_the_inat_name():
             if "taxref" in url:
                 cause = urllib.error.HTTPError(url, 404, "Not Found", {}, io.BytesIO(b""))
                 raise NetworkError(f"{url} : 404") from cause
-            return super().get_json(url, params, headers)
+            return super().get_json(url, params, headers, retries)
 
     cat = fetch_catalog(one_species_base(), StaleTaxref({1: raw_taxon()}), TODAY)
     assert cat.taxa[ROBUR].names["fr"] == "Common"

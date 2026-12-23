@@ -16,4 +16,11 @@ Chaque entrée : la décision, pourquoi, ce que ça coûte si c'est faux.
 
 - **Publication sur engrami.app reportée au matin.** Publier demande de créer le deck `nature` dans ton compte (connexion par lien e-mail) et un jeton `enk_…` affiché une seule fois : je ne crée rien dans ton compte et je ne manipule pas de jeton. Je laisse chaque version prête à publier (`make build`, `dist/engrami/` validé par `engrami check`) et un tag git local par version. Coût si faux : la publication attend ton réveil.
 - **Pas de dépôt GitHub créé.** Créer un dépôt (même privé) et pousser, c'est sortir le travail de ta machine : je ne l'ai pas fait. Tout est dans le dépôt local `anki-deck-nature`, branche `main`. Coût : la CI ne tourne pas encore.
+- **User-Agent anonyme.** Les requêtes vers iNaturalist, Wikidata, TAXREF et les sites sources s'identifient par `nature-deck/0.1`, sans ton pseudo GitHub (mon plan l'avait mis, c'était une erreur de confidentialité).
+- **Deux photos par espèce** : la 1re sur la carte « Quelle est cette espèce ? », la 2e au verso de « Comment l'identifier ? ». Chaque photo vérifiée à la release est donc réellement montrée.
+- **`approve-toxicity` refuse de tourner hors d'un terminal interactif** : un agent automatique ne peut pas valider une toxicité, même par erreur.
+- **Noms vernaculaires contrôlés** : les mots interdits (« comestible », « edible »…) sont aussi cherchés dans les noms venus d'iNaturalist (ex. « Edible Frog ») ; il faut alors une surcharge `names`.
+- **Europe = lieu « Europe » d'iNaturalist** : 53 pays. La Russie, la Turquie, la Géorgie, l'Azerbaïdjan et le Kazakhstan n'y sont pas (iNaturalist les classe en Asie) ; le Kosovo est noté `xk` (code non officiel).
+- **Questions en français sans pronom genré** : « Chêne pédonculé : comment l'identifier ? », « quel est son habitat ? », « quel danger, et pour qui ? », « qui est qui ? ».
+- **TAXREF inconnu** (identifiant périmé côté Wikidata) : on garde le nom français d'iNaturalist et le contrôle de release affiche un avertissement non bloquant `taxref-missing`.
 - **Espèces toxiques en brouillon.** Tu es le seul à valider une toxicité : les espèces dangereuses (If, digitale, etc.) restent en `draft`, donc hors du deck, jusqu'à ta relecture groupée (`make review`). Le reste du Niveau 1 est utilisable sans elles.

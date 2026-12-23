@@ -40,7 +40,7 @@ class StubTransport:
         self.counts[100][LOCAL] = 100_000
         self.names = {WIDE: ("Quercus robur", "Chêne pédonculé"), LOCAL: ("Pinus local", None)}
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         if "species_counts" in url:
             wanted = {int(i) for i in str(params["taxon_id"]).split(",")}
             rows = self.counts[params["place_id"]]

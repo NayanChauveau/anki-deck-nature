@@ -28,7 +28,7 @@ class SpyTransport:
     def urls(self):
         return [url for url, _ in self.calls]
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         self.calls.append((url, dict(params or {})))
         return {"results": self._results(url, params)}
 

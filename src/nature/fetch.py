@@ -15,7 +15,7 @@ from nature.sources.taxref import TaxrefMissing, french_name
 from nature.sources.wikidata import ExternalIds, external_ids
 
 COMMON_THRESHOLD = 20  # observations minimales pour qu'un pays compte comme lieu de vie courant
-PHOTOS_PER_TAXON = 3
+PHOTOS_PER_TAXON = 2
 LANGS = ("fr", "en")
 HEADER = "# Généré par make fetch le {day}. Ne pas modifier à la main.\n"
 
@@ -41,7 +41,7 @@ def _problems(base: Base, found: dict[int, InatTaxon]) -> list[str]:
             lines.append(f"{s.id} : taxon {s.inat_taxon} introuvable chez iNaturalist")
         elif is_retired(taxon):
             lines.append(
-                f"{s.id} ({taxon.name}) : taxon {taxon.id} inactif, "
+                f"{s.id} ({taxon.name}) : taxon {taxon.id} inactif ou fusionné, "
                 f"remplacé par {replaced_by(taxon)}"
             )
     return lines

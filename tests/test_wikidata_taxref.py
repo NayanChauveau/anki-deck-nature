@@ -20,7 +20,7 @@ class SpyTransport:
         self._bindings = bindings or []
         self._payload = payload
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         self.calls.append((url, dict(params or {}), dict(headers or {})))
         if self._payload is not None:
             return self._payload
@@ -113,11 +113,11 @@ class FailingFirst(SpyTransport):
         super().__init__(bindings)
         self.failure = failure
 
-    def get_json(self, url, params=None, headers=None):
+    def get_json(self, url, params=None, headers=None, retries=None):
         if url == ENDPOINT:
             self.calls.append((url, dict(params or {}), dict(headers or {})))
             raise self.failure
-        return super().get_json(url, params, headers)
+        return super().get_json(url, params, headers, retries)
 
 
 @pytest.mark.parametrize("code", [429, 503])
@@ -130,6 +130,21 @@ def test_external_ids_fall_back_to_wikidata_query_service(code):
     assert headers["Accept"] == "application/sparql-results+json"
 
 
+def test_qlever_is_tried_with_at_most_one_retry_and_the_fallback_with_the_default():
+    seen = {}
+
+    class Recording(SpyTransport):
+        def get_json(self, url, params=None, headers=None, retries=None):
+            seen[url] = retries
+            if url == ENDPOINT:
+                raise http_error(429)
+            return super().get_json(url, params, headers, retries)
+
+    external_ids(Recording(), [5])
+    assert seen[ENDPOINT] == 1
+    assert seen[FALLBACK] is None
+
+
 def test_external_ids_fall_back_when_qlever_is_unreachable():
     spy = FailingFirst(NetworkError("https://qlever.dev : timed out"))
     assert external_ids(spy, [5]) == {5: ExternalIds(None, None, None)}
@@ -138,7 +153,7 @@ def test_external_ids_fall_back_when_qlever_is_unreachable():
 
 def test_external_ids_raise_when_both_endpoints_fail():
     class Down(SpyTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             raise http_error(429)
 
     with pytest.raises(NetworkError):
@@ -147,7 +162,7 @@ def test_external_ids_raise_when_both_endpoints_fail():
 
 def test_french_name_of_an_id_unknown_to_taxref_raises_taxref_missing():
     class Gone(SpyTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             raise http_error(404)
 
     with pytest.raises(TaxrefMissing, match="116744"):
@@ -156,7 +171,7 @@ def test_french_name_of_an_id_unknown_to_taxref_raises_taxref_missing():
 
 def test_french_name_lets_other_failures_through():
     class Down(SpyTransport):
-        def get_json(self, url, params=None, headers=None):
+        def get_json(self, url, params=None, headers=None, retries=None):
             raise http_error(503)
 
     with pytest.raises(NetworkError) as raised:
