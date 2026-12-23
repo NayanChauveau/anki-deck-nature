@@ -157,7 +157,8 @@ class _Generator:
         taxon = self.catalog.taxa[sp.id]
         if not taxon.family:
             return None
-        common = taxon.family_names.get(self.lang)
+        editorial = self.base.families.get(taxon.family)
+        common = getattr(editorial, self.lang) if editorial else taxon.family_names.get(self.lang)
         answer = f"{taxon.family} ({_display(common)})" if common else taxon.family
         others = [
             self.species_name(o)

@@ -7,6 +7,7 @@ from pydantic import TypeAdapter, ValidationError
 
 from nature.base.models import (
     Base,
+    FamilyNames,
     Group,
     Level,
     Region,
@@ -65,6 +66,17 @@ def load_base(root: Path) -> Base:
     reviews_raw = _read_mapping(data / "toxicity-reviews.yml", "toxicity-reviews.yml")
     reviews = _validate(TypeAdapter(dict[str, ToxicityReview]), reviews_raw, "toxicity-reviews.yml")
 
+    families_path = data / "families.yml"
+    families = (
+        _validate(
+            TypeAdapter(dict[str, FamilyNames]),
+            _read_mapping(families_path, "families.yml"),
+            "families.yml",
+        )
+        if families_path.exists()
+        else {}
+    )
+
     return Base(
         levels=listed("levels", "levels", Level),
         regions=listed("regions", "regions", Region),
@@ -73,4 +85,5 @@ def load_base(root: Path) -> Base:
         toxicity_reviews=reviews,
         retired_species=_read_ids(data / "retired-species.txt"),
         retired_cards=_read_ids(data / "retired-cards.txt"),
+        families=families,
     )

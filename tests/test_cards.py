@@ -5,6 +5,7 @@ from nature.base.models import (
     Catalog,
     Confusion,
     Country,
+    FamilyNames,
     Group,
     Habitat,
     Level,
@@ -410,3 +411,23 @@ def test_credit_of_an_observation_photo_links_to_the_observation():
     observed = taxon_photo.model_copy(update={"observation": 77})
     assert _credit(taxon_photo).endswith("https://www.inaturalist.org/photos/10")
     assert _credit(observed) == "(c) A · CC0 · https://www.inaturalist.org/observations/77"
+
+
+def _with_families(base, families):
+    return base.model_copy(update={"families": families})
+
+
+def test_family_card_prefers_the_editorial_family_names():
+    family = FamilyNames(fr="Fagacées", en="beech family")
+    base, cat = make([sp(1)])
+    base = _with_families(base, {"Fagaceae": family})
+    en = by_kind(generate(base, cat, "en"), "family")[0]
+    fr = by_kind(generate(base, cat, "fr"), "family")[0]
+    assert en.answer == "Fagaceae (Beech family)"
+    assert fr.answer == "Fagaceae (Fagacées)"
+
+
+def test_family_card_falls_back_to_the_catalog_names_without_editorial_entry():
+    base, cat = make([sp(1)])
+    base = _with_families(base, {"Rosaceae": FamilyNames(fr="Rosacées", en="rose family")})
+    assert by_kind(generate(base, cat, "en"), "family")[0].answer == "Fagaceae (Beeches)"

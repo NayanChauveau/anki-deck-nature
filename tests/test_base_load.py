@@ -132,3 +132,35 @@ def test_missing_required_key_reports_file_name(tmp_path):
     path.write_text(path.read_text().replace(', en: "Forests and hedges."', ""))
     with pytest.raises(BaseError, match="species/arbres.yml"):
         load_base(root)
+
+
+def test_families_file_is_optional_and_loaded(tmp_path):
+    assert load_base(FIXTURE).families == {}
+    root = tmp_path / "base"
+    shutil.copytree(FIXTURE, root)
+    (root / "data" / "families.yml").write_text(
+        "Fagaceae:\n  fr: Fagacées\n  en: beech family\n", encoding="utf-8"
+    )
+    families = load_base(root).families
+    assert families["Fagaceae"].fr == "Fagacées" and families["Fagaceae"].en == "beech family"
+
+
+@pytest.mark.parametrize(
+    "content", ["Fagaceae:\n  fr: Fagacées\n", "Fagaceae:\n  fr: a\n  en: b\n  de: c\n", "[a]\n"]
+)
+def test_invalid_families_file_names_the_file(tmp_path, content):
+    root = tmp_path / "base"
+    shutil.copytree(FIXTURE, root)
+    (root / "data" / "families.yml").write_text(content, encoding="utf-8")
+    with pytest.raises(BaseError, match="families.yml"):
+        load_base(root)
+
+
+def test_real_families_cover_the_catalog_with_both_languages():
+    import yaml
+
+    base = load_base(ROOT)
+    catalog = yaml.safe_load((ROOT / "data" / "catalog.yml").read_text(encoding="utf-8"))
+    families = {t["family"] for t in catalog["taxa"].values() if t["family"]}
+    assert families <= set(base.families)
+    assert base.families["Oleaceae"].fr == "Oléacées"

@@ -111,6 +111,13 @@ class ToxicityReview(Strict):
     hash: str
 
 
+class FamilyNames(Strict):
+    """Editorial vernacular names of a botanical/zoological family."""
+
+    fr: str = Field(min_length=1)
+    en: str = Field(min_length=1)
+
+
 class Base(Strict):
     levels: list[Level]
     regions: list[Region]
@@ -119,6 +126,7 @@ class Base(Strict):
     toxicity_reviews: dict[str, ToxicityReview]
     retired_species: frozenset[str]
     retired_cards: frozenset[str]
+    families: dict[str, FamilyNames] = {}  # latin family -> vernacular names (optional file)
 
     def species_by_id(self) -> dict[str, Species]:
         return {s.id: s for s in self.species}
@@ -166,6 +174,7 @@ def base_json_schema() -> dict:
         "groups": TypeAdapter(list[Group]).json_schema(),
         "species": TypeAdapter(list[Species]).json_schema(),
         "toxicity-reviews": TypeAdapter(dict[str, ToxicityReview]).json_schema(),
+        "families": TypeAdapter(dict[str, FamilyNames]).json_schema(),
     }
     defs: dict = {}
     for part in parts.values():

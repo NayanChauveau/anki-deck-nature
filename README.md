@@ -19,6 +19,7 @@ data/                      la base naturaliste (écrite à la main, sauf catalog
   levels.yml               niveaux et leurs noms
   regions.yml              régions, leurs pays et ids de lieux iNaturalist
   groups.yml               groupes éditoriaux (arbres, oiseaux…) et taxons iNaturalist de départ
+  families.yml             noms français/anglais des familles (facultatif, prioritaire sur iNaturalist)
   species/<groupe>.yml     fiches des espèces, une liste par groupe
   species/references.yml   sosies hors du deck (role: reference), qui ne servent qu'aux paires
   toxicity-reviews.yml     validations de toxicité (écrit par approve-toxicity, jamais à la main)

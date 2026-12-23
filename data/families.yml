@@ -1,0 +1,16 @@
+# Noms vernaculaires des familles (latin -> fr / en). Éditorial : prioritaire sur les noms
+# d'iNaturalist du catalogue, qui sont absents ou maladroits pour certaines familles.
+Aquifoliaceae: {fr: Aquifoliacées, en: holly family}
+Araliaceae: {fr: Araliacées, en: ivy family}
+Asteraceae: {fr: Astéracées, en: daisy family}
+Betulaceae: {fr: Bétulacées, en: birch family}
+Celastraceae: {fr: Célastracées, en: staff-vine family}
+Cupressaceae: {fr: Cupressacées, en: cypress family}
+Fagaceae: {fr: Fagacées, en: beech family}
+Muscicapidae: {fr: Muscicapidés, en: Old World flycatchers}
+Oleaceae: {fr: Oléacées, en: olive family}
+Pinaceae: {fr: Pinacées, en: pine family}
+Rosaceae: {fr: Rosacées, en: rose family}
+Sapindaceae: {fr: Sapindacées, en: soapberry family}
+Taxaceae: {fr: Taxacées, en: yew family}
+Viburnaceae: {fr: Viburnacées, en: viburnum family}

@@ -32,6 +32,12 @@
         "$ref": "#/$defs/ToxicityReview"
       },
       "type": "object"
+    },
+    "families": {
+      "additionalProperties": {
+        "$ref": "#/$defs/FamilyNames"
+      },
+      "type": "object"
     }
   },
   "$defs": {
@@ -458,6 +464,28 @@
         "hash"
       ],
       "title": "ToxicityReview",
+      "type": "object"
+    },
+    "FamilyNames": {
+      "additionalProperties": false,
+      "description": "Editorial vernacular names of a botanical/zoological family.",
+      "properties": {
+        "fr": {
+          "minLength": 1,
+          "title": "Fr",
+          "type": "string"
+        },
+        "en": {
+          "minLength": 1,
+          "title": "En",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fr",
+        "en"
+      ],
+      "title": "FamilyNames",
       "type": "object"
     }
   }
