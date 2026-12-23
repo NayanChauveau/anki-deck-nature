@@ -1,0 +1,218 @@
+{
+ "params": {
+  "captive": "false",
+  "per_page": 500,
+  "place_id": 97391,
+  "quality_grade": "research",
+  "rank": "species",
+  "taxon_id": "56133,13094,55563"
+ },
+ "response": {
+  "page": 1,
+  "per_page": 500,
+  "results": [
+   {
+    "count": 167147,
+    "taxon": {
+     "ancestor_ids": [
+      48460,
+      1,
+      2,
+      355675,
+      3,
+      7251,
+      12704,
+      13093,
+      13094
+     ],
+     "ancestry": "48460/1/2/355675/3/7251/12704/13093",
+     "atlas_id": 147117,
+     "complete_rank": "subspecies",
+     "complete_species_count": null,
+     "current_synonymous_taxon_ids": null,
+     "default_photo": {
+      "attribution": "(c) Jakob W., all rights reserved, uploaded by Jakob W.",
+      "attribution_name": "Jakob W.",
+      "flags": [],
+      "id": 331946615,
+      "license_code": null,
+      "medium_url": "https://static.inaturalist.org/photos/331946615/medium.jpeg",
+      "original_dimensions": {
+       "height": 1365,
+       "width": 2048
+      },
+      "square_url": "https://static.inaturalist.org/photos/331946615/square.jpeg",
+      "url": "https://static.inaturalist.org/photos/331946615/square.jpeg"
+     },
+     "establishment_means": {
+      "establishment_means": "native",
+      "id": 7667794,
+      "place": {
+       "ancestry": null,
+       "display_name": "Europe",
+       "id": 97391,
+       "name": "Europe"
+      }
+     },
+     "extinct": false,
+     "flag_counts": {
+      "resolved": 2,
+      "unresolved": 0
+     },
+     "iconic_taxon_id": 3,
+     "iconic_taxon_name": "Aves",
+     "id": 13094,
+     "is_active": true,
+     "name": "Erithacus rubecula",
+     "observations_count": 203393,
+     "parent_id": 13093,
+     "preferred_common_name": "European Robin",
+     "preferred_establishment_means": "native",
+     "provisional": false,
+     "rank": "species",
+     "rank_level": 10,
+     "taxon_changes_count": 2,
+     "taxon_schemes_count": 7,
+     "wikipedia_url": "http://en.wikipedia.org/wiki/European_robin"
+    }
+   },
+   {
+    "count": 112127,
+    "taxon": {
+     "ancestor_ids": [
+      48460,
+      47126,
+      211194,
+      47125,
+      47124,
+      47605,
+      47604,
+      632790,
+      461542,
+      1265661,
+      55564,
+      55563
+     ],
+     "ancestry": "48460/47126/211194/47125/47124/47605/47604/632790/461542/1265661/55564",
+     "atlas_id": null,
+     "complete_species_count": null,
+     "current_synonymous_taxon_ids": null,
+     "default_photo": {
+      "attribution": "(c) m.dolores paderne sa…, some rights reserved (CC BY-SA)",
+      "attribution_name": "m.dolores paderne sa…",
+      "flags": [],
+      "id": 515847774,
+      "license_code": "cc-by-sa",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515847774/medium.jpg",
+      "original_dimensions": {
+       "height": 1536,
+       "width": 2048
+      },
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515847774/square.jpg",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515847774/square.jpg"
+     },
+     "establishment_means": {
+      "establishment_means": "native",
+      "id": 7659343,
+      "place": {
+       "ancestry": null,
+       "display_name": "Europe",
+       "id": 97391,
+       "name": "Europe"
+      }
+     },
+     "extinct": false,
+     "flag_counts": {
+      "resolved": 3,
+      "unresolved": 0
+     },
+     "iconic_taxon_id": 47126,
+     "iconic_taxon_name": "Plantae",
+     "id": 55563,
+     "is_active": true,
+     "name": "Bellis perennis",
+     "observations_count": 163348,
+     "parent_id": 55564,
+     "preferred_common_name": "Lawn daisy",
+     "preferred_establishment_means": "native",
+     "provisional": false,
+     "rank": "species",
+     "rank_level": 10,
+     "taxon_changes_count": 0,
+     "taxon_schemes_count": 6,
+     "wikipedia_url": "http://en.wikipedia.org/wiki/Bellis_perennis"
+    }
+   },
+   {
+    "count": 69013,
+    "taxon": {
+     "ancestor_ids": [
+      48460,
+      47126,
+      211194,
+      47125,
+      47124,
+      47853,
+      47852,
+      47851,
+      861029,
+      861033,
+      1709094,
+      1520309,
+      56133
+     ],
+     "ancestry": "48460/47126/211194/47125/47124/47853/47852/47851/861029/861033/1709094/1520309",
+     "atlas_id": 104412,
+     "complete_species_count": null,
+     "current_synonymous_taxon_ids": null,
+     "default_photo": {
+      "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel",
+      "attribution_name": "Felix Riegel",
+      "flags": [],
+      "id": 110607739,
+      "license_code": "cc-by-nc",
+      "medium_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110607739/medium.jpeg",
+      "original_dimensions": {
+       "height": 1440,
+       "width": 1920
+      },
+      "square_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110607739/square.jpeg",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110607739/square.jpeg"
+     },
+     "establishment_means": {
+      "establishment_means": "native",
+      "id": 112562314,
+      "place": {
+       "ancestry": null,
+       "display_name": "Europe",
+       "id": 97391,
+       "name": "Europe"
+      }
+     },
+     "extinct": false,
+     "flag_counts": {
+      "resolved": 5,
+      "unresolved": 0
+     },
+     "iconic_taxon_id": 47126,
+     "iconic_taxon_name": "Plantae",
+     "id": 56133,
+     "is_active": true,
+     "name": "Quercus robur",
+     "observations_count": 119293,
+     "parent_id": 1520309,
+     "preferred_common_name": "English oak",
+     "preferred_establishment_means": "native",
+     "provisional": false,
+     "rank": "species",
+     "rank_level": 10,
+     "taxon_changes_count": 1,
+     "taxon_schemes_count": 6,
+     "wikipedia_url": "http://en.wikipedia.org/wiki/Quercus_robur"
+    }
+   }
+  ],
+  "total_results": 3
+ },
+ "url": "https://api.inaturalist.org/v1/observations/species_counts"
+}

@@ -1,0 +1,110 @@
+{
+ "params": {},
+ "response": {
+  "_links": {
+   "children": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/children"
+   },
+   "classification": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/classification"
+   },
+   "externalIds": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/externalIds"
+   },
+   "habitat": {
+    "href": "https://taxref.mnhn.fr/api/habitats/3"
+   },
+   "inpnWebpage": {
+    "href": "https://inpn.mnhn.fr/espece/cd_nom/85740"
+   },
+   "interactions": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/interactions"
+   },
+   "media": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/media"
+   },
+   "originalName": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740"
+   },
+   "parent": {
+    "href": "https://taxref.mnhn.fr/api/taxa/189811"
+   },
+   "reference": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740"
+   },
+   "self": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740"
+   },
+   "source": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/sources"
+   },
+   "status": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/status/lines"
+   },
+   "synonyms": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/synonyms"
+   },
+   "taxonomicRank": {
+    "href": "https://taxref.mnhn.fr/api/taxonomicRanks/ES"
+   },
+   "taxrefHistory": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/taxrefHistory"
+   },
+   "taxrefUri": {
+    "href": "http://taxref.mnhn.fr/lod/taxon/85740"
+   },
+   "vernacularNames": {
+    "href": "https://taxref.mnhn.fr/api/taxa/85740/vernacularNames"
+   }
+  },
+  "authority": "L., 1753",
+  "className": "Equisetopsida",
+  "cli": null,
+  "englishVernacularName": "Daisy",
+  "epa": null,
+  "familyName": "Asteraceae",
+  "fr": "P",
+  "frenchVernacularName": "Pâquerette vivace, Pâquerette",
+  "fullName": "Bellis perennis L., 1753",
+  "fullNameHtml": "<i>Bellis perennis</i> L., 1753",
+  "genusName": "Bellis",
+  "gf": null,
+  "gua": null,
+  "habitat": "3",
+  "id": 85740,
+  "kingdomName": "Plantae",
+  "mar": null,
+  "may": null,
+  "nc": "M",
+  "nomenclaturalComments": null,
+  "orderName": "Asterales",
+  "originalNameId": 85740,
+  "parentId": 189811,
+  "pf": "D",
+  "phylumName": null,
+  "rankId": "ES",
+  "rankName": "Espèce",
+  "referenceId": 85740,
+  "referenceName": "Bellis perennis L., 1753",
+  "referenceNameHtml": "<i>Bellis perennis</i> L., 1753",
+  "reu": null,
+  "sa": "I",
+  "sb": null,
+  "scientificName": "Bellis perennis",
+  "sm": null,
+  "spm": "Q",
+  "ta": null,
+  "taxrefVersion": "18.0",
+  "vernacularClassName": "Équisétopsides",
+  "vernacularFamilyName": "Astéracées",
+  "vernacularGenusName": "Pâquerette",
+  "vernacularGroup1": "Trachéophytes",
+  "vernacularGroup2": "Angiospermes",
+  "vernacularGroup3": null,
+  "vernacularKingdomName": "Plantes",
+  "vernacularOrderName": "Astérales",
+  "vernacularPhylumName": null,
+  "wf": null
+ },
+ "url": "https://taxref.mnhn.fr/api/taxa/85740"
+}

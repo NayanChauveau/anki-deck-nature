@@ -1,0 +1,110 @@
+{
+ "params": {},
+ "response": {
+  "_links": {
+   "children": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/children"
+   },
+   "classification": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/classification"
+   },
+   "externalIds": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/externalIds"
+   },
+   "habitat": {
+    "href": "https://taxref.mnhn.fr/api/habitats/3"
+   },
+   "inpnWebpage": {
+    "href": "https://inpn.mnhn.fr/espece/cd_nom/116759"
+   },
+   "interactions": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/interactions"
+   },
+   "media": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/media"
+   },
+   "originalName": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759"
+   },
+   "parent": {
+    "href": "https://taxref.mnhn.fr/api/taxa/197006"
+   },
+   "reference": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759"
+   },
+   "self": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759"
+   },
+   "source": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/sources"
+   },
+   "status": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/status/lines"
+   },
+   "synonyms": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/synonyms"
+   },
+   "taxonomicRank": {
+    "href": "https://taxref.mnhn.fr/api/taxonomicRanks/ES"
+   },
+   "taxrefHistory": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/taxrefHistory"
+   },
+   "taxrefUri": {
+    "href": "http://taxref.mnhn.fr/lod/taxon/116759"
+   },
+   "vernacularNames": {
+    "href": "https://taxref.mnhn.fr/api/taxa/116759/vernacularNames"
+   }
+  },
+  "authority": "L., 1753",
+  "className": "Equisetopsida",
+  "cli": null,
+  "englishVernacularName": "Pedunculate Oak",
+  "epa": null,
+  "familyName": "Fagaceae",
+  "fr": "P",
+  "frenchVernacularName": "Chêne pédonculé, Gravelin, Chêne femelle, Chêne à grappe, Châgne",
+  "fullName": "Quercus robur L., 1753",
+  "fullNameHtml": "<i>Quercus robur</i> L., 1753",
+  "genusName": "Quercus",
+  "gf": null,
+  "gua": null,
+  "habitat": "3",
+  "id": 116759,
+  "kingdomName": "Plantae",
+  "mar": null,
+  "may": null,
+  "nc": null,
+  "nomenclaturalComments": null,
+  "orderName": "Fagales",
+  "originalNameId": 116759,
+  "parentId": 197006,
+  "pf": null,
+  "phylumName": null,
+  "rankId": "ES",
+  "rankName": "Espèce",
+  "referenceId": 116759,
+  "referenceName": "Quercus robur L., 1753",
+  "referenceNameHtml": "<i>Quercus robur</i> L., 1753",
+  "reu": "I",
+  "sa": null,
+  "sb": null,
+  "scientificName": "Quercus robur",
+  "sm": null,
+  "spm": null,
+  "ta": null,
+  "taxrefVersion": "18.0",
+  "vernacularClassName": "Équisétopsides",
+  "vernacularFamilyName": "Fagacées",
+  "vernacularGenusName": "Chêne",
+  "vernacularGroup1": "Trachéophytes",
+  "vernacularGroup2": "Angiospermes",
+  "vernacularGroup3": null,
+  "vernacularKingdomName": "Plantes",
+  "vernacularOrderName": "Fagales",
+  "vernacularPhylumName": null,
+  "wf": null
+ },
+ "url": "https://taxref.mnhn.fr/api/taxa/116759"
+}

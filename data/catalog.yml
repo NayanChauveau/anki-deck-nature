@@ -1,0 +1,619 @@
+# Généré par make fetch le 2026-12-23. Ne pas modifier à la main.
+fetched_on: '2026-12-23'
+taxa:
+  sp-000001:
+    inat_id: 56133
+    name: Quercus robur
+    rank: species
+    family: Fagaceae
+    family_names:
+      fr: Fagacées
+      en: beech family
+    order: Fagales
+    names:
+      fr: Chêne pédonculé
+      en: English oak
+    photos:
+    - id: 327615223
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by Stephen James McWilliam
+    wikidata: Q165145
+    gbif: 2878688
+    taxref: 116759
+    europe_observations: 69023
+    countries:
+      al:
+        observations: 25
+        introduced: false
+      at:
+        observations: 1207
+        introduced: false
+      ba:
+        observations: 21
+        introduced: false
+      be:
+        observations: 809
+        introduced: false
+      by:
+        observations: 1672
+        introduced: false
+      ch:
+        observations: 176
+        introduced: false
+      cz:
+        observations: 941
+        introduced: false
+      de:
+        observations: 3800
+        introduced: false
+      dk:
+        observations: 948
+        introduced: false
+      ee:
+        observations: 98
+        introduced: false
+      es:
+        observations: 751
+        introduced: false
+      fi:
+        observations: 2808
+        introduced: false
+      fr:
+        observations: 1861
+        introduced: false
+      gb:
+        observations: 10720
+        introduced: false
+      hr:
+        observations: 55
+        introduced: false
+      hu:
+        observations: 286
+        introduced: false
+      ie:
+        observations: 361
+        introduced: false
+      it:
+        observations: 1024
+        introduced: false
+      lt:
+        observations: 862
+        introduced: false
+      lu:
+        observations: 160
+        introduced: false
+      lv:
+        observations: 159
+        introduced: false
+      md:
+        observations: 22
+        introduced: false
+      nl:
+        observations: 393
+        introduced: false
+      'no':
+        observations: 159
+        introduced: false
+      pl:
+        observations: 1934
+        introduced: false
+      ro:
+        observations: 72
+        introduced: false
+      rs:
+        observations: 31
+        introduced: false
+      se:
+        observations: 1478
+        introduced: false
+      si:
+        observations: 131
+        introduced: false
+      sk:
+        observations: 86
+        introduced: false
+      ua:
+        observations: 9459
+        introduced: false
+  sp-000002:
+    inat_id: 13094
+    name: Erithacus rubecula
+    rank: species
+    family: Muscicapidae
+    family_names:
+      fr: Gobemouches, Traquets et apparentés
+      en: Old World Flycatchers, Robins, and Chats
+    order: Passeriformes
+    names:
+      fr: Rougegorge familier
+      en: European Robin
+    photos:
+    - id: 591732718
+      ext: jpg
+      license: cc-by
+      attribution: (c) Arjan Haverkamp, some rights reserved (CC BY)
+    wikidata: Q25334
+    gbif: 2492462
+    taxref: 4001
+    europe_observations: 167160
+    countries:
+      ad:
+        observations: 68
+        introduced: false
+      al:
+        observations: 104
+        introduced: false
+      am:
+        observations: 46
+        introduced: false
+      at:
+        observations: 3684
+        introduced: false
+      ba:
+        observations: 36
+        introduced: false
+      be:
+        observations: 2530
+        introduced: false
+      bg:
+        observations: 366
+        introduced: false
+      by:
+        observations: 326
+        introduced: false
+      ch:
+        observations: 2960
+        introduced: false
+      cy:
+        observations: 58
+        introduced: false
+      cz:
+        observations: 2007
+        introduced: false
+      de:
+        observations: 19420
+        introduced: false
+      dk:
+        observations: 1576
+        introduced: false
+      ee:
+        observations: 106
+        introduced: false
+      es:
+        observations: 15756
+        introduced: false
+      fi:
+        observations: 1547
+        introduced: false
+      fo:
+        observations: 39
+        introduced: false
+      fr:
+        observations: 17433
+        introduced: false
+      gb:
+        observations: 45813
+        introduced: false
+      gg:
+        observations: 20
+        introduced: false
+      gr:
+        observations: 833
+        introduced: false
+      hr:
+        observations: 563
+        introduced: false
+      hu:
+        observations: 828
+        introduced: false
+      ie:
+        observations: 3478
+        introduced: false
+      im:
+        observations: 75
+        introduced: false
+      it:
+        observations: 9583
+        introduced: false
+      je:
+        observations: 51
+        introduced: false
+      lt:
+        observations: 464
+        introduced: false
+      lu:
+        observations: 1596
+        introduced: false
+      lv:
+        observations: 300
+        introduced: false
+      md:
+        observations: 34
+        introduced: false
+      me:
+        observations: 85
+        introduced: false
+      mk:
+        observations: 23
+        introduced: false
+      mt:
+        observations: 75
+        introduced: false
+      nl:
+        observations: 3219
+        introduced: false
+      'no':
+        observations: 1057
+        introduced: false
+      pl:
+        observations: 1608
+        introduced: false
+      pt:
+        observations: 5571
+        introduced: false
+      ro:
+        observations: 609
+        introduced: false
+      rs:
+        observations: 159
+        introduced: false
+      se:
+        observations: 1003
+        introduced: false
+      si:
+        observations: 495
+        introduced: false
+      sk:
+        observations: 321
+        introduced: false
+      ua:
+        observations: 2149
+        introduced: false
+  sp-000003:
+    inat_id: 55563
+    name: Bellis perennis
+    rank: species
+    family: Asteraceae
+    family_names:
+      fr: famille des composées
+      en: Sunflowers, Daisies, Asters, and Allies
+    order: Asterales
+    names:
+      fr: Pâquerette vivace
+      en: Lawn daisy
+    photos:
+    - id: 515847774
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) m.dolores paderne sa…, some rights reserved (CC BY-SA)
+    - id: 208767960
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 498715260
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Gianni Del Bufalo bygdb, some rights reserved (CC BY), uploaded
+        by Gianni Del Bufalo bygdb
+    wikidata: Q26158
+    gbif: 3117424
+    taxref: 85740
+    europe_observations: 112132
+    countries:
+      al:
+        observations: 116
+        introduced: false
+      at:
+        observations: 5629
+        introduced: false
+      ax:
+        observations: 36
+        introduced: false
+      ba:
+        observations: 96
+        introduced: false
+      be:
+        observations: 1722
+        introduced: false
+      bg:
+        observations: 105
+        introduced: false
+      by:
+        observations: 663
+        introduced: false
+      ch:
+        observations: 1651
+        introduced: false
+      cz:
+        observations: 17037
+        introduced: false
+      de:
+        observations: 11262
+        introduced: false
+      dk:
+        observations: 7518
+        introduced: false
+      ee:
+        observations: 271
+        introduced: false
+      es:
+        observations: 3892
+        introduced: false
+      fi:
+        observations: 735
+        introduced: false
+      fo:
+        observations: 109
+        introduced: false
+      fr:
+        observations: 6516
+        introduced: false
+      gb:
+        observations: 25595
+        introduced: false
+      gr:
+        observations: 258
+        introduced: false
+      hr:
+        observations: 1403
+        introduced: false
+      hu:
+        observations: 648
+        introduced: false
+      ie:
+        observations: 1198
+        introduced: false
+      im:
+        observations: 62
+        introduced: false
+      it:
+        observations: 6227
+        introduced: false
+      je:
+        observations: 28
+        introduced: false
+      lt:
+        observations: 1354
+        introduced: false
+      lu:
+        observations: 1858
+        introduced: false
+      lv:
+        observations: 368
+        introduced: false
+      me:
+        observations: 37
+        introduced: false
+      mk:
+        observations: 21
+        introduced: false
+      nl:
+        observations: 1955
+        introduced: false
+      'no':
+        observations: 251
+        introduced: false
+      pl:
+        observations: 3805
+        introduced: false
+      pt:
+        observations: 1407
+        introduced: false
+      ro:
+        observations: 521
+        introduced: false
+      rs:
+        observations: 300
+        introduced: false
+      se:
+        observations: 1462
+        introduced: false
+      si:
+        observations: 555
+        introduced: false
+      sk:
+        observations: 708
+        introduced: false
+      ua:
+        observations: 1927
+        introduced: false
+      xk:
+        observations: 21
+        introduced: false
+  sp-000004:
+    inat_id: 47553
+    name: Taxus baccata
+    rank: species
+    family: Taxaceae
+    family_names:
+      en: yew family
+    order: Pinales
+    names:
+      fr: If à baies
+      en: common yew
+    photos:
+    - id: 79446798
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded
+        by Douglas Goldman
+    - id: 69373138
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Florin Feneru, some rights reserved (CC BY), uploaded by Florin
+        Feneru
+    - id: 1203032
+      ext: ''
+      license: cc-by-sa
+      attribution: (c) Colin Meurk, some rights reserved (CC BY-SA), uploaded by Colin
+        Meurk
+    wikidata: Q179729
+    gbif: 5284517
+    taxref: 125816
+    europe_observations: 23307
+    countries:
+      at:
+        observations: 1032
+        introduced: false
+      ba:
+        observations: 23
+        introduced: false
+      be:
+        observations: 447
+        introduced: false
+      ch:
+        observations: 450
+        introduced: false
+      cz:
+        observations: 519
+        introduced: false
+      de:
+        observations: 3253
+        introduced: false
+      dk:
+        observations: 460
+        introduced: false
+      es:
+        observations: 1680
+        introduced: false
+      fr:
+        observations: 1493
+        introduced: false
+      gb:
+        observations: 9588
+        introduced: false
+      hr:
+        observations: 160
+        introduced: false
+      hu:
+        observations: 167
+        introduced: false
+      ie:
+        observations: 387
+        introduced: false
+      it:
+        observations: 827
+        introduced: false
+      lt:
+        observations: 33
+        introduced: false
+      lu:
+        observations: 98
+        introduced: false
+      nl:
+        observations: 287
+        introduced: false
+      'no':
+        observations: 106
+        introduced: false
+      pl:
+        observations: 337
+        introduced: false
+      pt:
+        observations: 98
+        introduced: false
+      ro:
+        observations: 97
+        introduced: false
+      rs:
+        observations: 32
+        introduced: false
+      se:
+        observations: 314
+        introduced: false
+      si:
+        observations: 89
+        introduced: false
+      sk:
+        observations: 138
+        introduced: false
+      ua:
+        observations: 563
+        introduced: false
+  sp-000005:
+    inat_id: 200942
+    name: Quercus petraea
+    rank: species
+    family: Fagaceae
+    family_names:
+      fr: Fagacées
+      en: beech family
+    order: Fagales
+    names:
+      fr: Chêne sessile
+      en: sessile oak
+    photos:
+    - id: 93312336
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved, uploaded by Stephen James McWilliam
+    wikidata: Q158608
+    gbif: 2880130
+    taxref: 116744
+    europe_observations: 6891
+    countries:
+      at:
+        observations: 539
+        introduced: false
+      ba:
+        observations: 28
+        introduced: false
+      be:
+        observations: 171
+        introduced: false
+      ch:
+        observations: 60
+        introduced: false
+      cz:
+        observations: 431
+        introduced: false
+      de:
+        observations: 866
+        introduced: false
+      dk:
+        observations: 87
+        introduced: false
+      es:
+        observations: 419
+        introduced: false
+      fr:
+        observations: 459
+        introduced: false
+      gb:
+        observations: 1630
+        introduced: false
+      hr:
+        observations: 79
+        introduced: false
+      hu:
+        observations: 94
+        introduced: false
+      ie:
+        observations: 199
+        introduced: false
+      it:
+        observations: 254
+        introduced: false
+      lu:
+        observations: 79
+        introduced: false
+      pl:
+        observations: 571
+        introduced: false
+      ro:
+        observations: 76
+        introduced: false
+      se:
+        observations: 101
+        introduced: false
+      si:
+        observations: 117
+        introduced: false
+      sk:
+        observations: 50
+        introduced: false
+      ua:
+        observations: 305
+        introduced: false

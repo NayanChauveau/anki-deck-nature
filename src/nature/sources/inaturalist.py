@@ -1,0 +1,123 @@
+"""Client iNaturalist : taxons (noms, rangs, ancêtres, photos) et comptes d'espèces par lieu."""
+
+from collections.abc import Iterable, Sequence
+from dataclasses import dataclass
+from typing import Protocol
+
+from nature.sources.http import Transport
+
+API = "https://api.inaturalist.org/v1"
+ALLOWED_LICENSES = frozenset({"cc0", "cc-by", "cc-by-sa"})
+PHOTO_BUCKET = "https://inaturalist-open-data.s3.amazonaws.com/photos"
+TAXA_BATCH = 30
+COUNTS_BATCH = 100
+
+
+@dataclass(frozen=True)
+class InatPhoto:
+    id: int
+    ext: str
+    license: str  # "" quand la photo est tous droits réservés
+    attribution: str
+
+
+@dataclass(frozen=True)
+class InatTaxon:
+    id: int
+    name: str
+    rank: str
+    is_active: bool
+    synonym_ids: tuple[int, ...]
+    common_name: str | None
+    ancestors: tuple[tuple[str, str, int, str | None], ...]  # (rang, nom latin, id, nom commun)
+    photos: tuple[InatPhoto, ...]
+
+
+class PhotoRef(Protocol):
+    """Toute photo identifiée par id et extension (InatPhoto ou photo du catalogue)."""
+
+    @property
+    def id(self) -> int: ...
+
+    @property
+    def ext(self) -> str: ...
+
+
+def photo_url(photo: PhotoRef, size: str = "medium") -> str:
+    return f"{PHOTO_BUCKET}/{photo.id}/{size}.{photo.ext}"
+
+
+def photo_page(photo: PhotoRef) -> str:
+    return f"https://www.inaturalist.org/photos/{photo.id}"
+
+
+def _photo(raw: dict) -> InatPhoto:
+    ext = raw["url"].rsplit(".", 1)[-1].split("?")[0]  # casse conservée : les clés S3 la respectent
+    return InatPhoto(
+        id=raw["id"],
+        ext=ext,
+        license=(raw.get("license_code") or "").lower(),
+        attribution=raw.get("attribution") or "",
+    )
+
+
+def _taxon(raw: dict) -> InatTaxon:
+    return InatTaxon(
+        id=raw["id"],
+        name=raw["name"],
+        rank=raw["rank"],
+        is_active=raw.get("is_active", True),
+        synonym_ids=tuple(raw.get("current_synonymous_taxon_ids") or ()),
+        common_name=raw.get("preferred_common_name"),
+        ancestors=tuple(
+            (a["rank"], a["name"], a["id"], a.get("preferred_common_name"))
+            for a in raw.get("ancestors") or ()
+        ),
+        photos=tuple(
+            _photo(tp["photo"]) for tp in raw.get("taxon_photos") or () if tp.get("photo")
+        ),
+    )
+
+
+def _batches(items: Sequence[int], size: int) -> Iterable[Sequence[int]]:
+    for start in range(0, len(items), size):
+        yield items[start : start + size]
+
+
+class Inat:
+    def __init__(self, transport: Transport):
+        self._transport = transport
+
+    def taxa(self, ids: Sequence[int], locale: str) -> dict[int, InatTaxon]:
+        found: dict[int, InatTaxon] = {}
+        for batch in _batches(list(ids), TAXA_BATCH):
+            joined = ",".join(str(i) for i in batch)
+            data = self._transport.get_json(f"{API}/taxa/{joined}", {"locale": locale})
+            for raw in data["results"]:
+                found[raw["id"]] = _taxon(raw)
+        return found
+
+    def species_counts(
+        self,
+        *,
+        place_id: int,
+        taxon_ids: Sequence[int],
+        introduced: bool | None = None,
+        per_page: int = 500,
+    ) -> dict[int, int]:
+        counts: dict[int, int] = {}
+        for batch in _batches(list(taxon_ids), COUNTS_BATCH):
+            params: dict[str, str | int] = {
+                "place_id": place_id,
+                "taxon_id": ",".join(str(i) for i in batch),
+                "quality_grade": "research",
+                "captive": "false",
+                "rank": "species",
+                "per_page": per_page,
+            }
+            if introduced:
+                params["introduced"] = "true"
+            data = self._transport.get_json(f"{API}/observations/species_counts", params)
+            for row in data["results"]:
+                counts[row["taxon"]["id"]] = row["count"]
+        return counts

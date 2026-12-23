@@ -1,0 +1,12 @@
+# Europe est la seule région ; ses pays servent à lister où vit l'espèce.
+regions:
+  - id: europe
+    name: { fr: "Europe", en: "Europe" }
+    inat_place_id: 97391
+    countries:
+      - code: fr
+        name: { fr: "France", en: "France" }
+        inat_place_id: 6753
+      - code: be
+        name: { fr: "Belgique", en: "Belgium" }
+        inat_place_id: 7008

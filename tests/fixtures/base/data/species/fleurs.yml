@@ -1,0 +1,13 @@
+species:
+  - id: sp-000002
+    inat_taxon: 55563
+    level: 2
+    region: europe
+    group: fleurs
+    toxicity:
+      parts: { fr: "Feuilles", en: "Leaves" }
+      targets: [dogs]
+      severity: irritant
+      text: { fr: "Irritation légère.", en: "Mild irritation." }
+      sources:
+        - { title: "Exemple", url: "https://example.org/paquerette" }

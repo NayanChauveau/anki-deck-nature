@@ -1,0 +1,35 @@
+name: CI
+"on":
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.9.4'
+          enable-cache: true
+      - run: uv sync --frozen --extra dev --python 3.13
+      - run: make check
+      - name: Set the Engrami deck version
+        run: |
+          committed="$(TZ=UTC git show -s --format=%cd --date=format-local:%Y-%m-%dT%H:%M:%SZ HEAD)"
+          echo "ENGRAMI_VERSION=${committed}+${GITHUB_SHA::7}" >> "$GITHUB_ENV"
+      - run: make build
+      # Check only: this workflow never publishes and has no access to the Engrami token.
+      - name: Check the Engrami deck
+        uses: NayanChauveau/engrami/action@v0
+        with:
+          command: check
+          path: dist/engrami
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nature
+          path: |
+            dist/*.apkg
+            build/preview/

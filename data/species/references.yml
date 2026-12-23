@@ -1,0 +1,5 @@
+# Espèces de référence : sosies hors du deck, sans niveau, région ni groupe (spec § 6.5).
+species:
+  - id: sp-000005
+    inat_taxon: 200942 # Quercus petraea, sosie de Quercus robur (sp-000001)
+    role: reference

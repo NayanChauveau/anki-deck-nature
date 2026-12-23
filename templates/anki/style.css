@@ -1,0 +1,19 @@
+.card {
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background: #f4f6f1;
+  color: #22281f;
+  text-align: center;
+}
+.nightMode.card, .night_mode .card { background: #1b1f19; color: #e6eadf; }
+.nt-card { max-width: 800px; margin: 0 auto; padding: 12px; }
+h1 { font-size: 22px; font-weight: 600; margin: 4px 0 12px; }
+.photos img, .details img {
+  max-width: 100%; max-height: 55vh; object-fit: contain; border-radius: 6px;
+}
+.photos .two { display: flex; gap: 10px; justify-content: center; align-items: center; }
+.photos .two img { max-width: calc(50% - 5px); max-height: 45vh; }
+.answer { font-size: 26px; font-weight: 600; margin: 16px 0 8px; color: #2f6b2f; }
+.nightMode .answer, .night_mode .answer { color: #8fd08f; }
+.details { font-size: 17px; line-height: 1.55; }
+.small { font-size: 12px; opacity: .7; margin-top: 10px; line-height: 1.5; }
+.small a { color: inherit; word-break: break-all; }

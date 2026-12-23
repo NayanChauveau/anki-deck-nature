@@ -1,0 +1,18 @@
+{
+ "params": {
+  "captive": "false",
+  "introduced": "true",
+  "per_page": 500,
+  "place_id": 6753,
+  "quality_grade": "research",
+  "rank": "species",
+  "taxon_id": "56133,55563,13094"
+ },
+ "response": {
+  "page": 1,
+  "per_page": 500,
+  "results": [],
+  "total_results": 0
+ },
+ "url": "https://api.inaturalist.org/v1/observations/species_counts"
+}

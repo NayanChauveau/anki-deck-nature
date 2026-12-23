@@ -1,0 +1,18 @@
+species:
+  - id: sp-000002
+    inat_taxon: 13094 # Erithacus rubecula
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Face et poitrine orange, bordées de gris clair.\nDessus brun olive, ventre blanchâtre.\nLe jeune n'a pas d'orange : il est brun, tacheté de chamois."
+      en: "Orange face and breast, edged with pale grey.\nOlive-brown upperparts, whitish belly.\nJuveniles have no orange: they are brown, spotted with buff."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens]
+      text:
+        fr: "Niche surtout en forêt de feuillus ou mixte, dans les haies boisées et les parcs ; en hiver, beaucoup gagnent les jardins et les villes."
+        en: "Breeds mostly in broadleaf or mixed woodland, wooded hedges and parks; in winter many move into gardens and towns."
+      sources:
+        - { title: "Oiseaux.net : Rougegorge familier", url: "https://www.oiseaux.net/oiseaux/rougegorge.familier.html" }
+        - { title: "RSPB : Robin", url: "https://www.rspb.org.uk/birds-and-wildlife/robin" }
