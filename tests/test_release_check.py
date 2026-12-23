@@ -103,6 +103,14 @@ def test_conforming_stub_world_has_no_problem():
     assert report.checked == {"species": 1, "photos": 1, "sources": 1}
 
 
+def test_progress_reports_taxons_photos_and_sources():
+    lines: list[str] = []
+    base = one_species_base()
+    catalog = stub_catalog(StubTransport(), base)
+    release_check(base, catalog, StubTransport(), lines.append)
+    assert lines == ["taxons 1/1…", "photos 1/1…", "sources 1/1…"]
+
+
 def test_inactive_taxon_is_blocking():
     report = run(StubTransport(is_active=False, current_synonymous_taxon_ids=[99]))
     assert kinds(report) == ["taxon-inactive"]

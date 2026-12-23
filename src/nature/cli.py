@@ -141,6 +141,11 @@ def cmd_review(args) -> int:
 
 
 def cmd_approve(args) -> int:
+    if not sys.stdin.isatty():
+        raise ValueError(
+            "approve-toxicity doit être tapée par Nayan dans un terminal, "
+            "jamais depuis un script ni un agent"
+        )
     if not args.by.strip():
         raise ValueError("--by ne peut pas être vide")
     approve_toxicity(args.root, args.species_id, args.by, date.today(), expected_hash=args.hash)
@@ -159,7 +164,9 @@ def cmd_new_id(args) -> int:
 def cmd_release_check(args) -> int:
     base = load_base(args.root)
     catalog = _catalog(args.root, base)
-    report = release_check(base, catalog, TRANSPORT_FACTORY())
+    report = release_check(
+        base, catalog, TRANSPORT_FACTORY(), lambda line: print(line, file=sys.stderr, flush=True)
+    )
     write_report(report, args.root / "build" / "release")
     for problem in report.problems:
         level = "BLOQUANT" if problem.blocking else "avertissement"

@@ -1,6 +1,7 @@
 """Contrôles de release : ce que disent aujourd'hui iNaturalist, TAXREF et les sources."""
 
 import json
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -26,6 +27,7 @@ BLOCKING = frozenset(
 # alors d'iNaturalist. À corriger dans Wikidata ou par un `names.fr` dans la fiche.
 WARNING = frozenset({"countries-changed", "french-name-differs", "taxref-missing"})
 HEAD_REFUSED = (403, 405)
+SOURCES_PER_LINE = 10
 
 
 @dataclass(frozen=True)
@@ -78,8 +80,15 @@ def _failed(species_id: str, error: NetworkError) -> Problem:
     return Problem(species_id, "check-failed", str(error))
 
 
-def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
-    """Contrôle chaque espèce ; une panne d'une source donne `check-failed`, jamais un arrêt."""
+def release_check(
+    base: Base,
+    catalog: Catalog,
+    transport: Transport,
+    progress: Callable[[str], None] = lambda line: None,
+) -> Report:
+    """Contrôle chaque espèce ; une panne d'une source donne `check-failed`, jamais un arrêt.
+
+    `progress` reçoit une ligne par lot de taxons, de photos et de sources."""
     absent = sorted(s.id for s in base.species if s.id not in catalog.taxa)
     if absent:
         raise ValueError(f"{', '.join(absent)} : absente du catalogue, lancer make fetch")
@@ -90,6 +99,7 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
     sources_checked = 0
     failed: set[str] = set()  # espèces dont un contrôle propre n'a pas abouti
     healthy = []  # espèces dont le taxon est valide : les contrôles suivants ont un sens
+    photos_total = sum(len(catalog.taxa[s.id].photos) for s in species)
 
     for start in range(0, len(species), TAXA_BATCH):
         batch = species[start : start + TAXA_BATCH]
@@ -134,6 +144,8 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             if head_errors:
                 problems.append(Problem(s.id, "check-failed", " ; ".join(head_errors)))
                 failed.add(s.id)
+        progress(f"taxons {min(start + TAXA_BATCH, len(species))}/{len(species)}…")
+        progress(f"photos {photos_checked}/{photos_total}…")
 
     if healthy:
         taxon_of = {s.id: s.inat_taxon for s in base.species}
@@ -165,7 +177,9 @@ def release_check(base: Base, catalog: Catalog, transport: Transport) -> Report:
             problems.append(Problem(s.id, "french-name-differs", f"{old.names.get('fr')} → {name}"))
 
     urls = _source_urls(base)
-    for url, species_id in urls.items():
+    for number, (url, species_id) in enumerate(urls.items(), 1):
+        if number % SOURCES_PER_LINE == 0 or number == len(urls):
+            progress(f"sources {number}/{len(urls)}…")
         try:
             status = _source_status(transport, url)
         except NetworkError as error:

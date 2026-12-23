@@ -69,7 +69,7 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
   (`make review`), puis lance
   `uv run nature approve-toxicity <sp-id> --hash <empreinte affichée> --by Nayan` et passe la
   fiche en `reviewed`. Une toxicité modifiée après validation repasse en attente. Aucun agent ne
-  lance `approve-toxicity`.
+  lance `approve-toxicity` : la commande refuse de s'exécuter hors d'un terminal interactif.
 
 ## Publier
 

@@ -108,6 +108,26 @@ def test_review_writes_the_page_and_lists_pending(root, capsys):
     assert "en attente" in capsys.readouterr().out
 
 
+@pytest.fixture(autouse=True)
+def terminal(monkeypatch):
+    """Par défaut, l'entrée est un terminal : approve-toxicity l'exige."""
+    monkeypatch.setattr(cli.sys.stdin, "isatty", lambda: True, raising=False)
+
+
+def test_approve_toxicity_refuses_outside_a_terminal(root, monkeypatch, capsys):
+    monkeypatch.setattr(cli.sys.stdin, "isatty", lambda: False, raising=False)
+    base = load_base(root)
+    target = next(s for s in base.species if s.toxicity and s.id not in base.toxicity_reviews)
+    from nature.base.review import toxicity_hash
+
+    digest = toxicity_hash(target.toxicity)[:12]
+    code = run("approve-toxicity", target.id, "--hash", digest, "--by", "Nayan", "--root", root)
+    assert code == 1
+    err = capsys.readouterr().err
+    assert err.startswith("Erreur : ") and "Nayan" in err and "terminal" in err
+    assert target.id not in load_base(root).toxicity_reviews
+
+
 @pytest.mark.parametrize("missing", ["--hash", "--by"])
 def test_approve_toxicity_requires_hash_and_by(root, missing):
     args = {"--hash": "abcdef123456", "--by": "Nayan"}
@@ -144,15 +164,23 @@ def test_release_check_with_recorded_transport(root, monkeypatch):
     assert (root / "build" / "release" / "release-report.md").is_file()
 
 
+def test_release_check_prints_progress_lines_to_stderr(root, monkeypatch, capsys):
+    base = with_reachable_sources(load_base(root), OK_URL)
+    monkeypatch.setattr(cli, "load_base", lambda _root: base)
+    assert run("release-check", "--root", root) == 0
+    err = capsys.readouterr().err
+    assert "taxons " in err and "photos " in err and "sources " in err
+
+
 def test_release_check_blocking_problem_exits_1(root, monkeypatch):
     base = with_reachable_sources(load_base(root), OK_URL)
     monkeypatch.setattr(cli, "load_base", lambda _root: base)
     real = release_check
 
-    def broken(base, catalog, transport):
+    def broken(base, catalog, transport, progress):
         first = next(iter(catalog.taxa.values()))
         first.name = "Renamed taxon"
-        return real(base, catalog, transport)
+        return real(base, catalog, transport, progress)
 
     monkeypatch.setattr(cli, "release_check", broken)
     assert run("release-check", "--root", root) == 1
