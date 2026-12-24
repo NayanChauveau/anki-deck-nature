@@ -181,3 +181,32 @@ def test_photos_accept_plain_ids_and_pinned_observation_photos():
     assert species.photos == [5, ObservationPhoto(observation=7, photo=70)]
     with pytest.raises(ValidationError):
         Species.model_validate({"id": "sp-000001", "inat_taxon": 1, "photos": [{"observation": 7}]})
+
+
+@pytest.mark.parametrize(
+    ("extra", "field"),
+    [
+        ("    native_in: [fr, no]\n", "native_in"),
+        ("    countries:\n      exclude: [no]\n", "countries.exclude"),
+        ("    countries:\n      include: [fr, no]\n", "countries.include"),
+    ],
+)
+def test_unquoted_no_in_a_country_list_is_explained(tmp_path, extra, field):
+    root = tmp_path / "base"
+    shutil.copytree(FIXTURE, root)
+    path = root / "data" / "species" / "arbres.yml"
+    path.write_text(path.read_text() + extra)
+    with pytest.raises(BaseError) as error:
+        load_base(root)
+    message = str(error.value)
+    assert message.startswith("species/arbres.yml: fiche sp-000001")
+    assert field in message
+    assert 'mettre les codes pays entre guillemets ("no" = Norvège)' in message
+
+
+def test_quoted_no_is_a_valid_country_code(tmp_path):
+    root = tmp_path / "base"
+    shutil.copytree(FIXTURE, root)
+    path = root / "data" / "species" / "arbres.yml"
+    path.write_text(path.read_text() + '    native_in: ["no"]\n')
+    assert load_base(root).species_by_id()["sp-000001"].native_in == ["no"]

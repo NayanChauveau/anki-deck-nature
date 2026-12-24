@@ -43,6 +43,23 @@ def _validate[T](adapter: TypeAdapter[T], raw, label: str) -> T:
         raise BaseError(f"{label}: {exc}") from exc
 
 
+def _check_country_codes(raw_species, label: str) -> None:
+    """YAML lit `no` (Norvège) non quoté comme le booléen faux : message clair, fiche nommée."""
+    for entry in raw_species if isinstance(raw_species, list) else ():
+        if not isinstance(entry, dict):
+            continue
+        countries = entry.get("countries")
+        lists = {"native_in": entry.get("native_in")}
+        if isinstance(countries, dict):
+            lists |= {f"countries.{k}": countries.get(k) for k in ("exclude", "include")}
+        for field, codes in lists.items():
+            if isinstance(codes, list) and any(isinstance(c, bool) for c in codes):
+                raise BaseError(
+                    f"{label}: fiche {entry.get('id', '?')}, {field} : un code pays vaut un "
+                    'booléen YAML — mettre les codes pays entre guillemets ("no" = Norvège)'
+                )
+
+
 def _read_ids(path: Path) -> frozenset[str]:
     if not path.exists():
         return frozenset()
@@ -61,6 +78,7 @@ def load_base(root: Path) -> Base:
     for path in sorted((data / "species").glob("*.yml")):
         label = f"species/{path.name}"
         raw = _read_mapping(path, label)
+        _check_country_codes(raw.get("species", []), label)
         species.extend(_validate(TypeAdapter(list[Species]), raw.get("species", []), label))
 
     reviews_raw = _read_mapping(data / "toxicity-reviews.yml", "toxicity-reviews.yml")

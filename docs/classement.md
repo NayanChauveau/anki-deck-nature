@@ -25,6 +25,8 @@ Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règ
 
 ### Correction éditoriale : `countries`
 
+Piège YAML : `no` (Norvège) non quoté est lu comme le booléen faux. Dans `native_in` et `countries.exclude/include`, écrire les codes entre guillemets (`"no"`) ; le chargement refuse sinon, en nommant le fichier et la fiche.
+
 Une fiche peut corriger la liste calculée : `countries: {exclude: [codes], include: [codes]}` (les deux listes sont facultatives). `exclude` retire des pays de la liste ; `include` en ajoute (un pays ajouté sans présence chez iNaturalist reçoit 0 observation, et n'est « introduit » que si les données le disent, `native_in` l'emportant toujours). Les codes doivent exister dans la région de l'espèce et ne peuvent figurer dans les deux listes. La correction s'applique là où le catalogue est construit (`make fetch`) et dans la comparaison de `make release-check` (pas de faux `countries-changed`). `make recountry` la réapplique à `data/catalog.yml` hors ligne (avec `native_in` : un drapeau « introduite » sur un pays listé devient faux), depuis les comptes déjà stockés ; si on retire une exclusion, il faut un `make fetch`, car les pays écartés ne sont pas gardés. `make validate` signale « catalogue périmé, lancer make fetch » quand le catalogue ne correspond pas aux corrections.
 
 ## Lot de candidats
