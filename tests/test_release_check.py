@@ -125,6 +125,37 @@ def test_progress_reports_taxons_photos_and_sources():
     assert lines == ["taxons 1/1…", "photos 1/1…", "sources 1/1…"]
 
 
+def test_progress_is_printed_for_a_failed_taxa_batch_too():
+    class Down(StubTransport):
+        def get_json(self, url, params=None, headers=None, retries=None):
+            if "/taxa/" in url:
+                raise NetworkError("taxa : down")
+            return super().get_json(url, params, headers, retries)
+
+    lines: list[str] = []
+    base = one_species_base()
+    catalog = stub_catalog(StubTransport(), base)
+    release_check(base, catalog, Down(), lines.append)
+    assert lines == ["taxons 1/1…", "photos 0/1…", "sources 1/1…"]
+
+
+def test_sources_progress_comes_after_each_check_even_a_failed_one():
+    events: list[str] = []
+
+    class Flaky(StubTransport):
+        def head(self, url):
+            if url == OK_URL:
+                events.append("check")
+                raise NetworkError("source down")
+            return super().head(url)
+
+    base = one_species_base()
+    catalog = stub_catalog(StubTransport(), base)
+    release_check(base, catalog, Flaky(), lambda line: events.append(line))
+    sources = [i for i, e in enumerate(events) if e.startswith("sources")]
+    assert sources and events[sources[0] - 1] == "check"
+
+
 def test_inactive_taxon_is_blocking():
     report = run(StubTransport(is_active=False, current_synonymous_taxon_ids=[99]))
     assert kinds(report) == ["taxon-inactive"]

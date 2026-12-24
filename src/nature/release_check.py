@@ -131,6 +131,10 @@ def release_check(
     healthy = []  # espèces dont le taxon est valide : les contrôles suivants ont un sens
     photos_total = sum(len(catalog.taxa[s.id].photos) for s in species)
 
+    def taxa_progress(start: int) -> None:
+        progress(f"taxons {min(start + TAXA_BATCH, len(species))}/{len(species)}…")
+        progress(f"photos {photos_checked}/{photos_total}…")
+
     for start in range(0, len(species), TAXA_BATCH):
         batch = species[start : start + TAXA_BATCH]
         try:
@@ -138,6 +142,7 @@ def release_check(
         except NetworkError as error:
             problems += [_failed(s.id, error) for s in batch]
             failed.update(s.id for s in batch)
+            taxa_progress(start)
             continue
         observation_photos, observation_failed = _observation_photos(inat, batch, catalog)
         for s in batch:
@@ -185,8 +190,7 @@ def release_check(
             if head_errors:
                 problems.append(Problem(s.id, "check-failed", " ; ".join(head_errors)))
                 failed.add(s.id)
-        progress(f"taxons {min(start + TAXA_BATCH, len(species))}/{len(species)}…")
-        progress(f"photos {photos_checked}/{photos_total}…")
+        taxa_progress(start)
 
     if healthy:
         taxon_of = {s.id: s.inat_taxon for s in base.species}
@@ -219,16 +223,16 @@ def release_check(
 
     urls = _source_urls(base)
     for number, (url, species_id) in enumerate(urls.items(), 1):
-        if number % SOURCES_PER_LINE == 0 or number == len(urls):
-            progress(f"sources {number}/{len(urls)}…")
         try:
             status = _source_status(transport, url)
         except NetworkError as error:
             problems.append(_failed(species_id, error))
-            continue
-        sources_checked += 1
-        if not 200 <= status < 400:
-            problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
+        else:
+            sources_checked += 1
+            if not 200 <= status < 400:
+                problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
+        if number % SOURCES_PER_LINE == 0 or number == len(urls):
+            progress(f"sources {number}/{len(urls)}…")
 
     checked = {
         "species": len(species) - len(failed),
