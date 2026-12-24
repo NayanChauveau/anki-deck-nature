@@ -22,6 +22,7 @@ from nature.base.models import (
 )
 from nature.fetch import (
     COMMON_THRESHOLD,
+    RELATIVE_SHARE,
     FetchError,
     fetch_catalog,
     load_catalog,
@@ -38,8 +39,9 @@ ROBUR = "sp-000001"
 class StubTransport:
     """Answers the iNaturalist, Wikidata and TAXREF calls of fetch_catalog from plain dicts."""
 
-    def __init__(self, taxa, counts=None, observations=None, by_id=None):
+    def __init__(self, taxa, counts=None, observations=None, by_id=None, totals=None):
         self.taxa = taxa  # inat id -> raw /taxa result
+        self.totals = totals or {}  # place -> research-grade observations, all taxa
         self.by_id = by_id or {}  # observation id -> raw /observations/<id> result
         self.observations = observations or {}  # taxon id -> raw /observations results
         self.counts = counts or {}  # (place, introduced) -> {taxon id: count}
@@ -50,6 +52,10 @@ class StubTransport:
         if "/taxa/" in url:
             ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
             return {"results": [self.taxa[i] for i in ids]}
+        if url.endswith("/v1/observations") and params.get("per_page") == 0:
+            assert "taxon_id" not in params
+            assert (params["quality_grade"], params["captive"]) == ("research", "false")
+            return {"total_results": self.totals.get(params["place_id"], 1_000_000)}
         last = url.rsplit("/", 1)[-1]
         if "/observations/" in url and last.replace(",", "").isdigit():
             ids = [int(i) for i in last.split(",")]
@@ -370,7 +376,11 @@ def test_taxref_id_unknown_to_taxref_falls_back_to_the_inat_name():
 
 
 def observation_calls(stub):
-    return [params for url, params in stub.calls if url.endswith("/v1/observations")]
+    return [
+        params
+        for url, params in stub.calls
+        if url.endswith("/v1/observations") and params.get("per_page") != 0
+    ]
 
 
 def test_observation_photos_complete_missing_taxon_photos():
@@ -502,3 +512,44 @@ def test_pinned_photo_problems_name_the_fiche(raw, reason):
     stub = pinned_stub(raw)
     with pytest.raises(FetchError, match=rf"sp-000001.*observation 7.*{reason}"):
         fetch_catalog(one_species_base(photos=[pinned(7, 70)]), stub, TODAY)
+
+
+def test_country_totals_are_one_bounded_request_per_country_and_cached():
+    counts = {(97391, False): {1: 500}, (6753, False): {1: 100}, (7008, False): {1: 100}}
+    stub = StubTransport({1: raw_taxon()}, counts)
+    fetch_catalog(one_species_base(), stub, TODAY)
+    totals = [p for u, p in stub.calls if u.endswith("/v1/observations") and p["per_page"] == 0]
+    assert sorted(p["place_id"] for p in totals) == [6753, 7008]
+
+
+def test_a_heavily_observed_species_with_a_tiny_share_is_not_tagged_in_that_country():
+    # 2000 of France's 100000 observations vs 25 of Belgium's 1000000: 0.00255 of the best share
+    counts = {(97391, False): {1: 2025}, (6753, False): {1: 2000}, (7008, False): {1: 25}}
+    stub = StubTransport({1: raw_taxon()}, counts, totals={6753: 100_000, 7008: 1_000_000})
+    taxon = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR]
+    assert set(taxon.countries) == {"fr"}
+
+
+def test_a_species_common_everywhere_stays_tagged_in_a_low_effort_country():
+    counts = {(97391, False): {1: 3030}, (6753, False): {1: 3000}, (7008, False): {1: 30}}
+    stub = StubTransport({1: raw_taxon()}, counts, totals={6753: 1_000_000, 7008: 5_000})
+    taxon = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR]
+    assert set(taxon.countries) == {"fr", "be"}
+
+
+def test_the_relative_share_threshold_is_a_twentieth_of_the_best_country():
+    assert RELATIVE_SHARE == 0.05
+    # France holds 100 of 1000 (0.1): Belgium needs a share of 0.005, i.e. 25 of 5000
+    totals = {6753: 1_000, 7008: 5_000}
+    for belgium, expected in ((30, {"fr", "be"}), (20, {"fr"})):
+        counts = {(97391, False): {1: 100 + belgium}, (6753, False): {1: 100}}
+        counts[(7008, False)] = {1: belgium}
+        stub = StubTransport({1: raw_taxon()}, counts, totals=totals)
+        taxon = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR]
+        assert set(taxon.countries) == expected
+
+
+def test_a_country_without_observations_is_never_common():
+    counts = {(97391, False): {1: 100}, (6753, False): {1: 100}, (7008, False): {1: 50}}
+    stub = StubTransport({1: raw_taxon()}, counts, totals={7008: 0})
+    assert set(fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR].countries) == {"fr"}

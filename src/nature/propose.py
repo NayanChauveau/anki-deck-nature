@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from nature.base.models import Base
-from nature.fetch import COMMON_THRESHOLD
+from nature.fetch import common_countries
 from nature.sources.http import Transport
 from nature.sources.inaturalist import Inat
 
@@ -69,12 +69,7 @@ def propose(
         counts = inat.species_counts(place_id=region.inat_place_id, taxon_ids=missing)
         europe.update({i: counts.get(i, 0) for i in missing})
     top = pool + missing
-    common = dict.fromkeys(top, 0)
-    for country in region.countries:
-        counts = inat.species_counts(place_id=country.inat_place_id, taxon_ids=top)
-        for taxon_id, n in counts.items():
-            if n >= COMMON_THRESHOLD:
-                common[taxon_id] += 1
+    common = {i: len(countries) for i, countries in common_countries(inat, region, top).items()}
     taxa = inat.taxa(top, "fr")
     known = {s.inat_taxon: s.id for s in base.species}
     candidates = [

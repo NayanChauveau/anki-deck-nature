@@ -6,8 +6,19 @@
 
 `score = pays courants × log10(1 + observations en Europe)`
 
-- Un pays est « courant » pour une espèce quand iNaturalist y compte au moins 20 observations de qualité recherche (seuil `COMMON_THRESHOLD`).
+- Un pays est « courant » pour une espèce quand les deux conditions suivantes sont vraies (voir « Pays courants » plus bas) : au moins 20 observations de qualité recherche (seuil `COMMON_THRESHOLD`), et une part des observations du pays au moins égale à 5 % (`RELATIVE_SHARE`) de sa part dans son meilleur pays.
 - Les observations en Europe viennent de la région entière, hors individus captifs.
+
+## Pays courants
+
+Le seuil de 20 observations seul compte aussi les pays qui observent énormément : la corneille mantelée, très présente à l'est, se retrouvait « courante » en France, en Espagne ou aux Pays-Bas, où quelques individus suffisent à dépasser 20 observations. La règle tient donc compte de l'effort d'observation du pays.
+
+Pour une espèce et un pays :
+
+- `part = observations de l'espèce dans le pays / observations du pays`, où le total du pays est le nombre d'observations de qualité recherche, non captives, **tous taxons confondus** ;
+- le pays est courant si `observations ≥ COMMON_THRESHOLD` (20) **et** `part ≥ RELATIVE_SHARE (0,05) × meilleure part`, la meilleure part étant la plus grande part de l'espèce parmi les pays de la région.
+
+Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règle ; `make fetch`, `make propose` et `make release-check` l'utilisent, sans duplication. Les totaux des pays coûtent une requête par pays (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, lecture de `total_results`), faite une seule fois par exécution. Un pays sans aucune observation n'est jamais courant.
 
 ## Lot de candidats
 
@@ -25,7 +36,7 @@ groupées :
 - 1 pour le haut de la région ;
 - N pour les hauts par pays (`taxon_id` = taxons du groupe, `per_page` = `per_country`) ;
 - ⌈E / 100⌉ pour les totaux Europe des espèces ajoutées ;
-- N × ⌈P / 100⌉ pour compter les pays courants ;
+- N × ⌈P / 100⌉ pour compter les pays courants, plus N pour les totaux des pays ;
 - ⌈P / 30⌉ pour les noms.
 
 Avec 50 pays environ et P de l'ordre de 500, cela fait quelques centaines de requêtes : compter

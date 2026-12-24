@@ -185,3 +185,20 @@ def test_photo_attribution_whitespace_is_normalised():
     raw_attr = " (c) A\n  B,\t\nC "
     raw = {"id": 1, "url": "x/square.jpg", "license_code": "cc-by", "attribution": raw_attr}
     assert _photo(raw).attribution == "(c) A B, C"
+
+
+def test_country_total_is_one_cached_request_without_taxon_filter():
+    class Totals(SpyTransport):
+        def get_json(self, url, params=None, headers=None, retries=None):
+            self.calls.append((url, dict(params or {})))
+            return {"total_results": 1234, "results": []}
+
+    spy = Totals()
+    client = Inat(spy)
+    assert client.country_total(6753) == 1234 and client.country_total(6753) == 1234
+    assert spy.calls == [
+        (
+            "https://api.inaturalist.org/v1/observations",
+            {"place_id": 6753, "quality_grade": "research", "captive": "false", "per_page": 0},
+        )
+    ]

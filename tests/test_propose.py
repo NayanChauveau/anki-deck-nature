@@ -42,6 +42,7 @@ class StubTransport:
         for n in range(10):
             self.counts[100 + n] = {WIDE: 100}
         self.counts[100][LOCAL] = 100_000
+        self.totals = {}  # place -> all research-grade observations; default: same everywhere
         self.names = {
             WIDE: ("Quercus robur", "Chêne pédonculé"),
             LOCAL: ("Pinus local", None),
@@ -50,6 +51,8 @@ class StubTransport:
 
     def get_json(self, url, params=None, headers=None, retries=None):
         self.calls.append((url, params))
+        if url.endswith("/v1/observations") and params["per_page"] == 0:
+            return {"total_results": self.totals.get(params["place_id"], 1_000_000)}
         if "species_counts" in url:
             wanted = {int(i) for i in str(params["taxon_id"]).split(",")}
             rows = self.counts[params["place_id"]]
@@ -99,6 +102,20 @@ def test_threshold_decides_common_countries():
     stub.counts[100][WIDE] = COMMON_THRESHOLD - 1
     result = propose(make_base(), stub, "europe", "arbres")
     assert result[0].common_countries == 9
+
+
+def test_country_with_a_tiny_share_of_the_species_is_not_common():
+    stub = StubTransport()
+    stub.totals = {105: 1_000_000_000}  # WIDE: 100 of 1e9 there (1e-7), 100 of 1e6 elsewhere (1e-4)
+    result = {c.inat_id: c for c in propose(make_base(), stub, "europe", "arbres")}
+    assert result[WIDE].common_countries == 9
+
+
+def test_country_totals_are_requested_once_per_country():
+    stub = StubTransport()
+    propose(make_base(), stub, "europe", "arbres", per_country=5)
+    totals = [p["place_id"] for u, p in stub.calls if p.get("per_page") == 0]
+    assert sorted(totals) == list(range(100, 110))
 
 
 def test_species_id_filled_when_already_in_base():

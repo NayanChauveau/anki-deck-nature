@@ -31,6 +31,9 @@ from nature.sources.taxref import TaxrefMissing, french_name
 from nature.sources.wikidata import ExternalIds, external_ids
 
 COMMON_THRESHOLD = 20  # observations minimales pour qu'un pays compte comme lieu de vie courant
+# Part minimale de la part de l'espèce dans les observations du pays, relative à sa part dans
+# son meilleur pays : écarte les pays où elle n'est vue que parce qu'on y observe beaucoup.
+RELATIVE_SHARE = 0.05
 PHOTOS_PER_TAXON = 2
 LANGS = ("fr", "en")
 HEADER = "# Généré par make fetch le {day}. Ne pas modifier à la main.\n"
@@ -176,6 +179,34 @@ def _regions_of(base: Base) -> dict[str, list[Region]]:
     return result
 
 
+def common_countries(
+    inat: Inat, region: Region, taxon_ids: Sequence[int]
+) -> dict[int, dict[str, int]]:
+    """Pays courants de chaque taxon : {taxon: {code du pays: observations}}.
+
+    Un pays est courant quand le taxon y a au moins COMMON_THRESHOLD observations et que sa part
+    des observations du pays (observations research-grade non captives, tous taxons) vaut au moins
+    RELATIVE_SHARE fois sa part dans son meilleur pays de la région. Règle unique, partagée par
+    fetch, propose et release-check ; les totaux des pays sont demandés une fois par `Inat`."""
+    seen = {
+        c.code: inat.species_counts(place_id=c.inat_place_id, taxon_ids=taxon_ids)
+        for c in region.countries
+    }
+    totals = {c.code: inat.country_total(c.inat_place_id) for c in region.countries}
+    found: dict[int, dict[str, int]] = {}
+    for taxon_id in taxon_ids:
+        shares = {
+            code: seen[code].get(taxon_id, 0) / total for code, total in totals.items() if total > 0
+        }
+        best = max(shares.values(), default=0.0)
+        found[taxon_id] = {
+            code: seen[code][taxon_id]
+            for code, share in shares.items()
+            if seen[code].get(taxon_id, 0) >= COMMON_THRESHOLD and share >= RELATIVE_SHARE * best
+        }
+    return found
+
+
 def observations(
     inat: Inat, base: Base, taxon_of: dict[str, int]
 ) -> tuple[dict[str, int], dict[str, dict[str, Presence]]]:
@@ -192,26 +223,32 @@ def observations(
         for sp in members:
             if sp not in europe:  # première région de l'espèce
                 europe[sp] = totals.get(taxon_of[sp], 0)
+        common = common_countries(inat, region, ids)
         for country in region.countries:
-            for sp, presence in _presence(inat, country, members, taxon_of).items():
+            present = [sp for sp in members if country.code in common[taxon_of[sp]]]
+            for sp, presence in _presence(inat, country, present, taxon_of, common).items():
                 countries[sp][country.code] = presence
     return europe, countries
 
 
 def _presence(
-    inat: Inat, country: Country, members: list[str], taxon_of: dict[str, int]
+    inat: Inat,
+    country: Country,
+    present: list[str],
+    taxon_of: dict[str, int],
+    common: dict[int, dict[str, int]],
 ) -> dict[str, Presence]:
-    ids = [taxon_of[sp] for sp in members]
-    seen = inat.species_counts(place_id=country.inat_place_id, taxon_ids=ids)
+    if not present:
+        return {}
+    ids = [taxon_of[sp] for sp in present]
     introduced = inat.species_counts(place_id=country.inat_place_id, taxon_ids=ids, introduced=True)
     found = {}
-    for sp in members:
-        total = seen.get(taxon_of[sp], 0)
-        if total >= COMMON_THRESHOLD:
-            # « introduite » : plus de la moitié des observations du pays le sont.
-            found[sp] = Presence(
-                observations=total, introduced=introduced.get(taxon_of[sp], 0) * 2 > total
-            )
+    for sp in present:
+        total = common[taxon_of[sp]][country.code]
+        # « introduite » : plus de la moitié des observations du pays le sont.
+        found[sp] = Presence(
+            observations=total, introduced=introduced.get(taxon_of[sp], 0) * 2 > total
+        )
     return found
 
 

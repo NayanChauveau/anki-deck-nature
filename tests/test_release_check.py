@@ -39,6 +39,7 @@ class StubTransport:
             **taxon_kw,
         }
         self.counts = {(6753, False): {1: COMMON_THRESHOLD + 5}}
+        self.totals: dict[int, int] = {}
         self.statuses: dict[str, int] = {}
         self.get_statuses: dict[str, int] = {}
         self.heads: list[str] = []
@@ -47,6 +48,8 @@ class StubTransport:
         self.observation_calls: list[str] = []
 
     def get_json(self, url, params=None, headers=None, retries=None):
+        if url.endswith("/v1/observations") and params["per_page"] == 0:  # country effort
+            return {"total_results": self.totals.get(params["place_id"], 1_000_000)}
         if url.endswith("/v1/observations"):  # photos of a taxon: none here
             return {"results": []}
         if "/observations/" in url and "species_counts" not in url:
@@ -166,6 +169,15 @@ def test_extra_country_is_a_non_blocking_warning():
     report = run(stub)
     assert kinds(report) == ["countries-changed"]
     assert report.problems[0].detail == "+be" and report.blocking() == []
+
+
+def test_country_rule_is_the_same_as_fetch_effort_normalised():
+    stub = StubTransport()
+    stub.counts[(7008, False)] = {1: COMMON_THRESHOLD + 10}
+    stub.totals = {7008: 100_000_000}  # heavy effort: a tiny share of the country's observations
+    assert kinds(run(stub)) == []
+    stub.totals = {}  # same effort as France: Belgium is common again
+    assert kinds(run(stub)) == ["countries-changed"]
 
 
 def test_countries_detail_lists_gained_and_lost_sorted():

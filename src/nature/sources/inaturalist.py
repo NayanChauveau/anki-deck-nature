@@ -109,6 +109,21 @@ def _batches(items: Sequence[int], size: int) -> Iterable[Sequence[int]]:
 class Inat:
     def __init__(self, transport: Transport):
         self._transport = transport
+        self._totals: dict[int, int] = {}
+
+    def country_total(self, place_id: int) -> int:
+        """Observations research-grade non captives du lieu, tous taxons : l'effort
+        d'observation du pays. Une requête par lieu, mémorisée pour la durée de l'objet."""
+        if place_id not in self._totals:
+            params: dict[str, str | int] = {
+                "place_id": place_id,
+                "quality_grade": "research",
+                "captive": "false",
+                "per_page": 0,
+            }
+            data = self._transport.get_json(f"{API}/observations", params)
+            self._totals[place_id] = data["total_results"]
+        return self._totals[place_id]
 
     def taxa(self, ids: Sequence[int], locale: str) -> dict[int, InatTaxon]:
         found: dict[int, InatTaxon] = {}

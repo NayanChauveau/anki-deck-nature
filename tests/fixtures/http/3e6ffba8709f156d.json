@@ -1,0 +1,15 @@
+{
+ "params": {
+  "captive": "false",
+  "per_page": 0,
+  "place_id": 6753,
+  "quality_grade": "research"
+ },
+ "response": {
+  "page": 1,
+  "per_page": 0,
+  "results": [],
+  "total_results": 5673829
+ },
+ "url": "https://api.inaturalist.org/v1/observations"
+}
