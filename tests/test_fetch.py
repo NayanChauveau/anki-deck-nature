@@ -523,9 +523,9 @@ def test_country_totals_are_one_bounded_request_per_country_and_cached():
 
 
 def test_a_heavily_observed_species_with_a_tiny_share_is_not_tagged_in_that_country():
-    # 2000 of France's 100000 observations vs 25 of Belgium's 1000000: 0.00255 of the best share
+    # 2000 of France's 600000 observations vs 25 of Belgium's 10 million: far under 7 % of France
     counts = {(97391, False): {1: 2025}, (6753, False): {1: 2000}, (7008, False): {1: 25}}
-    stub = StubTransport({1: raw_taxon()}, counts, totals={6753: 100_000, 7008: 1_000_000})
+    stub = StubTransport({1: raw_taxon()}, counts, totals={6753: 600_000, 7008: 10_000_000})
     taxon = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR]
     assert set(taxon.countries) == {"fr"}
 
@@ -537,16 +537,24 @@ def test_a_species_common_everywhere_stays_tagged_in_a_low_effort_country():
     assert set(taxon.countries) == {"fr", "be"}
 
 
-def test_the_relative_share_threshold_is_a_twentieth_of_the_best_country():
-    assert RELATIVE_SHARE == 0.05
-    # France holds 100 of 1000 (0.1): Belgium needs a share of 0.005, i.e. 25 of 5000
-    totals = {6753: 1_000, 7008: 5_000}
-    for belgium, expected in ((30, {"fr", "be"}), (20, {"fr"})):
-        counts = {(97391, False): {1: 100 + belgium}, (6753, False): {1: 100}}
+def test_the_relative_share_threshold_is_seven_percent_of_the_reference():
+    assert RELATIVE_SHARE == 0.07
+    # France (1 000 000 observations, so a reference) holds 1000 of them: 0.001. Belgium is small
+    # (400 000, never a reference) and needs a share of 0.00007, i.e. 28 observations.
+    totals = {6753: 1_000_000, 7008: 400_000}
+    for belgium, expected in ((30, {"fr", "be"}), (25, {"fr"})):
+        counts = {(97391, False): {1: 1000 + belgium}, (6753, False): {1: 1000}}
         counts[(7008, False)] = {1: belgium}
         stub = StubTransport({1: raw_taxon()}, counts, totals=totals)
         taxon = fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR]
         assert set(taxon.countries) == expected
+
+
+def test_a_small_country_never_sets_the_reference():
+    # Belgium's 0.5 share would make France (0.001) look negligible if it counted.
+    counts = {(97391, False): {1: 1500}, (6753, False): {1: 1000}, (7008, False): {1: 500}}
+    stub = StubTransport({1: raw_taxon()}, counts, totals={6753: 1_000_000, 7008: 1_000})
+    assert set(fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR].countries) == {"fr", "be"}
 
 
 def test_a_country_without_observations_is_never_common():

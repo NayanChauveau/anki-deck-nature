@@ -1,6 +1,7 @@
 """Catalogue importé : iNaturalist, Wikidata et TAXREF réunis dans `data/catalog.yml`."""
 
 import os
+import statistics
 from collections.abc import Sequence
 from datetime import date
 from pathlib import Path
@@ -31,9 +32,13 @@ from nature.sources.taxref import TaxrefMissing, french_name
 from nature.sources.wikidata import ExternalIds, external_ids
 
 COMMON_THRESHOLD = 20  # observations minimales pour qu'un pays compte comme lieu de vie courant
-# Part minimale de la part de l'espèce dans les observations du pays, relative à sa part dans
-# son meilleur pays : écarte les pays où elle n'est vue que parce qu'on y observe beaucoup.
-RELATIVE_SHARE = 0.05
+# Règle d'effort d'observation (voir docs/classement.md), calibrée sur des cas de référence :
+# part de l'espèce dans les observations d'un pays >= RELATIVE_SHARE x part de référence, la
+# référence étant la médiane des REFERENCE_TOP meilleures parts parmi les pays dont le total
+# (tous taxons) atteint MIN_COUNTRY_TOTAL. Les petits pays sont jugés, jamais pris pour référence.
+RELATIVE_SHARE = 0.07
+MIN_COUNTRY_TOTAL = 500_000
+REFERENCE_TOP = 3
 PHOTOS_PER_TAXON = 2
 LANGS = ("fr", "en")
 HEADER = "# Généré par make fetch le {day}. Ne pas modifier à la main.\n"
@@ -179,32 +184,45 @@ def _regions_of(base: Base) -> dict[str, list[Region]]:
     return result
 
 
-def common_countries(
-    inat: Inat, region: Region, taxon_ids: Sequence[int]
+def select_common(
+    seen: dict[str, dict[int, int]], totals: dict[str, int], taxon_ids: Sequence[int]
 ) -> dict[int, dict[str, int]]:
-    """Pays courants de chaque taxon : {taxon: {code du pays: observations}}.
+    """La règle, sans réseau : {taxon: {code du pays: observations}} des pays courants.
 
-    Un pays est courant quand le taxon y a au moins COMMON_THRESHOLD observations et que sa part
-    des observations du pays (observations research-grade non captives, tous taxons) vaut au moins
-    RELATIVE_SHARE fois sa part dans son meilleur pays de la région. Règle unique, partagée par
-    fetch, propose et release-check ; les totaux des pays sont demandés une fois par `Inat`."""
-    seen = {
-        c.code: inat.species_counts(place_id=c.inat_place_id, taxon_ids=taxon_ids)
-        for c in region.countries
-    }
-    totals = {c.code: inat.country_total(c.inat_place_id) for c in region.countries}
+    `seen[code][taxon]` : observations du taxon dans le pays ; `totals[code]` : observations
+    research-grade non captives du pays, tous taxons."""
     found: dict[int, dict[str, int]] = {}
     for taxon_id in taxon_ids:
         shares = {
             code: seen[code].get(taxon_id, 0) / total for code, total in totals.items() if total > 0
         }
-        best = max(shares.values(), default=0.0)
+        big = [
+            shares[c] for c, total in totals.items() if c in shares and total >= MIN_COUNTRY_TOTAL
+        ]
+        top = sorted(big or shares.values(), reverse=True)[:REFERENCE_TOP]
+        reference = statistics.median(top) if top else 0.0
         found[taxon_id] = {
             code: seen[code][taxon_id]
             for code, share in shares.items()
-            if seen[code].get(taxon_id, 0) >= COMMON_THRESHOLD and share >= RELATIVE_SHARE * best
+            if seen[code].get(taxon_id, 0) >= COMMON_THRESHOLD
+            and share >= RELATIVE_SHARE * reference
         }
     return found
+
+
+def common_countries(
+    inat: Inat, region: Region, taxon_ids: Sequence[int]
+) -> dict[int, dict[str, int]]:
+    """Pays courants de chaque taxon : {taxon: {code du pays: observations}}.
+
+    Règle unique, partagée par fetch, propose et release-check (voir `select_common`) ; les
+    totaux des pays sont demandés une fois par `Inat`."""
+    seen = {
+        c.code: inat.species_counts(place_id=c.inat_place_id, taxon_ids=taxon_ids)
+        for c in region.countries
+    }
+    totals = {c.code: inat.country_total(c.inat_place_id) for c in region.countries}
+    return select_common(seen, totals, taxon_ids)
 
 
 def observations(

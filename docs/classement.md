@@ -6,7 +6,7 @@
 
 `score = pays courants × log10(1 + observations en Europe)`
 
-- Un pays est « courant » pour une espèce quand les deux conditions suivantes sont vraies (voir « Pays courants » plus bas) : au moins 20 observations de qualité recherche (seuil `COMMON_THRESHOLD`), et une part des observations du pays au moins égale à 5 % (`RELATIVE_SHARE`) de sa part dans son meilleur pays.
+- Un pays est « courant » pour une espèce quand les deux conditions suivantes sont vraies (voir « Pays courants » plus bas) : au moins 20 observations de qualité recherche (seuil `COMMON_THRESHOLD`), et une part des observations du pays au moins égale à 7 % (`RELATIVE_SHARE`) de la part de référence de l'espèce.
 - Les observations en Europe viennent de la région entière, hors individus captifs.
 
 ## Pays courants
@@ -16,9 +16,12 @@ Le seuil de 20 observations seul compte aussi les pays qui observent énormémen
 Pour une espèce et un pays :
 
 - `part = observations de l'espèce dans le pays / observations du pays`, où le total du pays est le nombre d'observations de qualité recherche, non captives, **tous taxons confondus** ;
-- le pays est courant si `observations ≥ COMMON_THRESHOLD` (20) **et** `part ≥ RELATIVE_SHARE (0,05) × meilleure part`, la meilleure part étant la plus grande part de l'espèce parmi les pays de la région.
+- `référence` de l'espèce = **médiane de ses 3 meilleures parts** parmi les pays dont le total atteint `MIN_COUNTRY_TOTAL` (500 000). Les petits pays (Féroé, Man, Vatican…) sont jugés mais ne servent jamais à construire la référence : une part énorme sur peu d'observations écraserait sinon tous les autres pays (c'est ce qui retirait la corneille mantelée d'Allemagne ou de Pologne). Si aucun pays n'atteint le total minimal, tous servent ;
+- le pays est courant si `observations ≥ COMMON_THRESHOLD` (20) **et** `part ≥ RELATIVE_SHARE (0,07) × référence`.
 
-Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règle ; `make fetch`, `make propose` et `make release-check` l'utilisent, sans duplication. Les totaux des pays coûtent une requête par pays (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, lecture de `total_results`), faite une seule fois par exécution. Un pays sans aucune observation n'est jamais courant.
+Calibrage (comptes réels, `tests/fixtures/country_effort.json`, test `tests/test_country_rule.py`) : avec `MIN_COUNTRY_TOTAL` = 500 000, toutes les valeurs de `RELATIVE_SHARE` de 0,04 à 0,11 respectent les cas de référence ; on prend 0,07, au milieu. Rapport « part du pays / référence » : les pays attendus sont à 0,12 ou plus (République tchèque pour la corneille : 0,12 ; France pour le chêne : 0,14), les pays à exclure à 0,04 ou moins (France pour la corneille : 0,04).
+
+Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règle ; `make fetch`, `make propose` et `make release-check` l'utilisent, sans duplication. Les totaux des pays coûtent une requête par pays (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, lecture de `total_results`), faite une seule fois par exécution. Un pays sans aucune observation n'est jamais courant. Fonction pure testable : `select_common`.
 
 ## Lot de candidats
 
