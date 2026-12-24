@@ -43,6 +43,9 @@ taxa:
       by:
         observations: 1672
         introduced: false
+      ch:
+        observations: 176
+        introduced: false
       cz:
         observations: 941
         introduced: false
@@ -93,6 +96,12 @@ taxa:
         introduced: false
       pl:
         observations: 1934
+        introduced: false
+      ro:
+        observations: 72
+        introduced: false
+      rs:
+        observations: 31
         introduced: false
       se:
         observations: 1478
@@ -307,6 +316,9 @@ taxa:
       be:
         observations: 1722
         introduced: false
+      bg:
+        observations: 105
+        introduced: false
       by:
         observations: 663
         introduced: false
@@ -366,6 +378,9 @@ taxa:
         introduced: false
       lv:
         observations: 368
+        introduced: false
+      me:
+        observations: 37
         introduced: false
       mk:
         observations: 21
@@ -471,6 +486,9 @@ taxa:
         introduced: false
       it:
         observations: 827
+        introduced: false
+      lt:
+        observations: 33
         introduced: false
       lu:
         observations: 98
@@ -628,6 +646,9 @@ taxa:
         introduced: false
       be:
         observations: 712
+        introduced: false
+      bg:
+        observations: 37
         introduced: false
       by:
         observations: 1380
@@ -1232,6 +1253,9 @@ taxa:
       gb:
         observations: 15257
         introduced: false
+      hu:
+        observations: 140
+        introduced: false
       ie:
         observations: 671
         introduced: false
@@ -1258,6 +1282,9 @@ taxa:
         introduced: false
       pl:
         observations: 2201
+        introduced: false
+      ro:
+        observations: 83
         introduced: false
       se:
         observations: 1192
@@ -1324,6 +1351,9 @@ taxa:
         introduced: false
       fi:
         observations: 1052
+        introduced: false
+      fr:
+        observations: 563
         introduced: false
       gb:
         observations: 3398
@@ -1682,8 +1712,14 @@ taxa:
       nl:
         observations: 452
         introduced: false
+      pl:
+        observations: 130
+        introduced: false
       pt:
         observations: 2266
+        introduced: false
+      ro:
+        observations: 34
         introduced: false
       si:
         observations: 445
@@ -1749,6 +1785,9 @@ taxa:
         introduced: false
       ee:
         observations: 199
+        introduced: false
+      es:
+        observations: 1131
         introduced: false
       fi:
         observations: 4627
@@ -1850,11 +1889,17 @@ taxa:
       by:
         observations: 1580
         introduced: false
+      ch:
+        observations: 209
+        introduced: false
       cz:
         observations: 984
         introduced: false
       de:
         observations: 2290
+        introduced: false
+      dk:
+        observations: 316
         introduced: false
       ee:
         observations: 229
@@ -1874,11 +1919,17 @@ taxa:
       ie:
         observations: 128
         introduced: false
+      it:
+        observations: 849
+        introduced: false
       lt:
         observations: 919
         introduced: false
       lv:
         observations: 634
+        introduced: false
+      nl:
+        observations: 223
         introduced: false
       'no':
         observations: 1487
@@ -1946,11 +1997,20 @@ taxa:
       de:
         observations: 2406
         introduced: false
+      dk:
+        observations: 215
+        introduced: false
       ee:
         observations: 104
         introduced: false
       fi:
         observations: 2386
+        introduced: false
+      fr:
+        observations: 977
+        introduced: false
+      hr:
+        observations: 111
         introduced: false
       it:
         observations: 1409
@@ -2033,6 +2093,9 @@ taxa:
       be:
         observations: 159
         introduced: false
+      bg:
+        observations: 47
+        introduced: false
       by:
         observations: 687
         introduced: false
@@ -2041,6 +2104,9 @@ taxa:
         introduced: false
       cz:
         observations: 410
+        introduced: false
+      de:
+        observations: 1192
         introduced: false
       dk:
         observations: 751
@@ -2274,6 +2340,9 @@ taxa:
       ch:
         observations: 286
         introduced: false
+      cz:
+        observations: 188
+        introduced: false
       de:
         observations: 1879
         introduced: false
@@ -2352,11 +2421,11 @@ taxa:
       license: cc-by
       attribution: (c) Pavel Kacl, some rights reserved (CC BY), uploaded by Pavel
         Kacl
-    - id: 51235476
+    - id: 265537175
       ext: jpeg
       license: cc0
       attribution: no rights reserved
-      observation: 32656302
+      observation: 153724868
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
@@ -2398,6 +2467,9 @@ taxa:
       gg:
         observations: 39
         introduced: false
+      gr:
+        observations: 83
+        introduced: false
       hr:
         observations: 263
         introduced: false
@@ -2424,6 +2496,9 @@ taxa:
         introduced: false
       pl:
         observations: 688
+        introduced: false
+      pt:
+        observations: 309
         introduced: false
       ro:
         observations: 173
@@ -2511,9 +2586,6 @@ taxa:
         introduced: false
       gg:
         observations: 25
-        introduced: false
-      gr:
-        observations: 130
         introduced: false
       hr:
         observations: 579
@@ -2935,6 +3007,9 @@ taxa:
       ba:
         observations: 56
         introduced: false
+      be:
+        observations: 23
+        introduced: false
       ch:
         observations: 428
         introduced: false
@@ -2943,6 +3018,9 @@ taxa:
         introduced: false
       de:
         observations: 715
+        introduced: false
+      dk:
+        observations: 50
         introduced: false
       es:
         observations: 501
@@ -3012,6 +3090,9 @@ taxa:
       ba:
         observations: 130
         introduced: false
+      be:
+        observations: 88
+        introduced: false
       bg:
         observations: 185
         introduced: false
@@ -3053,6 +3134,9 @@ taxa:
         introduced: false
       mk:
         observations: 54
+        introduced: false
+      pl:
+        observations: 134
         introduced: false
       ro:
         observations: 400
@@ -3109,6 +3193,9 @@ taxa:
       gg:
         observations: 22
         introduced: false
+      gr:
+        observations: 205
+        introduced: false
       hr:
         observations: 1256
         introduced: false
@@ -3126,6 +3213,9 @@ taxa:
         introduced: false
       mt:
         observations: 30
+        introduced: false
+      si:
+        observations: 27
         introduced: false
   sp-000030:
     inat_id: 82689
@@ -3758,6 +3848,9 @@ taxa:
       hr:
         observations: 647
         introduced: false
+      hu:
+        observations: 519
+        introduced: false
       ie:
         observations: 638
         introduced: false
@@ -4036,6 +4129,9 @@ taxa:
       ch:
         observations: 2839
         introduced: false
+      cy:
+        observations: 38
+        introduced: false
       cz:
         observations: 1797
         introduced: false
@@ -4087,6 +4183,9 @@ taxa:
       lt:
         observations: 983
         introduced: false
+      lu:
+        observations: 184
+        introduced: false
       lv:
         observations: 567
         introduced: false
@@ -4122,6 +4221,9 @@ taxa:
         introduced: false
       se:
         observations: 1974
+        introduced: false
+      si:
+        observations: 117
         introduced: false
       sk:
         observations: 322
@@ -4480,6 +4582,9 @@ taxa:
         introduced: false
       ch:
         observations: 1318
+        introduced: false
+      cy:
+        observations: 22
         introduced: false
       cz:
         observations: 1690
@@ -4904,17 +5009,47 @@ taxa:
     taxref: null
     europe_observations: 122748
     countries:
+      al:
+        observations: 183
+        introduced: false
       am:
         observations: 259
+        introduced: false
+      at:
+        observations: 3968
+        introduced: false
+      ax:
+        observations: 22
         introduced: false
       ba:
         observations: 211
         introduced: false
+      bg:
+        observations: 653
+        introduced: false
+      by:
+        observations: 1367
+        introduced: false
+      ch:
+        observations: 1999
+        introduced: false
       cy:
         observations: 376
         introduced: false
+      cz:
+        observations: 585
+        introduced: false
+      de:
+        observations: 4754
+        introduced: false
+      dk:
+        observations: 3076
+        introduced: false
       ee:
         observations: 617
+        introduced: false
+      fi:
+        observations: 3372
         introduced: false
       fo:
         observations: 86
@@ -4922,11 +5057,23 @@ taxa:
       gr:
         observations: 3827
         introduced: false
+      hr:
+        observations: 1249
+        introduced: false
+      hu:
+        observations: 1931
+        introduced: false
       ie:
         observations: 3089
         introduced: false
       im:
         observations: 72
+        introduced: false
+      it:
+        observations: 12575
+        introduced: false
+      lt:
+        observations: 1420
         introduced: false
       lv:
         observations: 712
@@ -4934,11 +5081,17 @@ taxa:
       md:
         observations: 115
         introduced: false
+      me:
+        observations: 72
+        introduced: false
       mk:
         observations: 112
         introduced: false
       'no':
         observations: 3670
+        introduced: false
+      pl:
+        observations: 3846
         introduced: false
       ro:
         observations: 1609
@@ -4946,8 +5099,23 @@ taxa:
       rs:
         observations: 895
         introduced: false
+      se:
+        observations: 2049
+        introduced: false
+      si:
+        observations: 646
+        introduced: false
+      sk:
+        observations: 479
+        introduced: false
+      ua:
+        observations: 4658
+        introduced: false
       va:
         observations: 94
+        introduced: false
+      xk:
+        observations: 34
         introduced: false
   sp-000043:
     inat_id: 204496
@@ -5103,6 +5271,9 @@ taxa:
         introduced: false
       gr:
         observations: 2596
+        introduced: false
+      hr:
+        observations: 196
         introduced: false
       hu:
         observations: 574
@@ -5421,6 +5592,9 @@ taxa:
       md:
         observations: 92
         introduced: false
+      me:
+        observations: 23
+        introduced: false
       mk:
         observations: 100
         introduced: false
@@ -5626,11 +5800,35 @@ taxa:
       al:
         observations: 198
         introduced: false
+      am:
+        observations: 32
+        introduced: false
+      at:
+        observations: 2099
+        introduced: false
+      be:
+        observations: 794
+        introduced: false
       bg:
         observations: 285
         introduced: false
+      by:
+        observations: 93
+        introduced: false
+      ch:
+        observations: 719
+        introduced: false
       cy:
         observations: 150
+        introduced: false
+      cz:
+        observations: 1785
+        introduced: false
+      de:
+        observations: 5220
+        introduced: true
+      dk:
+        observations: 496
         introduced: false
       es:
         observations: 12019
@@ -5641,11 +5839,17 @@ taxa:
       fr:
         observations: 7729
         introduced: false
+      gb:
+        observations: 7726
+        introduced: false
       gi:
         observations: 25
         introduced: false
       gr:
         observations: 2412
+        introduced: false
+      hr:
+        observations: 460
         introduced: false
       hu:
         observations: 1387
@@ -5655,6 +5859,12 @@ taxa:
         introduced: false
       it:
         observations: 6644
+        introduced: false
+      lt:
+        observations: 229
+        introduced: false
+      lu:
+        observations: 383
         introduced: false
       mc:
         observations: 67
@@ -5671,6 +5881,12 @@ taxa:
       mt:
         observations: 94
         introduced: false
+      nl:
+        observations: 1017
+        introduced: false
+      'no':
+        observations: 83
+        introduced: false
       pl:
         observations: 2666
         introduced: false
@@ -5682,6 +5898,15 @@ taxa:
         introduced: false
       rs:
         observations: 762
+        introduced: false
+      si:
+        observations: 129
+        introduced: false
+      sk:
+        observations: 254
+        introduced: false
+      ua:
+        observations: 2237
         introduced: false
   sp-000049:
     inat_id: 3048
@@ -6284,6 +6509,9 @@ taxa:
       de:
         observations: 8462
         introduced: false
+      dk:
+        observations: 211
+        introduced: false
       ee:
         observations: 245
         introduced: false
@@ -6331,6 +6559,9 @@ taxa:
         introduced: false
       rs:
         observations: 291
+        introduced: false
+      se:
+        observations: 136
         introduced: false
       si:
         observations: 260
@@ -6386,8 +6617,17 @@ taxa:
       by:
         observations: 93
         introduced: false
+      ch:
+        observations: 156
+        introduced: false
       cy:
         observations: 82
+        introduced: false
+      cz:
+        observations: 202
+        introduced: false
+      de:
+        observations: 621
         introduced: false
       es:
         observations: 7841
@@ -6504,6 +6744,9 @@ taxa:
         introduced: false
       fi:
         observations: 1292
+        introduced: false
+      fr:
+        observations: 945
         introduced: false
       gb:
         observations: 1680
@@ -6716,8 +6959,26 @@ taxa:
       am:
         observations: 56
         introduced: false
+      at:
+        observations: 1113
+        introduced: false
+      be:
+        observations: 153
+        introduced: false
+      bg:
+        observations: 109
+        introduced: false
       by:
         observations: 650
+        introduced: false
+      ch:
+        observations: 209
+        introduced: false
+      cz:
+        observations: 669
+        introduced: false
+      de:
+        observations: 3440
         introduced: false
       dk:
         observations: 1276
@@ -6725,8 +6986,20 @@ taxa:
       ee:
         observations: 125
         introduced: false
+      fi:
+        observations: 166
+        introduced: false
+      fr:
+        observations: 1194
+        introduced: false
       gb:
         observations: 7341
+        introduced: false
+      gr:
+        observations: 124
+        introduced: false
+      hr:
+        observations: 134
         introduced: false
       hu:
         observations: 465
@@ -6752,6 +7025,12 @@ taxa:
       mk:
         observations: 23
         introduced: false
+      nl:
+        observations: 405
+        introduced: false
+      'no':
+        observations: 96
+        introduced: false
       pl:
         observations: 2688
         introduced: false
@@ -6763,6 +7042,9 @@ taxa:
         introduced: false
       se:
         observations: 569
+        introduced: false
+      sk:
+        observations: 145
         introduced: false
       ua:
         observations: 2889
@@ -6858,8 +7140,14 @@ taxa:
       je:
         observations: 22
         introduced: false
+      lt:
+        observations: 141
+        introduced: false
       lu:
         observations: 858
+        introduced: false
+      lv:
+        observations: 33
         introduced: false
       md:
         observations: 104
@@ -6934,8 +7222,14 @@ taxa:
       am:
         observations: 78
         introduced: false
+      at:
+        observations: 440
+        introduced: false
       be:
         observations: 465
+        introduced: false
+      bg:
+        observations: 32
         introduced: false
       by:
         observations: 130
@@ -6952,6 +7246,9 @@ taxa:
       de:
         observations: 2199
         introduced: false
+      dk:
+        observations: 281
+        introduced: false
       ee:
         observations: 46
         introduced: false
@@ -6967,14 +7264,23 @@ taxa:
       gb:
         observations: 2485
         introduced: false
+      gr:
+        observations: 175
+        introduced: false
       hr:
         observations: 139
+        introduced: false
+      hu:
+        observations: 63
         introduced: false
       ie:
         observations: 107
         introduced: false
       it:
         observations: 2211
+        introduced: false
+      lt:
+        observations: 106
         introduced: false
       lu:
         observations: 130
@@ -7002,6 +7308,12 @@ taxa:
         introduced: false
       se:
         observations: 185
+        introduced: false
+      si:
+        observations: 26
+        introduced: false
+      sk:
+        observations: 67
         introduced: false
       ua:
         observations: 877
