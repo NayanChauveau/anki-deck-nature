@@ -14,6 +14,9 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.3.0 | + oiseaux (28 espèces + 5 sosies) | 197 |
 | v0.4.0 | + fleurs sauvages (25 espèces + 3 sosies) | 274 |
 | v0.4.1 | v0.4.0 + tes 13 toxicités validées — **publiée sur engrami.app** (en attente de modération) | 342 |
+| v0.4.2 | nouveau style des cartes (release bloquée par les 403 TAXREF depuis la CI) | 342 |
+| v0.4.3 | nouveau style + contrôles adaptés à la CI — **publiée par la CI**, style validé par toi | 342 |
+| v0.5.0 | + mammifères (23 espèces + 4 sosies) | 445 |
 
 (Le tableau est complété au fil de la nuit.)
 
