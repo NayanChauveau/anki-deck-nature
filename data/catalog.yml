@@ -140,7 +140,7 @@ taxa:
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
-    europe_observations: 167169
+    europe_observations: 167170
     countries:
       ad:
         observations: 68
@@ -176,7 +176,7 @@ taxa:
         observations: 2007
         introduced: false
       de:
-        observations: 19424
+        observations: 19425
         introduced: false
       dk:
         observations: 1576
@@ -1323,7 +1323,7 @@ taxa:
     wikidata: Q156895
     gbif: 5331916
     taxref: 85903
-    europe_observations: 32973
+    europe_observations: 32974
     countries:
       at:
         observations: 1183
@@ -1350,7 +1350,7 @@ taxa:
         observations: 287
         introduced: false
       fi:
-        observations: 1052
+        observations: 1053
         introduced: false
       fr:
         observations: 563
@@ -2421,11 +2421,11 @@ taxa:
       license: cc-by
       attribution: (c) Pavel Kacl, some rights reserved (CC BY), uploaded by Pavel
         Kacl
-    - id: 265537175
+    - id: 51235476
       ext: jpeg
       license: cc0
       attribution: no rights reserved
-      observation: 153724868
+      observation: 32656302
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
@@ -3297,7 +3297,7 @@ taxa:
     wikidata: Q25348
     gbif: 9761484
     taxref: 1966
-    europe_observations: 301505
+    europe_observations: 301506
     countries:
       ad:
         observations: 33
@@ -3336,7 +3336,7 @@ taxa:
         observations: 7682
         introduced: false
       de:
-        observations: 29993
+        observations: 29994
         introduced: false
       dk:
         observations: 4529
@@ -3451,7 +3451,7 @@ taxa:
     order: Passeriformes
     names:
       fr: Merle noir
-      en: Eurasian Blackbird
+      en: Common Blackbird
     photos:
     - id: 356885346
       ext: jpg
@@ -3775,15 +3775,15 @@ taxa:
       license: cc-by
       attribution: (c) Вячеслав Юсупов, some rights reserved (CC BY)
       observation: 74657457
-    - id: 491729001
+    - id: 431869181
       ext: jpg
-      license: cc0
-      attribution: no rights reserved
-      observation: 273408713
+      license: cc-by
+      attribution: (c) euqirneto, some rights reserved (CC BY)
+      observation: 242251456
     wikidata: Q25399
     gbif: 9687165
     taxref: 3941
-    europe_observations: 131294
+    europe_observations: 131295
     countries:
       ad:
         observations: 94
@@ -3822,7 +3822,7 @@ taxa:
         observations: 2044
         introduced: false
       de:
-        observations: 10702
+        observations: 10703
         introduced: false
       dk:
         observations: 2209
@@ -3946,7 +3946,7 @@ taxa:
     wikidata: Q25273
     gbif: 9797180
     taxref: 2506
-    europe_observations: 185217
+    europe_observations: 185220
     countries:
       al:
         observations: 150
@@ -3982,7 +3982,7 @@ taxa:
         observations: 3617
         introduced: false
       de:
-        observations: 25224
+        observations: 25227
         introduced: false
       dk:
         observations: 3892
@@ -4255,7 +4255,7 @@ taxa:
     wikidata: Q25485
     gbif: 9705453
     taxref: 3764
-    europe_observations: 202649
+    europe_observations: 202650
     countries:
       ad:
         observations: 26
@@ -4291,7 +4291,7 @@ taxa:
         observations: 4223
         introduced: false
       de:
-        observations: 22815
+        observations: 22816
         introduced: false
       dk:
         observations: 2169
@@ -4406,7 +4406,7 @@ taxa:
     wikidata: Q25383
     gbif: 2494422
     taxref: 4564
-    europe_observations: 163802
+    europe_observations: 163803
     countries:
       ad:
         observations: 120
@@ -4442,7 +4442,7 @@ taxa:
         observations: 2733
         introduced: false
       de:
-        observations: 16443
+        observations: 16444
         introduced: false
       dk:
         observations: 2159
@@ -4542,7 +4542,7 @@ taxa:
     order: Passeriformes
     names:
       fr: Étourneau sansonnet
-      en: European Starling
+      en: Common Starling
     photos:
     - id: 488854941
       ext: jpg
@@ -4693,17 +4693,17 @@ taxa:
     order: Falconiformes
     names:
       fr: Faucon crécerelle
-      en: Eurasian Kestrel
+      en: Common Kestrel
     photos:
-    - id: 115746261
-      ext: jpg
-      license: cc-by
-      attribution: (c) Frank Vassen, some rights reserved (CC BY)
     - id: 176132490
       ext: jpeg
       license: cc-by
       attribution: (c) Thorsten Hackbarth, some rights reserved (CC BY), uploaded
         by Thorsten Hackbarth
+    - id: 115746261
+      ext: jpg
+      license: cc-by
+      attribution: (c) Frank Vassen, some rights reserved (CC BY)
     wikidata: Q26490
     gbif: 9616058
     taxref: 2669
@@ -5143,7 +5143,7 @@ taxa:
     wikidata: Q26198
     gbif: 9409796
     taxref: 4503
-    europe_observations: 76279
+    europe_observations: 76280
     countries:
       ad:
         observations: 26
@@ -5158,7 +5158,7 @@ taxa:
         observations: 2395
         introduced: false
       de:
-        observations: 18401
+        observations: 18402
         introduced: false
       es:
         observations: 3760
@@ -5216,7 +5216,7 @@ taxa:
     wikidata: Q25307
     gbif: 5229490
     taxref: 4474
-    europe_observations: 148415
+    europe_observations: 148416
     countries:
       al:
         observations: 190
@@ -5249,7 +5249,7 @@ taxa:
         observations: 2995
         introduced: false
       de:
-        observations: 12599
+        observations: 12600
         introduced: false
       dk:
         observations: 2429
@@ -5515,7 +5515,7 @@ taxa:
     wikidata: Q25402
     gbif: 2498343
     taxref: 2706
-    europe_observations: 134294
+    europe_observations: 134295
     countries:
       al:
         observations: 44
@@ -5545,7 +5545,7 @@ taxa:
         observations: 3678
         introduced: false
       de:
-        observations: 18067
+        observations: 18068
         introduced: false
       dk:
         observations: 4003
@@ -5651,7 +5651,7 @@ taxa:
     wikidata: Q25376
     gbif: 2474377
     taxref: 3070
-    europe_observations: 132513
+    europe_observations: 132515
     countries:
       al:
         observations: 79
@@ -5681,7 +5681,7 @@ taxa:
         observations: 1966
         introduced: false
       de:
-        observations: 15409
+        observations: 15411
         introduced: false
       dk:
         observations: 3118
@@ -5826,7 +5826,7 @@ taxa:
         introduced: false
       de:
         observations: 5220
-        introduced: true
+        introduced: false
       dk:
         observations: 496
         introduced: false
@@ -5933,7 +5933,7 @@ taxa:
     wikidata: Q26026
     gbif: 2495455
     taxref: 3424
-    europe_observations: 155493
+    europe_observations: 155494
     countries:
       am:
         observations: 101
@@ -5963,7 +5963,7 @@ taxa:
         observations: 4709
         introduced: false
       de:
-        observations: 19991
+        observations: 19992
         introduced: false
       dk:
         observations: 3896
@@ -6346,7 +6346,7 @@ taxa:
     wikidata: Q26209
     gbif: 2477968
     taxref: 3611
-    europe_observations: 124568
+    europe_observations: 124569
     countries:
       am:
         observations: 47
@@ -6373,7 +6373,7 @@ taxa:
         observations: 3349
         introduced: false
       de:
-        observations: 17402
+        observations: 17403
         introduced: false
       dk:
         observations: 2236
@@ -6586,7 +6586,7 @@ taxa:
     order: Bucerotiformes
     names:
       fr: Huppe fasciée
-      en: Common Hoopoe
+      en: Eurasian Hoopoe
     photos:
     - id: 498530483
       ext: jpg
@@ -6954,13 +6954,13 @@ taxa:
     wikidata: Q25386
     gbif: 2482513
     taxref: 4501
-    europe_observations: 50525
+    europe_observations: 50526
     countries:
       am:
         observations: 56
         introduced: false
       at:
-        observations: 1113
+        observations: 1114
         introduced: false
       be:
         observations: 153
@@ -7060,7 +7060,7 @@ taxa:
     order: Gruiformes
     names:
       fr: Gallinule poule-d'eau
-      en: Eurasian Moorhen
+      en: Common Moorhen
     photos:
     - id: 171773229
       ext: jpg
@@ -7209,11 +7209,11 @@ taxa:
       license: cc-by
       attribution: (c) Константин Селивёрстов, some rights reserved (CC BY), uploaded
         by Константин Селивёрстов
-    - id: 282703050
-      ext: jpg
-      license: cc-by
-      attribution: (c) Константин Селивёрстов, some rights reserved (CC BY)
-      observation: 163450373
+    - id: 382277341
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 216170697
     wikidata: Q25377
     gbif: 5228676
     taxref: 3551
@@ -7317,4 +7317,365 @@ taxa:
         introduced: false
       ua:
         observations: 877
+        introduced: false
+  sp-000060:
+    inat_id: 8088
+    name: Garrulus glandarius
+    rank: species
+    family: Corvidae
+    family_names:
+      fr: Corvidés
+      en: Crows, Jays, and Magpies
+    order: Passeriformes
+    names:
+      fr: Geai des chênes
+      en: Eurasian Jay
+    photos:
+    - id: 168146456
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Luc Viatour, some rights reserved (CC BY-SA)
+    - id: 168146448
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) Fomanu, some rights reserved (CC BY-SA)
+    wikidata: Q25354
+    gbif: 5229493
+    taxref: 4466
+    europe_observations: 87541
+    countries:
+      ad:
+        observations: 44
+        introduced: false
+      al:
+        observations: 36
+        introduced: false
+      am:
+        observations: 157
+        introduced: false
+      at:
+        observations: 1782
+        introduced: false
+      ba:
+        observations: 96
+        introduced: false
+      be:
+        observations: 988
+        introduced: false
+      bg:
+        observations: 701
+        introduced: false
+      by:
+        observations: 550
+        introduced: false
+      ch:
+        observations: 1730
+        introduced: false
+      cz:
+        observations: 2666
+        introduced: false
+      de:
+        observations: 10191
+        introduced: false
+      dk:
+        observations: 1066
+        introduced: false
+      ee:
+        observations: 78
+        introduced: false
+      es:
+        observations: 3356
+        introduced: false
+      fi:
+        observations: 995
+        introduced: false
+      fr:
+        observations: 6733
+        introduced: false
+      gb:
+        observations: 8371
+        introduced: false
+      gr:
+        observations: 867
+        introduced: false
+      hr:
+        observations: 684
+        introduced: false
+      hu:
+        observations: 809
+        introduced: false
+      it:
+        observations: 5718
+        introduced: false
+      lt:
+        observations: 725
+        introduced: false
+      lu:
+        observations: 751
+        introduced: false
+      lv:
+        observations: 232
+        introduced: false
+      md:
+        observations: 79
+        introduced: false
+      me:
+        observations: 119
+        introduced: false
+      mk:
+        observations: 54
+        introduced: false
+      nl:
+        observations: 1581
+        introduced: false
+      'no':
+        observations: 340
+        introduced: false
+      pl:
+        observations: 2918
+        introduced: false
+      pt:
+        observations: 2749
+        introduced: false
+      ro:
+        observations: 995
+        introduced: false
+      rs:
+        observations: 274
+        introduced: false
+      se:
+        observations: 569
+        introduced: false
+      si:
+        observations: 303
+        introduced: false
+      sk:
+        observations: 252
+        introduced: false
+      ua:
+        observations: 2306
+        introduced: false
+      xk:
+        observations: 38
+        introduced: false
+  sp-000061:
+    inat_id: 3017
+    name: Columba livia
+    rank: species
+    family: Columbidae
+    family_names:
+      fr: Pigeons et tourterelles
+      en: Pigeons and Doves
+    order: Columbiformes
+    names:
+      fr: Pigeon biset
+      en: Rock Dove
+    photos:
+    - id: 466776975
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)
+    - id: 466776981
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)
+    wikidata: Q42326
+    gbif: 2495414
+    taxref: 3420
+    europe_observations: 4498
+    countries:
+      am:
+        observations: 33
+        introduced: false
+      at:
+        observations: 47
+        introduced: true
+      cy:
+        observations: 49
+        introduced: false
+      cz:
+        observations: 20
+        introduced: false
+      es:
+        observations: 1400
+        introduced: false
+      fo:
+        observations: 22
+        introduced: false
+      fr:
+        observations: 206
+        introduced: false
+      gb:
+        observations: 305
+        introduced: false
+      gr:
+        observations: 113
+        introduced: false
+      hr:
+        observations: 95
+        introduced: false
+      ie:
+        observations: 56
+        introduced: false
+      is:
+        observations: 59
+        introduced: false
+      it:
+        observations: 361
+        introduced: false
+      'no':
+        observations: 20
+        introduced: true
+      pl:
+        observations: 95
+        introduced: true
+      pt:
+        observations: 328
+        introduced: false
+      rs:
+        observations: 44
+        introduced: false
+      ua:
+        observations: 214
+        introduced: false
+  sp-000062:
+    inat_id: 64705
+    name: Delichon urbicum
+    rank: species
+    family: Hirundinidae
+    family_names:
+      fr: Hirondelles
+      en: Swallows and Martins
+    order: Passeriformes
+    names:
+      fr: Hirondelle de fenêtre
+      en: House Martin
+    photos:
+    - id: 120619248
+      ext: jpg
+      license: cc-by
+      attribution: (c) egorbirder, some rights reserved (CC BY)
+    - id: 321175601
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 184035332
+    wikidata: Q26055
+    gbif: 2489214
+    taxref: 459478
+    europe_observations: 29235
+    countries:
+      al:
+        observations: 98
+        introduced: false
+      am:
+        observations: 67
+        introduced: false
+      at:
+        observations: 744
+        introduced: false
+      ba:
+        observations: 32
+        introduced: false
+      be:
+        observations: 249
+        introduced: false
+      bg:
+        observations: 218
+        introduced: false
+      by:
+        observations: 168
+        introduced: false
+      ch:
+        observations: 616
+        introduced: false
+      cy:
+        observations: 43
+        introduced: false
+      cz:
+        observations: 562
+        introduced: false
+      de:
+        observations: 2339
+        introduced: false
+      dk:
+        observations: 391
+        introduced: false
+      ee:
+        observations: 70
+        introduced: false
+      es:
+        observations: 4958
+        introduced: false
+      fi:
+        observations: 183
+        introduced: false
+      fr:
+        observations: 3120
+        introduced: false
+      gb:
+        observations: 2850
+        introduced: false
+      gr:
+        observations: 401
+        introduced: false
+      hr:
+        observations: 294
+        introduced: false
+      hu:
+        observations: 200
+        introduced: false
+      ie:
+        observations: 212
+        introduced: false
+      it:
+        observations: 2957
+        introduced: false
+      lt:
+        observations: 206
+        introduced: false
+      lu:
+        observations: 183
+        introduced: false
+      lv:
+        observations: 61
+        introduced: false
+      md:
+        observations: 21
+        introduced: false
+      me:
+        observations: 102
+        introduced: false
+      mk:
+        observations: 31
+        introduced: false
+      nl:
+        observations: 321
+        introduced: false
+      'no':
+        observations: 116
+        introduced: false
+      pl:
+        observations: 501
+        introduced: false
+      pt:
+        observations: 1988
+        introduced: false
+      ro:
+        observations: 260
+        introduced: false
+      rs:
+        observations: 67
+        introduced: false
+      se:
+        observations: 145
+        introduced: false
+      si:
+        observations: 93
+        introduced: false
+      sk:
+        observations: 169
+        introduced: false
+      ua:
+        observations: 551
         introduced: false

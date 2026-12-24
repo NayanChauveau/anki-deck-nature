@@ -23,7 +23,7 @@ species:
 
   - id: sp-000056
     inat_taxon: 5325 # Pernis apivorus, sosie de Buteo buteo
-    photos: [265281051, 256767737] # photos d'observations : en vol (dessous et queue), puis posée ; les photos par défaut étaient lointaines
+    photos: [{observation: 153582976, photo: 265281051}, {observation: 149044697, photo: 256767737}] # photos d'observations : en vol (dessous et queue), puis posée ; les photos par défaut étaient lointaines
     names: { en: "European Honey Buzzard" }
     role: reference
 
@@ -33,8 +33,11 @@ species:
 
   - id: sp-000058
     inat_taxon: 201282 # Gallinula chloropus, sosie de Fulica atra
+    names: { en: "Common Moorhen" }
     role: reference
 
-  - id: sp-000059
-    inat_taxon: 6638 # Apus apus, sosie de Hirundo rustica
+  - id: sp-000062
+    inat_taxon: 64705 # Delichon urbicum, sosie de Hirundo rustica
+    photos: [120619248, {observation: 184035332, photo: 321175601}] # en vol : croupion blanc, puis dessous
+    names: { en: "House Martin" }
     role: reference
