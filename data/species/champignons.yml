@@ -10,7 +10,7 @@ species:
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Chapeau lisse, vert olive à jaunâtre, parfois presque blanc, parcouru de fines fibres sombres qui rayonnent du centre.\nLames blanches et serrées, qui restent blanches.\nPied blanc avec un anneau en jupe, qui sort d'une volve blanche en forme de sac, souvent cachée dans la terre : il faut dégager la base pour la voir."
       en: "Smooth cap, olive-green to yellowish, sometimes almost white, with fine dark fibres radiating from the centre.\nWhite, crowded gills that stay white.\nWhite stem with a skirt-like ring, rising from a white, bag-shaped volva that is often hidden in the soil: the base must be uncovered to see it."
@@ -60,7 +60,7 @@ The place is only a hint: at a wood edge, an amanita can grow a few metres from 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Chapeau brun, de clair à foncé, semé de petites verrues d'un blanc pur, au bord finement strié.\nLames et pied blancs ; anneau blanc qui pend sous le chapeau.\nBase du pied renflée en bulbe, entourée d'un ou deux bourrelets blancs, comme des cercles."
       en: "Brown cap, pale to dark, dotted with small pure-white warts, its margin finely grooved.\nWhite gills and stem; white ring hanging below the cap.\nSwollen bulb at the stem base, circled by one or two white rolls, like rings."
@@ -106,7 +106,7 @@ Cap colour does not count and rain washes the warts off; this cue makes neither 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Chapeau rouge vif à orangé, couvert de flocons blancs que la pluie peut emporter.\nLames blanches et serrées, qui ne touchent pas le pied.\nPied blanc avec un large anneau en jupe, posé sur un bulbe entouré de cercles de flocons blancs."
       en: "Bright red to orange cap, covered in white flakes that rain can wash away.\nWhite, crowded gills that do not touch the stem.\nWhite stem with a broad, skirt-like ring, standing on a bulb circled by rings of white flakes."
@@ -148,7 +148,7 @@ Cap colour does not count and rain washes the warts off; this cue makes neither 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Petit champignon brun (chapeau de 1 à 7 cm), en touffes sur les souches et le bois mort, surtout de conifères.\nChapeau brun roux au centre, qui pâlit vers le bord en séchant ; lames ocre devenant couleur rouille.\nPied mince, plus brun vers le bas, avec un petit anneau fragile et, dessous, de fines fibres dans la longueur."
       en: "Small brown mushroom (cap 1–7 cm), in clusters on stumps and dead wood, mostly of conifers.\nCap rusty brown at the centre, fading towards the edge as it dries; ochre gills turning rust-coloured.\nSlender stem, browner towards the base, with a small fragile ring and fine lengthwise fibres below it."
@@ -191,7 +191,7 @@ Cap colour does not count and rain washes the warts off; this cue makes neither 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Chapeau brun rouge à brun foncé, bosselé et replié sur lui-même comme un cerveau, jamais creusé d'alvéoles.\nPied court, épais, pâle et irrégulier.\nPousse au printemps, souvent sous les pins, sur sol sableux."
       en: "Reddish-brown to dark brown cap, lumpy and folded in on itself like a brain, never pitted with cells.\nShort, thick, pale, irregular stem.\nAppears in spring, often under pines, on sandy soil."
@@ -235,7 +235,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Chapeau ocre puis brun châtain, de 5 à 12 cm, vite creusé au centre, au bord qui reste enroulé vers le dessous.\nLames serrées, brun jaunâtre, qui descendent loin sur le pied et se tachent de brun rouille dès qu'on les touche.\nPied assez court, de la couleur du chapeau ou plus pâle."
       en: "Ochre, then chestnut-brown cap, 5–12 cm, soon hollowed at the centre, its edge staying rolled under.\nCrowded, yellowish-brown gills running far down the stem, staining rusty brown as soon as they are touched.\nFairly short stem, the colour of the cap or paler."
@@ -267,7 +267,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Grosses touffes serrées de petits chapeaux jaune soufre, plus fauves au centre, sur les souches et le bois mort.\nLames jaune soufre, puis vert olive, qui noircissent en vieillissant.\nPied jaune, plus brun vers la base, souvent courbé ; restes de voile sombres au bord du chapeau."
       en: "Big, dense clusters of small sulphur-yellow caps, more tawny at the centre, on stumps and dead wood.\nSulphur-yellow gills, then olive-green, blackening with age.\nYellow stem, browner towards the base, often curved; dark veil remnants on the cap edge."
@@ -306,7 +306,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Boule sans pied, de 4 à 10 cm, à peau épaisse et dure, jaune sale à brun ocre, craquelée en grosses écailles.\nIntérieur blanchâtre seulement très jeune, vite violet noir veiné de blanc.\nÀ maturité, la peau se déchire largement et laisse échapper une poussière sombre."
       en: "Stemless ball, 4–10 cm, with a thick, hard skin, dirty yellow to ochre-brown, cracked into coarse scales.\nInside whitish only when very young, soon purple-black veined with white.\nWhen ripe, the skin splits wide open and lets out dark dust."
@@ -347,7 +347,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Champignon entièrement blanc : chapeau, lames, pied et chair.\nChapeau en cloche ou en cône, souvent penché sur le pied, sans stries au bord.\nPied pelucheux, avec un anneau fragile qui peut tomber, sortant d'une volve blanche en sac souvent enfoncée dans le sol."
       en: "Entirely white mushroom: cap, gills, stem and flesh.\nBell- or cone-shaped cap, often tilted on the stem, with no grooves at the edge.\nShaggy stem with a fragile ring that can fall off, rising from a white bag-shaped volva often sunk in the soil."
@@ -383,7 +383,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Champignon brun roux orangé de la tête au pied, chapeau de 4 à 8 cm, souvent avec un petit mamelon pointu.\nVraies lames minces, jaunâtres puis rouille ; chez le jeune, un voile en toile d'araignée les recouvre.\nPied fibreux, souvent courbé, chiné de bandes jaunâtres."
       en: "Rusty orange-brown from cap to stem, cap 4–8 cm, often with a small pointed bump.\nThin true gills, yellowish then rust-coloured; in young ones, a cobweb-like veil covers them.\nFibrous, often curved stem, patterned with yellowish bands."
@@ -416,7 +416,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Champignon blanc à lames roses puis brun gris, avec un grand anneau blanc qui reste.\nLa chair et la peau jaunissent vivement dès qu'on les frotte ou les coupe, surtout à la base du pied, renflée.\nOdeur d'encre ou de produit chimique, forte quand on coupe le pied."
       en: "White mushroom with gills pink then greyish-brown, and a large white ring that stays.\nThe flesh and skin turn bright yellow as soon as they are rubbed or cut, especially at the swollen stem base.\nSmell of ink or chemicals, strong when the stem is cut."
@@ -448,7 +448,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     level: 1
     region: europe
     group: champignons
-    status: draft
+    status: reviewed
     note:
       fr: "Petit champignon blanc à blanc chamois, chapeau de 1 à 6 cm, plat ou un peu creusé, au bord enroulé, comme poudré.\nLames blanches, serrées, qui touchent le pied ou descendent un peu dessus.\nPied court et blanc, sans anneau ni volve ; pousse dans l'herbe, souvent en cercle."
       en: "Small white to buff mushroom, cap 1–6 cm, flat or slightly hollowed, with an inrolled edge, as if powdered.\nWhite, crowded gills that join the stem or run slightly down it.\nShort white stem with no ring and no volva; grows in grass, often in a ring."
