@@ -1,1 +1,11 @@
 # Cartes retirées (un id par ligne, jamais réutilisé).
+identify::sp-000185
+family::sp-000185
+recognize::sp-000185
+habitat::sp-000185
+danger::sp-000185
+identify::sp-000189
+family::sp-000189
+recognize::sp-000189
+habitat::sp-000189
+pair::sp-000189--sp-000209

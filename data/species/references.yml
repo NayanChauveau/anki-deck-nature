@@ -159,7 +159,7 @@ species:
 
   - id: sp-000200
     inat_taxon: 67661 # Amanita rubescens, sosie de l'amanite panthère (sp-000178)
-    photos: [{observation: 304920154, photo: 549735048}, {observation: 139251664, photo: 238138906}] # exemplaire entier, base rosée (Angleterre), puis anneau strié et pied taché de rose (Saxe-Anhalt) ; les photos par défaut sont NC
+    photos: [{observation: 389241226, photo: 712967525}, {observation: 192673184, photo: 338289271}] # chapeau brun rosé à verrues, chair rongée rosée (Schleswig-Holstein), puis pied taché de rouge vin (Hongrie) ; les photos par défaut sont NC
     names: { fr: "Amanite rougissante", en: "Blusher" }
     role: reference
 
@@ -169,22 +169,10 @@ species:
     names: { fr: "Amanite des Césars", en: "Caesar's mushroom" }
     role: reference
 
-  - id: sp-000202
-    inat_taxon: 58685 # Amanita virosa, sosie mortel du rosé des prés (sp-000186)
-    photos: [{observation: 148998204, photo: 256670398}, {observation: 192714228, photo: 338371641}] # tout blanc avec anneau (Écosse), puis pied pelucheux (Argonne) ; les photos par défaut sont NC
-    names: { fr: "Amanite vireuse", en: "Destroying angel" }
-    role: reference
-
-  - id: sp-000203
-    inat_taxon: 500053 # Cortinarius rubellus, sosie mortel de la girolle (sp-000188)
-    photos: [{observation: 91967384, photo: 152223143}, {observation: 302320468, photo: 544839462}] # chapeau à mamelon et pied chiné de jaune (Scanie), puis lames rouille (Holstein) ; les photos par défaut sont NC
-    names: { fr: "Cortinaire roux", en: "Deadly webcap" }
-    role: reference
-
   - id: sp-000204
     inat_taxon: 64021 # Omphalotus olearius, sosie toxique de la girolle (sp-000188)
     photos: [{observation: 251900798, photo: 450819713}, {observation: 188514562, photo: 329968083}] # touffe et vraies lames (Séville), puis touffe sur une souche (Belgrade) ; les photos par défaut sont NC
-    names: { fr: "Clitocybe de l'olivier", en: "Jack-o'-lantern" }
+    names: { fr: "Clitocybe de l'olivier", en: "Olive jack-o'-lantern" }
     role: reference
 
   - id: sp-000205
@@ -209,12 +197,6 @@ species:
     inat_taxon: 58694 # Lepiota cristata, sosie toxique de la lépiote élevée (sp-000187)
     photos: [{observation: 397199013, photo: 728479362}, {observation: 186863535, photo: 326653361}] # trois exemplaires, pieds fins (Wallonie), puis écailles du chapeau (Angleterre) ; la 1re photo par défaut est sans licence
     names: { fr: "Lépiote crêtée", en: "Stinking dapperling" }
-    role: reference
-
-  - id: sp-000209
-    inat_taxon: 63489 # Tylopilus felleus, sosie du cèpe de Bordeaux (sp-000189)
-    photos: [{observation: 181248558, photo: 315856318}, {observation: 57808447, photo: 92241908}] # pied à réseau brun foncé (Allemagne), puis exemplaire entier (Finlande) ; la 1re photo par défaut est NC
-    names: { fr: "Bolet amer", en: "Bitter bolete" }
     role: reference
 
   - id: sp-000210

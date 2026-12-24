@@ -1,1 +1,4 @@
 # Espèces retirées (un id par ligne, jamais réutilisé).
+sp-000185
+sp-000189
+sp-000209

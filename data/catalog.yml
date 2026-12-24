@@ -26,7 +26,7 @@ taxa:
     wikidata: Q165145
     gbif: 2878688
     taxref: 116759
-    europe_observations: 69057
+    europe_observations: 69067
     countries:
       al:
         observations: 25
@@ -113,7 +113,7 @@ taxa:
         observations: 86
         introduced: false
       ua:
-        observations: 9479
+        observations: 9489
         introduced: false
   sp-000002:
     inat_id: 13094
@@ -140,7 +140,7 @@ taxa:
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
-    europe_observations: 167224
+    europe_observations: 167228
     countries:
       ad:
         observations: 68
@@ -191,7 +191,7 @@ taxa:
         observations: 1547
         introduced: false
       fr:
-        observations: 17439
+        observations: 17440
         introduced: false
       gb:
         observations: 45837
@@ -251,7 +251,7 @@ taxa:
         observations: 1608
         introduced: false
       pt:
-        observations: 5571
+        observations: 5573
         introduced: false
       ro:
         observations: 609
@@ -440,7 +440,7 @@ taxa:
     wikidata: Q179729
     gbif: 5284517
     taxref: 125816
-    europe_observations: 23313
+    europe_observations: 23314
     countries:
       at:
         observations: 1032
@@ -458,7 +458,7 @@ taxa:
         observations: 519
         introduced: false
       de:
-        observations: 3253
+        observations: 3254
         introduced: false
       dk:
         observations: 460
@@ -982,7 +982,7 @@ taxa:
     wikidata: Q158776
     gbif: 2875818
     taxref: 89200
-    europe_observations: 33744
+    europe_observations: 33745
     countries:
       am:
         observations: 30
@@ -1060,7 +1060,7 @@ taxa:
         observations: 207
         introduced: false
       ua:
-        observations: 3467
+        observations: 3468
         introduced: false
   sp-000010:
     inat_id: 54227
@@ -1320,7 +1320,7 @@ taxa:
     wikidata: Q156895
     gbif: 5331916
     taxref: 85903
-    europe_observations: 32982
+    europe_observations: 32983
     countries:
       at:
         observations: 1183
@@ -1401,7 +1401,7 @@ taxa:
         observations: 100
         introduced: false
       ua:
-        observations: 1669
+        observations: 1670
         introduced: false
   sp-000013:
     inat_id: 966205
@@ -1427,7 +1427,7 @@ taxa:
     wikidata: Q156904
     gbif: 2876213
     taxref: 81569
-    europe_observations: 39952
+    europe_observations: 39953
     countries:
       at:
         observations: 1857
@@ -1866,7 +1866,7 @@ taxa:
     wikidata: Q133128
     gbif: 5285637
     taxref: 113703
-    europe_observations: 64980
+    europe_observations: 64981
     countries:
       ad:
         observations: 20
@@ -1944,7 +1944,7 @@ taxa:
         observations: 191
         introduced: false
       ua:
-        observations: 5318
+        observations: 5319
         introduced: false
   sp-000018:
     inat_id: 63567
@@ -2195,7 +2195,7 @@ taxa:
     wikidata: Q124969
     gbif: 2875979
     taxref: 92606
-    europe_observations: 71202
+    europe_observations: 71204
     countries:
       ad:
         observations: 21
@@ -2291,7 +2291,7 @@ taxa:
         observations: 248
         introduced: false
       ua:
-        observations: 2630
+        observations: 2632
         introduced: false
   sp-000021:
     inat_id: 51147
@@ -2317,7 +2317,7 @@ taxa:
     wikidata: Q161511
     gbif: 9220780
     taxref: 92876
-    europe_observations: 49442
+    europe_observations: 49443
     countries:
       al:
         observations: 32
@@ -2347,7 +2347,7 @@ taxa:
         observations: 407
         introduced: false
       es:
-        observations: 7367
+        observations: 7368
         introduced: false
       fr:
         observations: 3221
@@ -2426,7 +2426,7 @@ taxa:
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
-    europe_observations: 42147
+    europe_observations: 42148
     countries:
       at:
         observations: 2039
@@ -2459,7 +2459,7 @@ taxa:
         observations: 4875
         introduced: false
       gb:
-        observations: 11272
+        observations: 11274
         introduced: false
       gg:
         observations: 39
@@ -2916,7 +2916,7 @@ taxa:
     wikidata: Q192190
     gbif: 5414222
     taxref: 103514
-    europe_observations: 44495
+    europe_observations: 44500
     countries:
       at:
         observations: 522
@@ -2943,7 +2943,7 @@ taxa:
         observations: 5246
         introduced: false
       gb:
-        observations: 20839
+        observations: 20842
         introduced: false
       hr:
         observations: 136
@@ -2955,7 +2955,7 @@ taxa:
         observations: 30
         introduced: false
       it:
-        observations: 2004
+        observations: 2005
         introduced: false
       lu:
         observations: 331
@@ -3240,7 +3240,7 @@ taxa:
     wikidata: Q329046
     gbif: 2882803
     taxref: 83481
-    europe_observations: 16399
+    europe_observations: 16401
     countries:
       al:
         observations: 45
@@ -3249,7 +3249,7 @@ taxa:
         observations: 4334
         introduced: false
       fr:
-        observations: 3299
+        observations: 3300
         introduced: false
       gr:
         observations: 653
@@ -3267,7 +3267,7 @@ taxa:
         observations: 73
         introduced: false
       pt:
-        observations: 4746
+        observations: 4747
         introduced: false
   sp-000031:
     inat_id: 6930
@@ -3294,7 +3294,7 @@ taxa:
     wikidata: Q25348
     gbif: 9761484
     taxref: 1966
-    europe_observations: 301609
+    europe_observations: 301618
     countries:
       ad:
         observations: 33
@@ -3333,7 +3333,7 @@ taxa:
         observations: 7683
         introduced: false
       de:
-        observations: 30011
+        observations: 30012
         introduced: false
       dk:
         observations: 4529
@@ -3342,7 +3342,7 @@ taxa:
         observations: 515
         introduced: false
       es:
-        observations: 18121
+        observations: 18122
         introduced: false
       fi:
         observations: 3976
@@ -3351,10 +3351,10 @@ taxa:
         observations: 82
         introduced: false
       fr:
-        observations: 17520
+        observations: 17521
         introduced: false
       gb:
-        observations: 42806
+        observations: 42809
         introduced: false
       gr:
         observations: 925
@@ -3375,7 +3375,7 @@ taxa:
         observations: 1064
         introduced: false
       it:
-        observations: 15319
+        observations: 15320
         introduced: false
       je:
         observations: 46
@@ -3423,7 +3423,7 @@ taxa:
         observations: 996
         introduced: false
       se:
-        observations: 3181
+        observations: 3182
         introduced: false
       si:
         observations: 987
@@ -3461,7 +3461,7 @@ taxa:
     wikidata: Q25234
     gbif: 2490719
     taxref: 4117
-    europe_observations: 198852
+    europe_observations: 198855
     countries:
       ad:
         observations: 129
@@ -3473,7 +3473,7 @@ taxa:
         observations: 213
         introduced: false
       at:
-        observations: 8189
+        observations: 8190
         introduced: false
       ba:
         observations: 60
@@ -3503,7 +3503,7 @@ taxa:
         observations: 352
         introduced: false
       es:
-        observations: 18875
+        observations: 18876
         introduced: false
       fi:
         observations: 3540
@@ -3575,7 +3575,7 @@ taxa:
         observations: 4796
         introduced: false
       pt:
-        observations: 8276
+        observations: 8277
         introduced: false
       ro:
         observations: 1819
@@ -3620,7 +3620,7 @@ taxa:
     wikidata: Q14683
     gbif: 5231190
     taxref: 4525
-    europe_observations: 145434
+    europe_observations: 145436
     countries:
       ad:
         observations: 76
@@ -3674,7 +3674,7 @@ taxa:
         observations: 56
         introduced: false
       fr:
-        observations: 14773
+        observations: 14774
         introduced: false
       gb:
         observations: 18878
@@ -3731,7 +3731,7 @@ taxa:
         observations: 2824
         introduced: false
       pt:
-        observations: 8853
+        observations: 8854
         introduced: false
       ro:
         observations: 1382
@@ -3780,7 +3780,7 @@ taxa:
     wikidata: Q25399
     gbif: 9687165
     taxref: 3941
-    europe_observations: 131329
+    europe_observations: 131332
     countries:
       ad:
         observations: 94
@@ -3828,7 +3828,7 @@ taxa:
         observations: 567
         introduced: false
       es:
-        observations: 11420
+        observations: 11421
         introduced: false
       fi:
         observations: 3026
@@ -3837,7 +3837,7 @@ taxa:
         observations: 9063
         introduced: false
       gb:
-        observations: 10025
+        observations: 10026
         introduced: false
       gr:
         observations: 953
@@ -3858,7 +3858,7 @@ taxa:
         observations: 1111
         introduced: false
       it:
-        observations: 6530
+        observations: 6531
         introduced: false
       lt:
         observations: 1083
@@ -3943,7 +3943,7 @@ taxa:
     wikidata: Q25273
     gbif: 9797180
     taxref: 2506
-    europe_observations: 185282
+    europe_observations: 185288
     countries:
       al:
         observations: 150
@@ -3988,13 +3988,13 @@ taxa:
         observations: 248
         introduced: false
       es:
-        observations: 13360
+        observations: 13361
         introduced: false
       fi:
         observations: 1156
         introduced: false
       fr:
-        observations: 17366
+        observations: 17368
         introduced: false
       gb:
         observations: 29642
@@ -4015,7 +4015,7 @@ taxa:
         observations: 72
         introduced: false
       it:
-        observations: 12782
+        observations: 12784
         introduced: false
       je:
         observations: 23
@@ -4252,7 +4252,7 @@ taxa:
     wikidata: Q25485
     gbif: 9705453
     taxref: 3764
-    europe_observations: 202762
+    europe_observations: 202771
     countries:
       ad:
         observations: 26
@@ -4303,7 +4303,7 @@ taxa:
         observations: 3068
         introduced: false
       fr:
-        observations: 13797
+        observations: 13800
         introduced: false
       gb:
         observations: 17637
@@ -4324,7 +4324,7 @@ taxa:
         observations: 23
         introduced: false
       it:
-        observations: 7160
+        observations: 7161
         introduced: false
       lt:
         observations: 1060
@@ -4357,7 +4357,7 @@ taxa:
         observations: 2536
         introduced: false
       ro:
-        observations: 1595
+        observations: 1596
         introduced: false
       rs:
         observations: 694
@@ -4403,7 +4403,7 @@ taxa:
     wikidata: Q25383
     gbif: 2494422
     taxref: 4564
-    europe_observations: 163853
+    europe_observations: 163857
     countries:
       ad:
         observations: 120
@@ -4415,7 +4415,7 @@ taxa:
         observations: 234
         introduced: false
       at:
-        observations: 5526
+        observations: 5527
         introduced: false
       ba:
         observations: 68
@@ -4475,7 +4475,7 @@ taxa:
         observations: 39
         introduced: false
       it:
-        observations: 10436
+        observations: 10437
         introduced: false
       lt:
         observations: 1016
@@ -4554,7 +4554,7 @@ taxa:
     wikidata: Q25469
     gbif: 9809229
     taxref: 4516
-    europe_observations: 115883
+    europe_observations: 115887
     countries:
       al:
         observations: 30
@@ -4572,7 +4572,7 @@ taxa:
         observations: 877
         introduced: false
       bg:
-        observations: 498
+        observations: 499
         introduced: false
       by:
         observations: 1048
@@ -4605,10 +4605,10 @@ taxa:
         observations: 24
         introduced: false
       fr:
-        observations: 11359
+        observations: 11360
         introduced: false
       gb:
-        observations: 17469
+        observations: 17470
         introduced: false
       gr:
         observations: 637
@@ -4704,7 +4704,7 @@ taxa:
     wikidata: Q26490
     gbif: 9616058
     taxref: 2669
-    europe_observations: 106044
+    europe_observations: 106049
     countries:
       ad:
         observations: 57
@@ -4737,7 +4737,7 @@ taxa:
         observations: 2465
         introduced: false
       de:
-        observations: 16288
+        observations: 16289
         introduced: false
       dk:
         observations: 2163
@@ -4752,10 +4752,10 @@ taxa:
         observations: 491
         introduced: false
       fr:
-        observations: 12148
+        observations: 12151
         introduced: false
       gb:
-        observations: 12375
+        observations: 12377
         introduced: false
       gg:
         observations: 32
@@ -4855,7 +4855,7 @@ taxa:
     wikidata: Q25385
     gbif: 2480537
     taxref: 2623
-    europe_observations: 139187
+    europe_observations: 139188
     countries:
       al:
         observations: 130
@@ -4900,7 +4900,7 @@ taxa:
         observations: 398
         introduced: false
       fr:
-        observations: 12860
+        observations: 12861
         introduced: false
       gb:
         observations: 17385
@@ -5004,7 +5004,7 @@ taxa:
     wikidata: Q25405
     gbif: 2482515
     taxref: null
-    europe_observations: 122794
+    europe_observations: 122796
     countries:
       al:
         observations: 183
@@ -5067,7 +5067,7 @@ taxa:
         observations: 72
         introduced: false
       it:
-        observations: 12584
+        observations: 12585
         introduced: false
       lt:
         observations: 1422
@@ -5094,7 +5094,7 @@ taxa:
         observations: 1610
         introduced: false
       rs:
-        observations: 896
+        observations: 897
         introduced: false
       se:
         observations: 2049
@@ -5140,7 +5140,7 @@ taxa:
     wikidata: Q26198
     gbif: 9409796
     taxref: 4503
-    europe_observations: 76313
+    europe_observations: 76319
     countries:
       ad:
         observations: 26
@@ -5155,16 +5155,16 @@ taxa:
         observations: 2395
         introduced: false
       de:
-        observations: 18415
+        observations: 18419
         introduced: false
       es:
         observations: 3762
         introduced: false
       fr:
-        observations: 10595
+        observations: 10596
         introduced: false
       gb:
-        observations: 27386
+        observations: 27387
         introduced: false
       im:
         observations: 26
@@ -5210,7 +5210,7 @@ taxa:
     wikidata: Q25307
     gbif: 5229490
     taxref: 4474
-    europe_observations: 148474
+    europe_observations: 148479
     countries:
       al:
         observations: 190
@@ -5258,7 +5258,7 @@ taxa:
         observations: 1831
         introduced: false
       fr:
-        observations: 10750
+        observations: 10751
         introduced: false
       gb:
         observations: 26474
@@ -5312,7 +5312,7 @@ taxa:
         observations: 2657
         introduced: false
       pt:
-        observations: 3730
+        observations: 3731
         introduced: false
       ro:
         observations: 1168
@@ -5358,7 +5358,7 @@ taxa:
     wikidata: Q25418
     gbif: 2494686
     taxref: 4583
-    europe_observations: 100019
+    europe_observations: 100022
     countries:
       ad:
         observations: 24
@@ -5403,7 +5403,7 @@ taxa:
         observations: 120
         introduced: false
       es:
-        observations: 9897
+        observations: 9898
         introduced: false
       fi:
         observations: 996
@@ -5430,7 +5430,7 @@ taxa:
         observations: 38
         introduced: false
       it:
-        observations: 4660
+        observations: 4662
         introduced: false
       lt:
         observations: 324
@@ -5509,7 +5509,7 @@ taxa:
     wikidata: Q25402
     gbif: 2498343
     taxref: 2706
-    europe_observations: 134343
+    europe_observations: 134345
     countries:
       al:
         observations: 44
@@ -5554,7 +5554,7 @@ taxa:
         observations: 10748
         introduced: false
       gb:
-        observations: 30747
+        observations: 30748
         introduced: false
       gr:
         observations: 625
@@ -5617,7 +5617,7 @@ taxa:
         observations: 639
         introduced: false
       ua:
-        observations: 4056
+        observations: 4057
         introduced: false
   sp-000047:
     inat_id: 482
@@ -5645,7 +5645,7 @@ taxa:
     wikidata: Q25376
     gbif: 2474377
     taxref: 3070
-    europe_observations: 132558
+    europe_observations: 132565
     countries:
       al:
         observations: 79
@@ -5693,7 +5693,7 @@ taxa:
         observations: 9447
         introduced: false
       gb:
-        observations: 21665
+        observations: 21666
         introduced: false
       gr:
         observations: 976
@@ -5732,7 +5732,7 @@ taxa:
         observations: 41
         introduced: false
       nl:
-        observations: 8283
+        observations: 8284
         introduced: false
       'no':
         observations: 388
@@ -5741,7 +5741,7 @@ taxa:
         observations: 2660
         introduced: false
       pt:
-        observations: 2734
+        observations: 2737
         introduced: false
       ro:
         observations: 1109
@@ -5759,7 +5759,7 @@ taxa:
         observations: 204
         introduced: false
       ua:
-        observations: 3868
+        observations: 3870
         introduced: false
   sp-000048:
     inat_id: 2969
@@ -5924,7 +5924,7 @@ taxa:
     wikidata: Q26026
     gbif: 2495455
     taxref: 3424
-    europe_observations: 155537
+    europe_observations: 155545
     countries:
       am:
         observations: 101
@@ -5963,16 +5963,16 @@ taxa:
         observations: 172
         introduced: false
       es:
-        observations: 12555
+        observations: 12556
         introduced: false
       fi:
         observations: 2173
         introduced: false
       fr:
-        observations: 12455
+        observations: 12456
         introduced: false
       gb:
-        observations: 36339
+        observations: 36342
         introduced: false
       hr:
         observations: 538
@@ -5984,7 +5984,7 @@ taxa:
         observations: 2035
         introduced: false
       it:
-        observations: 7358
+        observations: 7359
         introduced: false
       je:
         observations: 34
@@ -6014,7 +6014,7 @@ taxa:
         observations: 3744
         introduced: false
       pt:
-        observations: 3266
+        observations: 3268
         introduced: false
       ro:
         observations: 901
@@ -6058,7 +6058,7 @@ taxa:
     wikidata: Q25404
     gbif: 2487879
     taxref: 534742
-    europe_observations: 147907
+    europe_observations: 147914
     countries:
       ad:
         observations: 35
@@ -6088,7 +6088,7 @@ taxa:
         observations: 3044
         introduced: false
       de:
-        observations: 18989
+        observations: 18993
         introduced: false
       dk:
         observations: 1983
@@ -6103,7 +6103,7 @@ taxa:
         observations: 2157
         introduced: false
       fr:
-        observations: 12457
+        observations: 12458
         introduced: false
       gb:
         observations: 23795
@@ -6196,7 +6196,7 @@ taxa:
     wikidata: Q25429
     gbif: 9515886
     taxref: 3696
-    europe_observations: 74682
+    europe_observations: 74681
     countries:
       al:
         observations: 255
@@ -6244,7 +6244,7 @@ taxa:
         observations: 1276
         introduced: false
       fr:
-        observations: 5879
+        observations: 5878
         introduced: false
       gb:
         observations: 8152
@@ -6337,7 +6337,7 @@ taxa:
     wikidata: Q26209
     gbif: 2477968
     taxref: 3611
-    europe_observations: 124620
+    europe_observations: 124625
     countries:
       am:
         observations: 47
@@ -6379,10 +6379,10 @@ taxa:
         observations: 3509
         introduced: false
       fr:
-        observations: 5690
+        observations: 5691
         introduced: false
       gb:
-        observations: 9369
+        observations: 9370
         introduced: false
       hr:
         observations: 353
@@ -6397,7 +6397,7 @@ taxa:
         observations: 20
         introduced: false
       it:
-        observations: 4745
+        observations: 4746
         introduced: false
       lt:
         observations: 1058
@@ -6468,7 +6468,7 @@ taxa:
     wikidata: Q25352
     gbif: 2481912
     taxref: 2517
-    europe_observations: 54557
+    europe_observations: 54558
     countries:
       al:
         observations: 66
@@ -6543,7 +6543,7 @@ taxa:
         observations: 2718
         introduced: false
       pt:
-        observations: 4346
+        observations: 4347
         introduced: false
       ro:
         observations: 684
@@ -6591,7 +6591,7 @@ taxa:
     wikidata: Q25247
     gbif: 2498415
     taxref: 3590
-    europe_observations: 26370
+    europe_observations: 26371
     countries:
       al:
         observations: 55
@@ -6621,7 +6621,7 @@ taxa:
         observations: 621
         introduced: false
       es:
-        observations: 7845
+        observations: 7846
         introduced: false
       fr:
         observations: 3279
@@ -6698,7 +6698,7 @@ taxa:
     wikidata: Q25968
     gbif: 5231198
     taxref: 4532
-    europe_observations: 78022
+    europe_observations: 78025
     countries:
       am:
         observations: 90
@@ -6722,7 +6722,7 @@ taxa:
         observations: 1287
         introduced: false
       de:
-        observations: 2757
+        observations: 2758
         introduced: false
       dk:
         observations: 1164
@@ -6752,7 +6752,7 @@ taxa:
         observations: 835
         introduced: false
       it:
-        observations: 2888
+        observations: 2889
         introduced: false
       lt:
         observations: 622
@@ -6945,7 +6945,7 @@ taxa:
     wikidata: Q25386
     gbif: 2482513
     taxref: 4501
-    europe_observations: 50577
+    europe_observations: 50578
     countries:
       am:
         observations: 56
@@ -6984,7 +6984,7 @@ taxa:
         observations: 1196
         introduced: false
       gb:
-        observations: 7341
+        observations: 7342
         introduced: false
       gr:
         observations: 125
@@ -7066,7 +7066,7 @@ taxa:
     wikidata: Q18847
     gbif: 5228199
     taxref: 3059
-    europe_observations: 95543
+    europe_observations: 95547
     countries:
       al:
         observations: 79
@@ -7108,10 +7108,10 @@ taxa:
         observations: 492
         introduced: false
       fr:
-        observations: 9730
+        observations: 9731
         introduced: false
       gb:
-        observations: 25909
+        observations: 25911
         introduced: false
       gr:
         observations: 579
@@ -7126,7 +7126,7 @@ taxa:
         observations: 2284
         introduced: false
       it:
-        observations: 7637
+        observations: 7638
         introduced: false
       je:
         observations: 22
@@ -7162,7 +7162,7 @@ taxa:
         observations: 999
         introduced: false
       pt:
-        observations: 3005
+        observations: 3006
         introduced: false
       ro:
         observations: 526
@@ -7333,7 +7333,7 @@ taxa:
     wikidata: Q25354
     gbif: 5229493
     taxref: 4466
-    europe_observations: 87573
+    europe_observations: 87577
     countries:
       ad:
         observations: 44
@@ -7381,7 +7381,7 @@ taxa:
         observations: 995
         introduced: false
       fr:
-        observations: 6737
+        observations: 6738
         introduced: false
       gb:
         observations: 8375
@@ -7426,7 +7426,7 @@ taxa:
         observations: 2919
         introduced: false
       pt:
-        observations: 2749
+        observations: 2750
         introduced: false
       ro:
         observations: 995
@@ -8386,7 +8386,7 @@ taxa:
     wikidata: Q155909
     gbif: 5361816
     taxref: 128268
-    europe_observations: 142620
+    europe_observations: 142621
     countries:
       al:
         observations: 26
@@ -8425,7 +8425,7 @@ taxa:
         observations: 183
         introduced: false
       es:
-        observations: 3291
+        observations: 3292
         introduced: false
       fi:
         observations: 3308
@@ -8528,7 +8528,7 @@ taxa:
     wikidata: Q111346
     gbif: 2928390
     taxref: 92302
-    europe_observations: 60471
+    europe_observations: 60477
     countries:
       al:
         observations: 52
@@ -8561,7 +8561,7 @@ taxa:
         observations: 1650
         introduced: false
       de:
-        observations: 4500
+        observations: 4503
         introduced: false
       dk:
         observations: 1752
@@ -8570,7 +8570,7 @@ taxa:
         observations: 80
         introduced: false
       es:
-        observations: 4781
+        observations: 4784
         introduced: false
       fi:
         observations: 221
@@ -9093,7 +9093,7 @@ taxa:
     wikidata: Q30056
     gbif: 3034742
     taxref: 94503
-    europe_observations: 49062
+    europe_observations: 49065
     countries:
       al:
         observations: 59
@@ -9132,7 +9132,7 @@ taxa:
         observations: 34
         introduced: false
       es:
-        observations: 3427
+        observations: 3430
         introduced: false
       fr:
         observations: 3934
@@ -9505,7 +9505,7 @@ taxa:
     wikidata: Q157552
     gbif: 5414325
     taxref: 115918
-    europe_observations: 52364
+    europe_observations: 52365
     countries:
       al:
         observations: 23
@@ -9595,7 +9595,7 @@ taxa:
         observations: 153
         introduced: false
       pl:
-        observations: 993
+        observations: 994
         introduced: false
       ro:
         observations: 417
@@ -10466,7 +10466,7 @@ taxa:
     wikidata: Q157555
     gbif: 5414995
     taxref: 94959
-    europe_observations: 50906
+    europe_observations: 50907
     countries:
       at:
         observations: 772
@@ -10496,7 +10496,7 @@ taxa:
         observations: 4536
         introduced: false
       gb:
-        observations: 18325
+        observations: 18326
         introduced: false
       gg:
         observations: 30
@@ -10772,7 +10772,7 @@ taxa:
     wikidata: Q102240169
     gbif: 10902460
     taxref: null
-    europe_observations: 16892
+    europe_observations: 16894
     countries:
       al:
         observations: 23
@@ -10784,7 +10784,7 @@ taxa:
         observations: 58
         introduced: false
       es:
-        observations: 9289
+        observations: 9290
         introduced: false
       fr:
         observations: 2934
@@ -10802,7 +10802,7 @@ taxa:
         observations: 937
         introduced: false
       pt:
-        observations: 2421
+        observations: 2422
         introduced: false
   sp-000087:
     inat_id: 52998
@@ -10830,7 +10830,7 @@ taxa:
     wikidata: Q218041
     gbif: 3034807
     taxref: 92237
-    europe_observations: 8223
+    europe_observations: 8224
     countries:
       at:
         observations: 127
@@ -10860,7 +10860,7 @@ taxa:
         observations: 377
         introduced: false
       gb:
-        observations: 3281
+        observations: 3282
         introduced: false
       gr:
         observations: 24
@@ -11243,7 +11243,7 @@ taxa:
     wikidata: Q122069
     gbif: 5220126
     taxref: 61057
-    europe_observations: 79279
+    europe_observations: 79280
     countries:
       ad:
         observations: 20
@@ -11327,7 +11327,7 @@ taxa:
         observations: 420
         introduced: false
       ro:
-        observations: 966
+        observations: 967
         introduced: false
       rs:
         observations: 117
@@ -11502,7 +11502,7 @@ taxa:
     wikidata: Q27066
     gbif: 2433875
     taxref: 60636
-    europe_observations: 18616
+    europe_observations: 18617
     countries:
       at:
         observations: 604
@@ -11538,7 +11538,7 @@ taxa:
         observations: 181
         introduced: false
       fr:
-        observations: 2302
+        observations: 2303
         introduced: false
       gb:
         observations: 3222
@@ -11735,7 +11735,7 @@ taxa:
     wikidata: Q79794
     gbif: 2440958
     taxref: 61000
-    europe_observations: 20468
+    europe_observations: 20469
     countries:
       at:
         observations: 396
@@ -11762,7 +11762,7 @@ taxa:
         observations: 774
         introduced: false
       es:
-        observations: 3654
+        observations: 3655
         introduced: false
       fr:
         observations: 2101
@@ -12269,7 +12269,7 @@ taxa:
     wikidata: Q181191
     gbif: 4409131
     taxref: 61212
-    europe_observations: 26218
+    europe_observations: 26219
     countries:
       at:
         observations: 3282
@@ -12922,7 +12922,7 @@ taxa:
     wikidata: Q25851
     gbif: 2436940
     taxref: 61714
-    europe_observations: 31987
+    europe_observations: 31989
     countries:
       at:
         observations: 0
@@ -12949,7 +12949,7 @@ taxa:
         observations: 2989
         introduced: false
       gb:
-        observations: 11624
+        observations: 11626
         introduced: true
       hu:
         observations: 0
@@ -13172,7 +13172,7 @@ taxa:
         observations: 811
         introduced: false
       se:
-        observations: 1022
+        observations: 1023
         introduced: false
       ua:
         observations: 219
@@ -13249,10 +13249,10 @@ taxa:
     wikidata: Q468500
     gbif: 5219681
     taxref: 61171
-    europe_observations: 31533
+    europe_observations: 31535
     countries:
       gb:
-        observations: 28199
+        observations: 28201
         introduced: true
       ie:
         observations: 789
@@ -13577,7 +13577,7 @@ taxa:
     wikidata: Q146375
     gbif: 5217160
     taxref: 259
-    europe_observations: 103702
+    europe_observations: 103703
     countries:
       al:
         observations: 120
@@ -13622,7 +13622,7 @@ taxa:
         observations: 4189
         introduced: false
       gb:
-        observations: 16715
+        observations: 16716
         introduced: false
       gr:
         observations: 630
@@ -14128,7 +14128,7 @@ taxa:
     wikidata: Q26395
     gbif: 2431776
     taxref: 92
-    europe_observations: 45615
+    europe_observations: 45616
     countries:
       al:
         observations: 77
@@ -14185,7 +14185,7 @@ taxa:
         observations: 1073
         introduced: false
       pt:
-        observations: 3929
+        observations: 3930
         introduced: false
       ro:
         observations: 538
@@ -14815,7 +14815,7 @@ taxa:
         observations: 352
         introduced: false
       pt:
-        observations: 5790
+        observations: 5791
         introduced: false
   sp-000130:
     inat_id: 966787
@@ -14841,7 +14841,7 @@ taxa:
     wikidata: Q170713
     gbif: 6161347
     taxref: 78064
-    europe_observations: 33488
+    europe_observations: 33489
     countries:
       al:
         observations: 132
@@ -14868,7 +14868,7 @@ taxa:
         observations: 1847
         introduced: false
       de:
-        observations: 4598
+        observations: 4599
         introduced: false
       dk:
         observations: 2024
@@ -15003,7 +15003,7 @@ taxa:
     wikidata: Q750237
     gbif: 6161327
     taxref: null
-    europe_observations: 9305
+    europe_observations: 9306
     countries:
       al:
         observations: 155
@@ -15012,7 +15012,7 @@ taxa:
         observations: 101
         introduced: false
       at:
-        observations: 935
+        observations: 936
         introduced: false
       ba:
         observations: 131
@@ -16177,7 +16177,7 @@ taxa:
     wikidata: Q158603
     gbif: 4299368
     taxref: 53747
-    europe_observations: 86330
+    europe_observations: 86333
     countries:
       ad:
         observations: 38
@@ -16231,7 +16231,7 @@ taxa:
         observations: 1074
         introduced: false
       fr:
-        observations: 8803
+        observations: 8804
         introduced: false
       gb:
         observations: 16730
@@ -16282,7 +16282,7 @@ taxa:
         observations: 35
         introduced: false
       mt:
-        observations: 149
+        observations: 150
         introduced: false
       nl:
         observations: 1650
@@ -16887,7 +16887,7 @@ taxa:
     wikidata: Q663181
     gbif: 8049830
     taxref: 53595
-    europe_observations: 136089
+    europe_observations: 136090
     countries:
       ad:
         observations: 23
@@ -16896,7 +16896,7 @@ taxa:
         observations: 118
         introduced: false
       at:
-        observations: 3963
+        observations: 3964
         introduced: false
       ba:
         observations: 39
@@ -17571,7 +17571,7 @@ taxa:
     wikidata: Q161533
     gbif: 5140214
     taxref: 54279
-    europe_observations: 92836
+    europe_observations: 92838
     countries:
       al:
         observations: 142
@@ -17646,7 +17646,7 @@ taxa:
         observations: 42
         introduced: false
       it:
-        observations: 7885
+        observations: 7887
         introduced: false
       je:
         observations: 31
@@ -18013,7 +18013,7 @@ taxa:
     wikidata: Q27653
     gbif: 1920496
     taxref: 219831
-    europe_observations: 67873
+    europe_observations: 67874
     countries:
       ad:
         observations: 24
@@ -18064,7 +18064,7 @@ taxa:
         observations: 642
         introduced: false
       fr:
-        observations: 7177
+        observations: 7178
         introduced: false
       gb:
         observations: 13178
@@ -20079,7 +20079,7 @@ taxa:
     wikidata: Q131227
     gbif: 8168319
     taxref: 39079
-    europe_observations: 70592
+    europe_observations: 70593
     countries:
       ad:
         observations: 33
@@ -20109,7 +20109,7 @@ taxa:
         observations: 1922
         introduced: false
       de:
-        observations: 8387
+        observations: 8388
         introduced: false
       dk:
         observations: 2505
@@ -20382,7 +20382,7 @@ taxa:
     wikidata: Q518069
     gbif: 5240002
     taxref: 29879
-    europe_observations: 5239
+    europe_observations: 5241
     countries:
       at:
         observations: 52
@@ -20400,7 +20400,7 @@ taxa:
         observations: 174
         introduced: false
       de:
-        observations: 576
+        observations: 578
         introduced: false
       dk:
         observations: 127
@@ -20648,119 +20648,6 @@ taxa:
       ua:
         observations: 42
         introduced: false
-  sp-000185:
-    inat_id: 53713
-    name: Laetiporus sulphureus
-    rank: species
-    family: Laetiporaceae
-    family_names: {}
-    order: Polyporales
-    names:
-      fr: Polypore soufré
-      en: Sulphur polypore
-    photos:
-    - id: 495379250
-      ext: jpeg
-      license: cc-by
-      attribution: (c) Vincent B., some rights reserved (CC BY)
-      observation: 275739845
-    - id: 5598719
-      ext: jpg
-      license: cc-by
-      attribution: (c) Geoff Shuetrim, some rights reserved (CC BY)
-      observation: 4627816
-    wikidata: Q772098
-    gbif: 9072021
-    taxref: 43216
-    europe_observations: 34946
-    countries:
-      at:
-        observations: 1048
-        introduced: false
-      be:
-        observations: 574
-        introduced: false
-      bg:
-        observations: 63
-        introduced: false
-      by:
-        observations: 396
-        introduced: false
-      ch:
-        observations: 475
-        introduced: false
-      cz:
-        observations: 1318
-        introduced: false
-      de:
-        observations: 4645
-        introduced: false
-      dk:
-        observations: 560
-        introduced: false
-      ee:
-        observations: 122
-        introduced: false
-      es:
-        observations: 884
-        introduced: false
-      fi:
-        observations: 404
-        introduced: false
-      fr:
-        observations: 1346
-        introduced: false
-      gb:
-        observations: 7982
-        introduced: false
-      hr:
-        observations: 131
-        introduced: false
-      hu:
-        observations: 664
-        introduced: false
-      ie:
-        observations: 81
-        introduced: false
-      it:
-        observations: 669
-        introduced: false
-      lt:
-        observations: 696
-        introduced: false
-      lu:
-        observations: 97
-        introduced: false
-      lv:
-        observations: 184
-        introduced: false
-      nl:
-        observations: 1424
-        introduced: false
-      pl:
-        observations: 2036
-        introduced: false
-      pt:
-        observations: 935
-        introduced: false
-      ro:
-        observations: 204
-        introduced: false
-      rs:
-        observations: 217
-        introduced: false
-      se:
-        observations: 544
-        introduced: false
-      si:
-        observations: 104
-        introduced: false
-      sk:
-        observations: 251
-        introduced: false
-      ua:
-        observations: 1499
-        introduced: false
   sp-000186:
     inat_id: 143563
     name: Agaricus campestris
@@ -20983,7 +20870,7 @@ taxa:
     wikidata: Q188749
     gbif: 5249504
     taxref: 29904
-    europe_observations: 11316
+    europe_observations: 11317
     countries:
       at:
         observations: 507
@@ -21028,7 +20915,7 @@ taxa:
         observations: 518
         introduced: false
       lv:
-        observations: 159
+        observations: 160
         introduced: false
       nl:
         observations: 155
@@ -21056,115 +20943,6 @@ taxa:
         introduced: false
       ua:
         observations: 213
-        introduced: false
-  sp-000189:
-    inat_id: 48701
-    name: Boletus edulis
-    rank: species
-    family: Boletaceae
-    family_names:
-      fr: Bolétacées
-      en: boletes
-    order: Boletales
-    names:
-      fr: Cèpe de Bordeaux
-      en: Penny bun
-    photos:
-    - id: 438564169
-      ext: jpeg
-      license: cc-by
-      attribution: (c) pmgaspar, some rights reserved (CC BY)
-      observation: 245736172
-    - id: 438308604
-      ext: jpeg
-      license: cc0
-      attribution: no rights reserved
-      observation: 245608179
-    wikidata: Q19740
-    gbif: 5954958
-    taxref: 29388
-    europe_observations: 20748
-    countries:
-      at:
-        observations: 744
-        introduced: false
-      be:
-        observations: 257
-        introduced: false
-      by:
-        observations: 297
-        introduced: false
-      ch:
-        observations: 315
-        introduced: false
-      cz:
-        observations: 987
-        introduced: false
-      de:
-        observations: 2871
-        introduced: false
-      dk:
-        observations: 660
-        introduced: false
-      ee:
-        observations: 52
-        introduced: false
-      es:
-        observations: 644
-        introduced: false
-      fi:
-        observations: 1066
-        introduced: false
-      fr:
-        observations: 887
-        introduced: false
-      gb:
-        observations: 2283
-        introduced: false
-      ie:
-        observations: 76
-        introduced: false
-      it:
-        observations: 955
-        introduced: false
-      lt:
-        observations: 481
-        introduced: false
-      lu:
-        observations: 67
-        introduced: false
-      lv:
-        observations: 97
-        introduced: false
-      nl:
-        observations: 566
-        introduced: false
-      'no':
-        observations: 188
-        introduced: false
-      pl:
-        observations: 1678
-        introduced: false
-      pt:
-        observations: 188
-        introduced: false
-      ro:
-        observations: 134
-        introduced: false
-      rs:
-        observations: 117
-        introduced: false
-      se:
-        observations: 698
-        introduced: false
-      si:
-        observations: 77
-        introduced: false
-      sk:
-        observations: 157
-        introduced: false
-      ua:
-        observations: 573
         introduced: false
   sp-000190:
     inat_id: 47392
@@ -21444,7 +21222,7 @@ taxa:
     wikidata: Q28492278
     gbif: 2530983
     taxref: 32178
-    europe_observations: 14916
+    europe_observations: 14917
     countries:
       at:
         observations: 466
@@ -22206,7 +21984,7 @@ taxa:
     wikidata: Q1272474
     gbif: 5255147
     taxref: 50337
-    europe_observations: 20282
+    europe_observations: 20283
     countries:
       at:
         observations: 287
@@ -22239,7 +22017,7 @@ taxa:
         observations: 934
         introduced: false
       gb:
-        observations: 9661
+        observations: 9662
         introduced: false
       hr:
         observations: 44
@@ -22299,16 +22077,16 @@ taxa:
       fr: Amanite rougissante
       en: Blusher
     photos:
-    - id: 549735048
+    - id: 712967525
       ext: jpg
       license: cc-by
-      attribution: (c) Myles McSweeney, some rights reserved (CC BY)
-      observation: 304920154
-    - id: 238138906
+      attribution: (c) Anita Engler, some rights reserved (CC BY)
+      observation: 389241226
+    - id: 338289271
       ext: jpeg
-      license: cc0
-      attribution: no rights reserved
-      observation: 139251664
+      license: cc-by
+      attribution: (c) Ross Krisztina, some rights reserved (CC BY)
+      observation: 192673184
     wikidata: Q623485
     gbif: 3329063
     taxref: 39128
@@ -22530,7 +22308,7 @@ taxa:
       en: Webcaps
     order: Agaricales
     names:
-      fr: Cortinaire roux
+      fr: Cortinaire des montagnes
       en: Deadly webcap
     photos:
     - id: 152223143
@@ -22582,7 +22360,7 @@ taxa:
     order: Agaricales
     names:
       fr: Clitocybe de l'olivier
-      en: Jack-o'-lantern
+      en: Olive jack-o'-lantern
     photos:
     - id: 450819713
       ext: jpeg
@@ -22948,82 +22726,6 @@ taxa:
       rs:
         observations: 34
         introduced: false
-  sp-000209:
-    inat_id: 63489
-    name: Tylopilus felleus
-    rank: species
-    family: Boletaceae
-    family_names:
-      fr: Bolétacées
-      en: boletes
-    order: Boletales
-    names:
-      fr: Bolet amer
-      en: Bitter bolete
-    photos:
-    - id: 315856318
-      ext: jpeg
-      license: cc0
-      attribution: no rights reserved
-      observation: 181248558
-    - id: 92241908
-      ext: jpeg
-      license: cc0
-      attribution: no rights reserved
-      observation: 57808447
-    wikidata: Q633503
-    gbif: 2524910
-    taxref: 29768
-    europe_observations: 2936
-    countries:
-      at:
-        observations: 119
-        introduced: false
-      by:
-        observations: 84
-        introduced: false
-      ch:
-        observations: 45
-        introduced: false
-      cz:
-        observations: 150
-        introduced: false
-      de:
-        observations: 551
-        introduced: false
-      dk:
-        observations: 91
-        introduced: false
-      ee:
-        observations: 30
-        introduced: false
-      fi:
-        observations: 328
-        introduced: false
-      fr:
-        observations: 69
-        introduced: false
-      it:
-        observations: 75
-        introduced: false
-      lt:
-        observations: 143
-        introduced: false
-      lv:
-        observations: 46
-        introduced: false
-      'no':
-        observations: 39
-        introduced: false
-      pl:
-        observations: 234
-        introduced: false
-      se:
-        observations: 124
-        introduced: false
-      ua:
-        observations: 26
-        introduced: false
   sp-000210:
     inat_id: 55501
     name: Stereum hirsutum
@@ -23049,7 +22751,7 @@ taxa:
     wikidata: Q557377
     gbif: 2553128
     taxref: 44622
-    europe_observations: 11741
+    europe_observations: 11743
     countries:
       at:
         observations: 364
@@ -23082,7 +22784,7 @@ taxa:
         observations: 600
         introduced: false
       gb:
-        observations: 3927
+        observations: 3928
         introduced: false
       gr:
         observations: 42
@@ -23128,4 +22830,110 @@ taxa:
         introduced: false
       ua:
         observations: 308
+        introduced: false
+  sp-000211:
+    inat_id: 118394
+    name: Agaricus xanthodermus
+    rank: species
+    family: Agaricaceae
+    family_names:
+      fr: Agaricacées
+      en: Field Mushrooms and Allies
+    order: Agaricales
+    names:
+      fr: Agaric jaunissant
+      en: Yellow stainer
+    photos:
+    - id: 241602842
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 141079385
+    - id: 762177060
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 414059399
+    wikidata: Q1349044
+    gbif: 5243412
+    taxref: 462532
+    europe_observations: 1481
+    countries:
+      at:
+        observations: 25
+        introduced: false
+      ch:
+        observations: 21
+        introduced: false
+      cz:
+        observations: 35
+        introduced: false
+      de:
+        observations: 364
+        introduced: false
+      es:
+        observations: 127
+        introduced: false
+      fr:
+        observations: 87
+        introduced: false
+      gb:
+        observations: 379
+        introduced: false
+      hu:
+        observations: 87
+        introduced: false
+      nl:
+        observations: 89
+        introduced: false
+      pl:
+        observations: 39
+        introduced: false
+      pt:
+        observations: 47
+        introduced: false
+      rs:
+        observations: 41
+        introduced: false
+  sp-000212:
+    inat_id: 1525557
+    name: Collybia rivulosa
+    rank: species
+    family: Clitocybaceae
+    family_names:
+      fr: Clitocybacées
+    order: Agaricales
+    names:
+      fr: Clitocybe blanchi
+      en: Fool's funnel
+    photos:
+    - id: 439047822
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Jose Castro, some rights reserved (CC BY)
+      observation: 245985260
+    - id: 246230330
+      ext: jpg
+      license: cc-by
+      attribution: (c) Kristian Bosak, some rights reserved (CC BY)
+      observation: 143564018
+    wikidata: null
+    gbif: null
+    taxref: null
+    europe_observations: 289
+    countries:
+      ch:
+        observations: 47
+        introduced: false
+      de:
+        observations: 31
+        introduced: false
+      es:
+        observations: 49
+        introduced: false
+      gb:
+        observations: 28
+        introduced: false
+      nl:
+        observations: 36
         introduced: false
