@@ -17,7 +17,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.4.2 | nouveau style des cartes (release bloquée par les 403 TAXREF depuis la CI) | 342 |
 | v0.4.3 | nouveau style + contrôles adaptés à la CI — **publiée par la CI**, style validé par toi | 342 |
 | v0.5.0 | + mammifères (23 espèces + 4 sosies) — **publiée par la CI** | 445 |
-| v0.6.0 | + reptiles et amphibiens (23 espèces + 6 sosies), 5 toxicités validées par toi | 559 |
+| v0.6.1 | + reptiles et amphibiens (23 espèces + 6 sosies), 5 toxicités validées par toi — **publiée par la CI** | 559 |
 
 (Le tableau est complété au fil de la nuit.)
 
