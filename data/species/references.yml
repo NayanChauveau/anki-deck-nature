@@ -41,3 +41,21 @@ species:
     photos: [120619248, {observation: 184035332, photo: 321175601}] # en vol : croupion blanc, puis dessous
     names: { en: "House Martin" }
     role: reference
+
+  - id: sp-000087
+    inat_taxon: 52998 # Conium maculatum, sosie mortel de Daucus carota (sp-000072)
+    photos: [380322226, {observation: 300948560, photo: 542277584}] # tige tachée de pourpre, puis ombelles et feuilles ; la 2e photo par défaut était prise aux UV
+    names: { fr: "Grande ciguë", en: "Hemlock" }
+    role: reference
+
+  - id: sp-000088
+    inat_taxon: 131586 # Colchicum autumnale, sosie mortel d'Allium ursinum (sp-000079)
+    photos: [{observation: 277387123, photo: 498075503}] # feuilles au printemps, quand on le confond avec l'ail des ours (la photo par défaut montre la fleur d'automne)
+    names: { en: "Autumn crocus" }
+    role: reference
+
+  - id: sp-000089
+    inat_taxon: 55876 # Lamium album, sosie sans poils piquants d'Urtica dioica (sp-000067)
+    photos: [{observation: 11156875, photo: 15792076}, {observation: 160101157, photo: 276641975}] # fleurs en étages ; la 2e photo par défaut montrait des canettes
+    names: { en: "White dead-nettle" }
+    role: reference

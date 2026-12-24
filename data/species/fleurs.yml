@@ -5,6 +5,7 @@ species:
     region: europe
     group: fleurs
     status: reviewed
+    names: { en: "Common daisy" }
     note:
       fr: "Rosette de feuilles en spatule à la base de la plante.\nTige sans feuille, haute de 5 à 15 cm, portant une seule tête fleurie.\nLanguettes blanches souvent teintées de pourpre, autour d'un cœur jaune."
       en: "Rosette of spoon-shaped leaves at the base of the plant.\nLeafless stem, 5–15 cm tall, carrying a single flower head.\nWhite rays often tinged purple, around a yellow centre."
@@ -15,3 +16,546 @@ species:
         en: "Meadows, pastures and mown lawns, from the lowlands up into the mountains."
       sources:
         - { title: "Info Flora : Bellis perennis L.", url: "https://www.infoflora.ch/fr/flore/bellis-perennis.html" }
+
+  - id: sp-000063
+    inat_taxon: 53178 # Plantago lanceolata
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Rosette de feuilles étroites en fer de lance, parcourues de 3 à 7 nervures parallèles bien saillantes.\nLongue tige sans feuille, sillonnée, terminée par un épi court, brun et ovoïde.\nAutour de l'épi, un anneau d'étamines blanc jaunâtre qui dépassent des fleurs."
+      en: "Rosette of narrow, lance-shaped leaves with 3–7 strongly raised parallel veins.\nLong, grooved, leafless stalk topped by a short, brown, egg-shaped spike.\nA ring of pale yellowish stamens sticks out around the spike."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Prairies de fauche, pâturages, bords de chemins et pelouses, de la plaine jusqu'à la montagne."
+        en: "Hay meadows, pastures, path sides and lawns, from the lowlands up into the mountains."
+      sources:
+        - { title: "Info Flora : Plantago lanceolata L.", url: "https://www.infoflora.ch/fr/flore/plantago-lanceolata.html" }
+
+  - id: sp-000064
+    inat_taxon: 204321 # Ficaria verna
+    photos: [7034063, 174750079] # fleurs, puis feuilles en cœur ; la 2e photo par défaut montrait les racines
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    note:
+      fr: "Fleurs jaune vif, très luisantes, à 8 à 11 pétales étroits, dès la fin de l'hiver.\nFeuilles vert foncé brillant, en forme de cœur, sur de longs pétioles.\nForme souvent des tapis au pied des haies et dans les sous-bois humides."
+      en: "Bright yellow, very glossy flowers with 8–11 narrow petals, from late winter.\nShiny dark green, heart-shaped leaves on long stalks.\nOften forms carpets at the foot of hedges and in damp woodland."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text:
+        fr: "Haies, vergers, sous-bois frais et bords de ruisseaux, où elle fleurit avant que les arbres ne se couvrent de feuilles."
+        en: "Hedges, orchards, damp woodland and stream banks, where it flowers before the trees come into leaf."
+      sources:
+        - { title: "Info Flora : Ranunculus ficaria L. (Ficaire)", url: "https://www.infoflora.ch/fr/flore/ranunculus-ficaria.html" }
+        - { title: "Wisconsin Department of Natural Resources : Lesser celandine", url: "https://dnr.wisconsin.gov/topic/Invasives/fact/LesserCelandine.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante fraîche, par sa sève âcre."
+        en: "The whole fresh plant, through its acrid sap."
+      targets: [humans, livestock]
+      severity: irritant
+      text:
+        fr: "Comme les renoncules, la plante fraîche contient de la protoanémonine, une substance irritante : au contact de la sève, la peau rougit et peut se couvrir de cloques ; avalée en quantité, elle brûle la bouche et irrite l'estomac et l'intestin. En cas d'ingestion, appeler un centre antipoison."
+        en: "Like the buttercups, the fresh plant contains protoanemonin, an irritant: the sap reddens the skin and can raise blisters; swallowed in quantity, it burns the mouth and irritates the stomach and gut. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Wisconsin Department of Natural Resources : Lesser celandine", url: "https://dnr.wisconsin.gov/topic/Invasives/fact/LesserCelandine.html" }
+        - { title: "Cornell University, Department of Animal Science : Ranunculosides (Plants Poisonous to Livestock)", url: "https://poisonousplants.ansci.cornell.edu/toxicagents/ranunculoside.html" }
+
+  - id: sp-000065
+    inat_taxon: 51875 # Trifolium pratense
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { en: "Red clover" }
+    note:
+      fr: "Feuilles à 3 folioles ovales, souvent marquées d'un chevron blanchâtre.\nTêtes de fleurs rose pourpre, rondes, de 1,5 à 3 cm de large.\nTêtes presque sans pied, posées juste au-dessus des feuilles du haut."
+      en: "Leaves of 3 oval leaflets, often marked with a whitish chevron.\nPinkish-purple flower heads, round, 1.5–3 cm across.\nHeads almost stalkless, sitting just above the topmost leaves."
+    habitat:
+      milieus: [grassland, farmland, towns-gardens]
+      text:
+        fr: "Prairies, pâturages, bords de chemins et toutes sortes de lieux herbeux, des campagnes aux parcs des villes."
+        en: "Meadows, pastures, path sides and all kinds of grassy places, from farmland to town parks."
+      sources:
+        - { title: "The Wildlife Trusts : Red clover", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/red-clover" }
+        - { title: "Info Flora : Trifolium pratense L.", url: "https://www.infoflora.ch/fr/flore/trifolium-pratense.html" }
+
+  - id: sp-000066
+    inat_taxon: 55745 # Trifolium repens
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Trèfle blanc" }
+    note:
+      fr: "Tiges rampantes qui s'enracinent aux nœuds et forment des tapis dans l'herbe.\nFeuilles à 3 folioles arrondies, souvent marquées d'un chevron vert pâle.\nTêtes rondes de fleurs blanches, sur un long pied dressé ; les fleurs fanées pendent, brunâtres."
+      en: "Creeping stems that root at the nodes and form mats in the grass.\nLeaves of 3 rounded leaflets, often marked with a pale green chevron.\nRound heads of white flowers on a long upright stalk; faded flowers droop and turn brown."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Pelouses et gazons tondus, bords de chemins et terrains vagues, de la plaine jusqu'à l'étage subalpin."
+        en: "Lawns and mown turf, path sides and waste ground, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Trifolium repens L.", url: "https://www.infoflora.ch/fr/flore/trifolium-repens.html" }
+
+  - id: sp-000067
+    inat_taxon: 51884 # Urtica dioica
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Grande ortie", en: "Stinging nettle" }
+    note:
+      fr: "Tige et feuilles couvertes de poils raides qui piquent et brûlent la peau au moindre contact.\nFeuilles opposées, en cœur allongé, à grosses dents, longues de plus de 5 cm.\nGrappes pendantes de minuscules fleurs verdâtres à l'aisselle des feuilles ; pousse en grandes colonies."
+      en: "Stem and leaves covered in stiff hairs that sting and burn the skin at the slightest touch.\nOpposite, elongated heart-shaped leaves with coarse teeth, more than 5 cm long.\nHanging clusters of tiny greenish flowers at the leaf bases; grows in large patches."
+    habitat:
+      milieus: [hedges-edges, wetland, towns-gardens]
+      text:
+        fr: "Sols riches en azote : décombres, broussailles, abords des reposoirs du bétail, bords des eaux et bois humides d'aulnes et de saules, vieux murs et ruines."
+        en: "Nitrogen-rich ground: rubble, scrub, around livestock resting places, waterside vegetation, damp alder and willow woods, old walls and ruins."
+      sources:
+        - { title: "Info Flora : Urtica dioica L.", url: "https://www.infoflora.ch/fr/flore/urtica-dioica.html" }
+    confusions:
+      - with: sp-000089
+        criterion:
+          fr: "Grande ortie : poils piquants ; minuscules fleurs verdâtres en grappes pendantes.\nLamier blanc : ne pique pas ; grandes fleurs blanches à deux lèvres (2 cm), en étages autour de la tige."
+          en: "Stinging nettle: stinging hairs; tiny greenish flowers in hanging clusters.\nWhite dead-nettle: does not sting; large white two-lipped flowers (2 cm), in tiers around the stem."
+
+  - id: sp-000068
+    inat_taxon: 53021 # Convolvulus arvensis
+    photos: [{observation: 194165311, photo: 341224780}, {observation: 307980960, photo: 555587287}] # fleur rose en gros plan d'abord
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Tiges grêles qui rampent au sol ou s'enroulent autour des autres plantes.\nFeuilles en forme de fer de flèche, sur un pétiole.\nFleurs en entonnoir de 1,5 à 2,5 cm, blanches, roses ou rayées de rose et de blanc."
+      en: "Slender stems that trail on the ground or twine around other plants.\nArrowhead-shaped leaves on a stalk.\nFunnel-shaped flowers 1.5–2.5 cm long, white, pink, or striped pink and white."
+    habitat:
+      milieus: [farmland, towns-gardens]
+      text:
+        fr: "Champs, vignes, bords de chemins et friches ; ses longues tiges souterraines rampantes le rendent difficile à déloger."
+        en: "Fields, vineyards, path sides and fallow ground; its long creeping underground stems make it hard to get rid of."
+      sources:
+        - { title: "Info Flora : Convolvulus arvensis L.", url: "https://www.infoflora.ch/fr/flore/convolvulus-arvensis.html" }
+
+  - id: sp-000069
+    inat_taxon: 61321 # Lythrum salicaria
+    photos: [{observation: 297676513, photo: 536113824}, {observation: 233949557, photo: 415833595}] # épi fleuri, puis la plante entière ; les photos par défaut montraient une feuille dans une main et une fleur en très gros plan
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Longs épis de fleurs rose pourpre vif, au sommet de tiges de 30 à 120 cm.\nFleurs d'environ 1 cm à 6 pétales, en étages serrés le long de l'épi.\nFeuilles étroites en lance, sans pétiole ; celles du bas opposées ou par trois."
+      en: "Long spikes of bright pinkish-purple flowers, topping stems 30–120 cm tall.\nFlowers about 1 cm across with 6 petals, in close tiers along the spike.\nNarrow, stalkless, lance-shaped leaves; the lower ones opposite or in threes."
+    habitat:
+      milieus: [wetland, fresh-water]
+      text:
+        fr: "Prairies humides, marais, fossés et rives des étangs et des rivières, de la plaine à la moyenne montagne."
+        en: "Wet meadows, marshes, ditches and the banks of ponds and rivers, from the lowlands to the lower mountains."
+      sources:
+        - { title: "Info Flora : Lythrum salicaria L.", url: "https://www.infoflora.ch/fr/flore/lythrum-salicaria.html" }
+
+  - id: sp-000070
+    inat_taxon: 56222 # Tussilago farfara
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { en: "Coltsfoot" }
+    note:
+      fr: "Fleurit à la fin de l'hiver, avant l'apparition des feuilles.\nTiges couvertes d'écailles brunâtres, chacune portant une seule tête jaune d'or.\nPlus tard, grandes feuilles presque rondes en forme de cœur, feutrées de blanc dessous."
+      en: "Flowers in late winter, before the leaves appear.\nStems clad in brownish scales, each bearing a single golden-yellow flower head.\nLater, large, almost round, heart-shaped leaves, white and felted underneath."
+    habitat:
+      milieus: [towns-gardens, mountain]
+      text:
+        fr: "Terrains remués et nus : talus, bords de chemins, décombres, éboulis et graviers des rivières, de la plaine à la montagne."
+        en: "Bare, disturbed ground: banks, path sides, rubble, scree and river gravels, from the lowlands up into the mountains."
+      sources:
+        - { title: "Info Flora : Tussilago farfara L.", url: "https://www.infoflora.ch/fr/flore/tussilago-farfara.html" }
+
+  - id: sp-000071
+    inat_taxon: 52913 # Cichorium intybus
+    photos: [84357136, {observation: 98703183, photo: 164384057}] # la 2e photo par défaut montrait des graines dans une main
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Têtes bleu ciel de 3 à 5 cm, faites uniquement de languettes dentées au bout.\nTêtes presque sans pied, posées le long de tiges raides aux branches très écartées.\nFeuilles du bas profondément découpées, comme celles du pissenlit."
+      en: "Sky-blue flower heads 3–5 cm across, made only of strap-shaped florets with toothed tips.\nHeads almost stalkless, set along stiff stems with widely spreading branches.\nLower leaves deeply cut, like a dandelion's."
+    habitat:
+      milieus: [towns-gardens, farmland]
+      text:
+        fr: "Bords de chemins et de routes, friches et terrains vagues, surtout en plaine."
+        en: "Path and road sides, fallow land and waste ground, mostly in the lowlands."
+      sources:
+        - { title: "Info Flora : Cichorium intybus L.", url: "https://www.infoflora.ch/fr/flore/cichorium-intybus.html" }
+
+  - id: sp-000072
+    inat_taxon: 76610 # Daucus carota
+    photos: [{observation: 379034740, photo: 693292735}, 175825604] # ombelle blanche vue de dessus, avec la fleur pourpre centrale
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Ombelle plate de minuscules fleurs blanches, souvent marquée d'une fleur pourpre foncé en son centre.\nSous l'ombelle, une collerette de longues bractées découpées en fines lanières.\nEn fruit, l'ombelle se referme en forme de nid d'oiseau."
+      en: "Flat umbel of tiny white flowers, often marked by one dark purple floret at its centre.\nUnder the umbel, a ruff of long bracts cut into fine strips.\nIn fruit, the umbel curls inwards like a bird's nest."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Prés secs, bords de chemins, talus et décombres, de la plaine à la moyenne montagne."
+        en: "Dry meadows, path sides, banks and rubble, from the lowlands to the lower mountains."
+      sources:
+        - { title: "Info Flora : Daucus carota L.", url: "https://www.infoflora.ch/fr/flore/daucus-carota.html" }
+    confusions:
+      - with: sp-000087
+        criterion:
+          fr: "Carotte sauvage : tige poilue, sans taches ; sous l'ombelle, longues bractées découpées en lanières ; souvent une fleur pourpre au centre.\nGrande ciguë (mortelle) : tige lisse, bleutée, tachée de pourpre à la base ; quelques bractées courtes rabattues ; odeur de souris quand on froisse la plante."
+          en: "Wild carrot: hairy stem without spots; under the umbel, long bracts cut into strips; often one purple floret at the centre.\nHemlock (deadly): smooth, bluish stem blotched with purple at the base; a few short, turned-back bracts; mousy smell when crushed."
+
+  - id: sp-000073
+    inat_taxon: 52821 # Achillea millefolium
+    photos: [1203420, 60794] # touffes blanches dans une prairie, puis feuille ; la 1re photo par défaut était une forme rose en gros plan
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { en: "Yarrow" }
+    note:
+      fr: "Feuilles très finement découpées, comme une plume, d'où son nom de « millefeuille ».\nNombreuses petites têtes blanches, parfois rosées, groupées en un large bouquet plat.\nChaque tête : 5 courtes languettes autour d'un cœur crème."
+      en: "Very finely divided, feathery leaves.\nMany small white, sometimes pinkish, flower heads grouped into a broad, flat-topped cluster.\nEach head has 5 short rays around a cream centre."
+    habitat:
+      milieus: [grassland, hedges-edges]
+      text:
+        fr: "Prairies de fauche, pâturages et lisières herbeuses, de la plaine jusqu'à l'étage subalpin, parfois plus haut."
+        en: "Hay meadows, pastures and grassy edges, from the lowlands up to the subalpine belt and sometimes higher."
+      sources:
+        - { title: "Info Flora : Achillea millefolium L.", url: "https://www.infoflora.ch/fr/flore/achillea-millefolium.html" }
+
+  - id: sp-000074
+    inat_taxon: 54404 # Papaver rhoeas
+    photos: [682825136, 18496040] # la 2e photo par défaut ne montrait que des feuilles
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Grandes fleurs rouge écarlate à 4 pétales fins comme du papier froissé, souvent tachés de noir à la base.\nTiges et pédoncules couverts de poils raides étalés.\nCapsule arrondie et lisse, coiffée d'un disque en étoile."
+      en: "Large scarlet flowers with 4 thin petals like crumpled paper, often black-blotched at the base.\nStems and flower stalks covered in stiff, spreading hairs.\nSmooth, rounded seed capsule topped by a star-shaped disc."
+    habitat:
+      milieus: [farmland, towns-gardens]
+      text:
+        fr: "Champs de céréales, bords des cultures et des routes, terrains remués et friches."
+        en: "Cereal fields, field margins and roadsides, disturbed and waste ground."
+      sources:
+        - { title: "Info Flora : Papaver rhoeas L.", url: "https://www.infoflora.ch/fr/flore/papaver-rhoeas.html" }
+        - { title: "The Wildlife Trusts : Common poppy", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/common-poppy" }
+
+  - id: sp-000075
+    inat_taxon: 55819 # Primula veris
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Primevère officinale" }
+    note:
+      fr: "Bouquet de fleurs jaune d'or penchées d'un même côté, au sommet d'une tige sans feuille.\nCalice vert pâle très renflé, anguleux, autour de la base de chaque fleur.\nPetites taches orange au fond de la fleur ; feuilles ridées en rosette."
+      en: "Cluster of nodding golden-yellow flowers leaning to one side, at the top of a leafless stem.\nVery inflated, angular, pale green calyx around the base of each flower.\nSmall orange spots deep in the flower; wrinkled leaves in a rosette."
+    habitat:
+      milieus: [grassland]
+      text:
+        fr: "Prairies sèches et pelouses, surtout sur sol calcaire ; fleurit au printemps (avril-mai)."
+        en: "Dry meadows and grassland, especially on lime-rich soil; flowers in spring (April–May)."
+      sources:
+        - { title: "Info Flora : Primula veris L.", url: "https://www.infoflora.ch/fr/flore/primula-veris.html" }
+
+  - id: sp-000076
+    inat_taxon: 55757 # Chelidonium majus
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    note:
+      fr: "La moindre cassure de la tige ou d'une feuille laisse couler un latex jaune orangé.\nFleurs jaunes à 4 pétales, d'environ 2 cm, en petits bouquets.\nFeuilles découpées en lobes arrondis, vert bleuté dessous ; fruits en longues gousses fines."
+      en: "The slightest break in a stem or leaf lets out an orange-yellow latex.\nYellow flowers with 4 petals, about 2 cm across, in small clusters.\nLeaves cut into rounded lobes, bluish-green underneath; fruit long, slender pods."
+    habitat:
+      milieus: [hedges-edges, towns-gardens]
+      text:
+        fr: "Pieds des haies et des murs, vieux murs, ruines et décombres, sur sol riche."
+        en: "Foot of hedges and walls, old walls, ruins and rubble, on rich soil."
+      sources:
+        - { title: "Info Flora : Chelidonium majus L.", url: "https://www.infoflora.ch/fr/flore/chelidonium-majus.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout le latex jaune orangé ; aussi les feuilles et les racines."
+        en: "The whole plant, above all its orange-yellow latex; also the leaves and roots."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Avalée, elle provoque nausées, vomissements, diarrhée et douleurs abdominales, parfois des vertiges ou des troubles circulatoires. Le latex irrite la peau et les yeux. En cas d'ingestion, appeler un centre antipoison."
+        en: "Swallowed, it causes nausea, vomiting, diarrhoea and stomach pain, sometimes dizziness or circulatory problems. The latex irritates the skin and eyes. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "BfR (Institut fédéral allemand d'évaluation des risques) : Tetterwort", url: "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/tetterwort/" }
+        - { title: "Museum für Naturkunde Berlin (Naturblick) : Greater celandine", url: "https://naturblick.museumfuernaturkunde.berlin/species/portrait/302?lang=en" }
+
+  - id: sp-000077
+    inat_taxon: 47602 # Taraxacum officinale (agrégat en Europe)
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    note:
+      fr: "Rosette de feuilles profondément dentées, aux lobes tournés vers le bas.\nTige creuse et lisse, sans feuille ni écaille, portant une seule grosse tête jaune ; cassée, elle laisse couler un latex blanc.\nAprès la fleur, une boule blanche de graines à aigrettes, qui s'envolent au vent."
+      en: "Rosette of deeply toothed leaves, with the lobes pointing back towards the base.\nSmooth, hollow stem without leaves or scales, bearing a single large yellow head; broken, it oozes white latex.\nAfter flowering, a white ball of plumed seeds that blow away in the wind."
+    habitat:
+      milieus: [grassland, towns-gardens, farmland]
+      text:
+        fr: "Prairies grasses, pâturages, pelouses, bords de chemins et champs, de la plaine jusqu'à l'étage subalpin."
+        en: "Rich meadows, pastures, lawns, path sides and fields, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Taraxacum officinale aggr.", url: "https://www.infoflora.ch/fr/flore/taraxacum-officinale-aggr.html" }
+    confusions:
+      - with: sp-000070
+        criterion:
+          fr: "Tussilage : fleurit avant ses feuilles, sur une tige couverte d'écailles brunes ; tête aux languettes très fines.\nPissenlit : fleurit au-dessus d'une rosette de feuilles dentées, sur une tige creuse et lisse, sans écailles."
+          en: "Coltsfoot: flowers before its leaves, on a stem clad in brown scales; flower head with very fine rays.\nDandelion: flowers above a rosette of toothed leaves, on a smooth, hollow stem without scales."
+
+  - id: sp-000078
+    inat_taxon: 119450 # Calluna vulgaris (sous-arbrisseau, laissé aux fleurs par le groupe arbres)
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Callune", en: "Heather" }
+    note:
+      fr: "Petit arbrisseau très ramifié, de 10 à 50 cm, souvent en grands tapis.\nFeuilles minuscules en écailles (1 à 3 mm), serrées sur 4 rangs le long des rameaux.\nÀ la fin de l'été, grappes denses de petites fleurs mauves, souvent tournées d'un seul côté."
+      en: "Small, much-branched shrub 10–50 cm tall, often in wide carpets.\nTiny scale-like leaves (1–3 mm), pressed in 4 rows along the shoots.\nIn late summer, dense spikes of small mauve flowers, often turned to one side."
+    habitat:
+      milieus: [scrub, wetland, mountain]
+      text:
+        fr: "Landes, tourbières, pâturages maigres et pinèdes claires, sur sol acide et pauvre, de la plaine à la montagne."
+        en: "Heaths, bogs, poor pastures and open pine woods, on poor, acid soil, from the lowlands up into the mountains."
+      sources:
+        - { title: "Info Flora : Calluna vulgaris (L.) Hull", url: "https://www.infoflora.ch/fr/flore/calluna-vulgaris.html" }
+
+  - id: sp-000079
+    inat_taxon: 56152 # Allium ursinum
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { en: "Wild garlic" }
+    note:
+      fr: "Feuilles larges en lance, vert tendre et souples, chacune sur un pétiole bien distinct.\nBoule de petites fleurs blanches en étoile, au sommet d'une tige à 2 angles.\nForme de grands tapis dans les bois frais au printemps ; froissées, les feuilles sentent l'ail."
+      en: "Broad, lance-shaped, soft green leaves, each on a distinct stalk.\nBall of small white star-shaped flowers atop a stem with 2 sharp edges.\nForms large carpets in damp woods in spring; crushed leaves smell of garlic."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Forêts de feuillus fraîches et humides, surtout frênaies et hêtraies, de la plaine à la montagne ; fleurit d'avril à mai."
+        en: "Cool, damp broadleaf woods, above all ash and beech woods, from the lowlands up into the mountains; flowers in April and May."
+      sources:
+        - { title: "Info Flora : Allium ursinum L.", url: "https://www.infoflora.ch/fr/flore/allium-ursinum.html" }
+    confusions:
+      - with: sp-000085
+        criterion:
+          fr: "Ail des ours : feuilles séparées, chacune sur son propre pétiole ; boule de fleurs blanches en étoile ; odeur d'ail.\nMuguet (toxique) : 2 feuilles dont les bases s'emboîtent autour de la tige ; clochettes blanches pendantes, d'un seul côté ; aucune odeur d'ail."
+          en: "Wild garlic: separate leaves, each on its own stalk; ball of white star-shaped flowers; garlic smell.\nLily of the valley (poisonous): 2 leaves whose bases sheathe the stem; drooping white bells, all on one side; no garlic smell."
+      - with: sp-000088
+        criterion:
+          fr: "Ail des ours : feuilles souples sur un pétiole, odeur d'ail ; fleurs blanches en étoile au printemps.\nColchique (mortel) : feuilles épaisses, raides et luisantes, sans pétiole, qui sortent directement du sol, avec au printemps une grosse capsule verte au centre ; fleurs mauves seulement en automne, sans feuilles."
+          en: "Wild garlic: soft leaves on a stalk, garlic smell; white star-shaped flowers in spring.\nAutumn crocus (deadly): thick, stiff, glossy leaves without a stalk, rising straight from the ground, with a large green capsule in the middle in spring; mauve flowers only in autumn, without leaves."
+
+  - id: sp-000080
+    inat_taxon: 950603 # Anemonoides nemorosa (ex-Anemone nemorosa)
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    note:
+      fr: "Une seule fleur blanche, souvent teintée de rose dehors, à 6 à 8 pétales, au début du printemps.\nSous la fleur, une collerette de 3 feuilles découpées en 3 lobes dentés.\nForme de grands tapis blancs dans les bois de feuillus, avant que les arbres ne se couvrent de feuilles."
+      en: "A single white flower, often pink-tinged outside, with 6–8 petals, in early spring.\nBelow the flower, a ruff of 3 leaves, each cut into 3 toothed lobes.\nForms wide white carpets in broadleaf woods before the trees come into leaf."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text:
+        fr: "Bois de feuillus (hêtraies, chênaies-charmaies, frênaies), haies et prés ombragés, de la plaine à la montagne ; fleurit de mars à mai."
+        en: "Broadleaf woods (beech, oak-hornbeam and ash woods), hedges and shady meadows, from the lowlands up into the mountains; flowers from March to May."
+      sources:
+        - { title: "Info Flora : Anemone nemorosa L.", url: "https://www.infoflora.ch/fr/flore/anemone-nemorosa.html" }
+        - { title: "Museum für Naturkunde Berlin (Naturblick) : Wood anemone", url: "https://naturblick.museumfuernaturkunde.berlin/species/portrait/494?lang=en" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout fraîche."
+        en: "The whole plant, above all when fresh."
+      targets: [humans, livestock]
+      severity: toxic
+      text:
+        fr: "La plante fraîche contient de la protoanémonine, une substance irritante : sa sève rougit la peau et peut donner des cloques ; avalée en quantité, elle brûle la bouche et provoque une forte irritation de l'estomac et de l'intestin (coliques, diarrhée parfois sanglante). En cas d'ingestion, appeler un centre antipoison."
+        en: "The fresh plant contains protoanemonin, an irritant: its sap reddens the skin and can raise blisters; swallowed in quantity, it burns the mouth and badly irritates the stomach and gut (colic, sometimes bloody diarrhoea). If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Cornell University, Department of Animal Science : Ranunculosides (Plants Poisonous to Livestock)", url: "https://poisonousplants.ansci.cornell.edu/toxicagents/ranunculoside.html" }
+        - { title: "Museum für Naturkunde Berlin (Naturblick) : Wood anemone", url: "https://naturblick.museumfuernaturkunde.berlin/species/portrait/494?lang=en" }
+
+  - id: sp-000081
+    inat_taxon: 55759 # Silene dioica
+    photos: [367630324, {observation: 227765134, photo: 404095710}] # fleurs et calices ; la 2e photo par défaut ne montrait que des feuilles
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Compagnon rouge" }
+    note:
+      fr: "Fleurs rose vif d'environ 2 cm, à 5 pétales profondément fendus en deux.\nCalice en tube, pourpre foncé, sous chaque fleur.\nTiges et feuilles opposées couvertes de poils doux ; fleurs mâles et femelles sur des pieds séparés."
+      en: "Bright pink flowers about 2 cm across, with 5 petals deeply split in two.\nDark purple, tube-shaped calyx below each flower.\nSoftly hairy stems and opposite leaves; male and female flowers on separate plants."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, grassland]
+      text:
+        fr: "Bois clairs, lisières, haies et prairies grasses et fraîches, jusqu'en montagne."
+        en: "Open woods, woodland edges, hedgerows and lush, damp meadows, up into the mountains."
+      sources:
+        - { title: "Info Flora : Silene dioica (L.) Clairv.", url: "https://www.infoflora.ch/fr/flore/silene-dioica.html" }
+        - { title: "The Wildlife Trusts : Red campion", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/red-campion" }
+
+  - id: sp-000082
+    inat_taxon: 56057 # Leucanthemum vulgare
+    photos: [424758578, 200465364] # la 2e photo par défaut était une tête fanée
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Grande marguerite" }
+    note:
+      fr: "Grandes têtes rondes à languettes blanches et cœur jaune, chacune au sommet d'une haute tige feuillée (jusqu'à 60 cm).\nFeuilles de la tige étroites, dentées, sans pétiole ; feuilles du bas en spatule.\nBractées sous la tête bordées d'une fine marge brun noir."
+      en: "Large round heads with white rays and a yellow centre, each at the top of a tall, leafy stem (up to 60 cm).\nStem leaves narrow, toothed and stalkless; basal leaves spoon-shaped.\nBracts under the head edged with a thin blackish-brown margin."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Prairies de fauche, pâturages, talus, bords de routes et friches, de la plaine jusqu'à l'étage subalpin."
+        en: "Hay meadows, pastures, banks, road verges and waste ground, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Leucanthemum vulgare Lam.", url: "https://www.infoflora.ch/fr/flore/leucanthemum-vulgare.html" }
+        - { title: "The Wildlife Trusts : Oxeye daisy", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/oxeye-daisy" }
+    confusions:
+      - with: sp-000003
+        criterion:
+          fr: "Pâquerette : petite tête sur une tige sans feuille de 5 à 15 cm, au-dessus d'une rosette de feuilles au ras du sol.\nGrande marguerite : grande tête au sommet d'une haute tige feuillée, jusqu'à 60 cm."
+          en: "Common daisy: small head on a leafless stem 5–15 cm tall, above a rosette of leaves flat on the ground.\nOxeye daisy: large head at the top of a tall, leafy stem, up to 60 cm."
+
+  - id: sp-000083
+    inat_taxon: 53983 # Digitalis purpurea
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    names: { en: "Foxglove" }
+    note:
+      fr: "Haute hampe de 40 à 150 cm, portant d'un seul côté une longue grappe de fleurs pendantes.\nFleurs en doigt de gant, rose pourpre, tachetées à l'intérieur de points pourpre foncé cerclés de blanc.\nLa première année, seulement une rosette de grandes feuilles ovales, grises et laineuses dessous."
+      en: "Tall spike 40–150 cm high, carrying a long, one-sided row of drooping flowers.\nThimble-shaped, pinkish-purple flowers, spotted inside with dark purple dots ringed with white.\nIn its first year, only a rosette of large oval leaves, grey and woolly underneath."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, scrub]
+      text:
+        fr: "Coupes forestières, clairières et bois clairs sur sol acide ; aussi landes, falaises côtières, talus et bords de routes."
+        en: "Felled areas, clearings and open woods on acid soil; also heaths, coastal cliffs, banks and road verges."
+      sources:
+        - { title: "Info Flora : Digitalis purpurea L.", url: "https://www.infoflora.ch/fr/flore/digitalis-purpurea.html" }
+        - { title: "The Wildlife Trusts : Foxglove", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/foxglove" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout les feuilles ; aussi les fleurs et les graines."
+        en: "The whole plant, above all the leaves; also the flowers and seeds."
+      targets: [humans, children, dogs, cats, horses]
+      severity: deadly
+      text:
+        fr: "Elle contient des glycosides cardiotoniques (digitoxine) : nausées, vomissements, vision des couleurs perturbée, puis troubles du rythme cardiaque qui peuvent mettre la vie en danger, surtout chez l'enfant qui mâche des feuilles. Chez le chien, le chat et le cheval, l'intoxication peut aller jusqu'à l'arrêt du cœur. En cas d'ingestion, appeler un centre antipoison."
+        en: "It contains cardiac glycosides (digitoxin): nausea, vomiting, disturbed colour vision, then heart rhythm disorders that can be life-threatening, above all in a child who chews leaves. In dogs, cats and horses, poisoning can lead to heart failure and death. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "BfR (Institut fédéral allemand d'évaluation des risques) : Common Foxglove", url: "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/common-foxglove/" }
+        - { title: "ASPCA Animal Poison Control : Foxglove", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/foxglove" }
+        - { title: "The Wildlife Trusts : Foxglove", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/foxglove" }
+
+  - id: sp-000084
+    inat_taxon: 48229 # Ranunculus repens
+    photos: [49054910, 49054917] # touffe fleurie, puis fleur ; les photos par défaut montraient une feuille et un fruit
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    note:
+      fr: "Fleurs jaune d'or de 2 à 3 cm, à 5 pétales luisants comme vernis.\nLongues tiges rampantes qui s'enracinent aux nœuds et colonisent le sol.\nFeuilles divisées en 3 segments portés chacun par un petit pétiole, eux-mêmes découpés en 3 lobes dentés."
+      en: "Golden-yellow flowers 2–3 cm across, with 5 petals that shine as if varnished.\nLong creeping runners that root at the nodes and spread across the ground.\nLeaves divided into 3 segments, each on its own short stalk and cut into 3 toothed lobes."
+    habitat:
+      milieus: [farmland, grassland, towns-gardens]
+      text:
+        fr: "Champs, bords de chemins, lieux piétinés humides et décombres, surtout sur sol frais et argileux."
+        en: "Fields, path sides, damp trampled ground and rubble, especially on moist clay soils."
+      sources:
+        - { title: "Info Flora : Ranunculus repens L.", url: "https://www.infoflora.ch/fr/flore/ranunculus-repens.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante fraîche."
+        en: "The whole fresh plant."
+      targets: [humans, dogs, cats, horses, livestock]
+      severity: toxic
+      text:
+        fr: "Comme toutes les renoncules, la plante fraîche libère de la protoanémonine, une substance irritante : sa sève rougit la peau et peut donner des cloques ; avalée, elle brûle la bouche et irrite l'estomac et l'intestin. Chez le chien, le chat et le cheval : vomissements, diarrhée, salivation, ulcères de la bouche, démarche titubante. En cas d'ingestion, appeler un centre antipoison."
+        en: "Like all buttercups, the fresh plant releases protoanemonin, an irritant: its sap reddens the skin and can raise blisters; swallowed, it burns the mouth and irritates the stomach and gut. In dogs, cats and horses: vomiting, diarrhoea, drooling, mouth ulcers, unsteady gait. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "ASPCA Animal Poison Control : Buttercup", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/buttercup" }
+        - { title: "Cornell University, Department of Animal Science : Ranunculosides (Plants Poisonous to Livestock)", url: "https://poisonousplants.ansci.cornell.edu/toxicagents/ranunculoside.html" }
+
+  - id: sp-000085
+    inat_taxon: 48206 # Convallaria majalis
+    photos: [{observation: 45485611, photo: 72129305}, {observation: 28658382, photo: 44689702}] # feuilles et clochettes ensemble, puis baies ; la 2e photo par défaut était illisible
+    level: 1
+    region: europe
+    group: fleurs
+    status: draft # toxicité en attente de validation par Nayan
+    names: { fr: "Muguet", en: "Lily of the valley" }
+    note:
+      fr: "2 feuilles larges en ellipse, dont les bases s'emboîtent l'une dans l'autre autour de la tige.\nGrappe d'un seul côté de 5 à 10 clochettes blanches pendantes, très parfumées, en mai.\nEn été, baies rondes rouge vif."
+      en: "2 broad, elliptical leaves whose bases sheathe one another around the stem.\nOne-sided spray of 5–10 drooping, strongly scented white bells, in May.\nIn summer, round, bright red berries."
+    habitat:
+      milieus: [broadleaf-forest, mountain]
+      text:
+        fr: "Bois clairs, surtout hêtraies et pinèdes sèches, et éboulis, de la plaine à la montagne ; ses rhizomes rampants le font pousser en colonies."
+        en: "Open woods, above all dry beech and pine woods, and screes, from the lowlands up into the mountains; its creeping rhizomes make it grow in colonies."
+      sources:
+        - { title: "Info Flora : Convallaria majalis L.", url: "https://www.infoflora.ch/fr/flore/convallaria-majalis.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante (feuilles, fleurs, baies), et même l'eau d'un vase où a trempé un bouquet."
+        en: "The whole plant (leaves, flowers, berries), and even the water a bouquet has stood in."
+      targets: [humans, children, dogs, cats, horses]
+      severity: very-toxic
+      text:
+        fr: "Elle contient des glycosides cardiotoniques (convallatoxine) : irritation de la bouche, nausées, vomissements, douleurs abdominales, diarrhée ; dans les cas graves, cœur ralenti et troubles du rythme cardiaque. Avant la floraison, ses feuilles se confondent avec celles de l'ail des ours. En cas d'ingestion, appeler un centre antipoison."
+        en: "It contains cardiac glycosides (convallatoxin): mouth irritation, nausea, vomiting, stomach pain, diarrhoea; in severe cases a slowed heart and heart rhythm disorders. Before it flowers, its leaves are mistaken for wild garlic. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Centre antipoison de Lille (CHU de Lille) : Muguet", url: "https://www.cap.chu-lille.fr/2021/01/25/muguet" }
+        - { title: "BfR (Institut fédéral allemand d'évaluation des risques) : Lily of the Valley", url: "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/lily-of-the-valley/" }
+        - { title: "ASPCA Animal Poison Control : Lily of the Valley", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lily-valley" }
+
+  - id: sp-000086
+    inat_taxon: 636795 # Salvia rosmarinus
+    photos: [{observation: 250469708, photo: 447962790}, {observation: 38501793, photo: 61200313}] # rameau fleuri, puis touffe sur rocher ; les photos par défaut étaient floues ou dans une main
+    level: 1
+    region: europe
+    group: fleurs
+    status: reviewed
+    names: { fr: "Romarin", en: "Rosemary" }
+    note:
+      fr: "Arbrisseau touffu, toujours vert, très aromatique, souvent en boule.\nFeuilles étroites et coriaces, aux bords enroulés, blanchâtres dessous.\nPetites fleurs bleu pâle à lilas, à deux lèvres, d'où sortent deux longues étamines."
+      en: "Bushy, evergreen, strongly aromatic shrub, often dome-shaped.\nNarrow, leathery leaves with rolled-under edges, whitish underneath.\nSmall pale blue to lilac two-lipped flowers, with two long protruding stamens."
+    habitat:
+      milieus: [scrub, coast]
+      text:
+        fr: "Garrigues et coteaux secs et ensoleillés du pourtour méditerranéen ; fleurit presque toute l'année."
+        en: "Garrigue and dry, sunny hillsides around the Mediterranean; flowers almost all year round."
+      sources:
+        - { title: "Parc national des Calanques : Romarin", url: "https://calanques-parcnational.fr/explorer-comprendre/flore/flore-vasculaire/romarin" }

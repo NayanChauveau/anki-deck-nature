@@ -1,36 +1,50 @@
 # Noms vernaculaires des familles (latin -> fr / en). Éditorial : prioritaire sur les noms
 # d'iNaturalist du catalogue, qui sont absents ou maladroits pour certaines familles.
 Accipitridae: {fr: Accipitridés, en: hawks and eagles}
+Amaryllidaceae: {fr: Amaryllidacées, en: amaryllis family}
 Anatidae: {fr: Anatidés, en: "ducks, geese and swans"}
+Apiaceae: {fr: Apiacées, en: carrot family}
 Apodidae: {fr: Apodidés, en: swifts}
 Aquifoliaceae: {fr: Aquifoliacées, en: holly family}
 Araliaceae: {fr: Araliacées, en: ivy family}
 Ardeidae: {fr: Ardéidés, en: herons}
+Asparagaceae: {fr: Asparagacées, en: asparagus family}
 Asteraceae: {fr: Astéracées, en: daisy family}
 Betulaceae: {fr: Bétulacées, en: birch family}
+Caryophyllaceae: {fr: Caryophyllacées, en: pink family}
 Celastraceae: {fr: Célastracées, en: staff-vine family}
 Ciconiidae: {fr: Ciconiidés, en: storks}
+Colchicaceae: {fr: Colchicacées, en: colchicum family}
 Columbidae: {fr: Columbidés, en: pigeons and doves}
+Convolvulaceae: {fr: Convolvulacées, en: bindweed family}
 Corvidae: {fr: Corvidés, en: crows}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
 Ericaceae: {fr: Éricacées, en: heath family}
+Fabaceae: {fr: Fabacées, en: pea family}
 Fagaceae: {fr: Fagacées, en: beech family}
 Falconidae: {fr: Falconidés, en: falcons}
 Fringillidae: {fr: Fringillidés, en: finches}
 Hirundinidae: {fr: Hirundinidés, en: swallows and martins}
+Lamiaceae: {fr: Lamiacées, en: mint family}
 Laridae: {fr: Laridés, en: gulls and terns}
+Lythraceae: {fr: Lythracées, en: loosestrife family}
 Motacillidae: {fr: Motacillidés, en: wagtails and pipits}
 Muscicapidae: {fr: Muscicapidés, en: Old World flycatchers}
 Oleaceae: {fr: Oléacées, en: olive family}
+Papaveraceae: {fr: Papavéracées, en: poppy family}
 Paridae: {fr: Paridés, en: tits}
 Passeridae: {fr: Passéridés, en: Old World sparrows}
 Picidae: {fr: Picidés, en: woodpeckers}
 Pinaceae: {fr: Pinacées, en: pine family}
+Plantaginaceae: {fr: Plantaginacées, en: plantain family}
+Primulaceae: {fr: Primulacées, en: primrose family}
 Rallidae: {fr: Rallidés, en: rails}
+Ranunculaceae: {fr: Renonculacées, en: buttercup family}
 Rosaceae: {fr: Rosacées, en: rose family}
 Sapindaceae: {fr: Sapindacées, en: soapberry family}
 Sturnidae: {fr: Sturnidés, en: starlings}
 Taxaceae: {fr: Taxacées, en: yew family}
 Turdidae: {fr: Turdidés, en: thrushes}
 Upupidae: {fr: Upupidés, en: hoopoes}
+Urticaceae: {fr: Urticacées, en: nettle family}
 Viburnaceae: {fr: Viburnacées, en: viburnum family}
