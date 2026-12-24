@@ -220,6 +220,9 @@ species:
         criterion:
           fr: "Carotte sauvage : tige poilue, sans taches ; sous l'ombelle, longues bractées découpées en lanières ; souvent une fleur pourpre au centre.\nGrande ciguë (mortelle) : tige lisse, bleutée, tachée de pourpre à la base ; quelques bractées courtes rabattues ; odeur de souris quand on froisse la plante ; haute de 0,5 à 2 m.\nD'autres ombellifères blanches sont mortelles : ce critère ne sépare que ces deux-là."
           en: "Wild carrot: hairy stem without spots; under the umbel, long bracts cut into strips; often one purple floret at the centre.\nHemlock (deadly): smooth, bluish stem blotched with purple at the base; a few short, turned-back bracts; mousy smell when crushed; 0.5–2 m tall.\nOther white umbellifers are deadly too: this only tells these two apart."
+        sources:
+          - title: "Info Flora, Conium maculatum"
+            url: https://www.infoflora.ch/fr/flore/conium-maculatum.html
 
   - id: sp-000073
     inat_taxon: 52821 # Achillea millefolium
@@ -371,11 +374,21 @@ species:
         criterion:
           fr: "Ail des ours : feuilles séparées, chacune sur son propre pétiole ; boule de fleurs blanches en étoile ; odeur d'ail.\nMuguet (toxique) : 2 feuilles dont les bases s'emboîtent autour de la tige ; clochettes blanches pendantes, d'un seul côté ; aucune odeur d'ail.\nL'odeur ne suffit pas : elle reste sur les doigts, et les deux plantes poussent parfois mêlées."
           en: "Wild garlic: separate leaves, each on its own stalk; ball of white star-shaped flowers; garlic smell.\nLily of the valley (poisonous): 2 leaves whose bases sheathe the stem; drooping white bells, all on one side; no garlic smell.\nSmell is not enough: it stays on your fingers, and the two plants often grow together."
+        sources:
+          - title: "BfR, communiqué n° 9/2025 : Geruchstest mit Tücken (Bärlauch)"
+            url: https://www.bfr.bund.de/presseinformation/geruchstest-mit-tuecken-worauf-beim-baerlauch-sammeln-geachtet-werden-sollte/
+          - title: "ARS Grand Est, communiqué du 25 avril 2024 : Ail des ours, risque d'intoxications graves"
+            url: https://www.grand-est.ars.sante.fr/media/123594/download
       - with: sp-000088
         photo: 2 # feuilles de l'ail des ours : le moment dangereux, quand seules les feuilles sont visibles
         criterion:
           fr: "Ail des ours : feuilles souples sur un pétiole, odeur d'ail ; fleurs blanches en étoile au printemps ; surtout dans les bois de feuillus humides.\nColchique (mortel) : feuilles épaisses, raides et luisantes, sans pétiole, qui sortent directement du sol, souvent avec une grosse capsule verte au centre au printemps ; fleurs mauves seulement en automne, sans feuilles ; surtout dans les prés humides.\nL'odeur ne suffit pas : elle reste sur les doigts, et les deux plantes poussent parfois mêlées."
           en: "Wild garlic: soft leaves on a stalk, garlic smell; white star-shaped flowers in spring; mostly in damp broadleaf woods.\nAutumn crocus (deadly): thick, stiff, glossy leaves without a stalk, rising straight from the ground, often with a large green capsule in the middle in spring; mauve flowers only in autumn, without leaves; mostly in damp meadows.\nSmell is not enough: it stays on your fingers, and the two plants often grow together."
+        sources:
+          - title: "BfR, communiqué n° 9/2025 : Geruchstest mit Tücken (Bärlauch)"
+            url: https://www.bfr.bund.de/presseinformation/geruchstest-mit-tuecken-worauf-beim-baerlauch-sammeln-geachtet-werden-sollte/
+          - title: "ARS Grand Est, communiqué du 25 avril 2024 : Ail des ours, risque d'intoxications graves"
+            url: https://www.grand-est.ars.sante.fr/media/123594/download
 
   - id: sp-000080
     inat_taxon: 950603 # Anemonoides nemorosa (ex-Anemone nemorosa)
