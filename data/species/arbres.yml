@@ -156,7 +156,7 @@ species:
 
   - id: sp-000012
     inat_taxon: 83992 # Betula pendula
-    photos: [114260890, 175067773] # troncs blancs d'abord ; aucune photo par défaut ne montrait l'écorce
+    photos: [73723498, 175067773] # photo d'observation : tronc blanc à pied noir d'abord, puis bord de feuille
     level: 1
     region: europe
     group: arbres
@@ -415,8 +415,8 @@ species:
     confusions:
       - with: sp-000028
         criterion:
-          fr: "Sureau noir : arbuste à bois dur ; anthères jaunes ; grappes de baies noires qui pendent.\nSureau yèble : grande plante herbacée qui disparaît l'hiver ; feuilles à 7 à 9 folioles avec de petites stipules à la base ; anthères pourpres ; grappes de baies noires qui restent dressées. Ses baies sont toxiques : vomissements, douleurs abdominales."
-          en: "Elder: woody shrub; yellow anthers; bunches of black berries that hang down.\nDwarf elder: tall herbaceous plant that dies back in winter; leaves of 7 to 9 leaflets with small stipules at the base; purple anthers; bunches of black berries that stay upright. Its berries are poisonous: vomiting, stomach pain."
+          fr: "Sureau noir : arbuste ou petit arbre de plus de 2 m ; grappes de baies noires qui pendent.\nSureau yèble : plante herbacée, haute de 0,5 à 1,5 m, qui disparaît l'hiver ; anthères pourpres ; grappes de baies noires dressées ou étalées. Toute la plante est toxique : diarrhées, douleurs abdominales, parfois vomissements."
+          en: "Elder: shrub or small tree over 2 m tall; bunches of black berries that hang down.\nDwarf elder: herbaceous plant, 0.5–1.5 m tall, that dies back in winter; purple anthers; bunches of black berries held upright or spreading. The whole plant is poisonous: diarrhoea, stomach pain, sometimes vomiting."
 
   - id: sp-000024
     inat_taxon: 55882 # Hedera helix
