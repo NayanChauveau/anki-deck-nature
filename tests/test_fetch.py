@@ -27,6 +27,7 @@ from nature.fetch import (
     FetchError,
     fetch_catalog,
     load_catalog,
+    recountry,
     save_catalog,
 )
 from nature.sources.http import NetworkError, RecordedTransport
@@ -624,3 +625,20 @@ def test_countries_exclude_does_not_change_other_species_of_the_region():
     stub = StubTransport({1: raw_taxon()}, _three_countries_counts())
     cat = fetch_catalog(one_species_base(), stub, TODAY)
     assert set(cat.taxa[ROBUR].countries) == {"fr", "be"}
+
+
+def test_recountry_applies_native_in_to_introduced_flags():
+    stub = StubTransport({1: raw_taxon()}, _three_countries_counts())
+    catalog = fetch_catalog(one_species_base(), stub, TODAY)
+    flagged = {
+        code: Presence(observations=p.observations, introduced=True)
+        for code, p in catalog.taxa[ROBUR].countries.items()
+    }
+    catalog = catalog.model_copy(
+        update={"taxa": {ROBUR: catalog.taxa[ROBUR].model_copy(update={"countries": flagged})}}
+    )
+    updated = recountry(one_species_base(native_in=["fr"]), catalog)
+    countries = updated.taxa[ROBUR].countries
+    assert countries["fr"].introduced is False and countries["fr"].observations > 0
+    assert countries["be"].introduced is True  # not listed in native_in: untouched
+    assert recountry(one_species_base(native_in=["fr"]), updated) == updated

@@ -286,21 +286,26 @@ def _presence(
 
 
 def recountry(base: Base, catalog: Catalog) -> Catalog:
-    """Réapplique les `countries` des fiches au catalogue, sans réseau.
+    """Réapplique `countries` et `native_in` des fiches au catalogue, sans réseau.
 
     Le catalogue ne garde que les pays retenus : un pays exclu disparaît, un pays inclus absent
     entre avec Presence(0, False) (un `fetch` complet lira ses vrais drapeaux). Retirer une
-    exclusion d'une fiche exige un `make fetch` : la donnée du pays n'est plus stockée."""
+    exclusion d'une fiche exige un `make fetch` : la donnée du pays n'est plus stockée.
+    `native_in` passe à faux le drapeau « introduite » ;
+    en retirer un exige aussi un `make fetch`."""
     order = {c.code: i for r in base.regions for i, c in enumerate(r.countries)}
     taxa = dict(catalog.taxa)
     for s in base.species:
         taxon = taxa.get(s.id)
-        if taxon is None or not s.countries:
+        if taxon is None or not (s.countries or s.native_in):
             continue
-        wanted = s.countries.apply(taxon.countries)
+        wanted = s.countries.apply(taxon.countries) if s.countries else set(taxon.countries)
         countries = {c: p for c, p in taxon.countries.items() if c in wanted}
         for code in wanted - set(countries):
             countries[code] = Presence(observations=0, introduced=False)
+        for code in s.native_in or ():  # l'éditorial l'emporte sur les drapeaux d'iNat
+            if code in countries and countries[code].introduced:
+                countries[code] = countries[code].model_copy(update={"introduced": False})
         countries = dict(sorted(countries.items(), key=lambda kv: order.get(kv[0], len(order))))
         taxa[s.id] = taxon.model_copy(update={"countries": countries})
     return catalog.model_copy(update={"taxa": taxa})
