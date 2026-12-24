@@ -146,13 +146,36 @@ def test_fields_order_images_credits_sources():
         '<div class="two"><img src="https://x.org/a.jpg" alt="Qui &quot;est&quot; ça ?">'
         '<img src="https://x.org/b.jpg" alt="Qui &quot;est&quot; ça ?"></div>'
     )
-    assert f[4] == 'l1<br><img src="https://x.org/c.jpg" alt=""><br>a&lt;b'
-    assert f[5] == (
-        '(c) A &amp; B · CC-BY · <a href="https://www.inaturalist.org/photos/1">'
-        "https://www.inaturalist.org/photos/1</a>"
+    assert f[4] == '<p>l1</p><img src="https://x.org/c.jpg" alt=""><p>a&lt;b</p>'
+    assert f[5] == '<a href="https://www.inaturalist.org/photos/1">📷</a> (c) A &amp; B · CC-BY'
+    assert f[6] == '<a href="https://www.inaturalist.org/taxa/1">inaturalist.org</a>'
+
+
+def test_details_are_structured_blocks():
+    c = card(
+        answer="Trait A\nTrait B",
+        kind="recognize",
+        details=(
+            "latin:Quercus robur",
+            "family:Fagaceae",
+            "trait:Feuilles <lobées>.",
+            "trait:Glands.",
+            "where:Pays : France",
+            "parts:Parties en cause : baies.",
+            "Texte libre : avec deux-points.",
+        ),
     )
-    assert f[6] == (
-        '<a href="https://www.inaturalist.org/taxa/1">https://www.inaturalist.org/taxa/1</a>'
+    f = fields(c)
+    assert f[3] == (
+        '<div class="a a-recognize"><ul class="traits"><li>Trait A</li><li>Trait B</li></ul></div>'
+    )
+    assert f[4] == (
+        '<div class="taxo"><span class="latin">Quercus robur</span><span class="dot">·</span>'
+        '<span class="family">Fagaceae</span></div>'
+        '<ul class="traits"><li>Feuilles &lt;lobées&gt;.</li><li>Glands.</li></ul>'
+        '<p class="where">Pays : France</p>'
+        '<p class="parts"><b>Parties en cause :</b> baies.</p>'
+        "<p>Texte libre : avec deux-points.</p>"
     )
 
 
@@ -218,8 +241,8 @@ def test_attributes_and_texts_are_escaped():
     f = fields(c)
     assert '"1"' not in f[2] and "&quot;1&quot;&amp;y=&lt;2&gt;" in f[2]
     assert 'alt="a&lt;b&amp;&quot;c"' in f[2]
-    assert f[4].startswith("d&lt;&amp;&quot;<br>") and 'q=&quot;1&quot;&amp;r=&lt;"' in f[4]
-    assert f[5].startswith("(c) &lt;A&gt; &amp; &quot;B&quot; · CC-BY · ")
+    assert f[4].startswith("<p>d&lt;&amp;&quot;</p>") and 'q=&quot;1&quot;&amp;r=&lt;"' in f[4]
+    assert f[5].endswith(" (c) &lt;A&gt; &amp; &quot;B&quot; · CC-BY")
     assert 'href="https://x.org/p?a=1&amp;b=&quot;2&quot;"' in f[5]
     assert 'href="https://x.org/s?a=1&amp;b=&quot;2&quot;&lt;"' in f[6]
 

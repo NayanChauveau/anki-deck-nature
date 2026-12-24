@@ -130,17 +130,17 @@ class _Generator:
         photos = taxon.photos[:1]
         details: list[str] = []
         if self.species_name(sp) != taxon.name:
-            details.append(taxon.name)
+            details.append(f"latin:{taxon.name}")
         if taxon.family:
-            details.append(taxon.family)
+            details.append(f"family:{taxon.family}")
         if sp.note:
-            details += _lines(sp.note, self.lang)
+            details += [f"trait:{line}" for line in _lines(sp.note, self.lang)]
         current = [c for c, p in taxon.countries.items() if not p.introduced]
         introduced = [c for c, p in taxon.countries.items() if p.introduced]
         if current:
-            details.append(f"{self.t['countries']} {self.countries(current)}")
+            details.append(f"where:{self.t['countries']} {self.countries(current)}")
         if introduced:
-            details.append(f"{self.t['introduced']} {self.countries(introduced)}")
+            details.append(f"where:{self.t['introduced']} {self.countries(introduced)}")
         return self.card(
             sp,
             "identify",
@@ -172,7 +172,7 @@ class _Generator:
             prompt=self.t["family"].format(name=self.species_name(sp)),
             images=(),
             answer=answer,
-            details=tuple(others),
+            details=(f"also:{self.t['also']} {', '.join(others)}",) if others else (),
             credits=(),
             sources=(f"{INAT_TAXA}/{taxon.inat_id}",),
         )
@@ -224,7 +224,10 @@ class _Generator:
             prompt=self.t["danger"].format(name=self.species_name(sp)),
             images=(),
             answer=f"{self.t[f'severity.{tox.severity}']} — {self.t['for']} {targets}",
-            details=(_text(tox.parts, self.lang), _text(tox.text, self.lang)),
+            details=(
+                f"parts:{self.t['parts']} {_text(tox.parts, self.lang)}",
+                _text(tox.text, self.lang),
+            ),
             credits=(),
             sources=(*(str(s.url) for s in tox.sources), f"{INAT_TAXA}/{taxon.inat_id}"),
         )
