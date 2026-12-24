@@ -65,8 +65,15 @@ def photo_page(photo: PhotoRef) -> str:
     return f"https://www.inaturalist.org/photos/{photo.id}"
 
 
+def _photo_ext(url: str) -> str:
+    """Extension of the photo URL, case kept (S3 keys respect it); "jpg" when the URL has none."""
+    name = url.split("?")[0].rsplit("/", 1)[-1]
+    ext = name.rsplit(".", 1)[-1] if "." in name else ""
+    return ext or "jpg"
+
+
 def _photo(raw: dict) -> InatPhoto:
-    ext = raw["url"].rsplit(".", 1)[-1].split("?")[0]  # casse conservée : les clés S3 la respectent
+    ext = _photo_ext(raw["url"])
     return InatPhoto(
         id=raw["id"],
         ext=ext,

@@ -202,3 +202,16 @@ def test_country_total_is_one_cached_request_without_taxon_filter():
             {"place_id": 6753, "quality_grade": "research", "captive": "false", "per_page": 0},
         )
     ]
+
+
+def test_photo_extension_comes_from_the_url_and_defaults_to_jpg():
+    from nature.sources.inaturalist import _photo
+
+    def ext(url):
+        return _photo({"id": 1, "url": url})
+
+    assert ext("https://static.inaturalist.org/photos/1/square.JPG?1234").ext == "JPG"
+    assert ext("https://static.inaturalist.org/photos/1/square.png").ext == "png"
+    assert ext("https://static.inaturalist.org/photos/1/square.").ext == "jpg"
+    assert ext("https://static.inaturalist.org/photos/1/square").ext == "jpg"
+    assert ext("https://static.inaturalist.org/photos/1/square?9").ext == "jpg"
