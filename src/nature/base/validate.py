@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from nature.base.models import (
     Base,
     Catalog,
+    CountryOverrides,
     ObservationPhoto,
     Species,
     Taxon,
@@ -96,6 +97,26 @@ def _native_in(base: Base, s: Species) -> list[Issue]:
     ]
 
 
+def _country_overrides(base: Base, s: Species) -> list[Issue]:
+    """`countries` names countries of the region, and never both excludes and includes one."""
+    if not s.countries:
+        return []
+    regions = [r for r in base.regions if s.role == "reference" or r.id == s.region]
+    known = {c.code for r in regions for c in r.countries}
+    issues = [
+        Issue(f"{s.id}.countries.{kind}", f"pays inconnu dans la région : {code}")
+        for kind in ("exclude", "include")
+        for code in getattr(s.countries, kind)
+        if code not in known
+    ]
+    both = sorted(set(s.countries.exclude) & set(s.countries.include))
+    if both:
+        issues.append(
+            Issue(f"{s.id}.countries", f"pays à la fois exclu et inclus : {', '.join(both)}")
+        )
+    return issues
+
+
 def _reviewed(base: Base, s: Species) -> list[Issue]:
     issues: list[Issue] = []
     if s.role != "deck" or s.status != "reviewed":
@@ -173,6 +194,12 @@ def _photos_match(wanted: list, taxon: Taxon) -> bool:
     )
 
 
+def _countries_match(overrides: CountryOverrides, taxon: Taxon) -> bool:
+    """What the catalog can show of the overrides: excluded are gone, included are there."""
+    have = set(taxon.countries)
+    return not (have & set(overrides.exclude)) and set(overrides.include) <= have
+
+
 def _drift(s: Species, taxon: Taxon) -> list[Issue]:
     """The catalog no longer matches what the species file asks for."""
     stale = Issue(s.id, "catalogue périmé, lancer make fetch")
@@ -183,6 +210,8 @@ def _drift(s: Species, taxon: Taxon) -> list[Issue]:
     if any(
         taxon.countries[code].introduced for code in s.native_in or () if code in taxon.countries
     ):
+        return [stale]
+    if s.countries and not _countries_match(s.countries, taxon):
         return [stale]
     if any(taxon.names.get(lang) != name for lang, name in (s.names or {}).items()):
         return [stale]
@@ -195,6 +224,7 @@ def validate(base: Base, catalog: Catalog | None = None) -> list[Issue]:
     for s in base.species:
         issues += _role(base, s)
         issues += _native_in(base, s)
+        issues += _country_overrides(base, s)
         issues += _reviewed(base, s)
         issues += _forbidden_words(s)
         issues += _confusions(base, s)

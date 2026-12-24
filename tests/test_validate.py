@@ -5,6 +5,7 @@ from nature.base.models import (
     Catalog,
     Confusion,
     Country,
+    CountryOverrides,
     FamilyNames,
     Group,
     Habitat,
@@ -404,3 +405,29 @@ def test_family_named_by_the_editorial_file_or_by_inat_in_both_languages_is_fine
 def test_family_names_are_not_required_for_drafts():
     nameless = _taxon(1).model_copy(update={"family_names": {}})
     assert validate(make_base(), _catalog(**{"sp-000001": nameless})) == []
+
+
+def test_country_overrides_must_name_countries_of_the_region():
+    base = _france_base(countries=CountryOverrides(exclude=["zz"], include=["yy"]))
+    assert validate(base) == [
+        Issue("sp-000001.countries.exclude", "pays inconnu dans la région : zz"),
+        Issue("sp-000001.countries.include", "pays inconnu dans la région : yy"),
+    ]
+    assert validate(_france_base(countries=CountryOverrides(exclude=["fr"]))) == []
+
+
+def test_country_cannot_be_both_excluded_and_included():
+    base = _france_base(countries=CountryOverrides(exclude=["fr"], include=["fr"]))
+    assert validate(base) == [Issue("sp-000001.countries", "pays à la fois exclu et inclus : fr")]
+
+
+def test_catalog_not_matching_the_country_overrides_is_stale():
+    present = {"fr": Presence(observations=50, introduced=False)}
+    kept = _catalog(**{"sp-000001": _taxon(1).model_copy(update={"countries": present})})
+    gone = _catalog(**{"sp-000001": _taxon(1).model_copy(update={"countries": {}})})
+    exclude = CountryOverrides(exclude=["fr"])
+    include = CountryOverrides(include=["fr"])
+    assert validate(_france_base(countries=exclude), kept) == [Issue("sp-000001", STALE)]
+    assert validate(_france_base(countries=exclude), gone) == []
+    assert validate(_france_base(countries=include), gone) == [Issue("sp-000001", STALE)]
+    assert validate(_france_base(countries=include), kept) == []
