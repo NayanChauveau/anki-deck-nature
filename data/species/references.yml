@@ -96,7 +96,7 @@ species:
 
   - id: sp-000142
     inat_taxon: 64377 # Lissotriton helveticus, sosie de Lissotriton vulgaris (sp-000123)
-    photos: [{observation: 106993375, photo: 179861500}] # mâle nuptial : filament de la queue et pieds arrière palmés de noir (Languedoc, dans une boîte d'observation le temps de la photo) ; la photo par défaut ne montrait aucun critère
+    photos: [{observation: 347153587, photo: 632895804}] # mâle nuptial dans l'eau, de profil : filament de la queue et pieds arrière palmés de noir (Dorset) ; la photo par défaut ne montrait aucun critère
     names: { fr: "Triton palmé", en: "Palmate newt" }
     role: reference
 

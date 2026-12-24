@@ -117,7 +117,7 @@ species:
 
   - id: sp-000120
     inat_taxon: 1319807 # Pelophylax ridibundus
-    photos: [11208, {observation: 163271337, photo: 282380833}] # adulte au bord de l'eau, puis mâle qui chante, sacs vocaux sortis (îles Ioniennes) ; la 2e photo par défaut venait du Kazakhstan
+    photos: [11208, {observation: 160791150, photo: 277874468}] # adulte au bord de l'eau, puis mâle qui chante dans l'eau, sacs vocaux gonflés (Tata, Hongrie) ; la 2e photo par défaut venait du Kazakhstan
     names: { en: "Marsh frog" }
     level: 1
     region: europe
