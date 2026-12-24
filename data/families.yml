@@ -29,6 +29,7 @@ Cricetidae: {fr: Cricétidés, en: "voles, hamsters and muskrats"}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
 Echimyidae: {fr: Échimyidés, en: spiny rats and coypu}
 Emydidae: {fr: Émydidés, en: pond turtles}
+Erebidae: {fr: Érébidés, en: "tiger moths, tussocks and allies"}
 Ericaceae: {fr: Éricacées, en: heath family}
 Erinaceidae: {fr: Érinacéidés, en: hedgehogs}
 Fabaceae: {fr: Fabacées, en: pea family}
@@ -42,18 +43,23 @@ Lacertidae: {fr: Lacertidés, en: wall lizards and relatives}
 Lamiaceae: {fr: Lamiacées, en: mint family}
 Laridae: {fr: Laridés, en: gulls and terns}
 Leporidae: {fr: Léporidés, en: hares and rabbits}
+Lycaenidae: {fr: Lycénidés, en: "blues, coppers and hairstreaks"}
 Lythraceae: {fr: Lythracées, en: loosestrife family}
 Motacillidae: {fr: Motacillidés, en: wagtails and pipits}
 Muridae: {fr: Muridés, en: mice and rats}
 Muscicapidae: {fr: Muscicapidés, en: Old World flycatchers}
 Mustelidae: {fr: Mustélidés, en: "weasels, martens, badgers and otters"}
+Notodontidae: {fr: Notodontidés, en: prominents and processionaries}
+Nymphalidae: {fr: Nymphalidés, en: brush-footed butterflies}
 Oleaceae: {fr: Oléacées, en: olive family}
 Papaveraceae: {fr: Papavéracées, en: poppy family}
+Papilionidae: {fr: Papilionidés, en: swallowtails}
 Paridae: {fr: Paridés, en: tits}
 Passeridae: {fr: Passéridés, en: Old World sparrows}
 Phocidae: {fr: Phocidés, en: true seals}
 Phyllodactylidae: {fr: Phyllodactylidés, en: leaf-toed geckos}
 Picidae: {fr: Picidés, en: woodpeckers}
+Pieridae: {fr: Piéridés, en: whites and yellows}
 Pinaceae: {fr: Pinacées, en: pine family}
 Plantaginaceae: {fr: Plantaginacées, en: plantain family}
 Primulaceae: {fr: Primulacées, en: primrose family}
@@ -64,6 +70,7 @@ Rosaceae: {fr: Rosacées, en: rose family}
 Salamandridae: {fr: Salamandridés, en: salamanders and newts}
 Sapindaceae: {fr: Sapindacées, en: soapberry family}
 Sciuridae: {fr: Sciuridés, en: "squirrels and marmots"}
+Sphingidae: {fr: Sphingidés, en: hawk-moths}
 Sturnidae: {fr: Sturnidés, en: starlings}
 Suidae: {fr: Suidés, en: pigs}
 Talpidae: {fr: Talpidés, en: moles}
@@ -74,3 +81,4 @@ Upupidae: {fr: Upupidés, en: hoopoes}
 Urticaceae: {fr: Urticacées, en: nettle family}
 Viburnaceae: {fr: Viburnacées, en: viburnum family}
 Viperidae: {fr: Vipéridés, en: vipers}
+Zygaenidae: {fr: Zygénidés, en: burnets and foresters}

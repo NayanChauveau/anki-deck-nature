@@ -1,0 +1,603 @@
+species:
+  # --- Nymphalidés ----------------------------------------------------------------------------
+
+  - id: sp-000146
+    inat_taxon: 49133 # Vanessa atalanta
+    photos: [53928483, 376647594] # dessus des ailes, puis dessous ; photos par défaut, épinglées pour qu'elles ne changent pas
+    names: { fr: "Vulcain", en: "Red admiral" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Grand papillon presque noir dessus, barré d'une bande rouge orangé en travers de chaque aile de devant et bordé de rouge à l'arrière.\nTaches blanches vers la pointe des ailes de devant.\nDessous de l'aile arrière marbré de brun et de gris, comme une écorce."
+      en: "Large, almost black butterfly above, with a red-orange band across each forewing and a red border on the hindwings.\nWhite spots towards the tip of the forewings.\nUnderside of the hindwing marbled brown and grey, like bark."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, grassland, mountain]
+      text:
+        fr: "Partout, des jardins et des parcs aux bords de mer et aux sommets ; migrateur, il remonte du sud de l'Europe chaque printemps. Butine les fleurs, puis les fruits pourris et le lierre en fleur à l'automne ; la chenille vit sur l'ortie."
+        en: "Anywhere, from gardens and parks to the seashore and mountain tops; a migrant, it moves north from southern Europe every spring. Feeds at flowers, then at rotting fruit and flowering ivy in autumn; the caterpillar lives on nettle."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Vanessa atalanta", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114787" }
+        - { title: "Butterfly Conservation : Red Admiral", url: "https://butterfly-conservation.org/butterflies/red-admiral" }
+
+  - id: sp-000147
+    inat_taxon: 48548 # Vanessa cardui
+    photos: [{observation: 217955986, photo: 385656234}, 225355906] # ailes ouvertes (Bulgarie), puis dessous ; la 1re photo par défaut montrait une chenille
+    names: { fr: "Belle-Dame", en: "Painted lady" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Dessus orange saumoné tacheté de noir ; la pointe des ailes de devant est noire, semée de taches blanches.\nDessous de l'aile arrière beige et gris, marbré, avec une rangée de petits yeux.\nSouvent posée au sol ou sur une fleur, ailes grandes ouvertes."
+      en: "Salmon-orange upperside spotted with black; the tip of the forewing is black with white spots.\nUnderside of the hindwing beige and grey, marbled, with a row of small eyespots.\nOften rests on the ground or on a flower with its wings spread wide."
+    habitat:
+      milieus: [grassland, farmland, towns-gardens, coast]
+      text:
+        fr: "Grande migratrice : chaque année, elle remonte d'Afrique du Nord et du sud de l'Europe pour recoloniser tout le continent, en nombre très variable selon les années. Aime les lieux secs et ouverts, et les jardins fleuris en fin d'été ; la chenille vit surtout sur les chardons."
+        en: "A great migrant: every year it moves up from North Africa and southern Europe to recolonise the whole continent, in numbers that vary hugely from year to year. Likes dry, open places, and flowery gardens in late summer; the caterpillar lives mainly on thistles."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Vanessa cardui", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114788" }
+        - { title: "Butterfly Conservation : Painted Lady", url: "https://butterfly-conservation.org/butterflies/painted-lady" }
+
+  - id: sp-000148
+    inat_taxon: 207977 # Aglais io
+    photos: [4710619, {observation: 58021938, photo: 92599771}] # ailes ouvertes, puis dessous sombre (Oulu) ; une seule photo par défaut sous licence admise
+    names: { fr: "Paon-du-jour", en: "Peacock" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Ailes rouge brique avec un grand ocelle bleu, jaune et noir au coin de chacune des quatre ailes.\nCes quatre grands yeux suffisent à le reconnaître.\nAiles fermées, il est presque noir, comme une feuille morte."
+      en: "Brick-red wings with a large blue, yellow and black eyespot in the corner of each of the four wings.\nThese four big eyes are enough to recognise it.\nWith its wings closed it is almost black, like a dead leaf."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, broadleaf-forest, grassland]
+      text:
+        fr: "Très répandu : jardins, parcs, lisières, clairières et prairies fleuries ; la chenille vit en groupe sur l'ortie, dans des lieux humides et ombragés. L'adulte passe l'hiver caché dans un grenier, un abri ou un arbre creux."
+        en: "Widespread: gardens, parks, wood edges, clearings and flowery meadows; the caterpillars live in groups on nettles in damp, shady spots. The adult spends the winter hidden in a loft, a shed or a hollow tree."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Inachis io", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114790" }
+        - { title: "Butterfly Conservation : Peacock", url: "https://butterfly-conservation.org/butterflies/peacock" }
+
+  - id: sp-000149
+    inat_taxon: 54468 # Aglais urticae
+    photos: [460765, 1013218] # ailes ouvertes, puis dessous ; photos par défaut, épinglées
+    names: { fr: "Petite tortue", en: "Small tortoiseshell" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Dessus orange vif avec de grosses taches noires et jaunes au bord avant des ailes de devant, et une tache blanche près de la pointe.\nUne rangée de petits croissants bleus borde les quatre ailes.\nMoitié intérieure de l'aile arrière brun sombre."
+      en: "Bright orange upperside with large black and yellow blotches along the front edge of the forewings, and a white spot near the tip.\nA row of small blue crescents edges all four wings.\nInner half of the hindwing dark brown."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, hedges-edges]
+      text:
+        fr: "Presque tous les milieux, et souvent dans les parcs et les jardins ; la chenille vit en groupe sur l'ortie, au soleil, sur les sols riches et remués. L'adulte hiverne, souvent dans une maison ou une remise, et vole parmi les premiers au printemps."
+        en: "Almost every habitat, and often in parks and gardens; the caterpillars live in groups on nettles in the sun, on rich, disturbed ground. The adult overwinters, often in a house or shed, and is among the first butterflies on the wing in spring."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Aglais urticae", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114792" }
+        - { title: "Butterfly Conservation : Small Tortoiseshell", url: "https://butterfly-conservation.org/butterflies/small-tortoiseshell" }
+    confusions:
+      - with: sp-000150
+        criterion:
+          fr: "Petite tortue : bord des ailes à peine ondulé ; tache blanche près de la pointe de l'aile de devant ; croissants bleus en bordure ; dessous sombre sans marque blanche.\nRobert-le-diable : bord des ailes profondément découpé, comme déchiqueté ; ni tache blanche ni bleu sur le dessus ; dessous brun avec une petite virgule blanche au milieu de l'aile arrière."
+          en: "Small tortoiseshell: wing edges only slightly wavy; white spot near the forewing tip; blue crescents along the edges; dark underside with no white mark.\nComma: wing edges deeply cut, as if ragged; no white spot or blue on the upperside; brown underside with a small white comma in the middle of the hindwing."
+        sources:
+          - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Polygonia c-album", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114794" }
+      - with: sp-000174
+        criterion:
+          fr: "Petite tortue : plus petite et plus vive ; tache blanche près de la pointe de l'aile de devant ; croissants bleus sur les quatre ailes ; aile arrière sombre sur sa moitié intérieure.\nGrande tortue : plus grande, d'un orange plus terne ; pas de tache blanche à la pointe ; bleu seulement au bord de l'aile arrière, qui reste surtout orange."
+          en: "Small tortoiseshell: smaller and brighter; white spot near the forewing tip; blue crescents on all four wings; hindwing dark on its inner half.\nLarge tortoiseshell: larger, a duller orange; no white spot at the tip; blue only along the edge of the hindwing, which stays mostly orange."
+        sources:
+          - { title: "Wikipédia (en) : Large tortoiseshell", url: "https://en.wikipedia.org/wiki/Large_tortoiseshell" }
+
+  - id: sp-000150
+    inat_taxon: 56225 # Polygonia c-album
+    photos: [{observation: 233690538, photo: 415341934}, {observation: 223314274, photo: 395669979}] # ailes ouvertes (Bulgarie), puis dessous avec la virgule blanche (Bulgarie) ; les photos par défaut montraient une chenille et un œuf
+    names: { fr: "Robert-le-diable", en: "Comma" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Bord des ailes profondément découpé, comme déchiqueté.\nDessus orange fauve tacheté de brun sombre.\nDessous brun terne, comme une feuille morte, marqué d'une petite virgule blanche au centre de l'aile arrière."
+      en: "Wing edges deeply cut, as if ragged.\nTawny orange upperside spotted with dark brown.\nDull brown underside, like a dead leaf, marked with a small white comma in the middle of the hindwing."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens]
+      text:
+        fr: "Lisières et clairières des bois, haies et jardins, sauf dans les lieux très secs ; vient aux fleurs et aux fruits mûrs. La chenille vit sur l'ortie, la ronce, l'orme, le saule, le noisetier ou le houblon ; l'adulte hiverne dans les haies et les arbres creux."
+        en: "Wood edges and clearings, hedgerows and gardens, except in very dry places; comes to flowers and ripe fruit. The caterpillar lives on nettle, bramble, elm, willow, hazel or hop; the adult overwinters in hedges and hollow trees."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Polygonia c-album", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114794" }
+        - { title: "Butterfly Conservation : Comma", url: "https://butterfly-conservation.org/butterflies/comma" }
+
+  - id: sp-000151
+    inat_taxon: 123628 # Argynnis paphia
+    photos: [{observation: 117348563, photo: 198135902}, {observation: 127282390, photo: 216068934}] # mâle ailes ouvertes (traits noirs sur les nervures), puis dessous aux bandes argentées (Toscane) ; la photo par défaut montrait une chrysalide
+    names: { fr: "Tabac d'Espagne", en: "Silver-washed fritillary" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Grand papillon orange vif semé de points et de traits noirs ; ailes de devant pointues.\nLe mâle porte de gros traits noirs le long des nervures de l'aile de devant.\nDessous de l'aile arrière vert pâle, traversé de bandes argentées."
+      en: "Large bright orange butterfly dotted and streaked with black; pointed forewings.\nThe male has thick black streaks along the veins of the forewing.\nUnderside of the hindwing pale green, crossed by silvery bands."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges]
+      text:
+        fr: "Forêts de feuillus ou mixtes, surtout leurs lisières, allées et clairières ensoleillées, où il butine chardons et ronces. La femelle pond sur l'écorce des arbres de lisière ; la chenille se nourrit de violettes."
+        en: "Broadleaf or mixed woodland, above all its sunny edges, rides and clearings, where it feeds at thistles and brambles. The female lays on the bark of trees at the wood edge; the caterpillar feeds on violets."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Argynnis paphia", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114757" }
+        - { title: "Butterfly Conservation : Silver-washed Fritillary", url: "https://butterfly-conservation.org/butterflies/silver-washed-fritillary" }
+
+  - id: sp-000152
+    inat_taxon: 52592 # Pararge aegeria
+    photos: [{observation: 175036740, photo: 304157820}, {observation: 177516512, photo: 308753119}] # forme du nord à taches crème (Bulgarie), puis forme du sud à taches orange (Italie) ; la 2e photo par défaut montrait une chenille
+    names: { fr: "Tircis", en: "Speckled wood" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Ailes brun chocolat semées de taches claires : crème dans le nord de l'Europe, orange dans le sud.\nUn petit ocelle noir pupillé de blanc près de la pointe de l'aile de devant, une rangée d'ocelles sur l'aile arrière.\nVole à l'ombre légère des bois ; le mâle se poste dans une tache de soleil."
+      en: "Chocolate-brown wings scattered with pale spots: cream in northern Europe, orange in the south.\nA small black, white-centred eyespot near the forewing tip, a row of eyespots on the hindwing.\nFlies in the dappled shade of woods; the male perches in a patch of sunlight."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, hedges-edges, towns-gardens]
+      text:
+        fr: "Bois de feuillus, de conifères ou mixtes, le long des allées, dans les clairières et en lisière, mais aussi parcs, jardins et haies ; dans le sud, une simple rangée d'arbres lui suffit. La chenille mange des graminées."
+        en: "Broadleaf, conifer or mixed woods, along rides, in clearings and at the edge, but also parks, gardens and hedgerows; in the south a single line of trees is enough. The caterpillar eats grasses."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Pararge aegeria", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114843" }
+        - { title: "Butterfly Conservation : Speckled Wood", url: "https://butterfly-conservation.org/butterflies/speckled-wood" }
+
+  - id: sp-000153
+    inat_taxon: 147298 # Lasiommata megera
+    photos: [4820288, 4820282] # ailes ouvertes, puis dessous ; photos par défaut, épinglées
+    names: { fr: "Mégère", en: "Wall" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Dessus orange quadrillé de lignes brunes, avec un ocelle noir près de la pointe de l'aile de devant et une rangée d'ocelles sur l'aile arrière.\nDessous de l'aile arrière gris-brun finement dessiné, cerclé de petits yeux.\nSe chauffe à plat sur les murs, les pierres et les chemins nus."
+      en: "Orange upperside criss-crossed with brown lines, with a black eyespot near the forewing tip and a row of eyespots on the hindwing.\nUnderside of the hindwing finely patterned grey-brown, ringed with small eyes.\nBasks flat on walls, stones and bare paths."
+    habitat:
+      milieus: [grassland, farmland, coast, towns-gardens]
+      text:
+        fr: "Pelouses rases et sèches, terrains pierreux ou caillouteux, dunes, carrières, talus de voie ferrée, chemins de campagne et bords de champs pas trop cultivés. La chenille vit sur diverses graminées."
+        en: "Short, dry grassland, stony or gravelly ground, dunes, quarries, railway banks, farm tracks and the edges of fields that are not too intensively farmed. The caterpillar lives on various grasses."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Lasiommata megera", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114845" }
+        - { title: "Butterfly Conservation : Wall", url: "https://butterfly-conservation.org/butterflies/wall" }
+
+  - id: sp-000154
+    inat_taxon: 55653 # Maniola jurtina
+    photos: [3803186, {observation: 6429457, photo: 8118439}] # femelle ailes ouvertes, puis dessous (Albanie) ; la 1re photo par défaut montrait une chenille
+    names: { fr: "Myrtil", en: "Meadow brown" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Papillon brun de taille moyenne ; un ocelle noir à point blanc près de la pointe de l'aile de devant.\nLa femelle porte une large plage orange autour de cet ocelle ; le mâle est plus sombre et presque uni.\nDessous de l'aile arrière brun-gris, avec une bande plus claire."
+      en: "Medium-sized brown butterfly; a black eyespot with a white dot near the forewing tip.\nThe female has a broad orange patch around this eyespot; the male is darker and almost plain.\nUnderside of the hindwing grey-brown, with a paler band."
+    habitat:
+      milieus: [grassland, farmland, hedges-edges, towns-gardens]
+      text:
+        fr: "Toutes sortes de prairies et de pelouses, bords de chemin, friches, haies et clairières, et même parcs et jardins ; souvent le papillon le plus nombreux des prés en été. Vole bas, même par temps couvert ; la chenille mange des graminées."
+        en: "All kinds of meadows and grassland, verges, waste ground, hedgerows and clearings, even parks and gardens; often the most numerous butterfly in summer meadows. Flies low, even in dull weather; the caterpillar eats grasses."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Maniola jurtina", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114880" }
+        - { title: "Butterfly Conservation : Meadow Brown", url: "https://butterfly-conservation.org/butterflies/meadow-brown" }
+    confusions:
+      - with: sp-000172
+        photo: 2
+        criterion:
+          fr: "Myrtil : plus grand et plus brun ; ocelle de l'aile de devant à un seul point blanc ; dessous de l'aile arrière brun-gris sans points blancs.\nAmaryllis : plus petit et d'un orange plus vif ; ocelle de l'aile de devant le plus souvent à deux points blancs ; une rangée de minuscules points blancs sous l'aile arrière."
+          en: "Meadow brown: larger and browner; forewing eyespot with a single white dot; underside of the hindwing grey-brown with no white dots.\nGatekeeper: smaller and a brighter orange; forewing eyespot usually with two white dots; a row of tiny white dots under the hindwing."
+        sources:
+          - { title: "Butterfly Conservation : Meadow Brown", url: "https://butterfly-conservation.org/butterflies/meadow-brown" }
+
+  - id: sp-000155
+    inat_taxon: 52589 # Coenonympha pamphilus
+    photos: [11650094, {observation: 173691099, photo: 301660062}] # dessous, puis dessous (Wallonie) ; une seule photo par défaut sous licence admise
+    names: { fr: "Fadet commun", en: "Small heath" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Petit papillon orange pâle, toujours posé les ailes fermées.\nUn petit ocelle noir près de la pointe du dessous de l'aile de devant.\nDessous de l'aile arrière gris-brun, avec une bande claire floue."
+      en: "Small pale orange butterfly that always rests with its wings closed.\nA small black eyespot near the tip of the forewing underside.\nUnderside of the hindwing grey-brown, with a blurred pale band."
+    habitat:
+      milieus: [grassland, coast, mountain]
+      text:
+        fr: "Presque toutes les pelouses et prairies, surtout maigres, sèches et à herbe rase : pelouses calcaires, landes, dunes, bords de route, prés de montagne. Vole bas, seulement au soleil ; la chenille mange de fines graminées."
+        en: "Almost every kind of grassland, especially poor, dry, short-grass sites: chalk grassland, heaths, dunes, road verges, mountain meadows. Flies low, only in sunshine; the caterpillar eats fine grasses."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Coenonympha pamphilus", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114866" }
+        - { title: "Butterfly Conservation : Small Heath", url: "https://butterfly-conservation.org/butterflies/small-heath" }
+
+  - id: sp-000156
+    inat_taxon: 130398 # Melanargia galathea
+    photos: [520808, 911302] # ailes ouvertes, puis dessous ; photos par défaut, épinglées
+    names: { fr: "Demi-deuil", en: "Marbled white" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Damier noir et blanc sur les quatre ailes : on ne peut le confondre avec aucune piéride.\nDessous plus pâle, blanc crème veiné de gris, avec de petits ocelles sur l'aile arrière.\nAime les fleurs violettes : centaurées, chardons, scabieuses."
+      en: "Black-and-white chequerboard on all four wings: it cannot be mistaken for any of the whites.\nUnderside paler, creamy white veined with grey, with small eyespots on the hindwing.\nFond of purple flowers: knapweeds, thistles, scabious."
+    habitat:
+      milieus: [grassland, hedges-edges]
+      text:
+        fr: "Prairies et pelouses non amendées à herbe haute, surtout sur calcaire, mais aussi bords de route, talus et clairières ; commun dans le sud de son aire, jusque dans les zones agricoles. La chenille mange des graminées fines."
+        en: "Unfertilised meadows and grassland with tall grass, especially on chalk or limestone, but also road verges, banks and clearings; common in the south of its range, even in farmland. The caterpillar eats fine grasses."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Melanargia galathea", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114936" }
+        - { title: "Butterfly Conservation : Marbled White", url: "https://butterfly-conservation.org/butterflies/marbled-white" }
+
+  # --- Lycénidés ------------------------------------------------------------------------------
+
+  - id: sp-000157
+    inat_taxon: 55641 # Polyommatus icarus
+    photos: [{observation: 161404255, photo: 278983040}, {observation: 216738162, photo: 383346784}] # mâle ailes ouvertes (Bulgarie), puis dessous (Autriche) ; aucune photo par défaut sous licence admise
+    names: { fr: "Azuré de la bugrane", en: "Common blue" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Petit papillon : le mâle est bleu ciel dessus, la femelle brune, plus ou moins teintée de bleu, avec des lunules orange au bord.\nDessous gris-brun clair semé de points noirs cerclés de blanc, avec une rangée de taches orange au bord des ailes.\nFrange blanche, sans traits noirs qui la traversent."
+      en: "Small butterfly: the male is sky blue above, the female brown, more or less washed with blue, with orange crescents along the edge.\nPale grey-brown underside dotted with white-ringed black spots, with a row of orange marks along the wing edges.\nWhite fringe, not crossed by black lines."
+    habitat:
+      milieus: [grassland, coast, towns-gardens]
+      text:
+        fr: "Presque toutes les végétations herbeuses ensoleillées, des pelouses sèches aux prairies un peu humides : dunes, bords de route, friches, carrières, cimetières. La chenille vit sur des légumineuses, surtout le lotier corniculé."
+        en: "Almost any sunny grassy vegetation, from dry grassland to fairly damp meadows: dunes, road verges, waste ground, quarries, cemeteries. The caterpillar lives on legumes, above all bird's-foot trefoil."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Polyommatus icarus", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114729" }
+        - { title: "Butterfly Conservation : Common Blue", url: "https://butterfly-conservation.org/butterflies/common-blue" }
+    confusions:
+      - with: sp-000158
+        photo: 2
+        criterion:
+          fr: "Azuré de la bugrane : dessous gris-brun clair, avec une rangée de taches orange au bord des ailes ; vole près du sol, dans l'herbe.\nAzuré des nerpruns : dessous bleu argenté très pâle, semé de petits points noirs, sans aucun orange ; vole autour des arbustes et des arbres, souvent dans les jardins."
+          en: "Common blue: pale grey-brown underside, with a row of orange marks along the wing edges; flies close to the ground, in grass.\nHolly blue: very pale silvery-blue underside dotted with small black spots, with no orange at all; flies around shrubs and trees, often in gardens."
+        sources:
+          - { title: "Butterfly Conservation : Holly Blue", url: "https://butterfly-conservation.org/butterflies/holly-blue" }
+
+  - id: sp-000158
+    inat_taxon: 55640 # Celastrina argiolus
+    photos: [45733891, {observation: 219396551, photo: 388328727}] # dessous, puis dessous (Bulgarie) ; une seule photo par défaut sous licence admise
+    names: { fr: "Azuré des nerpruns", en: "Holly blue" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Petit papillon bleu vif dessus ; la femelle a une large bordure noire.\nDessous bleu argenté très pâle, semé de petits points noirs, sans orange.\nVole haut autour des haies, des arbustes et des arbres ; le premier azuré du printemps."
+      en: "Small butterfly, bright blue above; the female has a broad black border.\nVery pale silvery-blue underside dotted with small black spots, with no orange.\nFlies high around hedges, shrubs and trees; the first blue of spring."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Parcs, jardins, cimetières, haies, lisières et lieux buissonnants ; c'est l'azuré des villes. La chenille mange les boutons floraux et les fruits du houx au printemps et du lierre en été, mais aussi de la bourdaine, du fusain ou des ronces."
+        en: "Parks, gardens, cemeteries, hedgerows, wood edges and scrubby places; it is the blue of towns. The caterpillar eats the flower buds and fruit of holly in spring and ivy in summer, but also alder buckthorn, spindle or brambles."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Celastrina argiolus", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114671" }
+        - { title: "Butterfly Conservation : Holly Blue", url: "https://butterfly-conservation.org/butterflies/holly-blue" }
+
+  - id: sp-000159
+    inat_taxon: 55655 # Lycaena phlaeas
+    photos: [9449, {observation: 307534644, photo: 554718340}] # ailes ouvertes, puis dessous (Wallonie) ; la 2e photo par défaut portait un filigrane
+    names: { fr: "Cuivré commun", en: "Small copper" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Petit papillon : ailes de devant orange cuivré brillant, tachées de noir et bordées de brun sombre.\nAiles arrière brun sombre, avec une bande orange au bord.\nDessous de l'aile arrière gris-brun avec une fine ligne orange ; le mâle défend son perchoir au soleil."
+      en: "Small butterfly: shining copper-orange forewings, spotted with black and edged with dark brown.\nDark brown hindwings, with an orange band along the edge.\nUnderside of the hindwing grey-brown with a thin orange line; the male defends his sunny perch."
+    habitat:
+      milieus: [grassland, scrub, coast, towns-gardens]
+      text:
+        fr: "Lieux ouverts, chauds et secs : pelouses, landes, dunes, friches, bords de route et de canal, clairières ; passe parfois dans les jardins. La chenille vit sur les oseilles."
+        en: "Warm, dry open places: grassland, heaths, dunes, waste ground, road and canal banks, clearings; sometimes visits gardens. The caterpillar lives on sorrels."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Lycaena phlaeas", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114621" }
+        - { title: "Butterfly Conservation : Small Copper", url: "https://butterfly-conservation.org/butterflies/small-copper" }
+
+  # --- Piéridés -------------------------------------------------------------------------------
+
+  - id: sp-000160
+    inat_taxon: 55626 # Pieris rapae
+    photos: [{observation: 406332617, photo: 746517507}, {observation: 386521167, photo: 707709412}] # mâle ailes ouvertes (Londres), puis dessous uni (Londres) ; aucune photo par défaut sous licence admise, et la photo la mieux notée montrait un spécimen de collection
+    names: { fr: "Piéride de la rave", en: "Small white" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Papillon blanc de taille moyenne ; petite pointe gris-noir au coin de l'aile de devant.\nUn point noir sur l'aile de devant chez le mâle, deux chez la femelle.\nDessous de l'aile arrière jaune crème, uni, sans nervures dessinées."
+      en: "Medium-sized white butterfly; a small grey-black tip at the corner of the forewing.\nOne black spot on the forewing in the male, two in the female.\nUnderside of the hindwing creamy yellow, plain, with no lined veins."
+    habitat:
+      milieus: [towns-gardens, farmland, grassland, hedges-edges]
+      text:
+        fr: "Partout où poussent ses plantes nourricières : jardins et potagers, champs, prairies, landes, lisières. La chenille vit sur les crucifères, dont les choux cultivés."
+        en: "Anywhere its food plants grow: gardens and vegetable plots, fields, grassland, heaths, wood edges. The caterpillar lives on crucifers, including cultivated cabbages."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Pieris rapae", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114587" }
+        - { title: "Butterfly Conservation : Small White", url: "https://butterfly-conservation.org/butterflies/small-white" }
+    confusions:
+      - with: sp-000161
+        criterion:
+          fr: "Piéride de la rave : plus petite ; la pointe sombre de l'aile de devant est petite, grisâtre, et reste dans le coin.\nPiéride du chou : nettement plus grande ; la pointe de l'aile de devant est d'un noir franc et descend loin le long du bord extérieur."
+          en: "Small white: smaller; the dark tip of the forewing is small, greyish and stays in the corner.\nLarge white: clearly larger; the forewing tip is a solid black and runs far down the outer edge."
+        sources:
+          - { title: "Butterfly Conservation : Small White", url: "https://butterfly-conservation.org/butterflies/small-white" }
+          - { title: "Butterfly Conservation : Large White", url: "https://butterfly-conservation.org/butterflies/large-white" }
+      - with: sp-000171
+        photo: 2
+        criterion:
+          fr: "Piéride de la rave : dessous de l'aile arrière jaune crème uni.\nPiéride du navet : dessous de l'aile arrière jaunâtre, aux nervures soulignées de gris-vert ; dessus aux nervures souvent légèrement grisées."
+          en: "Small white: underside of the hindwing plain creamy yellow.\nGreen-veined white: underside of the hindwing yellowish, with the veins lined in grey-green; upperside veins often lightly dusted grey."
+        sources:
+          - { title: "Butterfly Conservation : Green-veined White", url: "https://butterfly-conservation.org/butterflies/green-veined-white" }
+
+  - id: sp-000161
+    inat_taxon: 55401 # Pieris brassicae
+    photos: [{observation: 323666309, photo: 585690395}, 9431] # ailes ouvertes (pointe noire qui descend le long du bord, Italie), puis dessous ; une seule photo par défaut sous licence admise
+    names: { fr: "Piéride du chou", en: "Large white" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Grand papillon blanc ; la pointe de l'aile de devant est d'un noir franc et descend le long du bord extérieur.\nLa femelle a deux points noirs sur l'aile de devant, le mâle aucun sur le dessus.\nDessous jaune crème avec deux points noirs."
+      en: "Large white butterfly; the forewing tip is solid black and runs down the outer edge.\nThe female has two black spots on the forewing, the male none on the upperside.\nCreamy yellow underside with two black spots."
+    habitat:
+      milieus: [towns-gardens, farmland, grassland]
+      text:
+        fr: "Presque partout, et surtout dans les jardins, les potagers et les champs où poussent les choux. La femelle pond ses œufs en petits groupes sous les feuilles des crucifères ; les chenilles grandissent très vite."
+        en: "Almost everywhere, and above all in gardens, allotments and fields where cabbages grow. The female lays her eggs in small batches under the leaves of crucifers; the caterpillars grow very fast."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Pieris brassicae", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114584" }
+        - { title: "Butterfly Conservation : Large White", url: "https://butterfly-conservation.org/butterflies/large-white" }
+
+  - id: sp-000162
+    inat_taxon: 51495 # Anthocharis cardamines
+    photos: [{observation: 154939957, photo: 267771493}, {observation: 214059917, photo: 378319295}] # mâle ailes ouvertes (Bulgarie), puis mâle de profil, dessous marbré de vert (Danemark) ; la photo par défaut était petite et lointaine
+    names: { fr: "Aurore", en: "Orange-tip" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Petit papillon blanc ; le mâle a la moitié extérieure des ailes de devant orange vif.\nLa femelle n'a pas d'orange : pointe des ailes grise, comme une piéride.\nDessous de l'aile arrière marbré de vert mousse dans les deux sexes ; vole au printemps."
+      en: "Small white butterfly; the male has the outer half of the forewings bright orange.\nThe female has no orange: grey wing tips, like a white.\nUnderside of the hindwing marbled moss green in both sexes; flies in spring."
+    habitat:
+      milieus: [grassland, wetland, hedges-edges, towns-gardens]
+      text:
+        fr: "Prairies fraîches à humides, bords de ruisseaux, lisières, clairières et haies, et volontiers les jardins ; une seule génération au printemps (en été en montagne). Pond un à un des œufs orange sur les fleurs de crucifères."
+        en: "Damp to wet meadows, stream banks, wood edges, clearings and hedgerows, and readily gardens; a single generation in spring (in summer in the mountains). Lays single orange eggs on the flowers of crucifers."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Anthocharis cardamines", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114566" }
+        - { title: "Butterfly Conservation : Orange-tip", url: "https://butterfly-conservation.org/butterflies/orange-tip" }
+    confusions:
+      - with: sp-000171
+        photo: 2
+        criterion:
+          fr: "Aurore : dessous de l'aile arrière marbré de taches vert mousse irrégulières, qui ne suivent pas les nervures ; le mâle a la pointe des ailes orange.\nPiéride du navet : dessous de l'aile arrière jaunâtre, avec seulement les nervures soulignées de gris-vert ; jamais d'orange."
+          en: "Orange-tip: underside of the hindwing marbled with irregular moss-green patches that do not follow the veins; the male has orange wing tips.\nGreen-veined white: underside of the hindwing yellowish, with only the veins lined in grey-green; never any orange."
+        sources:
+          - { title: "Butterfly Conservation : Orange-tip", url: "https://butterfly-conservation.org/butterflies/orange-tip" }
+          - { title: "Butterfly Conservation : Green-veined White", url: "https://butterfly-conservation.org/butterflies/green-veined-white" }
+
+  - id: sp-000163
+    inat_taxon: 52771 # Gonepteryx rhamni
+    photos: [{observation: 155717132, photo: 269203776}, {observation: 303488328, photo: 547004947}] # mâle jaune (Bulgarie), puis femelle vert pâle (Galice) ; les photos par défaut montraient un œuf et une chenille
+    names: { fr: "Citron", en: "Brimstone" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Ailes en forme de feuille, avec une pointe à chaque aile et des nervures marquées.\nMâle jaune citron, femelle blanc verdâtre très pâle ; un petit point orange au centre de chaque aile.\nSe pose toujours ailes fermées ; vole dès les premiers jours doux, parfois en plein hiver."
+      en: "Leaf-shaped wings, with a point on each wing and strong veins.\nMale lemon yellow, female very pale greenish white; a small orange dot in the middle of each wing.\nAlways settles with its wings closed; flies on the first mild days, sometimes in midwinter."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens, scrub]
+      text:
+        fr: "Bois clairs, lisières, haies, prairies buissonnantes, bords de route, parcs et jardins ; parcourt de grandes distances. L'adulte hiverne caché dans le feuillage et la chenille vit sur les nerpruns."
+        en: "Open woodland, wood edges, hedgerows, scrubby grassland, road verges, parks and gardens; it ranges widely. The adult overwinters hidden among foliage and the caterpillar lives on buckthorns."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Gonepteryx rhamni", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114612" }
+        - { title: "Butterfly Conservation : Brimstone", url: "https://butterfly-conservation.org/butterflies/brimstone" }
+    confusions:
+      - with: sp-000173
+        criterion:
+          fr: "Citron : le mâle est jaune uni, sans orange.\nCitron de Provence : le mâle porte une grande plage orange sur l'aile de devant, très visible en vol et qui se devine à travers l'aile au repos ; vit surtout dans le Midi, dans les bois clairs et les garrigues.\nLes femelles des deux espèces se ressemblent beaucoup."
+          en: "Brimstone: the male is plain yellow, with no orange.\nCleopatra: the male has a large orange flush on the forewing, easy to see in flight and showing faintly through the wing at rest; lives mainly around the Mediterranean, in open woods and scrub.\nThe females of the two species look very alike."
+        sources:
+          - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Gonepteryx cleopatra", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114614" }
+
+  - id: sp-000164
+    inat_taxon: 143294 # Colias crocea
+    photos: [306965485, {observation: 223707402, photo: 396417471}] # ailes ouvertes, puis dessous (Bulgarie) ; une seule photo par défaut sous licence admise
+    names: { fr: "Souci", en: "Clouded yellow" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Dessus jaune d'or à orangé, avec une large bordure noire.\nSe pose presque toujours ailes fermées : dessous jaune verdâtre, avec un point noir sur l'aile de devant et un point argenté cerclé de rose sur l'aile arrière.\nVol rapide et direct, au ras des prés fleuris."
+      en: "Golden-yellow to orange upperside, with a broad black border.\nAlmost always settles with its wings closed: greenish-yellow underside, with a black dot on the forewing and a pink-ringed silver spot on the hindwing.\nFast, direct flight, low over flowery fields."
+    habitat:
+      milieus: [farmland, grassland]
+      text:
+        fr: "Champs de trèfle et de luzerne, prairies et friches fleuries ; migrateur, il passe l'hiver dans le sud de l'Europe et remonte vers le nord chaque été, en nombre variable selon les années. La chenille vit sur les légumineuses."
+        en: "Clover and lucerne fields, flowery meadows and waste ground; a migrant, it overwinters in southern Europe and moves north every summer, in numbers that vary from year to year. The caterpillar lives on legumes."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Colias croceus", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114603" }
+        - { title: "Butterfly Conservation : Clouded Yellow", url: "https://butterfly-conservation.org/butterflies/clouded-yellow" }
+
+  # --- Papilionidés ---------------------------------------------------------------------------
+
+  - id: sp-000165
+    inat_taxon: 56529 # Papilio machaon
+    photos: [30565267, {observation: 108645703, photo: 182966364}] # ailes ouvertes, puis ailes ouvertes (Piémont) ; la 1re photo par défaut montrait une chenille
+    names: { fr: "Machaon", en: "Swallowtail" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Très grand papillon jaune pâle, au réseau de nervures et de bandes noires.\nUne bande bleue au bord de l'aile arrière, un ocelle rouge à son angle intérieur et une courte queue.\nVol puissant ; mâles et femelles se retrouvent au sommet des collines."
+      en: "Very large pale yellow butterfly, with a network of black veins and bands.\nA blue band along the edge of the hindwing, a red eyespot at its inner corner and a short tail.\nPowerful flight; males and females meet on hilltops."
+    habitat:
+      milieus: [grassland, farmland, scrub, towns-gardens]
+      text:
+        fr: "Prairies fleuries, pelouses sèches, garrigues et campagne en petites parcelles ; dans le sud, il entre dans les parcs et les jardins. La chenille, verte rayée de noir et tachée d'orange, vit sur les ombellifères comme la carotte sauvage. Au Royaume-Uni, ne subsiste qu'une race des marais du Norfolk."
+        en: "Flowery meadows, dry grassland, Mediterranean scrub and small-scale farmland; in the south it comes into parks and gardens. The caterpillar, green striped with black and spotted with orange, lives on umbellifers such as wild carrot. In Britain, only a fenland race in Norfolk survives."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Papilio machaon", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114557" }
+        - { title: "Butterfly Conservation : Swallowtail", url: "https://butterfly-conservation.org/butterflies/swallowtail" }
+    confusions:
+      - with: sp-000166
+        criterion:
+          fr: "Machaon : jaune ; nervures et bandes noires en réseau ; bande bleue large au bord de l'aile arrière ; queues courtes.\nFlambé : blanc crème très pâle ; longues bandes noires obliques, comme un pelage de tigre ; queues longues et fines."
+          en: "Swallowtail: yellow; black veins and bands forming a network; broad blue band along the hindwing edge; short tails.\nScarce swallowtail: very pale cream; long black slanting stripes, like a tiger's coat; long, thin tails."
+        sources:
+          - { title: "Butterfly Conservation : Swallowtail", url: "https://butterfly-conservation.org/butterflies/swallowtail" }
+
+  - id: sp-000166
+    inat_taxon: 62749 # Iphiclides podalirius
+    photos: [60444672, {observation: 209245890, photo: 370293561}] # ailes ouvertes, puis ailes ouvertes (Hongrie) ; la 1re photo par défaut montrait un couple
+    names: { fr: "Flambé", en: "Scarce swallowtail" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Très grand papillon blanc crème, rayé de longues bandes noires obliques.\nAile arrière terminée par une longue queue fine, avec des croissants bleus et une tache orange au bord.\nVol plané très élégant ; les mâles dansent au sommet des collines."
+      en: "Very large cream-white butterfly, striped with long, slanting black bands.\nHindwing ending in a long, thin tail, with blue crescents and an orange mark along the edge.\nVery elegant gliding flight; males dance on hilltops."
+    habitat:
+      milieus: [scrub, grassland, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Lieux chauds et secs avec des buissons et une végétation libre : pelouses calcaires, vergers, lisières de bois de feuillus ; les mâles se rassemblent au sommet des collines. La chenille vit sur le prunellier et d'autres Prunus."
+        en: "Warm, dry places with bushes and rough vegetation: limestone grassland, orchards, broadleaf wood edges; the males gather on hilltops. The caterpillar lives on blackthorn and other Prunus."
+      sources:
+        - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Iphiclides podalirius", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114555" }
+
+  # --- Papillons de nuit qui volent de jour --------------------------------------------------
+
+  - id: sp-000167
+    inat_taxon: 56293 # Macroglossum stellatarum
+    photos: [{observation: 290812629, photo: 523184422}, {observation: 141256148, photo: 241949898}] # en vol stationnaire devant des fleurs (Bonn), puis posé (Ain)
+    names: { fr: "Moro-sphinx", en: "Hummingbird hawk-moth" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Fait du sur-place devant les fleurs, en plein jour, comme un colibri, et y plonge une longue trompe.\nAiles de devant gris-brun, ailes arrière orange, visibles en vol.\nCorps épais et gris, au bout élargi en éventail noir et blanc."
+      en: "Hovers in front of flowers in broad daylight, like a hummingbird, probing them with a long proboscis.\nGrey-brown forewings, orange hindwings that show in flight.\nThick grey body, widening at the end into a black-and-white fan."
+    habitat:
+      milieus: [towns-gardens, grassland, coast, hedges-edges]
+      text:
+        fr: "Partout où il y a des fleurs à nectar au soleil : jardins et villes, clairières, bords de mer. Migrateur venu du sud, il gagne le nord de l'Europe en été ; il peut passer l'hiver adulte quand il est doux. La chenille vit sur les gaillets."
+        en: "Anywhere with nectar-rich flowers in the sun: gardens and towns, clearings, the coast. A migrant from the south, it reaches northern Europe in summer; it can overwinter as an adult in mild winters. The caterpillar lives on bedstraws."
+      sources:
+        - { title: "Natural History Museum (Londres) : UK moths, the most colourful and distinctive", url: "https://www.nhm.ac.uk/discover/uk-moths-british-most-colourful-and-distinctive.html" }
+        - { title: "Catalogue of the Lepidoptera of Belgium : Macroglossum stellatarum", url: "https://projects.biodiversity.be/lepidoptera/species/5200/" }
+        - { title: "UKMoths : Hummingbird Hawk-moth", url: "https://www.ukmoths.org.uk/species/macroglossum-stellatarum/" }
+
+  - id: sp-000168
+    inat_taxon: 118936 # Euplagia quadripunctaria
+    photos: [{observation: 236585132, photo: 420914732}, {observation: 301047220, photo: 542459976}] # ailes ouvertes sur l'eupatoire, ailes arrière rouges (Nord) ; puis au repos (Varna) ; aucune photo par défaut sous licence admise
+    names: { fr: "Écaille chinée", en: "Jersey tiger" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Ailes de devant noires zébrées de bandes crème en V.\nAiles arrière rouge vif tachées de noir, cachées au repos et visibles quand il s'envole.\nVole de jour comme de nuit ; en été, il butine volontiers le buddleia."
+      en: "Black forewings striped with cream bands in V shapes.\nBright red hindwings spotted with black, hidden at rest and seen when it takes off.\nFlies by day and by night; in summer it often feeds at buddleia."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, coast]
+      text:
+        fr: "Jardins, friches, haies, falaises et haut des plages ; en expansion vers le nord, il est installé jusque dans Londres. La chenille hiverne petite et vit sur diverses plantes basses."
+        en: "Gardens, rough ground, hedgerows, cliffs and the top of beaches; spreading northwards, it is now established even in London. The caterpillar overwinters while small and lives on various low plants."
+      sources:
+        - { title: "Butterfly Conservation : Jersey Tiger", url: "https://butterfly-conservation.org/moths/jersey-tiger" }
+        - { title: "Natural History Museum (Londres) : UK moths, the most colourful and distinctive", url: "https://www.nhm.ac.uk/discover/uk-moths-british-most-colourful-and-distinctive.html" }
+    confusions:
+      - with: sp-000176
+        criterion:
+          fr: "Écaille chinée : ailes de devant noir mat zébrées de bandes crème en V.\nÉcaille marbrée : ailes de devant noir à reflets verts métalliques, semées de taches blanches et jaunes séparées, sans bandes.\nLes deux ont des ailes arrière rouges tachées de noir."
+          en: "Jersey tiger: matt black forewings striped with cream bands in V shapes.\nScarlet tiger: black forewings with a metallic green sheen, dotted with separate white and yellow spots, with no stripes.\nBoth have red hindwings spotted with black."
+        sources:
+          - { title: "Natural History Museum (Londres) : UK moths, the most colourful and distinctive", url: "https://www.nhm.ac.uk/discover/uk-moths-british-most-colourful-and-distinctive.html" }
+
+  - id: sp-000169
+    inat_taxon: 62083 # Zygaena filipendulae
+    photos: [{observation: 53969674, photo: 85852553}, {observation: 219139785, photo: 387848164}] # sur une centaurée (St Albans), puis sur une renoncule (Utrecht) ; aucune photo par défaut sous licence admise
+    names: { fr: "Zygène de la filipendule", en: "Six-spot burnet" }
+    level: 1
+    region: europe
+    group: papillons
+    status: reviewed
+    note:
+      fr: "Ailes de devant noir bleuté brillant, avec six taches rouges (les deux du bout parfois soudées).\nAntennes noires épaissies en massue vers le bout.\nVole de jour, lentement et en bourdonnant, et se pose sur les chardons et les centaurées."
+      en: "Glossy blue-black forewings with six red spots (the two outer ones sometimes joined).\nBlack antennae thickened into a club towards the tip.\nFlies by day, slowly and with a buzz, and settles on thistles and knapweeds."
+    habitat:
+      milieus: [grassland, coast, hedges-edges]
+      text:
+        fr: "Prairies et pelouses fleuries : coteaux calcaires, haut des falaises, allées forestières, bords de route, dunes. Vole au soleil en été et butine chardons, centaurées et scabieuses."
+        en: "Flowery meadows and grassland: chalk slopes, cliff tops, woodland rides, road verges, dunes. Flies in sunshine in summer and feeds at thistles, knapweeds and scabious."
+      sources:
+        - { title: "Butterfly Conservation : Six-spot Burnet", url: "https://butterfly-conservation.org/moths/six-spot-burnet" }
+    confusions:
+      - with: sp-000175
+        criterion:
+          fr: "Zygène de la filipendule : ailes de devant noir bleuté brillant, à six taches rouges bien rondes et séparées ; antennes en massue.\nGoutte-de-sang : ailes de devant gris-noir mat, avec une ligne rouge le long du bord avant et deux points rouges au bord extérieur ; ailes arrière toutes rouges ; antennes fines."
+          en: "Six-spot burnet: glossy blue-black forewings with six round, separate red spots; clubbed antennae.\nCinnabar: matt grey-black forewings with a red line along the front edge and two red dots on the outer edge; hindwings all red; thin antennae."
+        sources:
+          - { title: "Butterfly Conservation : Cinnabar", url: "https://butterfly-conservation.org/moths/cinnabar" }
+          - { title: "Butterfly Conservation : Six-spot Burnet", url: "https://butterfly-conservation.org/moths/six-spot-burnet" }
+
+  - id: sp-000170
+    inat_taxon: 61293 # Thaumetopoea pityocampa
+    photos: [{observation: 9679412, photo: 13230466}, {observation: 104361674, photo: 174851172}] # chenilles en procession au sol (Gironde), puis chenilles de près (Catane) ; carte voulue sur la chenille, le stade dangereux et le plus visible
+    names: { fr: "Processionnaire du pin", en: "Pine processionary" }
+    level: 1
+    region: europe
+    group: papillons
+    status: draft
+    note:
+      fr: "Chenilles brun-orangé très poilues, aux flancs gris clair, qui avancent au sol en file indienne, tête contre queue, de la fin de l'hiver au printemps.\nGros nids de soie blanche en boule au bout des branches de pin ensoleillées.\nLe papillon, gris et nocturne, passe presque inaperçu."
+      en: "Very hairy orange-brown caterpillars with pale grey sides, crawling on the ground in single file, head to tail, from late winter to spring.\nLarge round white silk nests at the tips of sunny pine branches.\nThe adult moth, grey and nocturnal, goes almost unnoticed."
+    habitat:
+      milieus: [conifer-forest, towns-gardens]
+      text:
+        fr: "Pins (noir, sylvestre, maritime), parfois cèdres, en forêt comme dans les parcs, les jardins et les villes ; les chenilles quittent l'arbre en procession pour s'enterrer dans le sol. Son aire gagne vers le nord et en altitude avec le réchauffement."
+        en: "Pines (black, Scots, maritime) and sometimes cedars, in forests as well as parks, gardens and towns; the caterpillars leave the tree in procession to bury themselves in the soil. Its range is moving north and uphill as the climate warms."
+      sources:
+        - { title: "ARS Île-de-France : Processionnaires du pin et du chêne, pourquoi les chenilles urticantes sont-elles dangereuses pour la santé ?", url: "https://www.iledefrance.ars.sante.fr/processionnaires-du-pin-et-du-chene-pourquoi-les-chenilles-urticantes-sont-elles-dangereuses-pour" }
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+    toxicity:
+      parts:
+        fr: "Les poils urticants des chenilles, à partir de leur 3e stade ; on les trouve aussi dans les nids, même vides, les cocons et le sol où elles s'enterrent."
+        en: "The stinging hairs of the caterpillars, from their third stage onwards; they are also found in the nests, even empty ones, the cocoons and the soil where the caterpillars bury themselves."
+      targets: [humans, children, dogs, cats]
+      severity: toxic
+      text:
+        fr: "Les poils se détachent dès que la chenille est dérangée, peuvent être portés loin par le vent et restent irritants pendant des années. Chez l'humain, ils causent de fortes démangeaisons et des éruptions de la peau, une irritation des yeux (grave si un poil s'y loge), de la toux ou une gêne pour respirer ; des réactions allergiques graves sont possibles. Le chien qui renifle ou lèche les chenilles bave, vomit, sa langue gonfle et peut se nécroser ; la gêne respiratoire est la complication la plus dangereuse. Ne toucher ni les chenilles ni les nids, et tenir enfants et chiens à l'écart. En cas de détresse respiratoire ou de réaction allergique grave, appeler le 15 ou le 112 ; pour d'autres signes, un centre antipoison ou un médecin. Pour un animal, un vétérinaire en urgence."
+        en: "The hairs come loose as soon as the caterpillar is disturbed, can be carried far on the wind and stay irritating for years. In people they cause intense itching and skin rashes, eye irritation (serious if a hair lodges in the eye), coughing or difficulty breathing; severe allergic reactions can happen. A dog that sniffs or licks the caterpillars drools and vomits, and its tongue swells and can die off; breathing trouble is the most dangerous complication. Touch neither the caterpillars nor the nests, and keep children and dogs away. For breathing difficulty or a severe allergic reaction, call 112; for other signs, a poison control centre or a doctor. For an animal, an emergency vet."
+      sources:
+        - { title: "ARS Île-de-France : Processionnaires du pin et du chêne, pourquoi les chenilles urticantes sont-elles dangereuses pour la santé ?", url: "https://www.iledefrance.ars.sante.fr/processionnaires-du-pin-et-du-chene-pourquoi-les-chenilles-urticantes-sont-elles-dangereuses-pour" }
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }

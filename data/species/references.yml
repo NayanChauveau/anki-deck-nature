@@ -118,3 +118,39 @@ species:
     native_in: [it] # l'iNaturalist le marque introduit en Italie ; le MNCN ne cite que des introductions hors d'Europe
     names: { fr: "Hémidactyle verruqueux", en: "Turkish gecko" }
     role: reference
+
+  - id: sp-000171
+    inat_taxon: 54087 # Pieris napi, sosie de Pieris rapae (sp-000160) et d'Anthocharis cardamines (sp-000162)
+    photos: [9475981, 68282347] # dessous aux nervures vertes, puis ailes ouvertes ; photos par défaut dans l'ordre inverse
+    names: { fr: "Piéride du navet", en: "Green-veined white" }
+    role: reference
+
+  - id: sp-000172
+    inat_taxon: 62429 # Pyronia tithonus, sosie de Maniola jurtina (sp-000154)
+    photos: [{observation: 23025189, photo: 35692501}, {observation: 229368227, photo: 407126837}] # dessous (ocelle à deux points blancs, points blancs de l'aile arrière, Wallonie), puis ailes ouvertes (Sussex) ; aucune photo par défaut sous licence admise
+    names: { fr: "Amaryllis", en: "Gatekeeper" }
+    role: reference
+
+  - id: sp-000173
+    inat_taxon: 123815 # Gonepteryx cleopatra, sosie de Gonepteryx rhamni (sp-000163)
+    photos: [{observation: 8144057, photo: 10780373}, 32687455] # mâle à contre-jour, la plage orange visible à travers l'aile, puis mâle posé
+    names: { fr: "Citron de Provence", en: "Cleopatra" }
+    role: reference
+
+  - id: sp-000174
+    inat_taxon: 324088 # Nymphalis polychloros, sosie d'Aglais urticae (sp-000149)
+    photos: [{observation: 201491935, photo: 355691880}, {observation: 380178752, photo: 695508679}] # ailes ouvertes (Bulgarie), puis dessous (Tchéquie) ; les photos par défaut montraient des spécimens de collection
+    names: { fr: "Grande tortue", en: "Large tortoiseshell" }
+    role: reference
+
+  - id: sp-000175
+    inat_taxon: 51781 # Tyria jacobaeae, sosie de Zygaena filipendulae (sp-000169)
+    photos: [{observation: 64202567, photo: 103178504}, {observation: 122469484, photo: 207356893}] # au repos, ligne et points rouges des ailes de devant (Devon), puis ailes ouvertes (Pays de Galles) ; la 1re photo par défaut montrait des chenilles
+    names: { fr: "Goutte-de-sang", en: "Cinnabar" }
+    role: reference
+
+  - id: sp-000176
+    inat_taxon: 125312 # Callimorpha dominula, sosie d'Euplagia quadripunctaria (sp-000168)
+    photos: [{observation: 376135396, photo: 687697103}, {observation: 226299538, photo: 401324344}] # ailes ouvertes (Suisse), puis au repos (Bristol)
+    names: { fr: "Écaille marbrée", en: "Scarlet tiger" }
+    role: reference
