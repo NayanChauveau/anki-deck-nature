@@ -21,3 +21,18 @@ groups:
   - id: champignons
     name: { fr: "Champignons", en: "Fungi" }
     inat_taxa: [47170]
+  # Les papillons ont leur propre groupe : le contenu « insectes » les laisse de côté.
+  - id: insectes
+    name: { fr: "Insectes", en: "Insects" }
+    inat_taxa: [47158]
+  # Poissons d'eau douce : le filtre « eau douce » est éditorial (iNat ne le porte pas).
+  - id: poissons
+    name: { fr: "Poissons d'eau douce", en: "Freshwater fish" }
+    inat_taxa: [47178]
+  - id: fougeres-mousses
+    name: { fr: "Fougères et mousses", en: "Ferns and mosses" }
+    inat_taxa: [121943, 311249]
+  # Littoral : mollusques, crustacés, échinodermes, cnidaires et algues ; le tri « bord de mer » est éditorial.
+  - id: littoral
+    name: { fr: "Vie du littoral", en: "Seashore life" }
+    inat_taxa: [47115, 47187, 47549, 47534, 48220, 57774, 51429]

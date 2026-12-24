@@ -18,6 +18,10 @@ après chaque groupe. Environ 20 espèces par groupe.
 | v0.6.0 | Reptiles et amphibiens |
 | v0.7.0 | Papillons |
 | v0.8.0 | Champignons |
+| v0.9.0 | Insectes (hors papillons) |
+| v0.10.0 | Poissons d'eau douce |
+| v0.11.0 | Fougères et mousses |
+| v0.12.0 | Vie du littoral |
 
 Chaque version : `make check` vert, `make build` relu dans l'aperçu, `make release-check` sans
 problème bloquant, commit, tag git local `vX.Y.Z`. Publication sur engrami.app quand Nayan aura
