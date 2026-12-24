@@ -22,6 +22,7 @@ après chaque groupe. Environ 20 espèces par groupe.
 | v0.10.0 | Poissons d'eau douce |
 | v0.11.0 | Fougères et mousses |
 | v0.12.0 | Vie du littoral |
+| v0.13.0 | Poissons de mer |
 
 Chaque version : `make check` vert, `make build` relu dans l'aperçu, `make release-check` sans
 problème bloquant, commit, tag git local `vX.Y.Z`. Publication sur engrami.app quand Nayan aura

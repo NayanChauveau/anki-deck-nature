@@ -36,3 +36,7 @@ groups:
   - id: littoral
     name: { fr: "Vie du littoral", en: "Seashore life" }
     inat_taxa: [47115, 47187, 47549, 47534, 48220, 57774, 51429]
+  # Poissons de mer : ceux qu'on voit au masque et tuba, sur les marchés ou depuis la côte ; tri éditorial.
+  - id: poissons-mer
+    name: { fr: "Poissons de mer", en: "Sea fish" }
+    inat_taxa: [47178, 47273]
