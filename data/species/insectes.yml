@@ -22,6 +22,7 @@ species:
         - { title: "Buglife : Seven-spot Ladybird", url: "https://buglife.org.uk/bugs/bug-directory/seven-spot-ladybird" }
     confusions:
       - with: sp-000214
+        other_photo: 2
         criterion:
           fr: "Coccinelle à sept points : toujours rouge, avec exactement sept points noirs ; corselet noir taché de blanc à chaque coin avant ; pattes noires.\nCoccinelle asiatique : un peu plus grande ; couleur et nombre de points très variables (de zéro à une vingtaine, parfois noire à taches rouges) ; corselet souvent blanc avec un dessin noir en M ; pattes orange ou brunes."
           en: "Seven-spot ladybird: always red, with exactly seven black spots; black thorax with a white patch on each front corner; black legs.\nHarlequin ladybird: a little larger; colour and number of spots very variable (from none to about twenty, sometimes black with red spots); thorax often white with a black M-shaped mark; orange or brown legs."
@@ -71,7 +72,7 @@ species:
 
   - id: sp-000216
     inat_taxon: 61749 # Lucanus cervus
-    photos: [{observation: 377908216, photo: 691121128}, {observation: 236789078, photo: 421314111}] # mâle aux grandes mandibules sur une écorce (Cantabrie), puis femelle de dessus (Catalogne), pour la paire avec la petite biche
+    photos: [{observation: 377908216, photo: 691121128}, {observation: 230454617, photo: 409202300}] # mâle aux grandes mandibules sur une écorce (Cantabrie), puis femelle aux élytres châtaigne (Verbania), pour la paire avec la petite biche
     names: { fr: "Lucane cerf-volant", en: "Stag beetle" }
     level: 1
     region: europe
@@ -153,8 +154,8 @@ species:
     confusions:
       - with: sp-000240
         criterion:
-          fr: "Gendarme : corps lisse, sans poils ; ailes courtes sans bout membraneux : le dos montre un triangle noir et deux gros points noirs ronds sur fond rouge.\nCorise de la jusquiame : corps couvert de poils fins ; ailes complètes, terminées par une membrane brune parcourue de nombreuses nervures ; dessin noir plus découpé."
-          en: "Firebug: smooth, hairless body; short wings with no membranous tip: the back shows a black triangle and two large round black spots on red.\nCinnamon bug: body covered in fine hairs; full wings ending in a brown membrane with many veins; more broken black pattern."
+          fr: "Gendarme : corps lisse, sans poils ; ailes le plus souvent courtes, sans bout membraneux : le dos montre un triangle noir et deux gros points noirs ronds sur fond rouge.\nCorise de la jusquiame : corps couvert de poils fins ; ailes complètes, terminées par une membrane brune parcourue de nombreuses nervures ; dessin noir plus découpé."
+          en: "Firebug: smooth, hairless body; wings usually short, with no membranous tip: the back shows a black triangle and two large round black spots on red.\nCinnamon bug: body covered in fine hairs; full wings ending in a brown membrane with many veins; more broken black pattern."
         sources:
           - { title: "British Bugs : Corizus hyoscyami", url: "https://www.britishbugs.org.uk/heteroptera/Rhopalidae/corizus_hyoscyami.html" }
           - { title: "British Bugs : Pyrrhocoris apterus (Firebug)", url: "https://www.britishbugs.org.uk/heteroptera/Pyrrhocoridae/p_apterus.html" }
@@ -173,8 +174,8 @@ species:
     habitat:
       milieus: [hedges-edges, towns-gardens, broadleaf-forest]
       text:
-        fr: "Commune dans les haies, les lisières, les jardins et les parcs : les larves se nourrissent sur de nombreux arbres et arbustes à feuilles caduques. Une génération par an ; l'adulte passe l'hiver caché dans la végétation."
-        en: "Common in hedgerows, woodland edges, gardens and parks: the young feed on many deciduous trees and shrubs. One generation a year; the adult spends the winter hidden in vegetation."
+        fr: "Fréquente dans les haies, les lisières, les parcs et les jardins, où ses larves sucent la sève de toutes sortes d'arbres et d'arbustes qui perdent leurs feuilles. Elle ne fait qu'une génération par an et passe l'hiver adulte, à l'abri dans la végétation."
+        en: "Frequent in hedgerows, woodland edges, parks and gardens, where its young suck the sap of all kinds of trees and shrubs that shed their leaves. It has a single generation a year and overwinters as an adult, sheltered in vegetation."
       sources:
         - { title: "British Bugs : Palomena prasina (Common Green Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/palomena_prasina.html" }
     confusions:
@@ -208,8 +209,8 @@ species:
     confusions:
       - with: sp-000242
         criterion:
-          fr: "Les deux ont des antennes annelées de clair : il faut regarder de près.\nPunaise diabolique : tête rectangulaire, aux côtés parallèles ; souvent une rangée de petites marques pâles au bord avant de l'écusson ; pas d'épine sous le ventre.\nPunaise grise : une épine pointée vers l'avant sous le ventre, entre les pattes (visible de profil) ; bout des ailes taché de petits ronds sombres."
-          en: "Both have pale-ringed antennae: you need to look closely.\nBrown marmorated stink bug: rectangular head with parallel sides; often a row of small pale marks along the front edge of the scutellum; no spine under the belly.\nMottled shieldbug: a forward-pointing spine under the belly, between the legs (visible from the side); wing tips marked with small dark rings."
+          fr: "Les deux ont des antennes annelées de clair : il faut regarder de près.\nPunaise diabolique : petits points pâles alignés sur le devant de l'écusson (le grand triangle du dos) ; tête à bords parallèles, comme un rectangle ; ventre sans épine.\nPunaise grise : bout des ailes pâle, semé de ronds sombres ; vue de profil, une épine dirigée vers la tête sous le ventre, entre les pattes."
+          en: "Both have pale-ringed antennae: you need to look closely.\nBrown marmorated stink bug: small pale dots in a line across the front of the scutellum (the large triangle on the back); head with parallel sides, like a rectangle; no spine on the belly.\nMottled shieldbug: pale wing tips dotted with dark rings; seen from the side, a spine under the belly, between the legs, pointing towards the head."
         sources:
           - { title: "British Bugs : Halyomorpha halys (Brown Marmorated Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/halyomorpha_halys.html" }
           - { title: "British Bugs : Rhaphigaster nebulosa (Mottled Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/rhaphigaster_nebulosa.html" }
@@ -218,7 +219,7 @@ species:
 
   - id: sp-000221
     inat_taxon: 47219 # Apis mellifera
-    photos: [{observation: 27871831, photo: 43409415}, {observation: 302358798, photo: 544908933}] # ouvrière sur une scabieuse (Bavière), puis sur une centaurée (pays de Galles) ; essaims, nids, captures d'écran et abeilles tenues en main sont écartés
+    photos: [{observation: 302358798, photo: 544908933}, {observation: 27871831, photo: 43409415}] # ouvrière de près sur une centaurée (pays de Galles), puis sur une scabieuse (Bavière) ; essaims, nids, captures d'écran et abeilles tenues en main sont écartés
     names: { fr: "Abeille domestique", en: "Honey bee" }
     level: 1
     region: europe
@@ -239,10 +240,10 @@ species:
       - with: sp-000229
         other_photo: 2
         criterion:
-          fr: "Abeille domestique : antennes longues et coudées ; yeux sur les côtés de la tête ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nÉristale gluant : une mouche : antennes très courtes ; énormes yeux qui se touchent presque sur le dessus de la tête ; pas de taille fine ; deux ailes seulement ; fait souvent du vol sur place."
-          en: "Honey bee: long, elbowed antennae; eyes on the sides of the head; narrow waist between thorax and abdomen; four wings.\nDrone fly: a fly: very short antennae; huge eyes that almost meet on top of the head; no narrow waist; only two wings; often hovers on the spot."
+          fr: "Abeille domestique : taille nettement pincée entre le thorax et l'abdomen ; quatre ailes ; yeux plus petits, sur les côtés de la tête.\nÉristale gluante : une mouche : pas de taille pincée ; deux ailes seulement ; très gros yeux, qui se touchent presque chez le mâle ; fait souvent du vol sur place."
+          en: "Honey bee: clearly pinched waist between thorax and abdomen; four wings; smaller eyes, on the sides of the head.\nDrone fly: a fly: no pinched waist; only two wings; very big eyes, almost touching in the male; often hovers on the spot."
         sources:
-          - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://journals.flvc.org/edis/article/view/117788" }
+          - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://edis.ifas.ufl.edu/publication/IN809/pdf" }
           - { title: "Natural History Museum : Why Asian hornets are bad news for British bees (mouches imitatrices)", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
     toxicity:
       parts:
@@ -251,15 +252,15 @@ species:
       targets: [humans, children]
       severity: toxic
       text:
-        fr: "La piqûre fait mal, rougit et gonfle, parfois sur plusieurs centimètres pendant deux ou trois jours ; le plus souvent, c'est sans gravité. Le danger vient de l'allergie : chez une personne allergique, une seule piqûre peut provoquer une réaction grave. De nombreuses piqûres à la fois, près d'une ruche ou d'un essaim dérangé, sont dangereuses pour tous, surtout pour un enfant. Retirer le dard au plus vite en le raclant de côté avec l'ongle ou le bord d'une carte, sans pince à épiler pour ne pas presser la poche à venin ; laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
-        en: "The sting hurts, reddens and swells, sometimes over several centimetres for two or three days; most often it is not serious. The danger comes from allergy: in an allergic person a single sting can cause a severe reaction. Many stings at once, near a disturbed hive or swarm, are dangerous for anyone, above all for a child. Remove the sting as fast as possible by scraping it sideways with a fingernail or the edge of a card, not with tweezers, so as not to squeeze the venom sac; wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+        fr: "Une piqûre fait mal, rougit et enfle, parfois sur plusieurs centimètres pendant deux ou trois jours, puis passe d'elle-même chez la plupart des gens. Le vrai risque est l'allergie, où une seule piqûre peut suffire à mettre la vie en danger, et l'accumulation de piqûres, dangereuse pour tous et plus encore pour un enfant. Enlever le dard tout de suite en le raclant de côté avec un ongle ou le bord d'une carte bancaire ; pas de pince à épiler, qui presserait le venin. Laver à l'eau et au savon, puis rafraîchir. Si la personne est allergique et porte un stylo d'adrénaline prescrit, l'utiliser sans attendre. Appeler le 112 (le 15 en France) dès qu'apparaissent des signes de réaction grave : lèvres, langue ou gorge qui gonflent, gêne pour respirer ou avaler, peau pâle ou bleutée, malaise. Piqûre dans la bouche, la gorge ou près d'un œil, piqûres multiples, ou réaction grave déjà connue : demander un avis médical en urgence."
+        en: "A sting hurts, turns red and swells, sometimes over several centimetres for two or three days, then clears up on its own in most people. The real risk is allergy, where a single sting can be life-threatening, and a build-up of many stings, dangerous for anyone and more so for a child. Take the sting out at once by scraping it sideways with a fingernail or the edge of a bank card; no tweezers, which would squeeze the venom in. Wash with soap and water, then cool the spot. If the person is allergic and carries a prescribed adrenaline auto-injector, use it without delay. Call 112 as soon as signs of a severe reaction appear: swelling lips, tongue or throat, difficulty breathing or swallowing, pale or bluish skin, feeling faint. For a sting in the mouth, throat or near an eye, multiple stings, or a known past severe reaction, get urgent medical advice."
       sources:
         - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
         - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
 
   - id: sp-000222
     inat_taxon: 57516 # Bombus terrestris
-    photos: [{observation: 386199156, photo: 707092687}, {observation: 151475610, photo: 261367084}] # ouvrière sur une cataire (Galway), puis reine à queue chamois (Rhénanie-Palatinat)
+    photos: [{observation: 108592273, photo: 182863739}, {observation: 266891407, photo: 479562702}] # reine sur une bruyère, bandes jaune foncé et queue chamois (Pembrokeshire), puis reine vue de dos (Pembrokeshire) ; les ouvrières, à queue blanche, ne sont pas montrées
     names: { fr: "Bourdon terrestre", en: "Buff-tailed bumblebee" }
     level: 1
     region: europe
@@ -363,8 +364,8 @@ species:
           - { title: "Buglife : Yellow-legged Hornet", url: "https://www.buglife.org.uk/bugs/bug-directory/yellow-legged-hornet/" }
       - with: sp-000243
         criterion:
-          fr: "Frelon européen : antennes longues ; yeux en haricot sur les côtés de la tête ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nVolucelle zonée : une grosse mouche : antennes minuscules, très gros yeux, pas de taille fine, deux ailes ; thorax brun-roux et abdomen jaune barré de noir."
-          en: "European hornet: long antennae; bean-shaped eyes on the sides of the head; narrow waist between thorax and abdomen; four wings.\nHornet mimic hoverfly: a large fly: tiny antennae, very big eyes, no narrow waist, two wings; reddish-brown thorax and yellow abdomen banded with black."
+          fr: "Frelon européen : taille fine entre le thorax et l'abdomen ; quatre ailes ; yeux plus petits, sur les côtés de la tête.\nVolucelle zonée : une grosse mouche : très gros yeux, pas de taille fine, deux ailes ; thorax brun-roux et abdomen jaune barré de noir."
+          en: "European hornet: narrow waist between thorax and abdomen; four wings; smaller eyes, on the sides of the head.\nHornet mimic hoverfly: a large fly: very big eyes, no narrow waist, two wings; reddish-brown thorax and yellow abdomen banded with black."
         sources:
           - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
     toxicity:
@@ -374,8 +375,8 @@ species:
       targets: [humans, children]
       severity: toxic
       text:
-        fr: "Plutôt calme loin de son nid, il pique surtout si on le saisit ou si l'on dérange le nid : ne pas s'en approcher. La piqûre est très douloureuse et gonfle ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Les frelons ne laissent pas de dard : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
-        en: "Rather calm away from its nest, it stings mainly when grabbed or when the nest is disturbed: keep away from it. The sting is very painful and swells; the danger comes from allergy, where a single sting can be enough, and from multiple stings. Hornets do not leave their sting behind: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+        fr: "Assez paisible loin de son nid, il pique surtout quand on l'attrape ou qu'on touche au nid : rester à distance. La piqûre fait mal et enfle ; le vrai risque est l'allergie, où une seule piqûre peut suffire, et l'accumulation de piqûres. Le frelon ne laisse pas de dard : laver à l'eau et au savon, puis rafraîchir. Si la personne est allergique et porte un stylo d'adrénaline prescrit, l'utiliser sans attendre. Appeler le 112 (le 15 en France) dès qu'apparaissent des signes de réaction grave : lèvres, langue ou gorge qui gonflent, gêne pour respirer ou avaler, peau pâle ou bleutée, malaise. Piqûre dans la bouche, la gorge ou près d'un œil, piqûres multiples, ou réaction grave déjà connue : demander un avis médical en urgence."
+        en: "Fairly peaceful away from its nest, it stings mainly when caught or when the nest is touched: keep your distance. The sting hurts and swells; the real risk is allergy, where a single sting can be enough, and a build-up of many stings. Hornets leave no sting behind: wash with soap and water, then cool the spot. If the person is allergic and carries a prescribed adrenaline auto-injector, use it without delay. Call 112 as soon as signs of a severe reaction appear: swelling lips, tongue or throat, difficulty breathing or swallowing, pale or bluish skin, feeling faint. For a sting in the mouth, throat or near an eye, multiple stings, or a known past severe reaction, get urgent medical advice."
       sources:
         - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
         - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
@@ -385,7 +386,7 @@ species:
     inat_taxon: 119019 # Vespa velutina
     photos: [703844392, 39392134] # de dessus sur une feuille, puis de profil avec les pattes jaunes ; nids, pièges et insectes morts sont écartés
     names: { fr: "Frelon asiatique", en: "Asian hornet" }
-    countries: { include: [it, gb] } # sous le seuil du calcul ; installé dans le nord de l'Italie depuis 2012 (plan de gestion du ministère italien de l'Environnement, MASE) et nids trouvés chaque année en Angleterre, 74 en 2026 (Natural History Museum) ; carte danger
+    countries: { include: [it, gb, gg] } # sous le seuil du calcul ; installé dans le nord de l'Italie depuis 2012 (plan de gestion du ministère italien de l'Environnement, MASE), nids trouvés chaque année en Angleterre, 74 en 2026, et présent à Guernesey (Natural History Museum) ; carte danger
     level: 1
     region: europe
     group: insectes
@@ -408,8 +409,8 @@ species:
       targets: [humans, children]
       severity: toxic
       text:
-        fr: "Il défend son nid : en s'en approchant, on risque de nombreuses piqûres à la fois. Ne jamais toucher un nid et garder ses distances ; le signaler aux autorités locales. La piqûre est très douloureuse ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Pas de dard à retirer : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
-        en: "It defends its nest: going near it risks many stings at once. Never touch a nest and keep your distance; report it to the local authorities. The sting is very painful; the danger comes from allergy, where a single sting can be enough, and from multiple stings. There is no sting to remove: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+        fr: "Il défend son nid : s'en approcher expose à de nombreuses piqûres d'un coup. Ne jamais déranger un nid et le signaler aux autorités locales. Une piqûre fait mal quelques heures, comme celle d'une guêpe ou d'une abeille ; le vrai risque est l'allergie, où une seule piqûre peut suffire, et l'accumulation de piqûres. Pas de dard à enlever : laver à l'eau et au savon, puis rafraîchir. Si la personne est allergique et porte un stylo d'adrénaline prescrit, l'utiliser sans attendre. Appeler le 112 (le 15 en France) dès qu'apparaissent des signes de réaction grave : lèvres, langue ou gorge qui gonflent, gêne pour respirer ou avaler, peau pâle ou bleutée, malaise. Piqûre dans la bouche, la gorge ou près d'un œil, piqûres multiples, ou réaction grave déjà connue : demander un avis médical en urgence."
+        en: "It defends its nest: going near it can bring many stings at once. Never disturb a nest, and report it to the local authorities. A sting hurts for a few hours, like a wasp or bee sting; the real risk is allergy, where a single sting can be enough, and a build-up of many stings. There is no sting to take out: wash with soap and water, then cool the spot. If the person is allergic and carries a prescribed adrenaline auto-injector, use it without delay. Call 112 as soon as signs of a severe reaction appear: swelling lips, tongue or throat, difficulty breathing or swallowing, pale or bluish skin, feeling faint. For a sting in the mouth, throat or near an eye, multiple stings, or a known past severe reaction, get urgent medical advice."
       sources:
         - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
         - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
@@ -437,11 +438,12 @@ species:
     confusions:
       - with: sp-000230
         criterion:
-          fr: "Guêpe germanique : jaune vif et noire ; antennes longues et noires ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nSyrphe ceinturé : une mouche à l'abdomen orangé, barré de bandes noires doubles (une large et une fine) ; antennes minuscules ; gros yeux ; pas de taille fine ; deux ailes ; fait du vol sur place."
-          en: "German wasp: bright yellow and black; long black antennae; narrow waist between thorax and abdomen; four wings.\nMarmalade hoverfly: a fly with an orange abdomen crossed by double black bands (one broad, one thin); tiny antennae; big eyes; no narrow waist; two wings; hovers on the spot."
+          fr: "Guêpe germanique : jaune vif et noire ; taille fine entre le thorax et l'abdomen ; quatre ailes ; antennes longues et noires.\nSyrphe ceinturé : une mouche à l'abdomen orangé, barré de bandes noires doubles (une large et une fine) ; gros yeux ; pas de taille fine ; deux ailes ; fait du vol sur place."
+          en: "German wasp: bright yellow and black; narrow waist between thorax and abdomen; four wings; long black antennae.\nMarmalade hoverfly: a fly with an orange abdomen crossed by double black bands (one broad, one thin); big eyes; no narrow waist; two wings; hovers on the spot."
         sources:
           - { title: "Natural History Museum : Why Asian hornets are bad news for British bees (mouches imitatrices)", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
           - { title: "Wikipédia (en) : Episyrphus balteatus", url: "https://en.wikipedia.org/wiki/Episyrphus_balteatus" }
+          - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax (PDF, mouches qui imitent abeilles et guêpes)", url: "https://edis.ifas.ufl.edu/publication/IN809/pdf" }
     toxicity:
       parts:
         fr: "Le dard de l'ouvrière, qui peut piquer plusieurs fois."
@@ -449,8 +451,8 @@ species:
       targets: [humans, children]
       severity: toxic
       text:
-        fr: "Elle pique quand on la gêne ou près de son nid, souvent caché dans le sol : une tondeuse ou un pied posé dessus peut déclencher de nombreuses piqûres. Attirée par les boissons sucrées, elle peut piquer dans la bouche ou la gorge : regarder dans son verre ou sa canette avant de boire dehors. La piqûre fait mal et gonfle ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Pas de dard à retirer : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
-        en: "It stings when bothered or near its nest, often hidden in the ground: a lawnmower or a foot on it can set off many stings. Drawn to sweet drinks, it can sting in the mouth or throat: look into your glass or can before drinking outdoors. The sting hurts and swells; the danger comes from allergy, where a single sting can be enough, and from multiple stings. There is no sting to remove: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+        fr: "Elle pique quand on la dérange ou près de son nid, souvent creusé dans le sol d'une pelouse : marcher dessus peut déclencher de nombreuses piqûres. Elle rôde autour des repas en plein air, attirée par la viande et le sucré. Une piqûre fait mal et enfle ; le vrai risque est l'allergie, où une seule piqûre peut suffire, et l'accumulation de piqûres. Pas de dard à enlever : laver à l'eau et au savon, puis rafraîchir. Si la personne est allergique et porte un stylo d'adrénaline prescrit, l'utiliser sans attendre. Appeler le 112 (le 15 en France) dès qu'apparaissent des signes de réaction grave : lèvres, langue ou gorge qui gonflent, gêne pour respirer ou avaler, peau pâle ou bleutée, malaise. Piqûre dans la bouche, la gorge ou près d'un œil, piqûres multiples, ou réaction grave déjà connue : demander un avis médical en urgence."
+        en: "It stings when bothered or near its nest, often dug into the ground under a lawn: stepping on it can set off many stings. It hangs around outdoor meals, drawn to meat and sweet things. A sting hurts and swells; the real risk is allergy, where a single sting can be enough, and a build-up of many stings. There is no sting to take out: wash with soap and water, then cool the spot. If the person is allergic and carries a prescribed adrenaline auto-injector, use it without delay. Call 112 as soon as signs of a severe reaction appear: swelling lips, tongue or throat, difficulty breathing or swallowing, pale or bluish skin, feeling faint. For a sting in the mouth, throat or near an eye, multiple stings, or a known past severe reaction, get urgent medical advice."
       sources:
         - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
         - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
@@ -461,21 +463,21 @@ species:
   - id: sp-000229
     inat_taxon: 55719 # Eristalis tenax
     photos: [16984655, {observation: 83483079, photo: 137117306}] # de dessus sur une fleur jaune, puis de profil avec les gros yeux et les antennes courtes (Hollande-Méridionale)
-    names: { fr: "Éristale gluant", en: "Drone fly" }
+    names: { fr: "Éristale gluante", en: "Drone fly" }
     level: 1
     region: europe
     group: insectes
     status: reviewed
     note:
-      fr: "Grosse mouche brune d'environ 1,5 cm qui imite l'abeille domestique, jusque dans sa façon de voler.\nÉnormes yeux qui se touchent presque sur le dessus de la tête ; antennes minuscules ; deux ailes seulement.\nAbdomen brun foncé à taches orangées sur les côtés ; fait souvent du vol sur place."
-      en: "Large brown fly about 1.5 cm long that mimics the honey bee, even in the way it flies.\nHuge eyes that almost meet on top of the head; tiny antennae; only two wings.\nDark brown abdomen with orange patches on the sides; often hovers on the spot."
+      fr: "Grosse mouche brune d'environ 1,5 cm qui imite l'abeille domestique, jusque dans sa façon de voler.\nTrès gros yeux, qui se touchent presque sur le dessus de la tête chez le mâle ; antennes minuscules ; deux ailes seulement.\nAbdomen brun foncé à taches orangées sur les côtés ; fait souvent du vol sur place."
+      en: "Large brown fly about 1.5 cm long that mimics the honey bee, even in the way it flies.\nVery big eyes, which almost meet on top of the head in the male; tiny antennae; only two wings.\nDark brown abdomen with orange patches on the sides; often hovers on the spot."
     habitat:
       milieus: [towns-gardens, grassland, farmland, wetland]
       text:
         fr: "Partout où il y a des fleurs, jusqu'en ville et tard en automne ; l'adulte se nourrit de nectar et de pollen et pollinise beaucoup de plantes. Sa larve, le « ver à queue de rat », vit dans l'eau stagnante riche en matière en décomposition (mares, fossés, fumier) et respire par un long tube."
         en: "Anywhere there are flowers, even in towns and late into autumn; the adult feeds on nectar and pollen and pollinates many plants. Its larva, the rat-tailed maggot, lives in stagnant water rich in rotting matter (ponds, ditches, manure) and breathes through a long tube."
       sources:
-        - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://journals.flvc.org/edis/article/view/117788" }
+        - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://edis.ifas.ufl.edu/publication/IN809/pdf" }
         - { title: "Wikipédia (fr) : Eristalis tenax", url: "https://fr.wikipedia.org/wiki/Eristalis_tenax" }
 
   - id: sp-000230
@@ -492,8 +494,8 @@ species:
     habitat:
       milieus: [towns-gardens, grassland, farmland, hedges-edges]
       text:
-        fr: "Le syrphe le plus abondant en Europe : jardins, parcs, prairies, haies et cultures, souvent jusqu'à la fin de l'automne. Grand migrateur, il traverse l'Europe en masse au printemps et en automne. Sa larve dévore des centaines de pucerons."
-        en: "The most abundant hoverfly in Europe: gardens, parks, meadows, hedgerows and crops, often until late autumn. A great migrant, it crosses Europe in large numbers in spring and autumn. Its larva eats hundreds of aphids."
+        fr: "L'un des syrphes les plus abondants d'Europe : jardins, parcs, prairies, haies et cultures, souvent jusqu'à la fin de l'automne. Grand migrateur, il traverse l'Europe en masse au printemps et en automne. Sa larve dévore des centaines de pucerons."
+        en: "One of the most abundant hoverflies in Europe: gardens, parks, meadows, hedgerows and crops, often until late autumn. A great migrant, it crosses Europe in large numbers in spring and autumn. Its larva eats hundreds of aphids."
       sources:
         - { title: "Wikipédia (en) : Episyrphus balteatus", url: "https://en.wikipedia.org/wiki/Episyrphus_balteatus" }
         - { title: "Wikipédia (fr) : Episyrphus balteatus", url: "https://fr.wikipedia.org/wiki/Episyrphus_balteatus" }
@@ -541,8 +543,8 @@ species:
     habitat:
       milieus: [fresh-water, wetland]
       text:
-        fr: "Grandes mares, étangs et lacs riches en plantes aquatiques, parfois canaux et rivières lentes. Le mâle patrouille sans relâche au-dessus de l'eau et chasse les autres libellules ; il mange ses proies en vol. La femelle pond seule dans les herbiers flottants."
-        en: "Large ponds and lakes rich in water plants, sometimes canals and slow rivers. The male patrols tirelessly over the water and chases off other dragonflies; it eats its prey on the wing. The female lays her eggs alone in floating weed."
+        fr: "Grandes mares, étangs et lacs riches en plantes aquatiques, parfois canaux et rivières lentes. Le mâle quadrille l'eau sans se poser et repousse les autres libellules ; il dévore ses proies sans atterrir. Pour pondre, la femelle se pose seule sur les plantes qui flottent."
+        en: "Large ponds and lakes rich in water plants, sometimes canals and slow rivers. The male criss-crosses the water without landing and drives other dragonflies away; it eats its prey without touching down. To lay, the female settles alone on floating plants."
       sources:
         - { title: "British Dragonfly Society : Emperor Dragonfly", url: "https://british-dragonflies.org.uk/species/emperor-dragonfly/" }
 
@@ -630,8 +632,8 @@ species:
     group: insectes
     status: reviewed
     note:
-      fr: "Très grande sauterelle (4 à 5,5 cm), vert feuille, avec une bande brune le long du dos.\nAntennes plus longues que le corps ; ailes qui dépassent le bout de l'abdomen.\nLa femelle porte un long oviscapte en sabre, un peu courbé ; chant fort et continu, du soir à la nuit."
-      en: "Very large bush-cricket (4 to 5.5 cm), leaf green, with a brown stripe along the back.\nAntennae longer than the body; wings that reach beyond the tip of the abdomen.\nThe female has a long, slightly curved, sword-shaped ovipositor; loud, continuous song from evening into the night."
+      fr: "Sauterelle géante de 4 à 5,5 cm, toute verte, le dos souligné d'un trait brun.\nAntennes plus longues que le corps ; les ailes, chez l'adulte, dépassent nettement l'arrière du corps.\nLa femelle se reconnaît à son oviscapte en forme de lame ; on l'entend striduler fort, en continu, du crépuscule jusque tard."
+      en: "Giant bush-cricket, 4 to 5.5 cm, all green, its back lined with a brown streak.\nAntennae longer than the body; in the adult, the wings stick out well beyond the rear of the body.\nThe female is known by her blade-shaped ovipositor; it calls loudly and without pause from dusk until late."
     habitat:
       milieus: [hedges-edges, scrub, grassland, towns-gardens]
       text:
@@ -642,7 +644,7 @@ species:
 
   - id: sp-000237
     inat_taxon: 53905 # Mantis religiosa
-    photos: [264035768, {observation: 31791411, photo: 49794998}] # adulte de profil, pattes ravisseuses repliées, puis de face dans les herbes sèches (Allemagne) ; les insectes tenus en main, les oothèques et les photos en noir et blanc sont écartés
+    photos: [{observation: 135919719, photo: 231895411}, {observation: 31791411, photo: 49794998}] # adulte dans les herbes sèches, pattes ravisseuses tendues (Brandebourg), puis de face (Allemagne) ; la photo posée sur un tissu, les insectes tenus en main, les oothèques et les photos en noir et blanc sont écartés
     names: { fr: "Mante religieuse", en: "Praying mantis" }
     level: 1
     region: europe
@@ -654,8 +656,8 @@ species:
     habitat:
       milieus: [grassland, scrub, hedges-edges]
       text:
-        fr: "Espèce du sud et du centre de l'Europe, qui gagne le nord : prairies non fauchées, friches, talus et buissons, dans les endroits chauds et ensoleillés. Elle chasse à l'affût d'autres insectes, dont des sauterelles et des criquets. Les adultes se voient de juillet à novembre."
-        en: "A species of southern and central Europe that is moving north: uncut grassland, waste ground, banks and scrub, in warm, sunny places. It ambushes other insects, including grasshoppers and bush-crickets. Adults are seen from July to November."
+        fr: "Commune dans la moitié sud du continent et en progression vers le nord, elle vit dans les herbes hautes laissées sans fauche, les friches, les talus et les buissons bien exposés. Immobile, elle attend qu'un insecte passe à portée, souvent un criquet ou une sauterelle. Adultes de juillet à novembre."
+        en: "Common in the southern half of the continent and spreading north, it lives in tall grass left unmown, waste ground, banks and sunny scrub. Motionless, it waits for an insect to come within reach, often a grasshopper or a bush-cricket. Adults from July to November."
       sources:
         - { title: "Orthoptera and Allied Insects : Mantis religiosa", url: "https://www.orthoptera.org.uk/species/mantis-religiosa" }
         - { title: "Wikipédia (fr) : Mante religieuse", url: "https://fr.wikipedia.org/wiki/Mante_religieuse" }
