@@ -87,6 +87,7 @@ The place is only a hint: at a wood edge, an amanita can grow a few metres from 
         - { title: "Centre antipoison Hauts-de-France (CHU de Lille) : Les champignons toxiques", url: "https://www.cap.chu-lille.fr/wp-content/uploads/sites/18/2021/05/CAP-champignons.pdf" }
     confusions:
       - with: sp-000200
+        other_photo: 2
         criterion:
           fr: "Amanite panthère (très toxique) : la chair ne change pas de couleur ; verrues d'un blanc pur ; bulbe cerclé de bourrelets blancs.
 Amanite rougissante (toxique crue) : la chair, les lames et le bas du pied se tachent de rose ou de rouge vin là où ils sont abîmés ou rongés ; verrues grisâtres ou rosées.
@@ -342,6 +343,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     inat_taxon: 58685 # Amanita virosa ; ancienne référence (sosie du rosé des prés), passée au deck avec le même id
     photos: [{observation: 148998204, photo: 256670398}, {observation: 192714228, photo: 338371641}] # tout blanc avec anneau, dans la bruyère (Highland), puis pied pelucheux (Argonne) ; les photos par défaut sont NC
     names: { fr: "Amanite vireuse", en: "Destroying angel" }
+    countries: { include: [gb, ch, de] } # sous le seuil du calcul ; présente en Grande-Bretagne (First Nature), en Suisse (Tox Info Suisse) et en Allemagne (liste des champignons toxiques de la DGfM)
     level: 1
     region: europe
     group: champignons
@@ -352,11 +354,12 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     habitat:
       milieus: [conifer-forest, broadleaf-forest, mountain]
       text:
-        fr: "Bois et forêts, surtout de conifères ; très commune dans le nord de l'Europe, notamment en Scandinavie ; ailleurs plus rare en plaine et plus fréquente en montagne ; de juillet à septembre dans le nord."
-        en: "Woods and forests, especially of conifers; very common in northern Europe, notably in Scandinavia; elsewhere rarer in the lowlands and commoner in the mountains; from July to September in the north."
+        fr: "Bois et forêts, surtout de conifères, souvent en lisière de bois de feuillus ou mixtes ; très commune dans le nord de l'Europe, notamment en Scandinavie ; ailleurs plus rare en plaine et plus fréquente en montagne ; de juillet à septembre dans le nord."
+        en: "Woods and forests, especially of conifers, often at the edge of broadleaf or mixed woodland; very common in northern Europe, notably in Scandinavia; elsewhere rarer in the lowlands and commoner in the mountains; from July to September in the north."
       sources:
         - { title: "First Nature : Amanita virosa, Destroying Angel", url: "https://www.first-nature.com/fungi/amanita-virosa.php" }
         - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+        - { title: "Deutsche Gesellschaft für Mykologie : Liste der Giftpilze mit Syndromen, sortiert nach Taxa", url: "https://www.dgfm-ev.de/files/dokumente/PSV/2026-06-01_giftpilze-nach-taxa.pdf" }
     toxicity:
       parts:
         fr: "Tout le champignon, cru, cuit ou séché : ses toxines sont celles de l'amanite phalloïde et résistent à la cuisson."
@@ -376,6 +379,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     inat_taxon: 500053 # Cortinarius rubellus ; ancienne référence (sosie de la girolle), passée au deck avec le même id
     photos: [{observation: 91967384, photo: 152223143}, {observation: 302320468, photo: 544839462}] # chapeau à mamelon et pied chiné de jaune (Scanie), puis lames rouille (Holstein) ; les photos par défaut sont NC
     names: { fr: "Cortinaire des montagnes", en: "Deadly webcap" }
+    countries: { include: ["no"] } # commun dans les forêts norvégiennes selon l'Institut norvégien de santé publique
     level: 1
     region: europe
     group: champignons
@@ -440,6 +444,7 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
     inat_taxon: 1525557 # Collybia rivulosa (anciennement Clitocybe rivulosa, avec C. dealbata)
     photos: [{observation: 245985260, photo: 439047822}, {observation: 143564018, photo: 246230330}] # chapeau et lames serrées dans l'herbe (Galice), puis petits chapeaux blancs (Pula) 
     names: { fr: "Clitocybe blanchi", en: "Fool's funnel" }
+    countries: { include: [fr, be] } # sous le seuil du calcul ; décrit comme répandu par MycoDB (France) et présenté par le Centre Antipoisons belge
     level: 1
     region: europe
     group: champignons
@@ -454,6 +459,8 @@ The false morel stays dangerous even dried or cooked; this cue makes neither of 
         en: "Unimproved grassland, roadside verges, parks and coastal dunes, often in rings; from July to December. Found across most of Europe."
       sources:
         - { title: "First Nature : Clitocybe rivulosa, Fool's Funnel", url: "https://www.first-nature.com/fungi/clitocybe-rivulosa.php" }
+        - { title: "MycoDB : Clitocybe dealbata", url: "https://www.mycodb.fr/fiche.php?genre=Clitocybe&espece=dealbata" }
+        - { title: "Centre Antipoisons (Belgique) : Champignons (brochure)", url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-champignons-FR.pdf" }
     toxicity:
       parts:
         fr: "Tout le champignon."
@@ -512,8 +519,8 @@ The place is only a hint: the destroying angel lives mainly in woodland, but can
       - with: sp-000212
         photo: 2
         criterion:
-          fr: "Rosé des prés : lames libres, roses puis brun chocolat ; un anneau mince ; chapeau de 3 à 10 cm.\nClitocybe blanchi (très toxique) : lames blanches et serrées, qui touchent le pied ou y descendent un peu ; ni anneau ni volve ; chapeau de 1 à 6 cm, comme poudré.\nPlusieurs petits champignons blancs des pelouses sont toxiques : seul un spécialiste peut confirmer l'identification."
-          en: "Field mushroom: free gills, pink then chocolate-brown; a thin ring; cap 3–10 cm.\nFool's funnel (very toxic): white, crowded gills that join the stem or run slightly down it; no ring and no volva; cap 1–6 cm, as if powdered.\nSeveral small white lawn mushrooms are toxic: only an expert can confirm an identification."
+          fr: "Rosé des prés : lames libres, qui ne touchent pas le pied, roses dès le jeune âge puis brun chocolat ; chapeau de 3 à 10 cm ; un anneau mince, qui disparaît vite.\nClitocybe blanchi (très toxique) : lames qui touchent le pied ou y descendent un peu, blanches à crème, parfois rosâtres en vieillissant ; chapeau de 1 à 6 cm, comme poudré ; jamais d'anneau.\nLa couleur des lames ne suffit pas, et plusieurs petits champignons blancs des pelouses sont toxiques : seul un spécialiste peut confirmer l'identification."
+          en: "Field mushroom: free gills that do not touch the stem, pink from an early age, then chocolate-brown; cap 3–10 cm; a thin ring that soon disappears.\nFool's funnel (very toxic): gills that join the stem or run slightly down it, white to cream, sometimes pinkish with age; cap 1–6 cm, as if powdered; never a ring.\nGill colour is not enough, and several small white lawn mushrooms are toxic: only an expert can confirm an identification."
         sources:
           - { title: "First Nature : Clitocybe rivulosa, Fool's Funnel", url: "https://www.first-nature.com/fungi/clitocybe-rivulosa.php" }
           - { title: "First Nature : Agaricus campestris, Field Mushroom", url: "https://www.first-nature.com/fungi/agaricus-campestris.php" }

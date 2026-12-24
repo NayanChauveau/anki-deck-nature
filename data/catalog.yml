@@ -22277,6 +22277,12 @@ taxa:
     taxref: null
     europe_observations: 908
     countries:
+      ch:
+        observations: 0
+        introduced: false
+      de:
+        observations: 0
+        introduced: false
       dk:
         observations: 20
         introduced: false
@@ -22285,6 +22291,9 @@ taxa:
         introduced: false
       fi:
         observations: 354
+        introduced: false
+      gb:
+        observations: 0
         introduced: false
       lt:
         observations: 27
@@ -22346,6 +22355,9 @@ taxa:
         introduced: false
       lv:
         observations: 31
+        introduced: false
+      'no':
+        observations: 0
         introduced: false
       se:
         observations: 31
@@ -22922,6 +22934,9 @@ taxa:
     taxref: null
     europe_observations: 289
     countries:
+      be:
+        observations: 0
+        introduced: false
       ch:
         observations: 47
         introduced: false
@@ -22930,6 +22945,9 @@ taxa:
         introduced: false
       es:
         observations: 49
+        introduced: false
+      fr:
+        observations: 0
         introduced: false
       gb:
         observations: 28
