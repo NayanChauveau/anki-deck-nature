@@ -89,10 +89,11 @@ species:
           - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Polygonia c-album", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114794" }
       - with: sp-000174
         criterion:
-          fr: "Petite tortue : plus petite et plus vive ; tache blanche près de la pointe de l'aile de devant ; croissants bleus sur les quatre ailes ; aile arrière sombre sur sa moitié intérieure.\nGrande tortue : plus grande, d'un orange plus terne ; pas de tache blanche à la pointe ; bleu seulement au bord de l'aile arrière, qui reste surtout orange."
-          en: "Small tortoiseshell: smaller and brighter; white spot near the forewing tip; blue crescents on all four wings; hindwing dark on its inner half.\nLarge tortoiseshell: larger, a duller orange; no white spot at the tip; blue only along the edge of the hindwing, which stays mostly orange."
+          fr: "Petite tortue : plus petite et d'un orange plus vif ; moitié intérieure de l'aile arrière brun sombre ; croissants bleus au bord des quatre ailes.\nGrande tortue : plus grande, d'un orange plus terne ; aile arrière orange jusqu'au corps ; du bleu seulement au bord de l'aile arrière, aucun sur l'aile de devant."
+          en: "Small tortoiseshell: smaller and a brighter orange; inner half of the hindwing dark brown; blue crescents along the edge of all four wings.\nLarge tortoiseshell: larger, a duller orange; hindwing orange right up to the body; blue only along the hindwing edge, none on the forewing."
         sources:
           - { title: "Wikipédia (en) : Large tortoiseshell", url: "https://en.wikipedia.org/wiki/Large_tortoiseshell" }
+          - { title: "Butterfly Conservation : Large Tortoiseshell", url: "https://butterfly-conservation.org/butterflies/large-tortoiseshell" }
 
   - id: sp-000150
     inat_taxon: 56225 # Polygonia c-album
@@ -108,8 +109,8 @@ species:
     habitat:
       milieus: [broadleaf-forest, hedges-edges, towns-gardens]
       text:
-        fr: "Lisières et clairières des bois, haies et jardins, sauf dans les lieux très secs ; vient aux fleurs et aux fruits mûrs. La chenille vit sur l'ortie, la ronce, l'orme, le saule, le noisetier ou le houblon ; l'adulte hiverne dans les haies et les arbres creux."
-        en: "Wood edges and clearings, hedgerows and gardens, except in very dry places; comes to flowers and ripe fruit. The caterpillar lives on nettle, bramble, elm, willow, hazel or hop; the adult overwinters in hedges and hollow trees."
+        fr: "Bois clairs et leurs bordures, haies et jardins, en évitant les lieux trop secs ; on le voit sur les fleurs et sur les fruits tombés. Sa chenille accepte beaucoup de plantes : ortie, houblon, ronce, noisetier, saule, orme. Il passe l'hiver adulte, caché dans une haie ou un tronc creux."
+        en: "Open woods and their margins, hedgerows and gardens, avoiding the driest places; seen on flowers and on fallen fruit. Its caterpillar takes many plants: nettle, hop, bramble, hazel, willow, elm. It overwinters as an adult, hidden in a hedge or a hollow trunk."
       sources:
         - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Polygonia c-album", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114794" }
         - { title: "Butterfly Conservation : Comma", url: "https://butterfly-conservation.org/butterflies/comma" }
@@ -143,13 +144,13 @@ species:
     group: papillons
     status: reviewed
     note:
-      fr: "Ailes brun chocolat semées de taches claires : crème dans le nord de l'Europe, orange dans le sud.\nUn petit ocelle noir pupillé de blanc près de la pointe de l'aile de devant, une rangée d'ocelles sur l'aile arrière.\nVole à l'ombre légère des bois ; le mâle se poste dans une tache de soleil."
-      en: "Chocolate-brown wings scattered with pale spots: cream in northern Europe, orange in the south.\nA small black, white-centred eyespot near the forewing tip, a row of eyespots on the hindwing.\nFlies in the dappled shade of woods; the male perches in a patch of sunlight."
+      fr: "Ailes brun chocolat semées de taches claires : crème dans la plus grande partie de l'Europe, orange dans le sud-ouest (péninsule Ibérique, sud de la France, Italie).\nUn petit ocelle noir pupillé de blanc près de la pointe de l'aile de devant, une rangée d'ocelles sur l'aile arrière.\nHabitant des sous-bois clairs ; le mâle guette depuis un rayon de soleil et chasse les intrus en montant en spirale."
+      en: "Chocolate-brown wings scattered with pale spots: cream over most of Europe, orange in the south-west (Iberia, southern France, Italy).\nA small black, white-centred eyespot near the forewing tip, a row of eyespots on the hindwing.\nLives in lightly shaded woodland; the male waits in a sunbeam and chases intruders in rising spirals."
     habitat:
       milieus: [broadleaf-forest, conifer-forest, hedges-edges, towns-gardens]
       text:
-        fr: "Bois de feuillus, de conifères ou mixtes, le long des allées, dans les clairières et en lisière, mais aussi parcs, jardins et haies ; dans le sud, une simple rangée d'arbres lui suffit. La chenille mange des graminées."
-        en: "Broadleaf, conifer or mixed woods, along rides, in clearings and at the edge, but also parks, gardens and hedgerows; in the south a single line of trees is enough. The caterpillar eats grasses."
+        fr: "Forêts de tous types (feuillus, résineux ou mélangées), surtout là où le soleil perce : chemins, trouées, bordures ; aussi parcs, jardins et haies. Plus au sud, quelques arbres alignés lui suffisent. La chenille se nourrit de graminées."
+        en: "Woods of every kind (broadleaf, conifer or mixed), above all where sunlight breaks through: paths, gaps, margins; also parks, gardens and hedges. Further south, a few trees in a row are enough. The caterpillar feeds on grasses."
       sources:
         - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Pararge aegeria", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114843" }
         - { title: "Butterfly Conservation : Speckled Wood", url: "https://butterfly-conservation.org/butterflies/speckled-wood" }
@@ -201,6 +202,7 @@ species:
           en: "Meadow brown: larger and browner; forewing eyespot with a single white dot; underside of the hindwing grey-brown with no white dots.\nGatekeeper: smaller and a brighter orange; forewing eyespot usually with two white dots; a row of tiny white dots under the hindwing."
         sources:
           - { title: "Butterfly Conservation : Meadow Brown", url: "https://butterfly-conservation.org/butterflies/meadow-brown" }
+          - { title: "Wikipédia (en) : Gatekeeper (butterfly)", url: "https://en.wikipedia.org/wiki/Gatekeeper_(butterfly)" }
 
   - id: sp-000155
     inat_taxon: 52589 # Coenonympha pamphilus
@@ -211,8 +213,8 @@ species:
     group: papillons
     status: reviewed
     note:
-      fr: "Petit papillon orange pâle, toujours posé les ailes fermées.\nUn petit ocelle noir près de la pointe du dessous de l'aile de devant.\nDessous de l'aile arrière gris-brun, avec une bande claire floue."
-      en: "Small pale orange butterfly that always rests with its wings closed.\nA small black eyespot near the tip of the forewing underside.\nUnderside of the hindwing grey-brown, with a blurred pale band."
+      fr: "Petit papillon orange pâle ; posé, il ne montre que le dessous de ses ailes.\nSous l'aile de devant, un point noir cerclé de clair près du coin.\nDessous de l'aile arrière gris-brun, avec une bande claire floue."
+      en: "Small pale orange butterfly; when settled it shows only the underside of its wings.\nUnder the forewing, a pale-ringed black dot near the corner.\nUnderside of the hindwing grey-brown, with a blurred pale band."
     habitat:
       milieus: [grassland, coast, mountain]
       text:
@@ -281,8 +283,8 @@ species:
     group: papillons
     status: reviewed
     note:
-      fr: "Petit papillon bleu vif dessus ; la femelle a une large bordure noire.\nDessous bleu argenté très pâle, semé de petits points noirs, sans orange.\nVole haut autour des haies, des arbustes et des arbres ; le premier azuré du printemps."
-      en: "Small butterfly, bright blue above; the female has a broad black border.\nVery pale silvery-blue underside dotted with small black spots, with no orange.\nFlies high around hedges, shrubs and trees; the first blue of spring."
+      fr: "Petit papillon bleu vif dessus ; la femelle a une large bordure noire.\nDessous bleu argenté très pâle, semé de petits points noirs, sans orange.\nVolette à hauteur de haie ou de branche, plus haut que les autres azurés ; c'est le premier à sortir au printemps."
+      en: "Small butterfly, bright blue above; the female has a broad black border.\nVery pale silvery-blue underside dotted with small black spots, with no orange.\nFlutters at hedge or branch height, higher than other blues; the first one out in spring."
     habitat:
       milieus: [towns-gardens, hedges-edges, broadleaf-forest]
       text:
@@ -420,7 +422,7 @@ species:
     confusions:
       - with: sp-000173
         criterion:
-          fr: "Citron : le mâle est jaune uni, sans orange.\nCitron de Provence : le mâle porte une grande plage orange sur l'aile de devant, très visible en vol et qui se devine à travers l'aile au repos ; vit surtout dans le Midi, dans les bois clairs et les garrigues.\nLes femelles des deux espèces se ressemblent beaucoup."
+          fr: "Citron : le mâle est jaune uni, sans orange.\nCitron de Provence : le mâle porte une grande plage orange sur l'aile de devant, très visible en vol et qui se devine à travers l'aile au repos ; vit surtout autour de la Méditerranée, dans les bois clairs et les garrigues.\nLes femelles des deux espèces se ressemblent beaucoup."
           en: "Brimstone: the male is plain yellow, with no orange.\nCleopatra: the male has a large orange flush on the forewing, easy to see in flight and showing faintly through the wing at rest; lives mainly around the Mediterranean, in open woods and scrub.\nThe females of the two species look very alike."
         sources:
           - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Gonepteryx cleopatra", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114614" }
@@ -461,8 +463,8 @@ species:
     habitat:
       milieus: [grassland, farmland, scrub, towns-gardens]
       text:
-        fr: "Prairies fleuries, pelouses sèches, garrigues et campagne en petites parcelles ; dans le sud, il entre dans les parcs et les jardins. La chenille, verte rayée de noir et tachée d'orange, vit sur les ombellifères comme la carotte sauvage. Au Royaume-Uni, ne subsiste qu'une race des marais du Norfolk."
-        en: "Flowery meadows, dry grassland, Mediterranean scrub and small-scale farmland; in the south it comes into parks and gardens. The caterpillar, green striped with black and spotted with orange, lives on umbellifers such as wild carrot. In Britain, only a fenland race in Norfolk survives."
+        fr: "Lieux ouverts et fleuris : garrigues, pelouses sèches, prairies et bocage à petites parcelles ; dans le sud, jusque dans les parcs et les jardins. Il pond sur les ombellifères, comme la carotte sauvage, dont se nourrit sa chenille verte annelée de noir et d'orange. La Grande-Bretagne n'en garde qu'une race, cantonnée aux marais du Norfolk."
+        en: "Open, flowery places: Mediterranean scrub, dry grassland, meadows and patchwork farmland; in the south, even parks and gardens. It lays on umbellifers such as wild carrot, the food of its green caterpillar ringed with black and orange. Britain keeps only one race, confined to the Norfolk fens."
       sources:
         - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Papilio machaon", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114557" }
         - { title: "Butterfly Conservation : Swallowtail", url: "https://butterfly-conservation.org/butterflies/swallowtail" }
@@ -483,13 +485,13 @@ species:
     group: papillons
     status: reviewed
     note:
-      fr: "Très grand papillon blanc crème, rayé de longues bandes noires obliques.\nAile arrière terminée par une longue queue fine, avec des croissants bleus et une tache orange au bord.\nVol plané très élégant ; les mâles dansent au sommet des collines."
-      en: "Very large cream-white butterfly, striped with long, slanting black bands.\nHindwing ending in a long, thin tail, with blue crescents and an orange mark along the edge.\nVery elegant gliding flight; males dance on hilltops."
+      fr: "Très grand papillon blanc crème, rayé de longues bandes noires obliques.\nAile arrière terminée par une longue queue fine, avec des croissants bleus et une tache orange au bord.\nVol souvent plané ; les mâles se retrouvent sur les hauteurs."
+      en: "Very large cream-white butterfly, striped with long, slanting black bands.\nHindwing ending in a long, thin tail, with blue crescents and an orange mark along the edge.\nOften glides; males gather on high points."
     habitat:
       milieus: [scrub, grassland, hedges-edges, broadleaf-forest]
       text:
-        fr: "Lieux chauds et secs avec des buissons et une végétation libre : pelouses calcaires, vergers, lisières de bois de feuillus ; les mâles se rassemblent au sommet des collines. La chenille vit sur le prunellier et d'autres Prunus."
-        en: "Warm, dry places with bushes and rough vegetation: limestone grassland, orchards, broadleaf wood edges; the males gather on hilltops. The caterpillar lives on blackthorn and other Prunus."
+        fr: "Terrains chauds et secs où alternent buissons et herbes folles : pelouses sur calcaire, vergers, bords de bois de feuillus. Sa chenille mange les feuilles du prunellier et d'autres Prunus."
+        en: "Hot, dry ground mixing bushes and rough grass: limestone grassland, orchards, broadleaf wood margins. Its caterpillar eats the leaves of blackthorn and other Prunus."
       sources:
         - { title: "Naturalis Biodiversity Center (Butterflies of Europe) : Iphiclides podalirius", url: "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114555" }
 
@@ -530,8 +532,8 @@ species:
     habitat:
       milieus: [towns-gardens, hedges-edges, coast]
       text:
-        fr: "Jardins, friches, haies, falaises et haut des plages ; en expansion vers le nord, il est installé jusque dans Londres. La chenille hiverne petite et vit sur diverses plantes basses."
-        en: "Gardens, rough ground, hedgerows, cliffs and the top of beaches; spreading northwards, it is now established even in London. The caterpillar overwinters while small and lives on various low plants."
+        fr: "Lieux chauds et fleuris : jardins et friches, haies, côtes rocheuses et haut des plages. Il gagne du terrain vers le nord et on le voit désormais jusqu'à Londres. Passe l'hiver en jeune chenille, sur des plantes basses variées."
+        en: "Warm, flowery places: gardens and waste ground, hedgerows, rocky coasts and the upper beach. It is spreading north and now reaches London. Spends the winter as a young caterpillar on a range of low plants."
       sources:
         - { title: "Butterfly Conservation : Jersey Tiger", url: "https://butterfly-conservation.org/moths/jersey-tiger" }
         - { title: "Natural History Museum (Londres) : UK moths, the most colourful and distinctive", url: "https://www.nhm.ac.uk/discover/uk-moths-british-most-colourful-and-distinctive.html" }
@@ -552,52 +554,53 @@ species:
     group: papillons
     status: reviewed
     note:
-      fr: "Ailes de devant noir bleuté brillant, avec six taches rouges (les deux du bout parfois soudées).\nAntennes noires épaissies en massue vers le bout.\nVole de jour, lentement et en bourdonnant, et se pose sur les chardons et les centaurées."
-      en: "Glossy blue-black forewings with six red spots (the two outer ones sometimes joined).\nBlack antennae thickened into a club towards the tip.\nFlies by day, slowly and with a buzz, and settles on thistles and knapweeds."
+      fr: "Ailes de devant noir bleuté brillant, avec six taches rouges (les deux du bout parfois soudées).\nAntennes noires épaissies en massue vers le bout.\nVol lourd et lent, en plein soleil ; on le trouve souvent posé sur une tête de chardon ou de centaurée."
+      en: "Glossy blue-black forewings with six red spots (the two outer ones sometimes joined).\nBlack antennae thickened into a club towards the tip.\nHeavy, slow flight in full sun; often found sitting on a thistle or knapweed head."
     habitat:
       milieus: [grassland, coast, hedges-edges]
       text:
-        fr: "Prairies et pelouses fleuries : coteaux calcaires, haut des falaises, allées forestières, bords de route, dunes. Vole au soleil en été et butine chardons, centaurées et scabieuses."
-        en: "Flowery meadows and grassland: chalk slopes, cliff tops, woodland rides, road verges, dunes. Flies in sunshine in summer and feeds at thistles, knapweeds and scabious."
+        fr: "Coteaux et pelouses fleuris, du bord des falaises et des dunes aux allées forestières et aux talus de route. Les adultes volent en plein soleil l'été et se nourrissent sur les fleurs mauves des chardons, centaurées et scabieuses."
+        en: "Flower-rich slopes and grassland, from cliff edges and dunes to forest rides and roadside banks. The adults fly in full summer sun and feed on the mauve heads of thistles, knapweeds and scabious."
       sources:
         - { title: "Butterfly Conservation : Six-spot Burnet", url: "https://butterfly-conservation.org/moths/six-spot-burnet" }
     confusions:
       - with: sp-000175
+        photo: 2
         criterion:
-          fr: "Zygène de la filipendule : ailes de devant noir bleuté brillant, à six taches rouges bien rondes et séparées ; antennes en massue.\nGoutte-de-sang : ailes de devant gris-noir mat, avec une ligne rouge le long du bord avant et deux points rouges au bord extérieur ; ailes arrière toutes rouges ; antennes fines."
-          en: "Six-spot burnet: glossy blue-black forewings with six round, separate red spots; clubbed antennae.\nCinnabar: matt grey-black forewings with a red line along the front edge and two red dots on the outer edge; hindwings all red; thin antennae."
+          fr: "Zygène de la filipendule : ailes de devant noir bleuté brillant, à six taches rouges ; antennes en massue.\nGoutte-de-sang : ailes de devant gris-noir mat, avec une ligne rouge le long du bord avant et deux points rouges au bord extérieur ; ailes arrière toutes rouges."
+          en: "Six-spot burnet: glossy blue-black forewings with six red spots; clubbed antennae.\nCinnabar: matt grey-black forewings with a red line along the front edge and two red dots on the outer edge; hindwings all red."
         sources:
           - { title: "Butterfly Conservation : Cinnabar", url: "https://butterfly-conservation.org/moths/cinnabar" }
           - { title: "Butterfly Conservation : Six-spot Burnet", url: "https://butterfly-conservation.org/moths/six-spot-burnet" }
 
   - id: sp-000170
     inat_taxon: 61293 # Thaumetopoea pityocampa
-    photos: [{observation: 9679412, photo: 13230466}, {observation: 104361674, photo: 174851172}] # chenilles en procession au sol (Gironde), puis chenilles de près (Catane) ; carte voulue sur la chenille, le stade dangereux et le plus visible
+    photos: [{observation: 349263572, photo: 637098179}, {observation: 370131572, photo: 676150300}] # chenilles en file sur un rocher (Gard), puis nid de soie au bout d'un rameau de pin (Aude) ; carte voulue sur la chenille, le stade dangereux et le plus visible ; l'ancienne photo 1 venait du site de recherche de l'INRAE
     names: { fr: "Processionnaire du pin", en: "Pine processionary" }
     level: 1
     region: europe
     group: papillons
     status: draft
     note:
-      fr: "Chenilles brun-orangé très poilues, aux flancs gris clair, qui avancent au sol en file indienne, tête contre queue, de la fin de l'hiver au printemps.\nGros nids de soie blanche en boule au bout des branches de pin ensoleillées.\nLe papillon, gris et nocturne, passe presque inaperçu."
-      en: "Very hairy orange-brown caterpillars with pale grey sides, crawling on the ground in single file, head to tail, from late winter to spring.\nLarge round white silk nests at the tips of sunny pine branches.\nThe adult moth, grey and nocturnal, goes almost unnoticed."
+      fr: "Chenilles brun-orangé très poilues, aux flancs gris clair, qui avancent au sol en file indienne, tête contre queue, de la fin de l'hiver au printemps.\nAu sommet des rameaux de pin les plus ensoleillés, de grosses boules de soie blanche : ce sont les nids.\nLe papillon, gris et nocturne, passe presque inaperçu."
+      en: "Very hairy orange-brown caterpillars with pale grey sides, crawling on the ground in single file, head to tail, from late winter to spring.\nOn the sunniest pine twig tips, large balls of white silk: these are the nests.\nThe adult moth, grey and nocturnal, goes almost unnoticed."
     habitat:
       milieus: [conifer-forest, towns-gardens]
       text:
-        fr: "Pins (noir, sylvestre, maritime), parfois cèdres, en forêt comme dans les parcs, les jardins et les villes ; les chenilles quittent l'arbre en procession pour s'enterrer dans le sol. Son aire gagne vers le nord et en altitude avec le réchauffement."
-        en: "Pines (black, Scots, maritime) and sometimes cedars, in forests as well as parks, gardens and towns; the caterpillars leave the tree in procession to bury themselves in the soil. Its range is moving north and uphill as the climate warms."
+        fr: "Vit sur les pins (pin noir, sylvestre, maritime…) et plus rarement sur les cèdres, aussi bien en forêt qu'au bord des routes, dans les parcs et les jardins. Au printemps, les chenilles descendent de l'arbre en file pour s'enfouir dans le sol. Avec le réchauffement, l'espèce gagne du terrain vers le nord et en altitude."
+        en: "Lives on pines (black, Scots, maritime…) and less often on cedars, in forests as much as along roads, in parks and in gardens. In spring the caterpillars come down the tree in single file to bury themselves in the soil. As the climate warms, the species is gaining ground northwards and uphill."
       sources:
         - { title: "ARS Île-de-France : Processionnaires du pin et du chêne, pourquoi les chenilles urticantes sont-elles dangereuses pour la santé ?", url: "https://www.iledefrance.ars.sante.fr/processionnaires-du-pin-et-du-chene-pourquoi-les-chenilles-urticantes-sont-elles-dangereuses-pour" }
         - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
     toxicity:
       parts:
-        fr: "Les poils urticants des chenilles, à partir de leur 3e stade ; on les trouve aussi dans les nids, même vides, les cocons et le sol où elles s'enterrent."
-        en: "The stinging hairs of the caterpillars, from their third stage onwards; they are also found in the nests, even empty ones, the cocoons and the soil where the caterpillars bury themselves."
+        fr: "Les poils microscopiques que portent les chenilles les plus âgées ; il en reste dans leurs nids, leurs cocons et la terre où elles s'enfouissent."
+        en: "The microscopic hairs carried by the older caterpillars; some stay behind in their nests, their cocoons and the soil they burrow into."
       targets: [humans, children, dogs, cats]
       severity: toxic
       text:
-        fr: "Les poils se détachent dès que la chenille est dérangée, peuvent être portés loin par le vent et restent irritants pendant des années. Chez l'humain, ils causent de fortes démangeaisons et des éruptions de la peau, une irritation des yeux (grave si un poil s'y loge), de la toux ou une gêne pour respirer ; des réactions allergiques graves sont possibles. Le chien qui renifle ou lèche les chenilles bave, vomit, sa langue gonfle et peut se nécroser ; la gêne respiratoire est la complication la plus dangereuse. Ne toucher ni les chenilles ni les nids, et tenir enfants et chiens à l'écart. En cas de détresse respiratoire ou de réaction allergique grave, appeler le 15 ou le 112 ; pour d'autres signes, un centre antipoison ou un médecin. Pour un animal, un vétérinaire en urgence."
-        en: "The hairs come loose as soon as the caterpillar is disturbed, can be carried far on the wind and stay irritating for years. In people they cause intense itching and skin rashes, eye irritation (serious if a hair lodges in the eye), coughing or difficulty breathing; severe allergic reactions can happen. A dog that sniffs or licks the caterpillars drools and vomits, and its tongue swells and can die off; breathing trouble is the most dangerous complication. Touch neither the caterpillars nor the nests, and keep children and dogs away. For breathing difficulty or a severe allergic reaction, call 112; for other signs, a poison control centre or a doctor. For an animal, an emergency vet."
+        fr: "Ne touchez ni les chenilles ni leurs nids, même vides, et gardez enfants et chiens à distance des pins colonisés, surtout de janvier à mai. Ces poils presque invisibles s'envolent au moindre dérangement et gardent longtemps leur effet. Après un contact ou en cas de doute : ne pas se frotter les yeux, se doucher et changer de vêtements, puis les laver. Sur la peau, ils provoquent une éruption qui démange fort ; dans un œil, une lésion qui peut être sérieuse ; respirés, de la toux ou une gêne pour respirer, et parfois une forte réaction allergique. Un chien qui flaire ou lèche les chenilles a la bouche atteinte : sa langue enfle et une partie peut se nécroser ; le plus grand danger est que sa respiration se bloque. Détresse respiratoire ou réaction allergique grave : appeler le 112 (le 15 en France) ; autres signes : un centre antipoison ou un médecin ; animal touché : un vétérinaire sans attendre."
+        en: "Touch neither the caterpillars nor their nests, even empty ones, and keep children and dogs away from infested pines, especially from January to May. These almost invisible hairs fly off at the slightest disturbance and keep their effect for a long time. After contact, or if in doubt: do not rub your eyes, take a shower and change your clothes, then wash them. On the skin they cause a very itchy rash; in an eye, an injury that can be serious; breathed in, coughing or difficulty breathing, and sometimes a strong allergic reaction. A dog that sniffs or licks the caterpillars gets mouth injuries: its tongue swells and parts of it can die (necrosis); the greatest danger is that its breathing gets blocked. For breathing difficulty or a severe allergic reaction, call 112; for other signs, a poison control centre or a doctor; for an affected animal, a vet without delay."
       sources:
         - { title: "ARS Île-de-France : Processionnaires du pin et du chêne, pourquoi les chenilles urticantes sont-elles dangereuses pour la santé ?", url: "https://www.iledefrance.ars.sante.fr/processionnaires-du-pin-et-du-chene-pourquoi-les-chenilles-urticantes-sont-elles-dangereuses-pour" }
         - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }

@@ -368,6 +368,7 @@ species:
 
   - id: sp-000022
     inat_taxon: 55811 # Prunus spinosa
+    photos: [66373902, {observation: 269012704, photo: 483621781}] # photo par défaut, puis rameaux nus et épineux en fleurs (Cavan, Irlande) ; épinglées après que le fetch de décembre a remplacé la 2e photo par des fleurs fanées
     level: 1
     region: europe
     group: arbres
