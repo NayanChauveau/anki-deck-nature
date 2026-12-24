@@ -1,0 +1,690 @@
+# Champignons, Niveau 1 Europe. Le deck ne dit jamais qu'un champignon se mange : ces fiches
+# servent à reconnaître, pas à cueillir. Toute toxicité attend la validation de Nayan (draft).
+species:
+  # --- Les plus dangereux ---------------------------------------------------------------------
+
+  - id: sp-000177
+    inat_taxon: 52135 # Amanita phalloides
+    photos: [{observation: 44167193, photo: 70024784}, {observation: 138162397, photo: 236093334}] # deux exemplaires avec la volve dégagée (Arezzo), puis chapeau, lames et anneau (Angleterre) ; les photos par défaut sont sous licence NC
+    names: { fr: "Amanite phalloïde", en: "Death cap" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Chapeau lisse, vert olive à jaunâtre, parfois presque blanc, parcouru de fines fibres sombres qui rayonnent du centre.\nLames blanches et serrées, qui restent blanches.\nPied blanc avec un anneau en jupe, qui sort d'une volve blanche en forme de sac, souvent cachée dans la terre : il faut dégager la base pour la voir."
+      en: "Smooth cap, olive-green to yellowish, sometimes almost white, with fine dark fibres radiating from the centre.\nWhite, crowded gills that stay white.\nWhite stem with a skirt-like ring, rising from a white, bag-shaped volva that is often hidden in the soil: the base must be uncovered to see it."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Bois de feuillus, surtout sous les chênes et les hêtres, plus rarement sous les conifères ; de l'été à l'automne, souvent en petits groupes dispersés, parfois en cercle."
+        en: "Broadleaf woods, especially under oaks and beeches, less often under conifers; from summer to autumn, often in small scattered groups, sometimes in a ring."
+      sources:
+        - { title: "Woodland Trust : Deathcap (Amanita phalloides)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/deathcap" }
+        - { title: "MycoDB : Amanita phalloides", url: "https://www.mycodb.fr/fiche.php?genre=Amanita&espece=phalloides" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon, cru, cuit ou séché : ni la cuisson ni le séchage ne détruisent ses toxines."
+        en: "The whole mushroom, raw, cooked or dried: neither cooking nor drying destroys its toxins."
+      targets: [humans, children]
+      severity: deadly
+      text:
+        fr: "Une petite partie d'un seul chapeau peut tuer un adulte. Le piège est le délai : rien ne se passe pendant 6 à 15 heures, parfois jusqu'à 24, puis viennent des vomissements et une diarrhée violents ; après une accalmie trompeuse, le foie et les reins lâchent, et la mort peut survenir en 2 à 6 jours. Au moindre doute, appeler tout de suite un centre antipoison ou le 112 (le 15 en France), sans attendre les premiers signes ; garder les restes du repas et de la cueillette pour l'identification ; toutes les personnes qui en ont mangé doivent être examinées, même si elles se sentent bien."
+        en: "A small piece of a single cap can kill an adult. The trap is the delay: nothing happens for 6 to 15 hours, sometimes up to 24, then violent vomiting and diarrhoea set in; after a deceptive lull, the liver and kidneys fail, and death can follow within 2 to 6 days. At the slightest doubt, call a poison control centre or 112 at once, without waiting for symptoms; keep any leftovers of the meal and of the picking for identification; everyone who ate some must be examined, even if they feel well."
+      sources:
+        - { title: "Tox Info Suisse : Intoxications aux amanites phalloïdes et autres champignons à amatoxine (notice d'information)", url: "https://www.toxinfo.ch/customer/files/930/MB-Amanita-F-2024.pdf" }
+        - { title: "Folkehelseinstituttet (Norvège) : Champignons vénéneux en Norvège", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/fransk_giftige-sopper-i-norge-2026.pdf" }
+        - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+        - { title: "IPCS INCHEM (OMS) : Amatoxins, Poisons Information Monograph G021", url: "https://inchem.org/documents/pims/fungi/amatox.htm" }
+        - { title: "Woodland Trust : Deathcap (Amanita phalloides)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/deathcap" }
+        - { title: "Ministère de la Santé : Prévention des intoxications par les champignons", url: "https://sante.gouv.fr/prevention-des-intoxications-par-les-champignons" }
+    confusions:
+      - with: sp-000186
+        other_photo: 2
+        criterion:
+          fr: "Amanite phalloïde (mortelle) : en forêt ; chapeau verdâtre ; lames blanches ; volve en sac à la base du pied.\nRosé des prés : dans l'herbe des prés ; chapeau blanc ; lames roses puis brun chocolat ; pas de volve.\nJeune et encore fermée, une amanite ne montre ni ses lames ni sa volve : seul un spécialiste peut confirmer l'identification."
+          en: "Death cap (deadly): in woodland; greenish cap; white gills; bag-shaped volva at the stem base.\nField mushroom: in meadow grass; white cap; gills pink, then chocolate-brown; no volva.\nYoung and still closed, an amanita shows neither its gills nor its volva: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Agaricus campestris, Field Mushroom", url: "https://www.first-nature.com/fungi/agaricus-campestris.php" }
+          - { title: "Woodland Trust : Deathcap (Amanita phalloides)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/deathcap" }
+
+  - id: sp-000178
+    inat_taxon: 48418 # Amanita pantherina
+    photos: [{observation: 317054798, photo: 572875171}, {observation: 320476497, photo: 579438494}] # chapeau à verrues blanches et bulbe (Angleterre), puis anneau et bulbe cerclé (Pays-Bas) ; les photos par défaut sont NC ou montrent un spécimen tenu en main
+    names: { fr: "Amanite panthère", en: "Panther cap" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Chapeau brun, de clair à foncé, semé de petites verrues d'un blanc pur, au bord finement strié.\nLames et pied blancs ; anneau blanc qui pend sous le chapeau.\nBase du pied renflée en bulbe, entourée d'un ou deux bourrelets blancs, comme des cercles."
+      en: "Brown cap, pale to dark, dotted with small pure-white warts, its margin finely grooved.\nWhite gills and stem; white ring hanging below the cap.\nSwollen bulb at the stem base, circled by one or two white rolls, like rings."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Surtout sous les chênes et les hêtres, parfois sous les conifères ; bien plus fréquente dans le sud de l'Europe que dans le nord ; de la fin de l'été à la fin de l'automne, plus tard encore autour de la Méditerranée."
+        en: "Mostly under oaks and beeches, sometimes under conifers; far commoner in southern Europe than in the north; from late summer to late autumn, later still around the Mediterranean."
+      sources:
+        - { title: "First Nature : Amanita pantherina, Panthercap", url: "https://www.first-nature.com/fungi/amanita-pantherina.php" }
+        - { title: "MycoDB : Amanita pantherina", url: "https://www.mycodb.fr/fiche.php?genre=Amanita&espece=pantherina" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon."
+        en: "The whole mushroom."
+      targets: [humans, children]
+      severity: very-toxic
+      text:
+        fr: "Ses toxines agissent vite sur le cerveau : entre 30 minutes et 3 heures après le repas apparaissent nausées et vomissements, vertiges, démarche ivre, confusion, agitation ou délire, hallucinations, qui alternent avec une somnolence profonde ; des convulsions et un coma sont possibles, et le coma peut durer une journée. La mort est rare, mais le risque existe sans soins. Appeler tout de suite un centre antipoison ou le 112 (le 15 en France) ; ne pas faire vomir ; garder les restes pour l'identification."
+        en: "Its toxins act quickly on the brain: between 30 minutes and 3 hours after the meal come nausea and vomiting, dizziness, a drunken gait, confusion, agitation or delirium and hallucinations, alternating with deep drowsiness; seizures and coma are possible, and the coma can last a day. Death is rare, but the risk is real without treatment. Call a poison control centre or 112 at once; do not make the person vomit; keep any leftovers for identification."
+      sources:
+        - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+        - { title: "IPCS INCHEM (OMS) : Amanita muscaria, Amanita pantherina and others, Poisons Information Monograph G026", url: "https://inchem.org/documents/pims/fungi/pimg026.htm" }
+        - { title: "Centre antipoison Hauts-de-France (CHU de Lille) : Les champignons toxiques", url: "https://www.cap.chu-lille.fr/wp-content/uploads/sites/18/2021/05/CAP-champignons.pdf" }
+    confusions:
+      - with: sp-000200
+        criterion:
+          fr: "Amanite panthère (très toxique) : verrues d'un blanc pur sur un chapeau brun ; la chair ne change pas de couleur ; bulbe cerclé de bourrelets blancs.\nAmanite rougissante : verrues grisâtres ou rosées ; la chair, les lames et le bas du pied se tachent de rose ou de rouge vin là où ils sont abîmés ou rongés.\nLes deux varient beaucoup et la pluie lave les verrues : seul un spécialiste peut confirmer l'identification."
+          en: "Panther cap (very toxic): pure-white warts on a brown cap; its flesh does not change colour; bulb circled by white rolls.\nBlusher: greyish or pinkish warts; the flesh, gills and lower stem turn pink or wine-red wherever they are damaged or nibbled.\nBoth vary a lot and rain washes the warts off: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Amanita rubescens, Blusher", url: "https://www.first-nature.com/fungi/amanita-rubescens.php" }
+          - { title: "First Nature : Amanita pantherina, Panthercap", url: "https://www.first-nature.com/fungi/amanita-pantherina.php" }
+
+  - id: sp-000179
+    inat_taxon: 48715 # Amanita muscaria
+    photos: [{observation: 334382481, photo: 607221111}, {observation: 15691035, photo: 23413206}] # chapeau, anneau et bulbe sous des pins, puis bulbe cerclé de flocons (Belfast) ; les photos par défaut sont NC
+    names: { fr: "Amanite tue-mouches", en: "Fly agaric" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Chapeau rouge vif à orangé, couvert de flocons blancs que la pluie peut emporter.\nLames blanches et serrées, qui ne touchent pas le pied.\nPied blanc avec un large anneau en jupe, posé sur un bulbe entouré de cercles de flocons blancs."
+      en: "Bright red to orange cap, covered in white flakes that rain can wash away.\nWhite, crowded gills that do not touch the stem.\nWhite stem with a broad, skirt-like ring, standing on a bulb circled by rings of white flakes."
+    habitat:
+      milieus: [conifer-forest, broadleaf-forest, scrub]
+      text:
+        fr: "Bois clairs et landes sur sols légers, presque toujours près des bouleaux, des pins ou des épicéas, dont il partage les racines ; de la fin de l'été au début de l'hiver."
+        en: "Open woods and heaths on light soils, nearly always near birches, pines or spruces, whose roots it shares; from late summer to early winter."
+      sources:
+        - { title: "Woodland Trust : Fly agaric (Amanita muscaria)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/fly-agaric" }
+        - { title: "MycoDB : Amanita muscaria", url: "https://www.mycodb.fr/fiche.php?genre=Amanita&espece=muscaria" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon."
+        en: "The whole mushroom."
+      targets: [humans, children]
+      severity: very-toxic
+      text:
+        fr: "Il contient les mêmes toxines que l'amanite panthère, qui troublent le cerveau peu après le repas : nausées, vomissements, vertiges, démarche ivre, confusion, agitation, hallucinations, puis somnolence profonde ; convulsions et coma sont possibles. Les décès sont très rares, mais l'intoxication demande des soins. Appeler tout de suite un centre antipoison ou le 112 (le 15 en France) ; ne pas faire vomir ; garder les restes pour l'identification."
+        en: "It contains the same toxins as the panther cap, which disturb the brain soon after the meal: nausea, vomiting, dizziness, a drunken gait, confusion, agitation, hallucinations, then deep drowsiness; seizures and coma are possible. Deaths are very rare, but the poisoning needs medical care. Call a poison control centre or 112 at once; do not make the person vomit; keep any leftovers for identification."
+      sources:
+        - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+        - { title: "IPCS INCHEM (OMS) : Amanita muscaria, Amanita pantherina and others, Poisons Information Monograph G026", url: "https://inchem.org/documents/pims/fungi/pimg026.htm" }
+        - { title: "Woodland Trust : Fly agaric (Amanita muscaria)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/fly-agaric" }
+    confusions:
+      - with: sp-000201
+        criterion:
+          fr: "Amanite tue-mouches (très toxique) : flocons blancs sur le chapeau ; lames et pied blancs ; bulbe entouré de cercles de flocons.\nAmanite des Césars : chapeau orange, le plus souvent sans flocons ; lames et pied jaune d'or ; grande volve blanche en sac à la base ; surtout dans le sud de l'Europe.\nUne tue-mouches lavée par la pluie peut perdre ses flocons : seul un spécialiste peut confirmer l'identification."
+          en: "Fly agaric (very toxic): white flakes on the cap; white gills and stem; bulb circled by rings of flakes.\nCaesar's mushroom: orange cap, usually without flakes; golden-yellow gills and stem; large white bag-shaped volva at the base; mainly in southern Europe.\nA fly agaric washed by rain can lose its flakes: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Amanita caesarea, Caesar's Mushroom", url: "https://www.first-nature.com/fungi/amanita-caesarea.php" }
+          - { title: "Woodland Trust : Fly agaric (Amanita muscaria)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/fly-agaric" }
+
+  - id: sp-000180
+    inat_taxon: 154735 # Galerina marginata
+    photos: [{observation: 321919269, photo: 582259911}, {observation: 246801249, photo: 440666794}] # touffe sur un tronc mort (Zagreb), puis lames et pieds sur bois moussu (Bavière) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Galère marginée", en: "Funeral bell" }
+    countries: { include: ["no"] } # sous le seuil du calcul, mais commune en Norvège selon l'Institut norvégien de santé publique
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Petit champignon brun (chapeau de 1 à 7 cm), en touffes sur les souches et le bois mort, surtout de conifères.\nChapeau brun roux au centre, qui pâlit vers le bord en séchant ; lames ocre devenant couleur rouille.\nPied mince, plus brun vers le bas, avec un petit anneau fragile et, dessous, de fines fibres dans la longueur."
+      en: "Small brown mushroom (cap 1–7 cm), in clusters on stumps and dead wood, mostly of conifers.\nCap rusty brown at the centre, fading towards the edge as it dries; ochre gills turning rust-coloured.\nSlender stem, browner towards the base, with a small fragile ring and fine lengthwise fibres below it."
+    habitat:
+      milieus: [conifer-forest, broadleaf-forest]
+      text:
+        fr: "Sur les souches, les troncs morts et les branches tombées, surtout de conifères, parfois de feuillus ; en été et en automne. Commune dans les forêts du nord de l'Europe."
+        en: "On stumps, dead trunks and fallen branches, mostly of conifers, sometimes of broadleaf trees; in summer and autumn. Common in the forests of northern Europe."
+      sources:
+        - { title: "First Nature : Galerina marginata, Funeral Bell", url: "https://www.first-nature.com/fungi/galerina-marginata.php" }
+        - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon : il contient les mêmes toxines que l'amanite phalloïde."
+        en: "The whole mushroom: it contains the same toxins as the death cap."
+      targets: [humans, children]
+      severity: deadly
+      text:
+        fr: "Une petite quantité suffit pour une intoxication grave. Les premiers signes n'arrivent qu'au bout de 6 heures au moins : forte diarrhée, crampes d'estomac, vomissements ; puis le foie peut être détruit dans les jours qui suivent, parfois mortellement. Au moindre doute après avoir mangé de petits champignons bruns poussant sur du bois, appeler tout de suite un centre antipoison ou le 112 (le 15 en France), sans attendre les symptômes, et garder un exemplaire ou les restes du repas."
+        en: "A small amount is enough for severe poisoning. The first signs only come after at least 6 hours: heavy diarrhoea, stomach cramps, vomiting; then the liver can be destroyed in the following days, sometimes fatally. At the slightest doubt after eating small brown mushrooms growing on wood, call a poison control centre or 112 at once, without waiting for symptoms, and keep a specimen or the leftovers of the meal."
+      sources:
+        - { title: "Folkehelseinstituttet (Norvège) : Champignons vénéneux en Norvège", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/fransk_giftige-sopper-i-norge-2026.pdf" }
+        - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+        - { title: "Tox Info Suisse : Intoxications aux amanites phalloïdes et autres champignons à amatoxine (notice d'information)", url: "https://www.toxinfo.ch/customer/files/930/MB-Amanita-F-2024.pdf" }
+    confusions:
+      - with: sp-000205
+        photo: 2
+        other_photo: 2
+        criterion:
+          fr: "Galère marginée (mortelle) : chapeau plus foncé au centre, qui pâlit d'abord vers le bord en séchant ; sous l'anneau, pied couvert de fines fibres, sans écailles.\nPholiote changeante : chapeau qui pâlit d'abord au centre, d'où deux tons, centre clair et bord foncé ; sous l'anneau, pied hérissé d'écailles brunes.\nTous deux poussent en touffes sur des souches et ne se séparent parfois qu'au microscope : seul un spécialiste peut confirmer l'identification."
+          en: "Funeral bell (deadly): cap darker at the centre, fading first towards the edge as it dries; below the ring, stem covered in fine fibres, without scales.\nSheathed woodtuft: cap fading first at the centre, giving two tones, pale centre and dark edge; below the ring, stem bristling with brown scales.\nBoth grow in clusters on stumps and can sometimes only be told apart under a microscope: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Kuehneromyces mutabilis, Sheathed Woodtuft", url: "https://www.first-nature.com/fungi/kuehneromyces-mutabilis.php" }
+          - { title: "First Nature : Galerina marginata, Funeral Bell", url: "https://www.first-nature.com/fungi/galerina-marginata.php" }
+
+  - id: sp-000181
+    inat_taxon: 85120 # Gyromitra esculenta
+    photos: [{observation: 22103341, photo: 34215523}, {observation: 75162303, photo: 122931278}] # chapeau en cerveau et pied pâle (Allemagne), puis vue de près (Bavière) ; les photos par défaut sont NC
+    names: { fr: "Fausse morille", en: "False morel" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Chapeau brun rouge à brun foncé, bosselé et replié sur lui-même comme un cerveau, jamais creusé d'alvéoles.\nPied court, épais, pâle et irrégulier.\nPousse au printemps, souvent sous les pins, sur sol sableux."
+      en: "Reddish-brown to dark brown cap, lumpy and folded in on itself like a brain, never pitted with cells.\nShort, thick, pale, irregular stem.\nAppears in spring, often under pines, on sandy soil."
+    habitat:
+      milieus: [conifer-forest, mountain]
+      text:
+        fr: "Forêts de conifères, surtout de pins, sur sol sableux ; rare en plaine, plus fréquente en montagne ; au printemps et au début de l'été."
+        en: "Conifer forests, especially pinewoods, on sandy soil; rare in the lowlands, commoner in the mountains; in spring and early summer."
+      sources:
+        - { title: "First Nature : Gyromitra esculenta, False Morel", url: "https://www.first-nature.com/fungi/gyromitra-esculenta.php" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon, frais, séché ou cuit ; même les vapeurs de cuisson sont toxiques."
+        en: "The whole mushroom, fresh, dried or cooked; even the cooking fumes are toxic."
+      targets: [humans]
+      severity: deadly
+      text:
+        fr: "Ni le séchage, ni la cuisson, ni le fait de jeter l'eau de cuisson ne suppriment le danger : des personnes se sont intoxiquées malgré ces précautions. Les signes arrivent tard, 5 à 12 heures après le repas, parfois 24 : nausées, crampes, vomissements, diarrhée ; dans les cas graves, jaunisse, atteinte du foie, convulsions et coma. Des décès sont connus, surtout en Europe. Au moindre doute, appeler tout de suite un centre antipoison ou le 112 (le 15 en France), sans attendre les symptômes, et garder les restes."
+        en: "Neither drying, nor cooking, nor throwing away the cooking water removes the danger: people have been poisoned despite these precautions. The signs come late, 5 to 12 hours after the meal, sometimes 24: nausea, cramps, vomiting, diarrhoea; in severe cases, jaundice, liver damage, seizures and coma. Deaths are known, mostly in Europe. At the slightest doubt, call a poison control centre or 112 at once, without waiting for symptoms, and keep any leftovers."
+      sources:
+        - { title: "IPCS INCHEM (OMS) : Gyromitra species, Poisons Information Monograph G029", url: "https://inchem.org/documents/pims/fungi/pimg029.htm" }
+        - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+    confusions:
+      - with: sp-000206
+        criterion:
+          fr: "Fausse morille (mortelle) : chapeau brun rouge, bosselé et replié comme un cerveau, sans alvéoles ; coupée en long, elle est cloisonnée en plusieurs cavités.\nMorille blonde : chapeau ovale, crème à brun ocre, creusé d'alvéoles comme une éponge ; coupée en long, elle n'a qu'une seule cavité.\nLa fausse morille reste dangereuse même séchée ou cuite : seul un spécialiste peut confirmer l'identification."
+          en: "False morel (deadly): reddish-brown cap, lumpy and folded like a brain, with no pits; cut lengthwise, it is divided into several chambers.\nYellow morel: oval cap, cream to ochre-brown, pitted like a sponge; cut lengthwise, it has a single hollow.\nThe false morel stays dangerous even dried or cooked: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Morchella esculenta, Morel", url: "https://www.first-nature.com/fungi/morchella-esculenta.php" }
+          - { title: "First Nature : Gyromitra esculenta, False Morel", url: "https://www.first-nature.com/fungi/gyromitra-esculenta.php" }
+
+  - id: sp-000182
+    inat_taxon: 55941 # Paxillus involutus
+    photos: [{observation: 33747732, photo: 53036379}, {observation: 63468586, photo: 101860363}] # chapeau au bord enroulé (Lituanie), puis lames décurrentes (Allemagne) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Paxille enroulé", en: "Brown roll-rim" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Chapeau ocre puis brun châtain, de 5 à 12 cm, vite creusé au centre, au bord qui reste enroulé vers le dessous.\nLames serrées, brun jaunâtre, qui descendent loin sur le pied et se tachent de brun rouille dès qu'on les touche.\nPied assez court, de la couleur du chapeau ou plus pâle."
+      en: "Ochre, then chestnut-brown cap, 5–12 cm, soon hollowed at the centre, its edge staying rolled under.\nCrowded, yellowish-brown gills running far down the stem, staining rusty brown as soon as they are touched.\nFairly short stem, the colour of the cap or paler."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Sous les bouleaux et d'autres feuillus, sur sols acides, en forêt comme dans les parcs et les jardins ; de l'été à l'automne. Très commun dans presque toute l'Europe."
+        en: "Under birches and other broadleaf trees, on acid soils, in woodland as well as in parks and gardens; from summer to autumn. Very common across almost all of Europe."
+      sources:
+        - { title: "Woodland Trust : Brown roll-rim (Paxillus involutus)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/brown-roll-rim" }
+        - { title: "First Nature : Paxillus involutus, Brown Rollrim", url: "https://www.first-nature.com/fungi/paxillus-involutus.php" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon, même cuit."
+        en: "The whole mushroom, even cooked."
+      targets: [humans]
+      severity: deadly
+      text:
+        fr: "La cuisson ne le rend pas moins dangereux. Dans les 1 à 2 heures après le repas : nausées, vomissements, diarrhée, chute de tension. Plus grave : il peut déclencher une réaction du système immunitaire qui détruit les globules rouges et atteint les reins, parfois après plusieurs repas sans problème ; cette réaction peut être mortelle, et un mycologue allemand en est mort en 1944. Après en avoir mangé, appeler un centre antipoison ou le 112 (le 15 en France) et garder les restes."
+        en: "Cooking does not make it any less dangerous. Within 1 to 2 hours of the meal: nausea, vomiting, diarrhoea, low blood pressure. More serious: it can trigger an immune reaction that destroys red blood cells and damages the kidneys, sometimes after several meals without trouble; this reaction can be fatal, and a German mycologist died of it in 1944. After eating some, call a poison control centre or 112 and keep any leftovers."
+      sources:
+        - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+        - { title: "Woodland Trust : Brown roll-rim (Paxillus involutus)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/brown-roll-rim" }
+
+  - id: sp-000183
+    inat_taxon: 48767 # Hypholoma fasciculare
+    photos: [{observation: 411845609, photo: 757707962}, {observation: 253084368, photo: 453097555}] # touffe vue d'en bas, lames et pieds (Normandie), puis touffe au pied d'une souche (Angleterre) ; la 1re photo par défaut est NC, d'autres photos d'observation sont prises aux UV
+    names: { fr: "Hypholome en touffe", en: "Sulphur tuft" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Grosses touffes serrées de petits chapeaux jaune soufre, plus fauves au centre, sur les souches et le bois mort.\nLames jaune soufre, puis vert olive, qui noircissent en vieillissant.\nPied jaune, plus brun vers la base, souvent courbé ; restes de voile sombres au bord du chapeau."
+      en: "Big, dense clusters of small sulphur-yellow caps, more tawny at the centre, on stumps and dead wood.\nSulphur-yellow gills, then olive-green, blackening with age.\nYellow stem, browner towards the base, often curved; dark veil remnants on the cap edge."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Sur les souches, les troncs abattus et le bois mort, surtout de feuillus, moins souvent de conifères ; aussi sur des racines enterrées, au point de sembler pousser dans l'herbe."
+        en: "On stumps, felled trunks and dead wood, mostly of broadleaf trees, less often of conifers; also on buried roots, so that it can seem to grow in grass."
+      sources:
+        - { title: "First Nature : Hypholoma fasciculare, Sulphur Tuft", url: "https://www.first-nature.com/fungi/hypholoma-fasciculare.php" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon, très amer."
+        en: "The whole mushroom, which is very bitter."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Avalé, il provoque des troubles digestifs parfois sévères (nausées, vomissements, diarrhée, douleurs au ventre) qui peuvent déshydrater ; des troubles de la vue, une paralysie passagère et, très rarement, un décès ont été signalés. Comme il pousse en touffes sur les souches, il peut se glisser parmi d'autres champignons de souche. En cas d'ingestion, appeler un centre antipoison (le 112 en cas de malaise grave) et garder les restes."
+        en: "Swallowed, it causes digestive upsets that can be severe (nausea, vomiting, diarrhoea, stomach pain) and can lead to dehydration; vision problems, temporary paralysis and, very rarely, a death have been reported. As it grows in clusters on stumps, it can slip in among other stump mushrooms. If any is swallowed, call a poison control centre (112 if the person is seriously unwell) and keep any leftovers."
+      sources:
+        - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+        - { title: "First Nature : Hypholoma fasciculare, Sulphur Tuft", url: "https://www.first-nature.com/fungi/hypholoma-fasciculare.php" }
+    confusions:
+      - with: sp-000205
+        criterion:
+          fr: "Hypholome en touffe (toxique) : chapeau jaune soufre ; lames jaunes, puis vert olive ; restes de voile sombres au bord du chapeau.\nPholiote changeante : chapeau brun fauve à deux tons ; lames ocre, puis cannelle ; un anneau, et sous l'anneau un pied couvert d'écailles brunes.\nPlusieurs espèces poussent en touffes sur une même souche, dont une mortelle (galère marginée) : seul un spécialiste peut confirmer l'identification."
+          en: "Sulphur tuft (toxic): sulphur-yellow cap; gills yellow, then olive-green; dark veil remnants on the cap edge.\nSheathed woodtuft: two-toned tawny-brown cap; gills ochre, then cinnamon; a ring, and below it a stem covered in brown scales.\nSeveral species grow in clusters on the same stump, one of them deadly (funeral bell): only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Hypholoma fasciculare, Sulphur Tuft", url: "https://www.first-nature.com/fungi/hypholoma-fasciculare.php" }
+          - { title: "First Nature : Kuehneromyces mutabilis, Sheathed Woodtuft", url: "https://www.first-nature.com/fungi/kuehneromyces-mutabilis.php" }
+
+  - id: sp-000184
+    inat_taxon: 55927 # Scleroderma citrinum
+    photos: [{observation: 247778517, photo: 442605448}, {observation: 389395390, photo: 713261215}] # boule écailleuse jaune (Bade-Wurtemberg), puis boule ouverte, intérieur noir (Poméranie) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Scléroderme commun", en: "Common earthball" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Boule sans pied, de 4 à 10 cm, à peau épaisse et dure, jaune sale à brun ocre, craquelée en grosses écailles.\nIntérieur blanchâtre seulement très jeune, vite violet noir veiné de blanc.\nÀ maturité, la peau se déchire largement et laisse échapper une poussière sombre."
+      en: "Stemless ball, 4–10 cm, with a thick, hard skin, dirty yellow to ochre-brown, cracked into coarse scales.\nInside whitish only when very young, soon purple-black veined with white.\nWhen ripe, the skin splits wide open and lets out dark dust."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, scrub]
+      text:
+        fr: "Sols acides et sableux, mousses et tourbe : bords des chemins forestiers tassés, fossés et talus ombragés, dans les bois et sur les landes ; de l'été au début de l'hiver."
+        en: "Acid, sandy soils, moss and peat: edges of compacted forest tracks, ditches and shady banks, in woods and on heaths; from summer to early winter."
+      sources:
+        - { title: "Woodland Trust : Common earthball (Scleroderma citrinum)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/common-earthball" }
+        - { title: "First Nature : Scleroderma citrinum, Common Earthball", url: "https://www.first-nature.com/fungi/scleroderma-citrinum.php" }
+    toxicity:
+      parts:
+        fr: "Tout le champignon ; ses spores, respirées, peuvent aussi irriter les yeux et le nez."
+        en: "The whole mushroom; its spores, breathed in, can also irritate the eyes and nose."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Il est à l'origine de nombreuses intoxications, souvent parce qu'on le prend pour une vesse-de-loup, et il a même été vendu pour de la truffe. Avalé, il dérange l'estomac et l'intestin. Chez certaines personnes, le nuage de spores fait pleurer les yeux et couler le nez. En cas d'ingestion, appeler un centre antipoison et garder les restes."
+        en: "It causes many poisonings, often because it is mistaken for a puffball, and it has even been sold as truffle. Swallowed, it upsets the stomach and gut. In some people, the cloud of spores makes the eyes water and the nose run. If any is swallowed, call a poison control centre and keep any leftovers."
+      sources:
+        - { title: "Woodland Trust : Common earthball (Scleroderma citrinum)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/common-earthball" }
+        - { title: "Wikipédia (en) : Scleroderma citrinum", url: "https://en.wikipedia.org/wiki/Scleroderma_citrinum" }
+    confusions:
+      - with: sp-000191
+        criterion:
+          fr: "Scléroderme commun (toxique) : peau épaisse et dure, jaune sale, craquelée en grosses écailles ; pas de pied ; intérieur vite violet noir.\nVesse-de-loup perlée : peau mince couverte de petites pointes qui tombent ; en forme de poire, à base rétrécie ; intérieur blanc tant qu'elle est jeune ; un trou s'ouvre au sommet à maturité.\nCoupée en deux, une boule blanche peut aussi être une amanite encore enfermée dans son œuf : seul un spécialiste peut confirmer l'identification."
+          en: "Common earthball (toxic): thick, hard, dirty-yellow skin cracked into coarse scales; no stem; inside soon purple-black.\nCommon puffball: thin skin covered in small spines that fall off; pear-shaped, with a narrowed base; white inside while young; a hole opens at the top when ripe.\nA white ball cut in half can also be an amanita still enclosed in its egg: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Scleroderma citrinum, Common Earthball", url: "https://www.first-nature.com/fungi/scleroderma-citrinum.php" }
+          - { title: "First Nature : Lycoperdon perlatum, Common Puffball", url: "https://www.first-nature.com/fungi/lycoperdon-perlatum.php" }
+
+  - id: sp-000185
+    inat_taxon: 53713 # Laetiporus sulphureus
+    photos: [{observation: 275739845, photo: 495379250}, {observation: 4627816, photo: 5598719}] # étages de consoles sur un tronc (Belgique), puis console jaune vif dans un tronc creux (Ceredigion) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Polypore soufré", en: "Sulphur polypore" }
+    level: 1
+    region: europe
+    group: champignons
+    status: draft
+    note:
+      fr: "Grandes consoles épaisses et molles, en étages, sur le tronc des arbres.\nDessus jaune vif marqué de bandes orange, velouté ; dessous jaune soufre, percé de pores minuscules.\nEn vieillissant, il pâlit jusqu'au crème."
+      en: "Large, thick, soft brackets, in tiers on tree trunks.\nBright yellow top with orange bands, velvety; sulphur-yellow underside pierced with tiny pores.\nWith age it fades to cream."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Sur le tronc des feuillus vivants ou morts, surtout chênes, châtaigniers, hêtres, cerisiers et saules, et parfois sur l'if ; de la fin du printemps à l'automne, en forêt comme dans les parcs."
+        en: "On the trunks of living or dead broadleaf trees, mainly oaks, sweet chestnuts, beeches, cherries and willows, and sometimes on yew; from late spring to autumn, in woodland as well as in parks."
+      sources:
+        - { title: "Woodland Trust : Chicken of the woods (Laetiporus sulphureus)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/chicken-of-the-woods" }
+        - { title: "First Nature : Laetiporus sulphureus", url: "https://www.first-nature.com/fungi/laetiporus-sulphureus.php" }
+    toxicity:
+      parts:
+        fr: "Le champignon avalé."
+        en: "The mushroom, if swallowed."
+      targets: [humans]
+      severity: irritant
+      text:
+        fr: "Chez certaines personnes, il provoque des maux d'estomac et des vertiges. Celui qui pousse sur un if peut en plus cacher des aiguilles ou de l'écorce de cet arbre, très toxique. En cas de malaise après en avoir avalé, appeler un centre antipoison."
+        en: "In some people it causes stomach upsets and dizziness. One growing on a yew can also hide needles or bark from that tree, which is highly toxic. If someone feels unwell after swallowing some, call a poison control centre."
+      sources:
+        - { title: "Woodland Trust : Chicken of the woods (Laetiporus sulphureus)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/chicken-of-the-woods" }
+
+  # --- Sosies des plus dangereux (prés, bois et souches) --------------------------------------
+
+  - id: sp-000186
+    inat_taxon: 143563 # Agaricus campestris
+    photos: [{observation: 97625229, photo: 162392180}, {observation: 137642728, photo: 235116869}] # chapeaux blancs dans l'herbe (Écosse), puis lames roses et anneau (Béarn) ; la 1re photo par défaut est NC
+    names: { fr: "Rosé des prés", en: "Field mushroom" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Chapeau blanc crème, charnu, de 3 à 10 cm, au bord longtemps enroulé, parfois un peu écailleux.\nLames libres, rose vif chez le jeune, puis brun chocolat à presque noires.\nPied blanc, court, sans volve à la base ; anneau mince qui disparaît vite."
+      en: "Creamy-white, fleshy cap, 3–10 cm, its edge long rolled under, sometimes slightly scaly.\nFree gills, bright pink when young, then chocolate-brown to almost black.\nShort white stem with no volva at the base; thin ring that soon disappears."
+    habitat:
+      milieus: [grassland, farmland, towns-gardens]
+      text:
+        fr: "Dans l'herbe des prairies, des pâtures, des pelouses, des terrains de sport et des parcs ; surtout de l'été à l'automne."
+        en: "In the grass of meadows, pastures, lawns, playing fields and parks; mostly from summer to autumn."
+      sources:
+        - { title: "First Nature : Agaricus campestris, Field Mushroom", url: "https://www.first-nature.com/fungi/agaricus-campestris.php" }
+        - { title: "MycoDB : Agaricus campestris", url: "https://www.mycodb.fr/fiche.php?genre=Agaricus&espece=campestris" }
+    confusions:
+      - with: sp-000202
+        photo: 2
+        criterion:
+          fr: "Rosé des prés : dans les prés ; lames roses, puis brun chocolat ; pas de volve.\nAmanite vireuse (mortelle) : en forêt ; tout blanc, lames comprises, même âgé ; chapeau en cloche, souvent penché ; volve en sac, souvent enterrée.\nUn champignon blanc à lames blanches peut être mortel : seul un spécialiste peut confirmer l'identification."
+          en: "Field mushroom: in meadows; gills pink, then chocolate-brown; no volva.\nDestroying angel (deadly): in woodland; all white, gills included, even when old; bell-shaped cap, often tilted; bag-shaped volva, often buried.\nA white mushroom with white gills can be deadly: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Amanita virosa, Destroying Angel", url: "https://www.first-nature.com/fungi/amanita-virosa.php" }
+          - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+
+  - id: sp-000187
+    inat_taxon: 63401 # Macrolepiota procera
+    photos: [{observation: 138717689, photo: 237136125}, {observation: 386688419, photo: 708019537}] # chapeau en parasol et pied chiné (France), puis deux exemplaires dans une prairie (Swansea) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Lépiote élevée", en: "Parasol" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Très grand : chapeau de 10 à 25 cm, d'abord en boule puis à plat comme un parasol, beige couvert d'écailles brunes, avec une bosse brune au centre.\nPied haut et mince, chiné de petites écailles brunes en bandes, comme une peau de serpent, renflé en bulbe à la base.\nAnneau épais et double, qui finit par coulisser le long du pied."
+      en: "Very large: cap 10–25 cm, first ball-shaped, then flat like a parasol, beige covered in brown scales, with a brown bump at the centre.\nTall, slender stem patterned with small brown scales in bands, like snakeskin, swollen into a bulb at the base.\nThick, double ring that ends up sliding along the stem."
+    habitat:
+      milieus: [grassland, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Clairières, lisières et prairies proches des bois, seul ou en petits groupes dispersés ; parfois dans les pâtures permanentes et les dunes fixées ; de l'été à l'automne, plus tard dans le sud."
+        en: "Clearings, wood edges and grassland next to woods, alone or in small scattered groups; sometimes in permanent pasture and on stable dunes; from summer to autumn, later in the south."
+      sources:
+        - { title: "First Nature : Macrolepiota procera, Parasol", url: "https://www.first-nature.com/fungi/macrolepiota-procera.php" }
+    confusions:
+      - with: sp-000208
+        criterion:
+          fr: "Lépiote élevée : très grande (chapeau de 10 à 25 cm) ; pied haut, chiné de brun ; anneau épais et double, qui coulisse.\nLépiote crêtée (toxique) : petite (chapeau de 2 à 6 cm), blanche à écailles brun rouge en cercles ; anneau fragile qui disparaît vite ; odeur désagréable de caoutchouc.\nLes petites lépiotes sont difficiles à distinguer et certaines sont mortelles : seul un spécialiste peut confirmer l'identification."
+          en: "Parasol: very large (cap 10–25 cm); tall stem patterned with brown; thick, double ring that slides.\nStinking dapperling (toxic): small (cap 2–6 cm), white with red-brown scales in rings; fragile ring that soon disappears; unpleasant rubbery smell.\nSmall dapperlings are hard to tell apart and some are deadly: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Lepiota cristata, Stinking Dapperling", url: "https://www.first-nature.com/fungi/lepiota-cristata.php" }
+          - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+
+  - id: sp-000188
+    inat_taxon: 47347 # Cantharellus cibarius
+    photos: [{observation: 241726630, photo: 430849322}, {observation: 189339434, photo: 331656509}] # plis qui descendent sur le pied (Angleterre), puis entonnoir dans les feuilles (Allemagne) ; les photos par défaut sont NC
+    names: { fr: "Girolle", en: "Chanterelle" }
+    countries: { include: [fr] } # aucune observation française sous ce nom chez iNaturalist ; First Nature la dit présente de la Scandinavie à la Méditerranée et MycoDB (France) la décrit
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Champignon jaune d'œuf à orangé, en forme d'entonnoir au bord ondulé.\nDessous sans vraies lames : des plis épais, fourchus, qui descendent loin sur le pied.\nPousse sur le sol, au pied des arbres, pas sur le bois."
+      en: "Egg-yolk yellow to orange mushroom, funnel-shaped with a wavy edge.\nNo true gills underneath: thick, forked folds running far down the stem.\nGrows on the ground near trees, not on wood."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Forêts de feuillus (chênes, châtaigniers, noisetiers) et de conifères, sur sols acides, parfois sous les haies au bord des routes ; de l'été à l'automne."
+        en: "Broadleaf woods (oaks, sweet chestnuts, hazels) and conifer forests, on acid soils, sometimes under roadside hedges; from summer to autumn."
+      sources:
+        - { title: "First Nature : Cantharellus cibarius, Chanterelle", url: "https://www.first-nature.com/fungi/cantharellus-cibarius.php" }
+        - { title: "Woodland Trust : Chanterelle (Cantharellus cibarius)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/chanterelle" }
+    confusions:
+      - with: sp-000203
+        criterion:
+          fr: "Girolle : jaune d'œuf ; dessous à plis épais et fourchus, pas de vraies lames.\nCortinaire roux (mortel) : brun roux orangé partout ; vraies lames minces, rouille à maturité ; souvent un petit mamelon pointu ; pied chiné de bandes jaunâtres.\nIl pousse dans les mêmes forêts de conifères humides, et ses effets sur les reins n'apparaissent que des jours plus tard : seul un spécialiste peut confirmer l'identification."
+          en: "Chanterelle: egg-yolk yellow; thick, forked folds underneath, no true gills.\nDeadly webcap (deadly): rusty orange-brown all over; thin true gills, rust-coloured when mature; often a small pointed bump; stem patterned with yellowish bands.\nIt grows in the same damp conifer forests, and its effects on the kidneys only show days later: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Cortinarius rubellus, Deadly Webcap", url: "https://www.first-nature.com/fungi/cortinarius-rubellus.php" }
+          - { title: "Norwegian Institute of Public Health : Poisonous Mushrooms in Norway", url: "https://www.fhi.no/contentassets/30cab985eb8843d09dae8076ade0e3aa/vedlegg/engelsk_giftige-sopper-i-norge-2026.pdf" }
+      - with: sp-000204
+        criterion:
+          fr: "Girolle : sur le sol, seule ou en petits groupes ; plis épais et fourchus.\nClitocybe de l'olivier (toxique) : en grosses touffes serrées, au pied des oliviers ou sur des souches ; vraies lames minces, serrées, non fourchues ; orange vif ; surtout dans le sud de l'Europe.\nSeul un spécialiste peut confirmer l'identification."
+          en: "Chanterelle: on the ground, alone or in small groups; thick, forked folds.\nJack-o'-lantern (toxic): in large, dense clusters, at the foot of olive trees or on stumps; thin, crowded true gills that do not fork; bright orange; mainly in southern Europe.\nOnly an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Omphalotus olearius", url: "https://www.first-nature.com/fungi/omphalotus-olearius.php" }
+          - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+
+  - id: sp-000189
+    inat_taxon: 48701 # Boletus edulis
+    photos: [{observation: 245736172, photo: 438564169}, {observation: 245608179, photo: 438308604}] # dans la mousse (Angleterre), puis pied ventru et son réseau blanc (Utrecht) ; les photos par défaut sont NC
+    names: { fr: "Cèpe de Bordeaux", en: "Penny bun" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Gros chapeau brun, de clair à brun rouge, comme un petit pain, au bord souvent plus pâle.\nDessous sans lames : une éponge de pores blancs, puis jaunâtres à vert olive, qui ne changent pas de couleur quand on les touche.\nPied ventru, pâle, couvert en haut d'un fin réseau blanc."
+      en: "Large brown cap, pale to reddish-brown, like a bread bun, often with a paler edge.\nNo gills underneath: a sponge of pores, white, then yellowish to olive-green, which do not change colour when touched.\nStout, pale stem covered at the top with a fine white net."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, scrub]
+      text:
+        fr: "Sous les hêtres, les bouleaux, les chênes, les pins et les épicéas, souvent en lisière et dans les clairières herbeuses ; dans le sud, aussi dans les maquis à cistes ; de l'été à l'automne."
+        en: "Under beeches, birches, oaks, pines and spruces, often at wood edges and in grassy clearings; in the south, also in rock-rose scrub; from summer to autumn."
+      sources:
+        - { title: "First Nature : Boletus edulis, Cep", url: "https://www.first-nature.com/fungi/boletus-edulis.php" }
+        - { title: "Woodland Trust : Penny bun (Boletus edulis)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/penny-bun" }
+    confusions:
+      - with: sp-000209
+        photo: 2
+        criterion:
+          fr: "Cèpe de Bordeaux : pores blancs, puis jaunâtres à vert olive ; fin réseau blanc en haut du pied.\nBolet amer : pores pâles qui deviennent rose saumon ; réseau brun foncé sur le pied.\nCe critère ne sépare que ces deux bolets, et d'autres bolets sont toxiques : seul un spécialiste peut confirmer l'identification."
+          en: "Penny bun: pores white, then yellowish to olive-green; fine white net at the top of the stem.\nBitter bolete: pale pores turning salmon-pink; dark brown net on the stem.\nThis only tells these two boletes apart, and other boletes are toxic: only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Tylopilus felleus, Bitter Bolete", url: "https://www.first-nature.com/fungi/tylopilus-felleus.php" }
+          - { title: "First Nature : Boletus edulis, Cep", url: "https://www.first-nature.com/fungi/boletus-edulis.php" }
+
+  - id: sp-000190
+    inat_taxon: 47392 # Coprinus comatus
+    photos: [{observation: 412823533, photo: 759685491}, {observation: 317999552, photo: 581617315}] # jeune chapeau hérissé (Angleterre), puis bord du chapeau qui noircit (pays de Galles) ; choisies pour montrer le jeune chapeau puis l'encre
+    names: { fr: "Coprin chevelu", en: "Shaggy ink cap" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Chapeau haut et cylindrique, blanc, hérissé de grosses écailles retroussées, comme une perruque.\nLames serrées, blanches, puis roses, qui noircissent et fondent en encre noire en partant du bord.\nPousse souvent en groupes dans l'herbe des bords de chemins et des pelouses."
+      en: "Tall, cylindrical white cap, bristling with large upturned scales, like a wig.\nCrowded gills, white, then pink, which blacken and melt into black ink starting from the edge.\nOften grows in groups in the grass of verges and lawns."
+    habitat:
+      milieus: [grassland, towns-gardens]
+      text:
+        fr: "Bords de routes et de chemins, pelouses, terrains remués et bois clairs, souvent en groupes, parfois en longues lignes ou en cercles ; du printemps à la fin de l'automne, surtout après la pluie."
+        en: "Road and path verges, lawns, disturbed ground and open woodland, often in groups, sometimes in long lines or rings; from spring to late autumn, especially after rain."
+      sources:
+        - { title: "First Nature : Coprinus comatus, Shaggy Inkcap", url: "https://www.first-nature.com/fungi/coprinus-comatus.php" }
+    confusions:
+      - with: sp-000207
+        criterion:
+          fr: "Coprin chevelu : chapeau blanc, haut et cylindrique, hérissé d'écailles ; dans l'herbe.\nCoprin noir d'encre (toxique) : chapeau gris à gris-brun, presque lisse, en cloche ; en touffes au pied des souches ou sur du bois enterré.\nLe coprin noir d'encre est toxique, surtout avec de l'alcool, même bu jusqu'à trois jours avant ou après : bouffées de chaleur, palpitations, vomissements. Seul un spécialiste peut confirmer l'identification."
+          en: "Shaggy ink cap: white, tall, cylindrical cap bristling with scales; in grass.\nCommon ink cap (toxic): grey to grey-brown cap, almost smooth, bell-shaped; in clusters at the foot of stumps or on buried wood.\nThe common ink cap is toxic, above all with alcohol, even drunk up to three days before or after: flushing, palpitations, vomiting. Only an expert can confirm an identification."
+        sources:
+          - { title: "First Nature : Coprinopsis atramentaria, Common Inkcap", url: "https://www.first-nature.com/fungi/coprinopsis-atramentaria.php" }
+          - { title: "Hôpitaux universitaires de Genève : Prise en charge d'une suspicion d'intoxication aux champignons", url: "https://www.hug.ch/sites/interhug/files/structures/medecine_de_premier_recours/RUG/rug_champignons.pdf" }
+
+  - id: sp-000191
+    inat_taxon: 48443 # Lycoperdon perlatum
+    photos: [{observation: 408688058, photo: 751297430}, {observation: 248592115, photo: 444217209}] # poire hérissée de pointes (Uccle), puis groupe percé au sommet (pays de Galles) ; les photos par défaut sont NC
+    names: { fr: "Vesse-de-loup perlée", en: "Common puffball" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Petite poire blanche à crème, de 4 à 9 cm de haut, sans lames ni chapeau, à base rétrécie.\nSurface couverte de petites pointes coniques qui tombent en laissant de fines cicatrices.\nÀ maturité, un trou s'ouvre au sommet et lâche un nuage de spores brunes quand on appuie dessus."
+      en: "Small white to cream pear, 4–9 cm tall, with no gills or cap, narrowed at the base.\nSurface covered in small conical spines that fall off, leaving faint scars.\nWhen ripe, a hole opens at the top and puffs out a cloud of brown spores when pressed."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, grassland]
+      text:
+        fr: "Sur le sol de tous les types de bois, dans la litière de feuilles, plus rarement dans les prairies et les dunes ; souvent en petits groupes, de l'été à l'automne."
+        en: "On the ground in all kinds of woodland, in leaf litter, less often in grassland and on dunes; often in small groups, from summer to autumn."
+      sources:
+        - { title: "First Nature : Lycoperdon perlatum, Common Puffball", url: "https://www.first-nature.com/fungi/lycoperdon-perlatum.php" }
+
+  - id: sp-000192
+    inat_taxon: 55899 # Laccaria amethystina
+    photos: [{observation: 31282678, photo: 48948126}, {observation: 102715967, photo: 171764209}] # tout violet (Danemark), puis lames espacées (Orsay) ; la 2e photo par défaut est sans licence
+    names: { fr: "Laccaire améthyste", en: "Amethyst deceiver" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Petit champignon entièrement violet améthyste quand il est humide : chapeau, lames et pied.\nEn séchant, le chapeau pâlit jusqu'au lilas grisâtre, voire presque blanc.\nLames épaisses et espacées ; pied mince et fibreux."
+      en: "Small mushroom, entirely amethyst-purple when moist: cap, gills and stem.\nAs it dries, the cap fades to greyish lilac, or even almost white.\nThick, widely spaced gills; slender, fibrous stem."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Dans la litière de feuilles de tous les types de bois, surtout sous les hêtres, aussi sous d'autres feuillus et des conifères ; de l'été à la fin de l'automne."
+        en: "In the leaf litter of all kinds of woodland, especially under beeches, also under other broadleaf trees and conifers; from summer to late autumn."
+      sources:
+        - { title: "First Nature : Laccaria amethystina, Amethyst Deceiver", url: "https://www.first-nature.com/fungi/laccaria-amethystina.php" }
+
+  # --- Sur le bois : consoles et autres -------------------------------------------------------
+
+  - id: sp-000193
+    inat_taxon: 54134 # Trametes versicolor
+    photos: [{observation: 58712461, photo: 93747336}, {observation: 325749218, photo: 589844762}] # bandes de couleurs (Angleterre), puis rosettes (Bavière) ; épinglées pour qu'elles ne changent pas
+    names: { fr: "Tramète versicolore", en: "Turkey tail" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Petites consoles minces et coriaces, en éventail, serrées en tuiles ou en rosettes sur le bois mort.\nDessus velouté, en bandes concentriques de couleurs variées (brun, gris, bleuté, noir…), au bord pâle.\nDessous blanc à crème, percé de pores minuscules."
+      en: "Small, thin, leathery brackets, fan-shaped, packed like roof tiles or in rosettes on dead wood.\nVelvety top in concentric bands of varied colours (brown, grey, bluish, black…), with a pale edge.\nWhite to cream underside pierced with tiny pores."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Sur le bois mort des feuillus, debout ou tombé (souches, troncs, branches), surtout hêtres et chênes, en forêt comme dans les parcs ; visible toute l'année, plus beau en automne et en hiver."
+        en: "On the dead wood of broadleaf trees, standing or fallen (stumps, trunks, branches), especially beech and oak, in woodland as well as in parks; visible all year, at its best in autumn and winter."
+      sources:
+        - { title: "First Nature : Trametes versicolor, Turkeytail", url: "https://www.first-nature.com/fungi/trametes-versicolor.php" }
+    confusions:
+      - with: sp-000210
+        criterion:
+          fr: "Tramète versicolore : dessus velouté en bandes de couleurs variées ; dessous blanc percé de pores.\nStérée hirsute : dessus poilu, jaune orangé à brun ; dessous lisse, jaune orangé, sans pores."
+          en: "Turkey tail: velvety top in bands of varied colours; white underside pierced with pores.\nHairy curtain crust: hairy top, orange-yellow to brown; smooth, orange-yellow underside with no pores."
+        sources:
+          - { title: "First Nature : Stereum hirsutum, Hairy Curtain Crust", url: "https://www.first-nature.com/fungi/stereum-hirsutum.php" }
+          - { title: "First Nature : Trametes versicolor, Turkeytail", url: "https://www.first-nature.com/fungi/trametes-versicolor.php" }
+
+  - id: sp-000194
+    inat_taxon: 127510 # Fomes fomentarius
+    photos: [{observation: 75166934, photo: 123485327}, {observation: 414197317, photo: 762458177}] # gros sabot à bourrelets (France), puis sur un bouleau (Russie) ; épinglées pour qu'elles ne changent pas
+    names: { fr: "Amadouvier", en: "Hoof fungus" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Grosse console dure, en forme de sabot de cheval, de 10 à 40 cm, fixée sur un tronc.\nDessus gris, marqué de bourrelets concentriques, avec une bande brunâtre vers le bord.\nDessous blanchâtre à gris, à pores très fins ; il s'épaissit d'une couche chaque année."
+      en: "Big, hard bracket shaped like a horse's hoof, 10–40 cm, attached to a trunk.\nGrey top marked with concentric ridges, with a brownish band towards the edge.\nWhitish to grey underside with very fine pores; it thickens by one layer each year."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Sur les feuillus, surtout les bouleaux, moins souvent les hêtres : il attaque l'arbre vivant puis continue de vivre sur le tronc mort ou tombé ; visible toute l'année."
+        en: "On broadleaf trees, mainly birch, less often beech: it attacks the living tree, then lives on in the dead or fallen trunk; visible all year."
+      sources:
+        - { title: "First Nature : Fomes fomentarius, Hoof Fungus", url: "https://www.first-nature.com/fungi/fomes-fomentarius.php" }
+
+  - id: sp-000195
+    inat_taxon: 775410 # Fomitopsis betulina
+    photos: [{observation: 137685912, photo: 235196602}, {observation: 70265418, photo: 114190704}] # console sur un bouleau, puis de profil (Pologne) ; la 1re photo par défaut est NC
+    names: { fr: "Polypore du bouleau", en: "Birch polypore" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Console arrondie, en forme de coussin ou de rein, de 10 à 25 cm, sur les bouleaux seulement.\nDessus lisse, gris-beige à brun clair ; bord épais et arrondi.\nDessous blanc, à pores très fins."
+      en: "Rounded bracket, cushion- or kidney-shaped, 10–25 cm, on birch only.\nSmooth top, greyish-beige to light brown; thick, rounded edge.\nWhite underside with very fine pores."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Presque uniquement sur les bouleaux morts ou mourants, souvent plusieurs consoles en escalier sur le même tronc ; visible toute l'année."
+        en: "Almost only on dead or dying birches, often several brackets stepped up the same trunk; visible all year."
+      sources:
+        - { title: "First Nature : Piptoporus betulinus, Birch Polypore", url: "https://www.first-nature.com/fungi/piptoporus-betulinus.php" }
+
+  - id: sp-000196
+    inat_taxon: 940028 # Cerioporus squamosus
+    photos: [{observation: 166077545, photo: 287559941}, {observation: 283991257, photo: 510334666}] # étages d'éventails écailleux sur un tronc (Russie), puis dessus et pores (Glasgow) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Polypore écailleux", en: "Dryad's saddle" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Grande console en éventail, de 10 à 60 cm, crème à jaune fauve, couverte d'écailles brunes disposées en cercles.\nCourt pied épais sur le côté, noir vers la base.\nDessous crème, à grands pores anguleux."
+      en: "Large fan-shaped bracket, 10–60 cm, cream to tawny-yellow, covered in brown scales arranged in circles.\nShort, thick stem at the side, black towards the base.\nCream underside with large, angular pores."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Sur les feuillus vivants, dont il attaque le bois, puis sur les troncs morts, en forêt comme dans les parcs et le long des rues ; du printemps à la fin de l'été."
+        en: "On living broadleaf trees, whose wood it attacks, then on dead trunks, in woodland as well as in parks and along streets; from spring to late summer."
+      sources:
+        - { title: "First Nature : Polyporus squamosus, Dryad's Saddle", url: "https://www.first-nature.com/fungi/polyporus-squamosus.php" }
+
+  - id: sp-000197
+    inat_taxon: 50813 # Auricularia auricula-judae
+    photos: [{observation: 102876974, photo: 172065137}, {observation: 196684646, photo: 346217364}] # oreilles sur une branche (Angleterre), puis grappe sur un tronc (Raismes) ; la 1re photo par défaut est NC
+    names: { fr: "Oreille-de-Judas", en: "Jelly ear" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Champignon brun rougeâtre, souple et gélatineux, en forme d'oreille ou de coupe.\nFace externe finement veloutée ; face interne lisse ou parcourue de plis comme des veines.\nPar temps sec, il durcit et se rétracte ; à la pluie, il regonfle."
+      en: "Reddish-brown, soft and jelly-like mushroom, shaped like an ear or a cup.\nOuter face finely velvety; inner face smooth or crossed by vein-like folds.\nIn dry weather it hardens and shrinks; in the rain it swells again."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest]
+      text:
+        fr: "En grappes sur les branches mortes ou mourantes, surtout de sureau noir, parfois d'autres feuillus (hêtre, érable, frêne), dans les lieux humides et ombragés ; toute l'année."
+        en: "In clusters on dead or dying branches, mainly of elder, sometimes of other broadleaf trees (beech, sycamore, ash), in damp, shady places; all year round."
+      sources:
+        - { title: "Woodland Trust : Jelly ear (Auricularia auricula-judae)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/jelly-ear" }
+        - { title: "First Nature : Auricularia auricula-judae, Jelly Ear", url: "https://www.first-nature.com/fungi/auricularia-auricula-judae.php" }
+
+  - id: sp-000198
+    inat_taxon: 54594 # Phallus impudicus
+    photos: [{observation: 102190919, photo: 170773464}, {observation: 175494341, photo: 305000112}] # tête vert olive sur pied blanc (Pologne), puis œuf qui s'ouvre dans la mousse (Angleterre) ; les photos par défaut sont NC ou sans licence
+    names: { fr: "Satyre puant", en: "Common stinkhorn" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Pied blanc, creux et spongieux, de 10 à 25 cm, qui sort d'un « œuf » blanc et mou à moitié enterré.\nTête en dé à coudre couverte d'une gelée vert olive gluante, qui attire les mouches.\nForte odeur de charogne, que l'on sent souvent avant de le voir."
+      en: "White, hollow, spongy stem, 10–25 cm, rising from a soft white 'egg' half buried in the ground.\nThimble-shaped head covered in a sticky olive-green slime that attracts flies.\nStrong smell of carrion, often noticed before the fungus is seen."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Dans tous les types de bois, surtout de conifères, et dans les jardins ; très commun dans presque toute l'Europe, de l'été à la fin de l'automne."
+        en: "In all kinds of woodland, especially conifer woods, and in gardens; very common across most of Europe, from summer to late autumn."
+      sources:
+        - { title: "Woodland Trust : Stinkhorn (Phallus impudicus)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/stinkhorn" }
+        - { title: "First Nature : Phallus impudicus, Stinkhorn", url: "https://www.first-nature.com/fungi/phallus-impudicus.php" }
+
+  - id: sp-000199
+    inat_taxon: 55267 # Xylaria hypoxylon
+    photos: [{observation: 252011535, photo: 451043040}, {observation: 253084469, photo: 453097802}] # bois de cerf noirs à bouts blancs (Bruxelles), puis sur un tronc (Angleterre) ; les photos par défaut sont NC
+    names: { fr: "Xylaire du bois", en: "Candlesnuff fungus" }
+    level: 1
+    region: europe
+    group: champignons
+    status: reviewed
+    note:
+      fr: "Petites tiges dures et aplaties de 3 à 8 cm, noires et veloutées à la base, souvent ramifiées comme des bois de cerf.\nBouts blancs et poudreux, comme une mèche de bougie qu'on vient de souffler.\nEn groupes sur les souches et les branches mortes, souvent à travers la mousse."
+      en: "Small, hard, flattened stalks 3–8 cm tall, black and velvety at the base, often branched like antlers.\nWhite, powdery tips, like a candle wick just blown out.\nIn groups on stumps and dead branches, often pushing through moss."
+    habitat:
+      milieus: [broadleaf-forest]
+      text:
+        fr: "Sur les souches pourrissantes et les branches tombées des feuillus, très rarement sur des souches de pin ; visible toute l'année."
+        en: "On rotting stumps and fallen branches of broadleaf trees, very rarely on pine stumps; visible all year."
+      sources:
+        - { title: "Woodland Trust : Candlesnuff fungus (Xylaria hypoxylon)", url: "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/candlesnuff-fungus" }
+        - { title: "First Nature : Xylaria hypoxylon, Candlesnuff Fungus", url: "https://www.first-nature.com/fungi/xylaria-hypoxylon.php" }

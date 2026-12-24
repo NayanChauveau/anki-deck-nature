@@ -154,3 +154,71 @@ species:
     photos: [{observation: 376135396, photo: 687697103}, {observation: 226299538, photo: 401324344}] # ailes ouvertes (Suisse), puis au repos (Bristol)
     names: { fr: "Écaille marbrée", en: "Scarlet tiger" }
     role: reference
+
+  # --- Champignons ---
+
+  - id: sp-000200
+    inat_taxon: 67661 # Amanita rubescens, sosie de l'amanite panthère (sp-000178)
+    photos: [{observation: 304920154, photo: 549735048}, {observation: 139251664, photo: 238138906}] # exemplaire entier, base rosée (Angleterre), puis anneau strié et pied taché de rose (Saxe-Anhalt) ; les photos par défaut sont NC
+    names: { fr: "Amanite rougissante", en: "Blusher" }
+    role: reference
+
+  - id: sp-000201
+    inat_taxon: 204588 # Amanita caesarea, sosie de l'amanite tue-mouches (sp-000179)
+    photos: [{observation: 61648645, photo: 98671400}, {observation: 14139654, photo: 20951731}] # chapeau orange, lames et pied jaunes, volve blanche (Italie), puis volve en sac (Turquie)
+    names: { fr: "Amanite des Césars", en: "Caesar's mushroom" }
+    role: reference
+
+  - id: sp-000202
+    inat_taxon: 58685 # Amanita virosa, sosie mortel du rosé des prés (sp-000186)
+    photos: [{observation: 148998204, photo: 256670398}, {observation: 192714228, photo: 338371641}] # tout blanc avec anneau (Écosse), puis pied pelucheux (Argonne) ; les photos par défaut sont NC
+    names: { fr: "Amanite vireuse", en: "Destroying angel" }
+    role: reference
+
+  - id: sp-000203
+    inat_taxon: 500053 # Cortinarius rubellus, sosie mortel de la girolle (sp-000188)
+    photos: [{observation: 91967384, photo: 152223143}, {observation: 302320468, photo: 544839462}] # chapeau à mamelon et pied chiné de jaune (Scanie), puis lames rouille (Holstein) ; les photos par défaut sont NC
+    names: { fr: "Cortinaire roux", en: "Deadly webcap" }
+    role: reference
+
+  - id: sp-000204
+    inat_taxon: 64021 # Omphalotus olearius, sosie toxique de la girolle (sp-000188)
+    photos: [{observation: 251900798, photo: 450819713}, {observation: 188514562, photo: 329968083}] # touffe et vraies lames (Séville), puis touffe sur une souche (Belgrade) ; les photos par défaut sont NC
+    names: { fr: "Clitocybe de l'olivier", en: "Jack-o'-lantern" }
+    role: reference
+
+  - id: sp-000205
+    inat_taxon: 153033 # Kuehneromyces mutabilis, sosie de la galère marginée (sp-000180) et de l'hypholome en touffe (sp-000183)
+    photos: [{observation: 33374991, photo: 52415061}, {observation: 305014224, photo: 549910819}] # touffe aux chapeaux à deux tons (Cheshire), puis pieds écailleux sous l'anneau (Suède)
+    names: { fr: "Pholiote changeante", en: "Sheathed woodtuft" }
+    role: reference
+
+  - id: sp-000206
+    inat_taxon: 58682 # Morchella esculenta, sosie de la fausse morille (sp-000181)
+    photos: [{observation: 249501694, photo: 446014878}, {observation: 222191284, photo: 393564196}] # chapeau alvéolé (Bulgarie), puis de profil (Bade-Wurtemberg) ; les photos par défaut sont NC
+    names: { fr: "Morille blonde", en: "Yellow morel" }
+    role: reference
+
+  - id: sp-000207
+    inat_taxon: 48521 # Coprinopsis atramentaria, sosie du coprin chevelu (sp-000190)
+    photos: [{observation: 408688207, photo: 751297716}, {observation: 59472744, photo: 95029296}] # chapeaux gris en cloche (Uccle), puis touffe (Cheshire)
+    names: { fr: "Coprin noir d'encre", en: "Common ink cap" }
+    role: reference
+
+  - id: sp-000208
+    inat_taxon: 58694 # Lepiota cristata, sosie toxique de la lépiote élevée (sp-000187)
+    photos: [{observation: 397199013, photo: 728479362}, {observation: 186863535, photo: 326653361}] # trois exemplaires, pieds fins (Wallonie), puis écailles du chapeau (Angleterre) ; la 1re photo par défaut est sans licence
+    names: { fr: "Lépiote crêtée", en: "Stinking dapperling" }
+    role: reference
+
+  - id: sp-000209
+    inat_taxon: 63489 # Tylopilus felleus, sosie du cèpe de Bordeaux (sp-000189)
+    photos: [{observation: 181248558, photo: 315856318}, {observation: 57808447, photo: 92241908}] # pied à réseau brun foncé (Allemagne), puis exemplaire entier (Finlande) ; la 1re photo par défaut est NC
+    names: { fr: "Bolet amer", en: "Bitter bolete" }
+    role: reference
+
+  - id: sp-000210
+    inat_taxon: 55501 # Stereum hirsutum, sosie de la tramète versicolore (sp-000193)
+    photos: [{observation: 331712958, photo: 601819229}, {observation: 67388752, photo: 108866392}] # étages orange sur une souche (Portugal), puis bords ondulés et dessous lisse (Bulgarie) ; la 1re photo par défaut est NC
+    names: { fr: "Stérée hirsute", en: "Hairy curtain crust" }
+    role: reference
