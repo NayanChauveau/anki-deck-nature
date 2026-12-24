@@ -76,12 +76,12 @@ species:
       fr: "Feuilles à 3 folioles ovales, souvent marquées d'un chevron blanchâtre.\nTêtes de fleurs rose pourpre, rondes, de 1,5 à 3 cm de large.\nTêtes presque sans pied, posées juste au-dessus des feuilles du haut."
       en: "Leaves of 3 oval leaflets, often marked with a whitish chevron.\nPinkish-purple flower heads, round, 1.5–3 cm across.\nHeads almost stalkless, sitting just above the topmost leaves."
     habitat:
-      milieus: [grassland, farmland, towns-gardens]
+      milieus: [grassland, farmland]
       text:
-        fr: "Prairies, pâturages, bords de chemins et toutes sortes de lieux herbeux, des campagnes aux parcs des villes."
-        en: "Meadows, pastures, path sides and all kinds of grassy places, from farmland to town parks."
+        fr: "Prairies, pâturages, prairies de fauche, bords de routes, friches et autres lieux herbeux ouverts."
+        en: "Meadows, pastures, hay meadows, roadsides, waste ground and other open grassy places."
       sources:
-        - { title: "The Wildlife Trusts : Red clover", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/red-clover" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Trifolium pratense", url: "https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/trifolium-pratense-l" }
         - { title: "Info Flora : Trifolium pratense L.", url: "https://www.infoflora.ch/fr/flore/trifolium-pratense.html" }
 
   - id: sp-000066
@@ -260,7 +260,7 @@ species:
         en: "Cereal fields, field margins and roadsides, disturbed and waste ground."
       sources:
         - { title: "Info Flora : Papaver rhoeas L.", url: "https://www.infoflora.ch/fr/flore/papaver-rhoeas.html" }
-        - { title: "The Wildlife Trusts : Common poppy", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/common-poppy" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Papaver rhoeas", url: "https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/papaver-rhoeas-l" }
 
   - id: sp-000075
     inat_taxon: 55819 # Primula veris
@@ -438,7 +438,7 @@ species:
         en: "Open woods, woodland edges, hedgerows and lush, damp meadows, up into the mountains."
       sources:
         - { title: "Info Flora : Silene dioica (L.) Clairv.", url: "https://www.infoflora.ch/fr/flore/silene-dioica.html" }
-        - { title: "The Wildlife Trusts : Red campion", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/red-campion" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Silene dioica", url: "https://bsbi.org/learn/resources/species-accounts/silene-dioica" }
 
   - id: sp-000082
     inat_taxon: 56057 # Leucanthemum vulgare
@@ -458,7 +458,7 @@ species:
         en: "Hay meadows, pastures, banks, road verges and waste ground, from the lowlands up to the subalpine belt."
       sources:
         - { title: "Info Flora : Leucanthemum vulgare Lam.", url: "https://www.infoflora.ch/fr/flore/leucanthemum-vulgare.html" }
-        - { title: "The Wildlife Trusts : Oxeye daisy", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/oxeye-daisy" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Leucanthemum vulgare", url: "https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/leucanthemum-vulgare-lam" }
     confusions:
       - with: sp-000003
         photo: 2 # marguerite : haute tige feuillée
@@ -484,7 +484,7 @@ species:
         en: "Felled areas, clearings and open woods on acid soil; also heaths, coastal cliffs, banks and road verges."
       sources:
         - { title: "Info Flora : Digitalis purpurea L.", url: "https://www.infoflora.ch/fr/flore/digitalis-purpurea.html" }
-        - { title: "The Wildlife Trusts : Foxglove", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/foxglove" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Digitalis purpurea", url: "https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/digitalis-purpurea-l" }
     toxicity:
       parts:
         fr: "Toute la plante, surtout les feuilles ; aussi les fleurs et les graines."
@@ -497,7 +497,7 @@ species:
       sources:
         - { title: "BfR (Institut fédéral allemand d'évaluation des risques) : Common Foxglove", url: "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/common-foxglove/" }
         - { title: "ASPCA Animal Poison Control : Foxglove", url: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/foxglove" }
-        - { title: "The Wildlife Trusts : Foxglove", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/foxglove" }
+        - { title: "BSBI (Botanical Society of Britain & Ireland) : Digitalis purpurea", url: "https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/digitalis-purpurea-l" }
 
   - id: sp-000084
     inat_taxon: 48229 # Ranunculus repens
