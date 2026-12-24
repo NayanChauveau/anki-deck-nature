@@ -26,7 +26,7 @@ taxa:
     wikidata: Q165145
     gbif: 2878688
     taxref: 116759
-    europe_observations: 69030
+    europe_observations: 69031
     countries:
       al:
         observations: 25
@@ -113,7 +113,7 @@ taxa:
         observations: 86
         introduced: false
       ua:
-        observations: 9459
+        observations: 9460
         introduced: false
   sp-000002:
     inat_id: 13094
@@ -140,7 +140,7 @@ taxa:
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
-    europe_observations: 167172
+    europe_observations: 167173
     countries:
       ad:
         observations: 68
@@ -746,7 +746,7 @@ taxa:
     wikidata: Q156944
     gbif: 3189870
     taxref: 79783
-    europe_observations: 65958
+    europe_observations: 65960
     countries:
       at:
         observations: 4871
@@ -779,7 +779,7 @@ taxa:
         observations: 24
         introduced: true
       es:
-        observations: 1439
+        observations: 1440
         introduced: false
       fr:
         observations: 4347
@@ -2070,7 +2070,7 @@ taxa:
     wikidata: Q26325
     gbif: 2684709
     taxref: 104397
-    europe_observations: 34967
+    europe_observations: 34965
     countries:
       ad:
         observations: 56
@@ -2169,7 +2169,7 @@ taxa:
         observations: 334
         introduced: false
       ua:
-        observations: 902
+        observations: 900
         introduced: false
   sp-000020:
     inat_id: 54491
@@ -2916,7 +2916,7 @@ taxa:
     wikidata: Q192190
     gbif: 5414222
     taxref: 103514
-    europe_observations: 44476
+    europe_observations: 44477
     countries:
       at:
         observations: 522
@@ -3294,7 +3294,7 @@ taxa:
     wikidata: Q25348
     gbif: 9761484
     taxref: 1966
-    europe_observations: 301515
+    europe_observations: 301517
     countries:
       ad:
         observations: 33
@@ -3351,7 +3351,7 @@ taxa:
         observations: 82
         introduced: false
       fr:
-        observations: 17515
+        observations: 17516
         introduced: false
       gb:
         observations: 42790
@@ -3620,7 +3620,7 @@ taxa:
     wikidata: Q14683
     gbif: 5231190
     taxref: 4525
-    europe_observations: 145374
+    europe_observations: 145378
     countries:
       ad:
         observations: 76
@@ -3677,7 +3677,7 @@ taxa:
         observations: 14757
         introduced: false
       gb:
-        observations: 18872
+        observations: 18875
         introduced: false
       gi:
         observations: 58
@@ -3749,7 +3749,7 @@ taxa:
         observations: 336
         introduced: false
       ua:
-        observations: 2778
+        observations: 2779
         introduced: false
       xk:
         observations: 25
@@ -3943,7 +3943,7 @@ taxa:
     wikidata: Q25273
     gbif: 9797180
     taxref: 2506
-    europe_observations: 185223
+    europe_observations: 185225
     countries:
       al:
         observations: 150
@@ -4100,7 +4100,7 @@ taxa:
     wikidata: Q25634
     gbif: 6065824
     taxref: 530157
-    europe_observations: 157651
+    europe_observations: 157663
     countries:
       al:
         observations: 214
@@ -4115,7 +4115,7 @@ taxa:
         observations: 25
         introduced: false
       be:
-        observations: 1931
+        observations: 1938
         introduced: false
       bg:
         observations: 175
@@ -4199,7 +4199,7 @@ taxa:
         observations: 72
         introduced: false
       nl:
-        observations: 5156
+        observations: 5158
         introduced: false
       'no':
         observations: 1258
@@ -4252,7 +4252,7 @@ taxa:
     wikidata: Q25485
     gbif: 9705453
     taxref: 3764
-    europe_observations: 202666
+    europe_observations: 202667
     countries:
       ad:
         observations: 26
@@ -4403,7 +4403,7 @@ taxa:
     wikidata: Q25383
     gbif: 2494422
     taxref: 4564
-    europe_observations: 163803
+    europe_observations: 163805
     countries:
       ad:
         observations: 120
@@ -4457,7 +4457,7 @@ taxa:
         observations: 15677
         introduced: false
       gb:
-        observations: 17766
+        observations: 17768
         introduced: false
       gr:
         observations: 1385
@@ -4704,7 +4704,7 @@ taxa:
     wikidata: Q26490
     gbif: 9616058
     taxref: 2669
-    europe_observations: 105994
+    europe_observations: 105996
     countries:
       ad:
         observations: 57
@@ -4722,7 +4722,7 @@ taxa:
         observations: 1155
         introduced: false
       bg:
-        observations: 217
+        observations: 218
         introduced: false
       by:
         observations: 320
@@ -4797,7 +4797,7 @@ taxa:
         observations: 28
         introduced: false
       nl:
-        observations: 2093
+        observations: 2094
         introduced: false
       'no':
         observations: 226
@@ -5358,7 +5358,7 @@ taxa:
     wikidata: Q25418
     gbif: 2494686
     taxref: 4583
-    europe_observations: 99985
+    europe_observations: 99986
     countries:
       ad:
         observations: 24
@@ -5509,7 +5509,7 @@ taxa:
     wikidata: Q25402
     gbif: 2498343
     taxref: 2706
-    europe_observations: 134296
+    europe_observations: 134297
     countries:
       al:
         observations: 44
@@ -5527,7 +5527,7 @@ taxa:
         observations: 1672
         introduced: false
       bg:
-        observations: 249
+        observations: 250
         introduced: false
       by:
         observations: 1122
@@ -5645,7 +5645,7 @@ taxa:
     wikidata: Q25376
     gbif: 2474377
     taxref: 3070
-    europe_observations: 132517
+    europe_observations: 132519
     countries:
       al:
         observations: 79
@@ -5786,7 +5786,7 @@ taxa:
     wikidata: Q54696
     gbif: 2495696
     taxref: 3429
-    europe_observations: 70026
+    europe_observations: 70027
     countries:
       ad:
         observations: 22
@@ -5849,7 +5849,7 @@ taxa:
         observations: 478
         introduced: false
       it:
-        observations: 6644
+        observations: 6645
         introduced: false
       lt:
         observations: 229
@@ -6196,7 +6196,7 @@ taxa:
     wikidata: Q25429
     gbif: 9515886
     taxref: 3696
-    europe_observations: 74676
+    europe_observations: 74677
     countries:
       al:
         observations: 255
@@ -6337,7 +6337,7 @@ taxa:
     wikidata: Q26209
     gbif: 2477968
     taxref: 3611
-    europe_observations: 124573
+    europe_observations: 124574
     countries:
       am:
         observations: 47
@@ -6361,7 +6361,7 @@ taxa:
         observations: 1456
         introduced: false
       cz:
-        observations: 3350
+        observations: 3351
         introduced: false
       de:
         observations: 17406
@@ -6698,7 +6698,7 @@ taxa:
     wikidata: Q25968
     gbif: 5231198
     taxref: 4532
-    europe_observations: 77996
+    europe_observations: 77997
     countries:
       am:
         observations: 90
@@ -6797,7 +6797,7 @@ taxa:
         observations: 262
         introduced: false
       ua:
-        observations: 2660
+        observations: 2661
         introduced: false
   sp-000056:
     inat_id: 5325
@@ -6945,7 +6945,7 @@ taxa:
     wikidata: Q25386
     gbif: 2482513
     taxref: 4501
-    europe_observations: 50527
+    europe_observations: 50531
     countries:
       am:
         observations: 56
@@ -6996,7 +6996,7 @@ taxa:
         observations: 465
         introduced: false
       ie:
-        observations: 4104
+        observations: 4105
         introduced: false
       im:
         observations: 80
@@ -7066,7 +7066,7 @@ taxa:
     wikidata: Q18847
     gbif: 5228199
     taxref: 3059
-    europe_observations: 95501
+    europe_observations: 95502
     countries:
       al:
         observations: 79
@@ -7081,7 +7081,7 @@ taxa:
         observations: 1845
         introduced: false
       bg:
-        observations: 211
+        observations: 212
         introduced: false
       by:
         observations: 185
@@ -7333,7 +7333,7 @@ taxa:
     wikidata: Q25354
     gbif: 5229493
     taxref: 4466
-    europe_observations: 87542
+    europe_observations: 87545
     countries:
       ad:
         observations: 44
@@ -7354,7 +7354,7 @@ taxa:
         observations: 988
         introduced: false
       bg:
-        observations: 701
+        observations: 702
         introduced: false
       by:
         observations: 550
@@ -7444,7 +7444,7 @@ taxa:
         observations: 252
         introduced: false
       ua:
-        observations: 2306
+        observations: 2307
         introduced: false
       xk:
         observations: 38
@@ -7474,7 +7474,7 @@ taxa:
     wikidata: Q42326
     gbif: 2495414
     taxref: 3420
-    europe_observations: 4499
+    europe_observations: 4498
     countries:
       ad:
         observations: 0
@@ -7799,7 +7799,7 @@ taxa:
     wikidata: Q157408
     gbif: 8208358
     taxref: 113893
-    europe_observations: 87757
+    europe_observations: 87758
     countries:
       al:
         observations: 40
@@ -7808,7 +7808,7 @@ taxa:
         observations: 34
         introduced: false
       at:
-        observations: 4672
+        observations: 4673
         introduced: false
       ax:
         observations: 64
@@ -8386,7 +8386,7 @@ taxa:
     wikidata: Q155909
     gbif: 5361816
     taxref: 128268
-    europe_observations: 142599
+    europe_observations: 142600
     countries:
       al:
         observations: 26
@@ -8528,7 +8528,7 @@ taxa:
     wikidata: Q111346
     gbif: 2928390
     taxref: 92302
-    europe_observations: 60455
+    europe_observations: 60456
     countries:
       al:
         observations: 52
@@ -8621,7 +8621,7 @@ taxa:
         observations: 33
         introduced: false
       nl:
-        observations: 512
+        observations: 514
         introduced: false
       'no':
         observations: 43
@@ -8808,11 +8808,11 @@ taxa:
       ext: jpg
       license: cc-by-sa
       attribution: (c) Ole Husby, some rights reserved (CC BY-SA)
-    - id: 632701749
+    - id: 11452555
       ext: jpg
-      license: cc0
-      attribution: no rights reserved
-      observation: 347041416
+      license: cc-by
+      attribution: (c) Michael Ellis, some rights reserved (CC BY)
+      observation: 8572451
     wikidata: Q26302
     gbif: 3149879
     taxref: 128042
@@ -8954,7 +8954,7 @@ taxa:
     wikidata: Q2544599
     gbif: 5392252
     taxref: 91169
-    europe_observations: 68942
+    europe_observations: 68943
     countries:
       al:
         observations: 88
@@ -9038,7 +9038,7 @@ taxa:
         observations: 60
         introduced: false
       nl:
-        observations: 995
+        observations: 996
         introduced: false
       'no':
         observations: 54
@@ -9235,7 +9235,7 @@ taxa:
     wikidata: Q25408
     gbif: 3120060
     taxref: 79908
-    europe_observations: 98483
+    europe_observations: 98482
     countries:
       ad:
         observations: 29
@@ -9283,7 +9283,7 @@ taxa:
         observations: 4988
         introduced: false
       gb:
-        observations: 25243
+        observations: 25242
         introduced: false
       gg:
         observations: 20
@@ -10364,7 +10364,7 @@ taxa:
     wikidata: Q27164
     gbif: 5400982
     taxref: 105817
-    europe_observations: 34529
+    europe_observations: 34530
     countries:
       at:
         observations: 489
@@ -10418,7 +10418,7 @@ taxa:
         observations: 87
         introduced: false
       nl:
-        observations: 202
+        observations: 203
         introduced: false
       'no':
         observations: 497
@@ -11615,11 +11615,11 @@ taxa:
       license: cc-by
       attribution: (c) Alexis Tinker-Tsavalas, some rights reserved (CC BY), uploaded
         by Alexis Tinker-Tsavalas
-    - id: 15438896
-      ext: png
+    - id: 118417722
+      ext: jpeg
       license: cc-by
-      attribution: (c) Grete Pasch, some rights reserved (CC BY)
-      observation: 10968039
+      attribution: (c) Patrick Hacker, some rights reserved (CC BY)
+      observation: 72617743
     wikidata: Q26838
     gbif: 7952072
     taxref: 61678
@@ -11651,6 +11651,9 @@ taxa:
         introduced: false
       ee:
         observations: 53
+        introduced: false
+      es:
+        observations: 0
         introduced: false
       fi:
         observations: 2303
@@ -11719,11 +11722,11 @@ taxa:
       fr: Cerf élaphe
       en: Red deer
     photos:
-    - id: 582010792
+    - id: 750565904
       ext: jpg
       license: cc-by
-      attribution: (c) Frank Sengpiel, some rights reserved (CC BY)
-      observation: 321792336
+      attribution: (c) Gabriele Vaudano, some rights reserved (CC BY)
+      observation: 408329903
     - id: 575955642
       ext: jpg
       license: cc-by-sa
@@ -12087,6 +12090,9 @@ taxa:
       de:
         observations: 1781
         introduced: false
+      ee:
+        observations: 0
+        introduced: false
       es:
         observations: 3805
         introduced: false
@@ -12168,6 +12174,9 @@ taxa:
     taxref: 60015
     europe_observations: 41633
     countries:
+      at:
+        observations: 0
+        introduced: false
       ax:
         observations: 22
         introduced: false
@@ -12247,10 +12256,11 @@ taxa:
       fr: Castor d'Europe
       en: Eurasian beaver
     photos:
-    - id: 120665558
+    - id: 118590581
       ext: jpg
       license: cc0
-      attribution: no rights reserved, uploaded by Nicolás Tamargo
+      attribution: no rights reserved
+      observation: 72709528
     - id: 356624125
       ext: jpg
       license: cc-by
@@ -12400,6 +12410,9 @@ taxa:
       ie:
         observations: 110
         introduced: false
+      it:
+        observations: 0
+        introduced: false
       nl:
         observations: 28
         introduced: false
@@ -12445,11 +12458,11 @@ taxa:
       license: cc-by
       attribution: (c) nevwright, some rights reserved (CC BY)
       observation: 27774693
-    - id: 60067274
+    - id: 437328404
       ext: jpeg
-      license: cc-by
-      attribution: (c) Christoph Moning, some rights reserved (CC BY)
-      observation: 37840983
+      license: cc-by-sa
+      attribution: (c) Grzegorz Grzejszczak, some rights reserved (CC BY-SA)
+      observation: 245112472
     wikidata: Q26046
     gbif: 5218878
     taxref: 60658
@@ -12540,11 +12553,11 @@ taxa:
       fr: Daim
       en: Fallow deer
     photos:
-    - id: 143741
-      ext: jpg
-      license: cc0
-      attribution: no rights reserved
-      observation: 98728
+    - id: 27153075
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Millie Basden, some rights reserved (CC BY)
+      observation: 17795812
     - id: 267646589
       ext: jpg
       license: cc-by
@@ -12646,6 +12659,12 @@ taxa:
       be:
         observations: 30
         introduced: false
+      bg:
+        observations: 0
+        introduced: false
+      by:
+        observations: 0
+        introduced: false
       ch:
         observations: 47
         introduced: false
@@ -12657,6 +12676,9 @@ taxa:
         introduced: false
       dk:
         observations: 126
+        introduced: false
+      ee:
+        observations: 0
         introduced: false
       es:
         observations: 216
@@ -12673,6 +12695,9 @@ taxa:
       gr:
         observations: 43
         introduced: false
+      hr:
+        observations: 0
+        introduced: false
       hu:
         observations: 30
         introduced: false
@@ -12685,8 +12710,14 @@ taxa:
       lu:
         observations: 40
         introduced: false
+      lv:
+        observations: 0
+        introduced: false
       nl:
         observations: 55
+        introduced: false
+      'no':
+        observations: 0
         introduced: false
       pl:
         observations: 91
@@ -12696,6 +12727,15 @@ taxa:
         introduced: false
       ro:
         observations: 35
+        introduced: false
+      rs:
+        observations: 0
+        introduced: false
+      se:
+        observations: 0
+        introduced: false
+      si:
+        observations: 0
         introduced: false
       sk:
         observations: 23
@@ -12788,16 +12828,16 @@ taxa:
       fr: Phoque gris
       en: Grey seal
     photos:
-    - id: 27179788
-      ext: jpeg
+    - id: 521138637
+      ext: jpg
       license: cc-by
-      attribution: (c) Dean Hester, some rights reserved (CC BY), uploaded by Dean
-        Hester
-    - id: 83153847
-      ext: jpeg
+      attribution: (c) Huey, some rights reserved (CC BY)
+      observation: 289730688
+    - id: 563837965
+      ext: jpg
       license: cc-by
-      attribution: (c) Kevin Lynch, some rights reserved (CC BY)
-      observation: 52313525
+      attribution: (c) franktl, some rights reserved (CC BY)
+      observation: 312302545
     wikidata: Q27370
     gbif: 2434806
     taxref: 60776
@@ -12811,6 +12851,9 @@ taxa:
         introduced: false
       dk:
         observations: 166
+        introduced: false
+      ee:
+        observations: 0
         introduced: false
       fi:
         observations: 77
@@ -12867,11 +12910,11 @@ taxa:
       fr: Lapin de garenne
       en: Rabbit
     photos:
-    - id: 137362674
+    - id: 748929928
       ext: jpg
       license: cc-by
-      attribution: (c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis
-        Lours
+      attribution: (c) Vi Murphy, some rights reserved (CC BY)
+      observation: 407532323
     - id: 529217699
       ext: jpg
       license: cc-by-sa
@@ -12881,11 +12924,20 @@ taxa:
     taxref: 61714
     europe_observations: 31986
     countries:
+      at:
+        observations: 0
+        introduced: true
       be:
         observations: 488
         introduced: true
+      cz:
+        observations: 0
+        introduced: true
       de:
         observations: 3480
+        introduced: true
+      dk:
+        observations: 0
         introduced: true
       es:
         observations: 8477
@@ -12898,6 +12950,9 @@ taxa:
         introduced: false
       gb:
         observations: 11623
+        introduced: true
+      hu:
+        observations: 0
         introduced: true
       ie:
         observations: 433
@@ -12916,6 +12971,9 @@ taxa:
         introduced: true
       nl:
         observations: 808
+        introduced: true
+      pl:
+        observations: 0
         introduced: true
       pt:
         observations: 1686
@@ -12960,6 +13018,9 @@ taxa:
       ch:
         observations: 1882
         introduced: false
+      de:
+        observations: 0
+        introduced: false
       es:
         observations: 991
         introduced: true
@@ -12971,6 +13032,9 @@ taxa:
         introduced: false
       li:
         observations: 38
+        introduced: false
+      pl:
+        observations: 0
         introduced: false
       ro:
         observations: 41
@@ -13007,8 +13071,14 @@ taxa:
     taxref: 61119
     europe_observations: 12185
     countries:
+      al:
+        observations: 0
+        introduced: false
       at:
         observations: 2008
+        introduced: false
+      ba:
+        observations: 0
         introduced: false
       bg:
         observations: 22
@@ -13022,11 +13092,29 @@ taxa:
       fr:
         observations: 2713
         introduced: false
+      gr:
+        observations: 0
+        introduced: false
+      hr:
+        observations: 0
+        introduced: false
       it:
         observations: 4840
         introduced: false
       me:
         observations: 26
+        introduced: false
+      mk:
+        observations: 0
+        introduced: false
+      pl:
+        observations: 0
+        introduced: false
+      ro:
+        observations: 0
+        introduced: false
+      rs:
+        observations: 0
         introduced: false
       si:
         observations: 192
@@ -13122,6 +13210,9 @@ taxa:
         introduced: false
       ch:
         observations: 1342
+        introduced: false
+      de:
+        observations: 0
         introduced: false
       fr:
         observations: 2881
@@ -13347,16 +13438,16 @@ taxa:
       fr: Phoque veau-marin
       en: Harbour seal
     photos:
-    - id: 7517869
-      ext: png
-      license: cc-by-sa
-      attribution: (c) David Badke, some rights reserved (CC BY-SA)
-      observation: 6009752
-    - id: 412227485
-      ext: jpeg
+    - id: 443859384
+      ext: jpg
       license: cc-by
-      attribution: (c) coasterbloom, some rights reserved (CC BY)
-      observation: 232057932
+      attribution: (c) Alexis Lours, some rights reserved (CC BY)
+      observation: 248415309
+    - id: 437220
+      ext: jpg
+      license: cc-by
+      attribution: (c) Brian Gratwicke, some rights reserved (CC BY)
+      observation: 350804
     wikidata: Q26913
     gbif: 2434793
     taxref: 60811
@@ -13408,16 +13499,11 @@ taxa:
       fr: Rat musqué
       en: Muskrat
     photos:
-    - id: 27994600
-      ext: jpg
+    - id: 227304029
+      ext: jpeg
       license: cc-by
-      attribution: (c) Owen Strickland, some rights reserved (CC BY), uploaded by
-        Owen Strickland
-    - id: 147844114
-      ext: jpg
-      license: cc-by
-      attribution: (c) Katie Gipson, some rights reserved (CC BY)
-      observation: 89522805
+      attribution: (c) Arne Fahrenholz, some rights reserved (CC BY)
+      observation: 133444053
     wikidata: Q26283
     gbif: 5219858
     taxref: 61448

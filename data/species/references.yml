@@ -73,10 +73,12 @@ species:
 
   - id: sp-000115
     inat_taxon: 41708 # Phoca vitulina, sosie de Halichoerus grypus
+    photos: [{observation: 248415309, photo: 443859384}, {observation: 350804, photo: 437220}] # phoques veaux-marins d'Europe (Calais, Islande), tête et narines visibles ; la photo par défaut montrait la sous-espèce du Pacifique
     names: { en: "Harbour seal" }
     role: reference
 
   - id: sp-000116
     inat_taxon: 45763 # Ondatra zibethicus, sosie de Myocastor coypus
+    photos: [{observation: 133444053, photo: 227304029}] # queue visible ; la photo par défaut ne montrait ni la queue ni la taille
     names: { en: "Muskrat" }
     role: reference
