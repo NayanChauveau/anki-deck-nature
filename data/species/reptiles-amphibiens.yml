@@ -8,7 +8,7 @@ species:
     level: 1
     region: europe
     group: reptiles-amphibiens
-    status: draft # toxicité en attente de la validation de Nayan
+    status: reviewed
     note:
       fr: "Gros crapaud brun, parfois roussâtre, massif et court sur pattes ; sa peau couverte de verrues a l'air sèche.\nDerrière chaque œil, une grosse glande allongée en relief.\nIris doré ou cuivré, pupille en fente horizontale."
       en: "Big brown toad, sometimes reddish, heavy and short-legged; its warty skin looks dry.\nBehind each eye, a large raised, elongated gland.\nGolden or copper iris, pupil a horizontal slit."
@@ -57,7 +57,7 @@ species:
     level: 1
     region: europe
     group: reptiles-amphibiens
-    status: draft # toxicité en attente de la validation de Nayan
+    status: reviewed
     note:
       fr: "Crapaud clair, presque blanc ou gris pâle, marbré de plaques vertes aux bords nets.\nPeau couverte de verrues, parsemée de petites verrues rouges surtout chez la femelle.\nYeux jaune vif à verts ; le chant du mâle est un trille long et aigu."
       en: "Pale toad, almost white or light grey, marbled with sharp-edged green blotches.\nSkin covered in warts, with small red ones scattered over it, especially on females.\nBright yellow to green eyes; the male's call is a long, high trill."
@@ -159,7 +159,7 @@ species:
     level: 1
     region: europe
     group: reptiles-amphibiens
-    status: draft # toxicité en attente de la validation de Nayan
+    status: reviewed
     note:
       fr: "Gros amphibien à queue d'environ 20 cm, d'un noir brillant éclaboussé de grandes taches jaunes.\nTaches dispersées, ou alignées en deux bandes sur le dos selon les régions.\nElle sort surtout la nuit, par temps humide ou pluvieux."
       en: "Large tailed amphibian about 20 cm long, shiny black splashed with big yellow patches.\nPatches scattered, or lined up in two bands along the back depending on the region.\nIt comes out mostly at night, in damp or rainy weather."
@@ -512,7 +512,7 @@ species:
     level: 1
     region: europe
     group: reptiles-amphibiens
-    status: draft # toxicité en attente de la validation de Nayan
+    status: reviewed
     note:
       fr: "Serpent court et trapu (50 à 60 cm), au zigzag sombre continu le long du dos et à une rangée de taches sur chaque flanc.\nMâle gris clair à dessin noir contrasté, femelle brune à dessin brun foncé ; certains individus sont entièrement noirs.\nPupille verticale, en fente ; museau arrondi, non retroussé."
       en: "Short, stocky snake (50 to 60 cm) with a continuous dark zigzag along the back and a row of spots on each flank.\nMales pale grey with a bold black pattern, females brown with a dark brown pattern; some are all black.\nVertical, slit-shaped pupil; rounded snout, not upturned."
@@ -554,7 +554,7 @@ species:
     level: 1
     region: europe
     group: reptiles-amphibiens
-    status: draft # toxicité en attente de la validation de Nayan
+    status: reviewed
     note:
       fr: "Vipère trapue, rarement plus de 70 cm, dont le bout du museau se relève légèrement.\nFond très variable (gris, beige, jaunâtre, rouge brique) sous un dessin sombre lui aussi variable ; en montagne, souvent toute noire.\nPupille en fente verticale ; sur le dessus de la tête, en général seulement de petites écailles."
       en: "Stocky viper, rarely over 70 cm, whose snout tip turns up slightly.\nVery variable ground colour (grey, beige, yellowish, brick red) under a dark pattern that varies too; in the mountains, often all black.\nVertical slit pupil; on top of the head, usually only small scales."
