@@ -190,9 +190,6 @@ taxa:
       fi:
         observations: 1547
         introduced: false
-      fo:
-        observations: 39
-        introduced: false
       fr:
         observations: 17434
         introduced: false
@@ -5187,9 +5184,6 @@ taxa:
       pt:
         observations: 2472
         introduced: false
-      sk:
-        observations: 96
-        introduced: false
   sp-000044:
     inat_id: 891696
     name: Pica pica
@@ -5832,9 +5826,6 @@ taxa:
         introduced: false
       es:
         observations: 12019
-        introduced: false
-      fo:
-        observations: 30
         introduced: false
       fr:
         observations: 7729
@@ -7471,11 +7462,12 @@ taxa:
       fr: Pigeon biset
       en: Rock Dove
     photos:
+    - id: 224460960
+      ext: jpeg
+      license: cc-by
+      attribution: (c) koha1, some rights reserved (CC BY)
+      observation: 131859556
     - id: 466776975
-      ext: jpg
-      license: cc-by-sa
-      attribution: (c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)
-    - id: 466776981
       ext: jpg
       license: cc-by-sa
       attribution: (c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)
@@ -7484,20 +7476,56 @@ taxa:
     taxref: 3420
     europe_observations: 4498
     countries:
+      ad:
+        observations: 0
+        introduced: false
+      al:
+        observations: 0
+        introduced: false
       am:
         observations: 33
         introduced: false
       at:
         observations: 47
         introduced: true
+      ax:
+        observations: 0
+        introduced: false
+      ba:
+        observations: 0
+        introduced: false
+      be:
+        observations: 0
+        introduced: true
+      bg:
+        observations: 0
+        introduced: false
+      by:
+        observations: 0
+        introduced: false
+      ch:
+        observations: 0
+        introduced: false
       cy:
         observations: 49
         introduced: false
       cz:
         observations: 20
         introduced: false
+      de:
+        observations: 0
+        introduced: true
+      dk:
+        observations: 0
+        introduced: false
+      ee:
+        observations: 0
+        introduced: true
       es:
         observations: 1400
+        introduced: false
+      fi:
+        observations: 0
         introduced: false
       fo:
         observations: 22
@@ -7508,20 +7536,65 @@ taxa:
       gb:
         observations: 305
         introduced: false
+      gg:
+        observations: 0
+        introduced: false
+      gi:
+        observations: 0
+        introduced: false
       gr:
         observations: 113
         introduced: false
       hr:
         observations: 95
         introduced: false
+      hu:
+        observations: 0
+        introduced: false
       ie:
         observations: 56
+        introduced: false
+      im:
+        observations: 0
         introduced: false
       is:
         observations: 59
         introduced: false
       it:
         observations: 361
+        introduced: false
+      je:
+        observations: 0
+        introduced: false
+      li:
+        observations: 0
+        introduced: false
+      lt:
+        observations: 0
+        introduced: false
+      lu:
+        observations: 0
+        introduced: false
+      lv:
+        observations: 0
+        introduced: false
+      mc:
+        observations: 0
+        introduced: false
+      md:
+        observations: 0
+        introduced: false
+      me:
+        observations: 0
+        introduced: false
+      mk:
+        observations: 0
+        introduced: false
+      mt:
+        observations: 0
+        introduced: false
+      nl:
+        observations: 0
         introduced: false
       'no':
         observations: 20
@@ -7532,11 +7605,32 @@ taxa:
       pt:
         observations: 328
         introduced: false
+      ro:
+        observations: 0
+        introduced: false
       rs:
         observations: 44
         introduced: false
+      se:
+        observations: 0
+        introduced: false
+      si:
+        observations: 0
+        introduced: false
+      sk:
+        observations: 0
+        introduced: false
+      sm:
+        observations: 0
+        introduced: false
       ua:
         observations: 214
+        introduced: false
+      va:
+        observations: 0
+        introduced: false
+      xk:
+        observations: 0
         introduced: false
   sp-000062:
     inat_id: 64705

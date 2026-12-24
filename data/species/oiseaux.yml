@@ -1,6 +1,7 @@
 species:
   - id: sp-000002
     inat_taxon: 13094 # Erithacus rubecula
+    countries: {exclude: [fo]} # aux Féroé, le rougegorge n'est que de passage (erratique), il n'y niche pas
     level: 1
     region: europe
     group: oiseaux
@@ -241,6 +242,7 @@ species:
 
   - id: sp-000043
     inat_taxon: 204496 # Corvus corone
+    countries: {exclude: [sk]} # la Slovaquie est dans l'aire de la Corneille mantelée ; la Corneille noire n'y est qu'occasionnelle
     photos: [{observation: 10445658, photo: 14518648}, {observation: 263296471, photo: 472982598}] # photos d'observations : oiseau posé ; les photos par défaut étaient des silhouettes en vol
     level: 1
     region: europe
@@ -340,6 +342,7 @@ species:
 
   - id: sp-000048
     inat_taxon: 2969 # Streptopelia decaocto
+    countries: {exclude: [fo]} # aux Féroé, la tourterelle turque n'est qu'occasionnelle
     native_in: [de] # iNaturalist la marque introduite en Allemagne ; elle s'y est installée seule au XXe siècle
     names: { en: "Eurasian Collared Dove" }
     level: 1
@@ -522,7 +525,8 @@ species:
 
   - id: sp-000061
     inat_taxon: 3017 # Columba livia (espèce ; iNaturalist y range aussi les pigeons des villes)
-    photos: [466776975, 466776981]
+    photos: [{observation: 131859556, photo: 224460960}, 466776975] # pigeon des villes (Allemagne), puis la forme sauvage
+    countries: {include: ["ad", "al", "am", "at", "ax", "ba", "be", "bg", "by", "ch", "cy", "cz", "de", "dk", "ee", "es", "fi", "fo", "fr", "gb", "gg", "gi", "gr", "hr", "hu", "ie", "im", "is", "it", "je", "li", "lt", "lu", "lv", "mc", "md", "me", "mk", "mt", "nl", "no", "pl", "pt", "ro", "rs", "se", "si", "sk", "sm", "ua", "va", "xk"]} # le pigeon des villes niche dans tous les pays d'Europe (sauf le Svalbard) ; iNaturalist classe souvent ses observations comme captives, d'où une liste calculée très incomplète
     level: 1
     region: europe
     group: oiseaux
