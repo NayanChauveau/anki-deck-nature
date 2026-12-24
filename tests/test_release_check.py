@@ -330,7 +330,7 @@ def test_species_absent_from_the_catalog_stop_the_run_before_any_call():
     assert stub.heads == []
 
 
-def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked():
+def test_taxref_outage_is_a_warning_and_the_species_still_counts():
     class Flaky(StubTransport):
         def get_json(self, url, params=None, headers=None, retries=None):
             if "taxref" in url:
@@ -345,9 +345,18 @@ def test_taxref_failure_is_check_failed_and_the_other_species_are_still_checked(
         catalog.taxa[ROBUR] = taxon.model_copy(update={"taxref": 42})
 
     report = run(stub, mutate=with_taxref)
-    assert sorted(kinds(report)) == ["check-failed", "source-offline"]
-    assert report.checked == {"species": 0, "photos": 1, "sources": 1}
-    assert "check-failed" in BLOCKING
+    assert sorted(kinds(report)) == ["source-offline", "taxref-unreachable"]
+    assert [p.kind for p in report.blocking()] == ["source-offline"]
+    assert report.checked == {"species": 1, "photos": 1, "sources": 1}
+    assert "taxref-unreachable" in WARNING
+
+
+def test_source_refusing_robots_is_a_warning():
+    stub = StubTransport()
+    stub.statuses[OK_URL] = 403
+    stub.get_statuses[OK_URL] = 403
+    report = run(stub)
+    assert kinds(report) == ["source-forbidden"] and report.blocking() == []
 
 
 def test_failed_taxa_batch_marks_each_of_its_species_and_the_report_is_written(tmp_path):

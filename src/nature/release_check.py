@@ -32,7 +32,18 @@ BLOCKING = frozenset(
 )
 # taxref-missing : l'id TAXREF donné par Wikidata n'existe plus (404) ; le nom français vient
 # alors d'iNaturalist. À corriger dans Wikidata ou par un `names.fr` dans la fiche.
-WARNING = frozenset({"countries-changed", "french-name-differs", "taxref-missing"})
+# taxref-unreachable : l'API TAXREF ne répond pas (elle refuse par exemple les machines de la CI
+# GitHub) ; seul le nom français n'est pas recontrôlé, il reste celui du catalogue.
+# source-forbidden : le site refuse les robots (403) ; la page peut exister, à vérifier à la main.
+WARNING = frozenset(
+    {
+        "countries-changed",
+        "french-name-differs",
+        "taxref-missing",
+        "taxref-unreachable",
+        "source-forbidden",
+    }
+)
 HEAD_REFUSED = (403, 405)
 SOURCES_PER_LINE = 10
 
@@ -218,8 +229,7 @@ def release_check(
             problems.append(Problem(s.id, "taxref-missing", str(missing)))
             continue
         except NetworkError as error:
-            problems.append(_failed(s.id, error))
-            failed.add(s.id)
+            problems.append(Problem(s.id, "taxref-unreachable", str(error)))
             continue
         if name and name != old.names.get("fr"):
             problems.append(Problem(s.id, "french-name-differs", f"{old.names.get('fr')} → {name}"))
@@ -232,7 +242,9 @@ def release_check(
             problems.append(_failed(species_id, error))
         else:
             sources_checked += 1
-            if not 200 <= status < 400:
+            if status == 403:
+                problems.append(Problem(species_id, "source-forbidden", f"{url} → 403"))
+            elif not 200 <= status < 400:
                 problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
         if number % SOURCES_PER_LINE == 0 or number == len(urls):
             progress(f"sources {number}/{len(urls)}…")
