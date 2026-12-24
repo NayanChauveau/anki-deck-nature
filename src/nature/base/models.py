@@ -10,6 +10,7 @@ HABITATS = (
     "broadleaf-forest",
     "conifer-forest",
     "hedges-edges",
+    "scrub",
     "grassland",
     "farmland",
     "wetland",

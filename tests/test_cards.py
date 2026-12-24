@@ -1,6 +1,7 @@
 from datetime import date
 
 from nature.base.models import (
+    HABITATS,
     Base,
     Catalog,
     Confusion,
@@ -165,6 +166,17 @@ def test_habitat_card():
     assert card.answer == "forêt de feuillus · haies et lisières"
     assert card.details == ("En forêt.",)
     assert "https://example.org/a" in card.sources
+
+
+def test_every_habitat_has_a_label_in_both_languages_and_scrub_reads_well():
+    for lang, texts in TEXTS.items():
+        assert {f"milieu.{h}" for h in HABITATS} <= set(texts), lang
+    expected = {"fr": "garrigues, maquis et landes", "en": "scrub, maquis and heath"}
+    for lang, label in expected.items():
+        base, cat = make(
+            [sp(1, habitat=Habitat(milieus=["scrub"], text=txt("a", "b"), sources=SOURCE))]
+        )
+        assert by_kind(generate(base, cat, lang), "habitat")[0].answer == label
 
 
 def test_danger_only_when_approved_and_pending_drops_species():
