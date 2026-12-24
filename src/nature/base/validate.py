@@ -135,8 +135,17 @@ def _confusions(base: Base, s: Species) -> list[Issue]:
     return issues
 
 
+def _family_names_missing(base: Base, s: Species, taxon: Taxon) -> bool:
+    """The family card of a kept species needs a name in both languages."""
+    if s.role != "deck" or s.status != "reviewed" or not taxon.family:
+        return False
+    editorial = base.families.get(taxon.family)
+    return not editorial and not all(taxon.family_names.get(lang) for lang in ("fr", "en"))
+
+
 def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
     issues: list[Issue] = []
+    asked: set[str] = set()
     for s in base.species:
         taxon = catalog.taxa.get(s.id)
         if taxon is None:
@@ -146,6 +155,9 @@ def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
             issues.append(Issue(s.id, f"le rang doit être « species », pas « {taxon.rank} »"))
         if s.role == "deck" and s.status == "reviewed" and not taxon.photos:
             issues.append(Issue(s.id, "aucune photo utilisable"))
+        if _family_names_missing(base, s, taxon) and taxon.family not in asked:
+            asked.add(taxon.family)
+            issues.append(Issue(s.id, f"ajouter {taxon.family} à data/families.yml (fr et en)"))
         issues += _drift(s, taxon)
     return issues
 

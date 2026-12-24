@@ -5,6 +5,7 @@ from nature.base.models import (
     Catalog,
     Confusion,
     Country,
+    FamilyNames,
     Group,
     Habitat,
     Level,
@@ -240,7 +241,7 @@ def _taxon(photos: int, inat_id: int = 1001, rank: str = "species", names=None) 
         name="Genus species",
         rank=rank,
         family="Familia",
-        family_names={},
+        family_names={"fr": "famille", "en": "family"},
         order="Ordo",
         names=names or {},
         photos=[Photo(id=i, ext="jpg", license="cc0", attribution="x") for i in range(photos)],
@@ -378,3 +379,28 @@ def test_catalog_marking_a_native_country_as_introduced_is_stale():
     catalog = _catalog(**{"sp-000001": taxon})
     assert validate(_france_base(native_in=["fr"]), catalog) == [Issue("sp-000001", STALE)]
     assert validate(make_base(species=[robur()]), catalog) == []
+
+
+def test_family_without_names_says_what_to_add_once_per_family():
+    nameless = _taxon(1).model_copy(update={"family_names": {"en": "family"}})
+    species = [robur(status="reviewed"), robur(status="reviewed", id="sp-000002", inat_taxon=2)]
+    catalog = _catalog(**{"sp-000001": nameless, "sp-000002": nameless})
+    issues = [i for i in validate(make_base(species=species), catalog) if "families" in i.message]
+    assert issues == [Issue("sp-000001", "ajouter Familia à data/families.yml (fr et en)")]
+
+
+def test_family_named_by_the_editorial_file_or_by_inat_in_both_languages_is_fine():
+    nameless = _taxon(1).model_copy(update={"family_names": {}})
+    base = make_base(species=[robur(status="reviewed")])
+    catalog = _catalog(**{"sp-000001": nameless})
+    assert len(validate(base, catalog)) == 1
+    editorial = base.model_copy(
+        update={"families": {"Familia": FamilyNames(fr="Familiacées", en="familia family")}}
+    )
+    assert validate(editorial, catalog) == []
+    assert validate(base, _catalog(**{"sp-000001": _taxon(1)})) == []
+
+
+def test_family_names_are_not_required_for_drafts():
+    nameless = _taxon(1).model_copy(update={"family_names": {}})
+    assert validate(make_base(), _catalog(**{"sp-000001": nameless})) == []
