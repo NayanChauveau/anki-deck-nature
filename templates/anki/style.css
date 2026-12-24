@@ -1,19 +1,77 @@
+/* Nature — style des cartes. Clair par défaut, sombre avec le mode nuit d'Anki. */
 .card {
-  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
-  background: #f4f6f1;
-  color: #22281f;
-  text-align: center;
+  --bg: #f6f7f2; --ink: #1f271c; --muted: #66705f; --faint: #98a092;
+  --accent: #2f6b35; --accent-soft: #e3ecdc; --line: #dde3d5; --danger: #b3261e;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg); color: var(--ink);
+  text-align: center; font-size: 17px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
-.nightMode.card, .night_mode .card { background: #1b1f19; color: #e6eadf; }
-.nt-card { max-width: 800px; margin: 0 auto; padding: 12px; }
-h1 { font-size: 22px; font-weight: 600; margin: 4px 0 12px; }
+.nightMode.card, .night_mode .card, .nightMode .card {
+  --bg: #171b16; --ink: #e8ece3; --muted: #a3ad9b; --faint: #737c6c;
+  --accent: #93d49a; --accent-soft: #24301f; --line: #2c3429; --danger: #ff8a80;
+}
+.nt-card { max-width: 680px; margin: 0 auto; padding: 14px 16px; }
+
+/* Question */
+.prompt { font-size: 21px; font-weight: 600; letter-spacing: -.01em; margin: 6px 0 14px; }
 .photos img, .details img {
-  max-width: 100%; max-height: 55vh; object-fit: contain; border-radius: 6px;
+  display: block; margin: 0 auto; max-width: 100%; max-height: 52vh;
+  object-fit: contain; border-radius: 12px; box-shadow: 0 1px 6px rgba(0,0,0,.12);
 }
 .photos .two { display: flex; gap: 10px; justify-content: center; align-items: center; }
-.photos .two img { max-width: calc(50% - 5px); max-height: 45vh; }
-.answer { font-size: 26px; font-weight: 600; margin: 16px 0 8px; color: #2f6b2f; }
-.nightMode .answer, .night_mode .answer { color: #8fd08f; }
-.details { font-size: 17px; line-height: 1.55; }
-.small { font-size: 12px; opacity: .7; margin-top: 10px; line-height: 1.5; }
-.small a { color: inherit; word-break: break-all; }
+.photos .two img { max-width: calc(50% - 5px); max-height: 42vh; margin: 0; }
+
+/* Réponse */
+#answer { border: 0; border-top: 1px solid var(--line); margin: 18px auto 6px; max-width: 680px; }
+.answer { margin: 10px 0 4px; }
+.a { font-size: 27px; font-weight: 700; letter-spacing: -.01em; color: var(--accent); }
+.a-recognize, .a-pair, .a-habitat { font-size: 19px; font-weight: 600; }
+.a-family { font-size: 22px; }
+.a-habitat::first-letter { text-transform: uppercase; }
+.a-pair { display: flex; gap: 10px; }
+.a-pair span { flex: 1; }
+.a-pair span:first-child { text-align: left; }
+.a-pair span:last-child { text-align: right; }
+.a-danger { font-size: 15px; font-weight: 500; color: var(--muted); }
+.a-danger .sev {
+  display: inline-block; padding: 3px 14px; border-radius: 999px; margin-bottom: 6px;
+  background: var(--danger); color: var(--bg); font-size: 20px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .04em;
+}
+
+.taxo { color: var(--muted); font-size: 16px; margin: 2px 0 12px; }
+.taxo .latin { font-style: italic; }
+.taxo .dot { margin: 0 .5em; color: var(--faint); }
+
+.details { margin-top: 6px; }
+.details p { margin: 8px auto; max-width: 560px; }
+.details img { margin-top: 10px; }
+
+.traits {
+  list-style: none; padding: 10px 14px; margin: 10px auto; max-width: 540px;
+  text-align: left; background: var(--accent-soft); border-radius: 10px;
+}
+.a .traits { font-size: 17px; font-weight: 400; color: var(--ink); letter-spacing: 0; }
+.traits li { position: relative; padding-left: 18px; margin: 5px 0; }
+.traits li::before {
+  content: ""; position: absolute; left: 3px; top: .62em;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+}
+
+.parts { border-left: 3px solid var(--danger); padding-left: 10px; }
+.answer:has(.a-danger) + .details p { text-align: left; }
+.where, .also { font-size: 11.5px; color: var(--muted); line-height: 1.45; max-width: 560px; }
+
+/* Crédits et sources */
+.meta {
+  margin: 16px auto 0; padding-top: 8px; max-width: 560px;
+  border-top: 1px solid var(--line); font-size: 11px; color: var(--faint); line-height: 1.5;
+}
+.meta a { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.meta div + div { margin-top: 2px; }
+
+@media (max-width: 480px) {
+  .card { font-size: 16px; }
+  .a { font-size: 24px; }
+}

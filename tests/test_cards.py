@@ -119,11 +119,11 @@ def test_identify_card():
     assert card.answer == "Nom1"
     assert card.images == ("https://inaturalist-open-data.s3.amazonaws.com/photos/10/medium.jpg",)
     assert card.details == (
-        "Latinus 1",
-        "Fagaceae",
-        "Écorce lisse.",
-        "Feuille ovale.",
-        "Pays : France",
+        "latin:Latinus 1",
+        "family:Fagaceae",
+        "trait:Écorce lisse.",
+        "trait:Feuille ovale.",
+        "where:Pays : France",
     )
     assert card.credits == ("(c) Auteur1 · CC-BY · https://www.inaturalist.org/photos/10",)
     assert card.sources == ("https://www.inaturalist.org/taxa/1",)
@@ -136,7 +136,7 @@ def test_family_card_lists_other_deck_species():
     assert card.id == "family::sp-000001"
     assert card.prompt == "Nom1 : de quelle famille ?"
     assert card.answer == "Fagaceae (Hêtres)"  # libellé iNaturalist, majuscule initiale
-    assert card.details == ("Nom2", "Nom3")
+    assert card.details == ("also:Dans le deck, même famille : Nom2, Nom3",)
 
 
 def test_family_unknown_omits_card_and_tag():
@@ -190,7 +190,7 @@ def test_danger_only_when_approved_and_pending_drops_species():
     assert [c.id for c in danger] == ["danger::sp-000001"]
     assert danger[0].prompt == "Nom1 : quel danger, et pour qui ?"
     assert danger[0].answer == "mortel — pour : humains, chiens"
-    assert danger[0].details == ("Baies.", "Très dangereuse.")
+    assert danger[0].details == ("parts:Parties en cause : Baies.", "Très dangereuse.")
     assert "toxic" in danger[0].tags
     ids = {c.id.split("::")[1] for c in cards if c.kind != "pair"}
     assert ids == {"sp-000001", "sp-000002"}  # sp-3 pending: whole species absent
@@ -206,7 +206,7 @@ def test_pair_cited_both_sides_gives_one_card():
     card = pairs[0]
     assert card.id == "pair::sp-000001--sp-000002"
     assert card.prompt == "Nom1 ou Nom2 : qui est qui ?"
-    assert card.answer == "À gauche : Nom1. À droite : Nom2."
+    assert card.answer == "← Nom1\nNom2 →"
     assert card.details == ("Critère A.",)
     assert len(card.images) == 2 and "/10/" in card.images[0] and "/20/" in card.images[1]
     assert len(card.credits) == 2
@@ -240,7 +240,7 @@ def test_no_vernacular_name_uses_latin():
     cards = generate(base, cat, "fr")
     identify = by_kind(cards, "identify")[0]
     assert identify.answer == "Latinus 1"
-    assert "Latinus 1" not in identify.details
+    assert "latin:Latinus 1" not in identify.details
     assert by_kind(cards, "habitat")[0].prompt == "Latinus 1 : quel est son habitat ?"
 
 
@@ -267,7 +267,7 @@ def test_tags_countries_and_introduced():
         "id::identify::sp-000001",
     } <= set(card.tags)
     assert "country::be" not in card.tags
-    assert card.details[-2:] == ("Countries: France", "Introduced in: Belgium")
+    assert card.details[-2:] == ("where:Countries: France", "where:Introduced in: Belgium")
 
 
 def test_order_by_level_group_species_kind():
@@ -347,7 +347,7 @@ def test_vernacular_names_get_a_capital_first_letter_but_latin_names_never_chang
 def test_country_unknown_to_the_regions_shows_its_code():
     unknown = taxon(1, countries={"zz": Presence(observations=50, introduced=False)})
     base, cat = make([sp(1)], {"sp-000001": unknown})
-    assert by_kind(generate(base, cat, "fr"), "identify")[0].details[-1] == "Pays : ZZ"
+    assert by_kind(generate(base, cat, "fr"), "identify")[0].details[-1] == "where:Pays : ZZ"
 
 
 def test_french_prompts_carry_no_gendered_pronoun():
@@ -363,7 +363,7 @@ def test_country_names_are_sorted_ignoring_accents():
     many = taxon(1, countries={c: present for c in ("fr", "im", "be", "ax")})
     base, cat = make([sp(1)], {"sp-000001": many})
     card = by_kind(generate(base, cat, "fr"), "identify")[0]
-    assert card.details[-1] == "Pays : Åland, Belgique, France, Île de Man"
+    assert card.details[-1] == "where:Pays : Åland, Belgique, France, Île de Man"
 
 
 def two_photos(n: int) -> list[Photo]:
@@ -390,7 +390,7 @@ def test_family_others_exclude_draft_and_pending_species():
     base, cat = make([sp(1), draft, pending, sp(4)])
     card = by_kind(generate(base, cat, "fr"), "family")[0]
     assert card.id == "family::sp-000001"
-    assert card.details == ("Nom4",)
+    assert card.details == ("also:Dans le deck, même famille : Nom4",)
 
 
 def pair_between(level_a: int, level_b: int):

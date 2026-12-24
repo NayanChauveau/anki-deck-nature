@@ -7,6 +7,7 @@ import re
 import shutil
 from hashlib import sha256
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import genanki
 
@@ -54,17 +55,91 @@ def _esc(text: str) -> str:
     return html.escape(text)
 
 
-def _link(url: str) -> str:
-    return f'<a href="{html.escape(url, quote=True)}">{_esc(url)}</a>'
-
-
 def _img(url: str, alt: str) -> str:
     return f'<img src="{html.escape(url, quote=True)}" alt="{alt}">'
 
 
+def _host(url: str) -> str:
+    host = urlsplit(url).hostname or url
+    return host.removeprefix("www.")
+
+
+def _link(url: str, label: str | None = None) -> str:
+    return f'<a href="{html.escape(url, quote=True)}">{_esc(label or url)}</a>'
+
+
 def _credit(credit: str) -> str:
+    """« auteur · LICENCE · lien » : le texte reste lisible, le lien porte sur « photo »."""
     head, sep, url = credit.rpartition(" · ")
-    return f"{_esc(head)}{sep}{_link(url)}" if sep else _esc(credit)
+    if not sep:
+        return _esc(credit)
+    return f"{_link(url, '📷')} {_esc(head)}"
+
+
+def _source(url: str) -> str:
+    return _link(url, _host(url))
+
+
+# Rôle d'une ligne de détails (préfixe posé par cards.py) -> classe CSS du bloc.
+_BLOCKS = {"latin": "latin", "family": "family", "where": "where", "parts": "parts", "also": "also"}
+
+
+_DOT = '<span class="dot">·</span>'
+
+
+def _details(lines: tuple[str, ...]) -> str:
+    """Lignes de détails -> blocs HTML : nom latin et famille sur une ligne, critères en liste,
+    pays en petit. Tout texte est échappé."""
+    out: list[str] = []
+    taxo: list[str] = []
+    traits: list[str] = []
+
+    def flush() -> None:
+        if taxo:
+            out.append(f'<div class="taxo">{_DOT.join(taxo)}</div>')
+            taxo.clear()
+        if traits:
+            out.append(f'<ul class="traits">{"".join(traits)}</ul>')
+            traits.clear()
+
+    for line in lines:
+        role, sep, value = line.partition(":")
+        if not sep or role not in (*_BLOCKS, "trait", "img"):
+            role, value = "text", line
+        if role in ("latin", "family"):
+            taxo.append(f'<span class="{role}">{_esc(value)}</span>')
+            continue
+        if role == "trait":
+            traits.append(f"<li>{_esc(value)}</li>")
+            continue
+        flush()
+        if role == "img":
+            out.append(_img(value, ""))
+        elif role == "text":
+            out.append(f"<p>{_esc(value)}</p>")
+        elif role == "parts" and ":" in value:
+            label, _, text = value.partition(":")
+            out.append(f'<p class="parts"><b>{_esc(label)}:</b>{_esc(text)}</p>')
+        else:
+            out.append(f'<p class="{_BLOCKS[role]}">{_esc(value)}</p>')
+    flush()
+    return "".join(out)
+
+
+def _answer(card: Card) -> str:
+    lines = [x for x in card.answer.split("\n") if x]
+    if card.kind == "danger" and " — " in card.answer:
+        severity, _, targets = card.answer.partition(" — ")
+        sev = f'<span class="sev">{_esc(severity)}</span>'
+        body = f'{sev}<div class="targets">{_esc(targets)}</div>'
+    elif card.kind == "pair" and len(lines) == 2:
+        body = "".join(f"<span>{_esc(x)}</span>" for x in lines)
+    elif len(lines) > 1:
+        items = "".join(f"<li>{_esc(x)}</li>" for x in lines)
+        body = f'<ul class="traits">{items}</ul>'
+    else:
+        body = _esc(card.answer)
+    return f'<div class="a a-{card.kind}">{body}</div>'
 
 
 def fields(card: Card) -> list[str]:
@@ -73,15 +148,14 @@ def fields(card: Card) -> list[str]:
     pictures = "".join(_img(url, alt) for url in card.images)
     if len(card.images) == 2:
         pictures = f'<div class="two">{pictures}</div>'
-    lines = [_img(line[4:], "") if line.startswith("img:") else _esc(line) for line in card.details]
     return [
         card.id,
         _esc(card.prompt),
         pictures,
-        _esc(card.answer).replace("\n", "<br>"),
-        "<br>".join(lines),
-        "<br>".join(_credit(c) for c in card.credits),
-        "<br>".join(_link(u) for u in card.sources),
+        _answer(card),
+        _details(card.details),
+        " · ".join(_credit(c) for c in card.credits),
+        " · ".join(_source(u) for u in card.sources),
     ]
 
 
