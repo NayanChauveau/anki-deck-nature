@@ -59,3 +59,24 @@ species:
     photos: [{observation: 11156875, photo: 15792076}, {observation: 160101157, photo: 276641975}] # fleurs en étages ; la 2e photo par défaut montrait des canettes
     names: { en: "White dead-nettle" }
     role: reference
+
+  - id: sp-000113
+    inat_taxon: 41800 # Martes foina, sosie de Martes martes
+    names: { en: "Stone marten" }
+    role: reference
+
+  - id: sp-000114
+    inat_taxon: 41808 # Mustela erminea, sosie de Mustela nivalis
+    photos: [{observation: 314407938, photo: 567868927}, 114544303] # pelage d'été (bout de queue noir, ligne nette), puis hermine blanche d'hiver
+    names: { en: "Stoat" }
+    role: reference
+
+  - id: sp-000115
+    inat_taxon: 41708 # Phoca vitulina, sosie de Halichoerus grypus
+    names: { en: "Harbour seal" }
+    role: reference
+
+  - id: sp-000116
+    inat_taxon: 45763 # Ondatra zibethicus, sosie de Myocastor coypus
+    names: { en: "Muskrat" }
+    role: reference

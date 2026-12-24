@@ -26,7 +26,7 @@ taxa:
     wikidata: Q165145
     gbif: 2878688
     taxref: 116759
-    europe_observations: 69028
+    europe_observations: 69030
     countries:
       al:
         observations: 25
@@ -50,7 +50,7 @@ taxa:
         observations: 941
         introduced: false
       de:
-        observations: 3800
+        observations: 3801
         introduced: false
       dk:
         observations: 948
@@ -140,7 +140,7 @@ taxa:
     wikidata: Q25334
     gbif: 2492462
     taxref: 4001
-    europe_observations: 167170
+    europe_observations: 167172
     countries:
       ad:
         observations: 68
@@ -242,7 +242,7 @@ taxa:
         observations: 75
         introduced: false
       nl:
-        observations: 3219
+        observations: 3221
         introduced: false
       'no':
         observations: 1057
@@ -630,13 +630,13 @@ taxa:
     wikidata: Q26745
     gbif: 3189846
     taxref: 79779
-    europe_observations: 66690
+    europe_observations: 66691
     countries:
       am:
         observations: 20
         introduced: false
       at:
-        observations: 2830
+        observations: 2831
         introduced: false
       ba:
         observations: 33
@@ -746,7 +746,7 @@ taxa:
     wikidata: Q156944
     gbif: 3189870
     taxref: 79783
-    europe_observations: 65957
+    europe_observations: 65958
     countries:
       at:
         observations: 4871
@@ -779,7 +779,7 @@ taxa:
         observations: 24
         introduced: true
       es:
-        observations: 1438
+        observations: 1439
         introduced: false
       fr:
         observations: 4347
@@ -797,7 +797,7 @@ taxa:
         observations: 289
         introduced: false
       ie:
-        observations: 934
+        observations: 935
         introduced: true
       im:
         observations: 24
@@ -1088,13 +1088,13 @@ taxa:
     wikidata: Q146149
     gbif: 2882316
     taxref: 97947
-    europe_observations: 66568
+    europe_observations: 66569
     countries:
       al:
         observations: 51
         introduced: false
       at:
-        observations: 4536
+        observations: 4537
         introduced: false
       ba:
         observations: 232
@@ -1320,7 +1320,7 @@ taxa:
     wikidata: Q156895
     gbif: 5331916
     taxref: 85903
-    europe_observations: 32974
+    europe_observations: 32975
     countries:
       at:
         observations: 1183
@@ -1353,7 +1353,7 @@ taxa:
         observations: 563
         introduced: false
       gb:
-        observations: 3398
+        observations: 3399
         introduced: false
       hr:
         observations: 141
@@ -1427,10 +1427,10 @@ taxa:
     wikidata: Q156904
     gbif: 2876213
     taxref: 81569
-    europe_observations: 39948
+    europe_observations: 39950
     countries:
       at:
-        observations: 1855
+        observations: 1857
         introduced: false
       ba:
         observations: 32
@@ -1748,7 +1748,7 @@ taxa:
     wikidata: Q146198
     gbif: 3012167
     taxref: 124308
-    europe_observations: 69477
+    europe_observations: 69480
     countries:
       ad:
         observations: 29
@@ -1793,7 +1793,7 @@ taxa:
         observations: 1792
         introduced: false
       gb:
-        observations: 11726
+        observations: 11727
         introduced: false
       ie:
         observations: 632
@@ -1866,7 +1866,7 @@ taxa:
     wikidata: Q133128
     gbif: 5285637
     taxref: 113703
-    europe_observations: 64944
+    europe_observations: 64946
     countries:
       ad:
         observations: 20
@@ -1908,7 +1908,7 @@ taxa:
         observations: 3432
         introduced: false
       gb:
-        observations: 2644
+        observations: 2646
         introduced: false
       hu:
         observations: 179
@@ -2195,7 +2195,7 @@ taxa:
     wikidata: Q124969
     gbif: 2875979
     taxref: 92606
-    europe_observations: 71189
+    europe_observations: 71191
     countries:
       ad:
         observations: 21
@@ -2255,7 +2255,7 @@ taxa:
         observations: 506
         introduced: false
       it:
-        observations: 3026
+        observations: 3027
         introduced: false
       lt:
         observations: 859
@@ -2317,13 +2317,13 @@ taxa:
     wikidata: Q161511
     gbif: 9220780
     taxref: 92876
-    europe_observations: 49436
+    europe_observations: 49437
     countries:
       al:
         observations: 32
         introduced: false
       at:
-        observations: 2566
+        observations: 2567
         introduced: false
       ba:
         observations: 61
@@ -2426,7 +2426,7 @@ taxa:
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
-    europe_observations: 42138
+    europe_observations: 42139
     countries:
       at:
         observations: 2039
@@ -2441,7 +2441,7 @@ taxa:
         observations: 43
         introduced: false
       ch:
-        observations: 614
+        observations: 615
         introduced: false
       cz:
         observations: 1044
@@ -2664,7 +2664,7 @@ taxa:
     wikidata: Q26354
     gbif: 8351737
     taxref: 100787
-    europe_observations: 66238
+    europe_observations: 66239
     countries:
       al:
         observations: 74
@@ -2673,7 +2673,7 @@ taxa:
         observations: 40
         introduced: false
       at:
-        observations: 5558
+        observations: 5559
         introduced: false
       ba:
         observations: 166
@@ -2916,7 +2916,7 @@ taxa:
     wikidata: Q192190
     gbif: 5414222
     taxref: 103514
-    europe_observations: 44473
+    europe_observations: 44476
     countries:
       at:
         observations: 522
@@ -2961,7 +2961,7 @@ taxa:
         observations: 331
         introduced: false
       nl:
-        observations: 1224
+        observations: 1227
         introduced: false
       'no':
         observations: 335
@@ -3176,13 +3176,13 @@ taxa:
     wikidata: Q218155
     gbif: 2879098
     taxref: 116704
-    europe_observations: 14862
+    europe_observations: 14863
     countries:
       es:
         observations: 2394
         introduced: false
       fr:
-        observations: 3776
+        observations: 3777
         introduced: false
       gb:
         observations: 4101
@@ -3294,7 +3294,7 @@ taxa:
     wikidata: Q25348
     gbif: 9761484
     taxref: 1966
-    europe_observations: 301507
+    europe_observations: 301515
     countries:
       ad:
         observations: 33
@@ -3943,7 +3943,7 @@ taxa:
     wikidata: Q25273
     gbif: 9797180
     taxref: 2506
-    europe_observations: 185222
+    europe_observations: 185223
     countries:
       al:
         observations: 150
@@ -4009,7 +4009,7 @@ taxa:
         observations: 938
         introduced: false
       ie:
-        observations: 3114
+        observations: 3115
         introduced: false
       im:
         observations: 72
@@ -4100,7 +4100,7 @@ taxa:
     wikidata: Q25634
     gbif: 6065824
     taxref: 530157
-    europe_observations: 157650
+    europe_observations: 157651
     countries:
       al:
         observations: 214
@@ -4145,7 +4145,7 @@ taxa:
         observations: 8165
         introduced: false
       fi:
-        observations: 2200
+        observations: 2201
         introduced: false
       fr:
         observations: 14281
@@ -4199,7 +4199,7 @@ taxa:
         observations: 72
         introduced: false
       nl:
-        observations: 5155
+        observations: 5156
         introduced: false
       'no':
         observations: 1258
@@ -4252,7 +4252,7 @@ taxa:
     wikidata: Q25485
     gbif: 9705453
     taxref: 3764
-    europe_observations: 202652
+    europe_observations: 202666
     countries:
       ad:
         observations: 26
@@ -4279,16 +4279,16 @@ taxa:
         observations: 803
         introduced: false
       ch:
-        observations: 3598
+        observations: 3599
         introduced: false
       cy:
         observations: 142
         introduced: false
       cz:
-        observations: 4223
+        observations: 4225
         introduced: false
       de:
-        observations: 22817
+        observations: 22818
         introduced: false
       dk:
         observations: 2169
@@ -4312,10 +4312,10 @@ taxa:
         observations: 851
         introduced: false
       hr:
-        observations: 716
+        observations: 717
         introduced: false
       hu:
-        observations: 2398
+        observations: 2401
         introduced: false
       ie:
         observations: 619
@@ -4324,13 +4324,13 @@ taxa:
         observations: 23
         introduced: false
       it:
-        observations: 7154
+        observations: 7155
         introduced: false
       lt:
         observations: 1057
         introduced: false
       lu:
-        observations: 1845
+        observations: 1846
         introduced: false
       lv:
         observations: 554
@@ -4351,7 +4351,7 @@ taxa:
         observations: 2003
         introduced: false
       pl:
-        observations: 4311
+        observations: 4312
         introduced: false
       pt:
         observations: 2535
@@ -4369,7 +4369,7 @@ taxa:
         observations: 403
         introduced: false
       sk:
-        observations: 633
+        observations: 634
         introduced: false
       ua:
         observations: 5210
@@ -4554,7 +4554,7 @@ taxa:
     wikidata: Q25469
     gbif: 9809229
     taxref: 4516
-    europe_observations: 115853
+    europe_observations: 115854
     countries:
       al:
         observations: 30
@@ -4674,7 +4674,7 @@ taxa:
         observations: 258
         introduced: false
       ua:
-        observations: 3036
+        observations: 3037
         introduced: false
       xk:
         observations: 20
@@ -5210,7 +5210,7 @@ taxa:
     wikidata: Q25307
     gbif: 5229490
     taxref: 4474
-    europe_observations: 148418
+    europe_observations: 148419
     countries:
       al:
         observations: 190
@@ -5358,7 +5358,7 @@ taxa:
     wikidata: Q25418
     gbif: 2494686
     taxref: 4583
-    europe_observations: 99984
+    europe_observations: 99985
     countries:
       ad:
         observations: 24
@@ -5403,7 +5403,7 @@ taxa:
         observations: 120
         introduced: false
       es:
-        observations: 9892
+        observations: 9893
         introduced: false
       fi:
         observations: 996
@@ -5645,7 +5645,7 @@ taxa:
     wikidata: Q25376
     gbif: 2474377
     taxref: 3070
-    europe_observations: 132515
+    europe_observations: 132517
     countries:
       al:
         observations: 79
@@ -6698,7 +6698,7 @@ taxa:
     wikidata: Q25968
     gbif: 5231198
     taxref: 4532
-    europe_observations: 77995
+    europe_observations: 77996
     countries:
       am:
         observations: 90
@@ -6797,7 +6797,7 @@ taxa:
         observations: 262
         introduced: false
       ua:
-        observations: 2659
+        observations: 2660
         introduced: false
   sp-000056:
     inat_id: 5325
@@ -6945,7 +6945,7 @@ taxa:
     wikidata: Q25386
     gbif: 2482513
     taxref: 4501
-    europe_observations: 50526
+    europe_observations: 50527
     countries:
       am:
         observations: 56
@@ -7066,7 +7066,7 @@ taxa:
     wikidata: Q18847
     gbif: 5228199
     taxref: 3059
-    europe_observations: 95500
+    europe_observations: 95501
     countries:
       al:
         observations: 79
@@ -7474,7 +7474,7 @@ taxa:
     wikidata: Q42326
     gbif: 2495414
     taxref: 3420
-    europe_observations: 4498
+    europe_observations: 4499
     countries:
       ad:
         observations: 0
@@ -7799,7 +7799,7 @@ taxa:
     wikidata: Q157408
     gbif: 8208358
     taxref: 113893
-    europe_observations: 87753
+    europe_observations: 87757
     countries:
       al:
         observations: 40
@@ -7808,7 +7808,7 @@ taxa:
         observations: 34
         introduced: false
       at:
-        observations: 4669
+        observations: 4672
         introduced: false
       ax:
         observations: 64
@@ -7901,7 +7901,7 @@ taxa:
         observations: 351
         introduced: false
       pl:
-        observations: 3306
+        observations: 3307
         introduced: false
       pt:
         observations: 2372
@@ -8386,7 +8386,7 @@ taxa:
     wikidata: Q155909
     gbif: 5361816
     taxref: 128268
-    europe_observations: 142595
+    europe_observations: 142599
     countries:
       al:
         observations: 26
@@ -8437,7 +8437,7 @@ taxa:
         observations: 6257
         introduced: false
       gb:
-        observations: 29597
+        observations: 29598
         introduced: false
       hr:
         observations: 458
@@ -8446,7 +8446,7 @@ taxa:
         observations: 1293
         introduced: false
       ie:
-        observations: 1251
+        observations: 1253
         introduced: false
       im:
         observations: 40
@@ -8675,7 +8675,7 @@ taxa:
     wikidata: Q157513
     gbif: 3188736
     taxref: 107117
-    europe_observations: 64712
+    europe_observations: 64715
     countries:
       al:
         observations: 66
@@ -8738,7 +8738,7 @@ taxa:
         observations: 573
         introduced: false
       ie:
-        observations: 887
+        observations: 889
         introduced: false
       it:
         observations: 2854
@@ -8780,7 +8780,7 @@ taxa:
         observations: 87
         introduced: false
       se:
-        observations: 1540
+        observations: 1541
         introduced: false
       si:
         observations: 323
@@ -8808,15 +8808,15 @@ taxa:
       ext: jpg
       license: cc-by-sa
       attribution: (c) Ole Husby, some rights reserved (CC BY-SA)
-    - id: 11452555
+    - id: 632701749
       ext: jpg
-      license: cc-by
-      attribution: (c) Michael Ellis, some rights reserved (CC BY)
-      observation: 8572451
+      license: cc0
+      attribution: no rights reserved
+      observation: 347041416
     wikidata: Q26302
     gbif: 3149879
     taxref: 128042
-    europe_observations: 73704
+    europe_observations: 73706
     countries:
       al:
         observations: 43
@@ -8864,7 +8864,7 @@ taxa:
         observations: 114
         introduced: true
       fr:
-        observations: 2077
+        observations: 2078
         introduced: false
       gb:
         observations: 8385
@@ -8954,7 +8954,7 @@ taxa:
     wikidata: Q2544599
     gbif: 5392252
     taxref: 91169
-    europe_observations: 68941
+    europe_observations: 68942
     countries:
       al:
         observations: 88
@@ -9235,7 +9235,7 @@ taxa:
     wikidata: Q25408
     gbif: 3120060
     taxref: 79908
-    europe_observations: 98480
+    europe_observations: 98483
     countries:
       ad:
         observations: 29
@@ -9262,7 +9262,7 @@ taxa:
         observations: 1635
         introduced: false
       de:
-        observations: 6208
+        observations: 6209
         introduced: false
       dk:
         observations: 4857
@@ -9280,10 +9280,10 @@ taxa:
         observations: 61
         introduced: false
       fr:
-        observations: 4987
+        observations: 4988
         introduced: false
       gb:
-        observations: 25242
+        observations: 25243
         introduced: false
       gg:
         observations: 20
@@ -9640,7 +9640,7 @@ taxa:
     wikidata: Q156807
     gbif: 5334186
     taxref: 90669
-    europe_observations: 93635
+    europe_observations: 93637
     countries:
       am:
         observations: 54
@@ -9670,7 +9670,7 @@ taxa:
         observations: 8163
         introduced: false
       de:
-        observations: 9560
+        observations: 9561
         introduced: false
       dk:
         observations: 1562
@@ -9896,7 +9896,7 @@ taxa:
     wikidata: Q26615
     gbif: 2882482
     taxref: 87501
-    europe_observations: 62328
+    europe_observations: 62330
     countries:
       ad:
         observations: 80
@@ -9941,7 +9941,7 @@ taxa:
         observations: 183
         introduced: false
       fr:
-        observations: 3714
+        observations: 3715
         introduced: false
       gb:
         observations: 9812
@@ -9968,7 +9968,7 @@ taxa:
         observations: 255
         introduced: false
       nl:
-        observations: 1243
+        observations: 1244
         introduced: false
       'no':
         observations: 2804
@@ -10134,7 +10134,7 @@ taxa:
     wikidata: Q55813553
     gbif: 3921842
     taxref: null
-    europe_observations: 84205
+    europe_observations: 84206
     countries:
       at:
         observations: 4308
@@ -10185,7 +10185,7 @@ taxa:
         observations: 3806
         introduced: false
       lt:
-        observations: 1229
+        observations: 1230
         introduced: false
       lu:
         observations: 1559
@@ -10249,10 +10249,10 @@ taxa:
     wikidata: Q161699
     gbif: 5384795
     taxref: 123471
-    europe_observations: 71319
+    europe_observations: 71322
     countries:
       at:
-        observations: 2790
+        observations: 2791
         introduced: false
       ax:
         observations: 30
@@ -10288,7 +10288,7 @@ taxa:
         observations: 3393
         introduced: false
       gb:
-        observations: 30865
+        observations: 30866
         introduced: false
       gg:
         observations: 166
@@ -10297,7 +10297,7 @@ taxa:
         observations: 179
         introduced: false
       ie:
-        observations: 346
+        observations: 347
         introduced: false
       im:
         observations: 81
@@ -10466,13 +10466,13 @@ taxa:
     wikidata: Q157555
     gbif: 5414995
     taxref: 94959
-    europe_observations: 50899
+    europe_observations: 50902
     countries:
       at:
         observations: 772
         introduced: false
       be:
-        observations: 982
+        observations: 983
         introduced: false
       by:
         observations: 74
@@ -10502,7 +10502,7 @@ taxa:
         observations: 30
         introduced: false
       ie:
-        observations: 1410
+        observations: 1411
         introduced: false
       im:
         observations: 64
@@ -10517,7 +10517,7 @@ taxa:
         observations: 24
         introduced: false
       nl:
-        observations: 1238
+        observations: 1239
         introduced: false
       'no':
         observations: 1258
@@ -10557,7 +10557,7 @@ taxa:
     wikidata: Q213356
     gbif: 3033339
     taxref: 117201
-    europe_observations: 38760
+    europe_observations: 38762
     countries:
       at:
         observations: 1272
@@ -10593,7 +10593,7 @@ taxa:
         observations: 680
         introduced: false
       gb:
-        observations: 9863
+        observations: 9864
         introduced: false
       hu:
         observations: 225
@@ -11080,3 +11080,2388 @@ taxa:
       ua:
         observations: 1116
         introduced: false
+  sp-000090:
+    inat_id: 46001
+    name: Sciurus vulgaris
+    rank: species
+    family: Sciuridae
+    family_names:
+      fr: Écureuils, tamias et marmottes
+      en: Squirrels
+    order: Rodentia
+    names:
+      fr: Écureuil roux
+      en: Red squirrel
+    photos:
+    - id: 462357539
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Rhododendrites, some rights reserved (CC BY-SA)
+    - id: 462357532
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) hedera.baltica, some rights reserved (CC BY-SA)
+    wikidata: Q4388
+    gbif: 8211070
+    taxref: 61153
+    europe_observations: 80959
+    countries:
+      ad:
+        observations: 22
+        introduced: false
+      at:
+        observations: 3992
+        introduced: false
+      ba:
+        observations: 24
+        introduced: false
+      be:
+        observations: 1053
+        introduced: false
+      bg:
+        observations: 436
+        introduced: false
+      by:
+        observations: 605
+        introduced: false
+      ch:
+        observations: 1481
+        introduced: false
+      cz:
+        observations: 2175
+        introduced: false
+      de:
+        observations: 14304
+        introduced: false
+      dk:
+        observations: 2163
+        introduced: false
+      ee:
+        observations: 247
+        introduced: false
+      es:
+        observations: 3230
+        introduced: false
+      fi:
+        observations: 3410
+        introduced: false
+      fr:
+        observations: 6039
+        introduced: false
+      gb:
+        observations: 2866
+        introduced: false
+      gr:
+        observations: 185
+        introduced: false
+      hr:
+        observations: 354
+        introduced: false
+      hu:
+        observations: 480
+        introduced: false
+      ie:
+        observations: 129
+        introduced: false
+      it:
+        observations: 3202
+        introduced: false
+      je:
+        observations: 69
+        introduced: true
+      lt:
+        observations: 594
+        introduced: false
+      lu:
+        observations: 773
+        introduced: false
+      lv:
+        observations: 71
+        introduced: false
+      md:
+        observations: 109
+        introduced: false
+      me:
+        observations: 46
+        introduced: false
+      mk:
+        observations: 39
+        introduced: false
+      nl:
+        observations: 721
+        introduced: false
+      'no':
+        observations: 885
+        introduced: false
+      pl:
+        observations: 3457
+        introduced: false
+      pt:
+        observations: 1598
+        introduced: false
+      ro:
+        observations: 593
+        introduced: false
+      rs:
+        observations: 180
+        introduced: false
+      se:
+        observations: 1887
+        introduced: false
+      si:
+        observations: 315
+        introduced: false
+      sk:
+        observations: 262
+        introduced: false
+      ua:
+        observations: 2916
+        introduced: false
+  sp-000091:
+    inat_id: 42184
+    name: Capreolus capreolus
+    rank: species
+    family: Cervidae
+    family_names:
+      fr: Cervidés
+      en: Deer
+    order: Artiodactyla
+    names:
+      fr: Chevreuil
+      en: Roe deer
+    photos:
+    - id: 517308169
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 287703482
+    - id: 608694556
+      ext: jpg
+      license: cc-by
+      attribution: (c) Biray Pinar, some rights reserved (CC BY)
+      observation: 335100929
+    wikidata: Q122069
+    gbif: 5220126
+    taxref: 61057
+    europe_observations: 79255
+    countries:
+      ad:
+        observations: 20
+        introduced: false
+      at:
+        observations: 5396
+        introduced: false
+      ax:
+        observations: 40
+        introduced: false
+      ba:
+        observations: 27
+        introduced: false
+      be:
+        observations: 1302
+        introduced: false
+      bg:
+        observations: 107
+        introduced: false
+      by:
+        observations: 332
+        introduced: false
+      ch:
+        observations: 1402
+        introduced: false
+      cz:
+        observations: 2554
+        introduced: false
+      de:
+        observations: 13645
+        introduced: false
+      dk:
+        observations: 2596
+        introduced: false
+      ee:
+        observations: 147
+        introduced: false
+      es:
+        observations: 4522
+        introduced: false
+      fi:
+        observations: 1911
+        introduced: false
+      fr:
+        observations: 8209
+        introduced: false
+      gb:
+        observations: 9910
+        introduced: false
+      gr:
+        observations: 194
+        introduced: false
+      hr:
+        observations: 1101
+        introduced: false
+      hu:
+        observations: 1110
+        introduced: false
+      it:
+        observations: 7752
+        introduced: false
+      lt:
+        observations: 962
+        introduced: false
+      lu:
+        observations: 1120
+        introduced: false
+      lv:
+        observations: 346
+        introduced: false
+      nl:
+        observations: 1557
+        introduced: false
+      'no':
+        observations: 1071
+        introduced: false
+      pl:
+        observations: 3743
+        introduced: false
+      pt:
+        observations: 420
+        introduced: false
+      ro:
+        observations: 966
+        introduced: false
+      rs:
+        observations: 117
+        introduced: false
+      se:
+        observations: 1968
+        introduced: false
+      si:
+        observations: 726
+        introduced: false
+      sk:
+        observations: 549
+        introduced: false
+      ua:
+        observations: 1805
+        introduced: false
+  sp-000092:
+    inat_id: 42069
+    name: Vulpes vulpes
+    rank: species
+    family: Canidae
+    family_names:
+      fr: Canidés
+      en: Canids
+    order: Carnivora
+    names:
+      fr: Renard roux
+      en: Red fox
+    photos:
+    - id: 543807440
+      ext: jpg
+      license: cc-by
+      attribution: (c) Genevieve Early, some rights reserved (CC BY)
+      observation: 301768846
+    - id: 208721083
+      ext: jpg
+      license: cc-by
+      attribution: (c) Pål A. Olsvik, some rights reserved (CC BY)
+      observation: 123220953
+    wikidata: Q8332
+    gbif: 5219243
+    taxref: 60585
+    europe_observations: 47092
+    countries:
+      al:
+        observations: 26
+        introduced: false
+      am:
+        observations: 90
+        introduced: false
+      at:
+        observations: 1031
+        introduced: false
+      ba:
+        observations: 21
+        introduced: false
+      be:
+        observations: 518
+        introduced: false
+      bg:
+        observations: 78
+        introduced: false
+      by:
+        observations: 158
+        introduced: false
+      ch:
+        observations: 977
+        introduced: false
+      cz:
+        observations: 266
+        introduced: false
+      de:
+        observations: 4960
+        introduced: false
+      dk:
+        observations: 942
+        introduced: false
+      ee:
+        observations: 122
+        introduced: false
+      es:
+        observations: 2878
+        introduced: false
+      fi:
+        observations: 1000
+        introduced: false
+      fr:
+        observations: 4152
+        introduced: false
+      gb:
+        observations: 10508
+        introduced: false
+      gr:
+        observations: 771
+        introduced: false
+      hr:
+        observations: 844
+        introduced: false
+      hu:
+        observations: 351
+        introduced: false
+      ie:
+        observations: 413
+        introduced: false
+      it:
+        observations: 5074
+        introduced: false
+      lt:
+        observations: 469
+        introduced: false
+      lu:
+        observations: 944
+        introduced: false
+      lv:
+        observations: 108
+        introduced: false
+      md:
+        observations: 22
+        introduced: false
+      nl:
+        observations: 0
+        introduced: false
+      'no':
+        observations: 41
+        introduced: false
+      pl:
+        observations: 1349
+        introduced: false
+      pt:
+        observations: 1247
+        introduced: false
+      ro:
+        observations: 670
+        introduced: false
+      rs:
+        observations: 69
+        introduced: false
+      se:
+        observations: 372
+        introduced: false
+      si:
+        observations: 288
+        introduced: false
+      sk:
+        observations: 264
+        introduced: false
+      ua:
+        observations: 1006
+        introduced: false
+  sp-000093:
+    inat_id: 855297
+    name: Meles meles
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Blaireau
+      en: Badger
+    photos:
+    - id: 172054371
+      ext: jpg
+      license: cc-by
+      attribution: (c) caroline legg, some rights reserved (CC BY)
+    - id: 11100
+      ext: jpg
+      license: cc-by
+      attribution: (c) mark.wilkinson1, some rights reserved (CC BY)
+      observation: 5723
+    wikidata: Q27066
+    gbif: 2433875
+    taxref: 60636
+    europe_observations: 18613
+    countries:
+      at:
+        observations: 604
+        introduced: false
+      be:
+        observations: 220
+        introduced: false
+      bg:
+        observations: 99
+        introduced: false
+      by:
+        observations: 81
+        introduced: false
+      ch:
+        observations: 260
+        introduced: false
+      cz:
+        observations: 94
+        introduced: false
+      de:
+        observations: 1210
+        introduced: false
+      dk:
+        observations: 314
+        introduced: false
+      ee:
+        observations: 25
+        introduced: false
+      es:
+        observations: 1709
+        introduced: false
+      fi:
+        observations: 181
+        introduced: false
+      fr:
+        observations: 2302
+        introduced: false
+      gb:
+        observations: 3221
+        introduced: false
+      gr:
+        observations: 171
+        introduced: false
+      hr:
+        observations: 376
+        introduced: false
+      hu:
+        observations: 189
+        introduced: false
+      ie:
+        observations: 83
+        introduced: false
+      it:
+        observations: 3037
+        introduced: false
+      lt:
+        observations: 153
+        introduced: false
+      lu:
+        observations: 350
+        introduced: false
+      lv:
+        observations: 27
+        introduced: false
+      nl:
+        observations: 157
+        introduced: false
+      'no':
+        observations: 83
+        introduced: false
+      pl:
+        observations: 620
+        introduced: false
+      pt:
+        observations: 744
+        introduced: false
+      ro:
+        observations: 497
+        introduced: false
+      rs:
+        observations: 26
+        introduced: false
+      se:
+        observations: 176
+        introduced: false
+      si:
+        observations: 178
+        introduced: false
+      sk:
+        observations: 84
+        introduced: false
+      ua:
+        observations: 385
+        introduced: false
+  sp-000094:
+    inat_id: 43128
+    name: Lepus europaeus
+    rank: species
+    family: Leporidae
+    family_names:
+      fr: Lièvres et Lapins
+      en: Hares and Rabbits
+    order: Lagomorpha
+    names:
+      fr: Lièvre d'Europe
+      en: Brown hare
+    photos:
+    - id: 48960994
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Alexis Tinker-Tsavalas, some rights reserved (CC BY), uploaded
+        by Alexis Tinker-Tsavalas
+    - id: 15438896
+      ext: png
+      license: cc-by
+      attribution: (c) Grete Pasch, some rights reserved (CC BY)
+      observation: 10968039
+    wikidata: Q26838
+    gbif: 7952072
+    taxref: 61678
+    europe_observations: 36754
+    countries:
+      at:
+        observations: 2815
+        introduced: false
+      be:
+        observations: 479
+        introduced: false
+      bg:
+        observations: 55
+        introduced: false
+      by:
+        observations: 158
+        introduced: false
+      ch:
+        observations: 187
+        introduced: false
+      cz:
+        observations: 1918
+        introduced: false
+      de:
+        observations: 8177
+        introduced: false
+      dk:
+        observations: 1868
+        introduced: false
+      ee:
+        observations: 53
+        introduced: false
+      fi:
+        observations: 2303
+        introduced: false
+      fr:
+        observations: 2455
+        introduced: false
+      gb:
+        observations: 4088
+        introduced: true
+      gr:
+        observations: 169
+        introduced: false
+      hr:
+        observations: 284
+        introduced: false
+      hu:
+        observations: 703
+        introduced: false
+      it:
+        observations: 1979
+        introduced: false
+      lt:
+        observations: 294
+        introduced: false
+      lu:
+        observations: 608
+        introduced: false
+      lv:
+        observations: 51
+        introduced: false
+      nl:
+        observations: 1755
+        introduced: false
+      pl:
+        observations: 1235
+        introduced: false
+      ro:
+        observations: 290
+        introduced: false
+      rs:
+        observations: 131
+        introduced: false
+      se:
+        observations: 1068
+        introduced: true
+      si:
+        observations: 158
+        introduced: false
+      sk:
+        observations: 161
+        introduced: false
+      ua:
+        observations: 975
+        introduced: false
+  sp-000095:
+    inat_id: 204113
+    name: Cervus elaphus
+    rank: species
+    family: Cervidae
+    family_names:
+      fr: Cervidés
+      en: Deer
+    order: Artiodactyla
+    names:
+      fr: Cerf élaphe
+      en: Red deer
+    photos:
+    - id: 582010792
+      ext: jpg
+      license: cc-by
+      attribution: (c) Frank Sengpiel, some rights reserved (CC BY)
+      observation: 321792336
+    - id: 575955642
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Romain Boisseau, some rights reserved (CC BY-SA)
+      observation: 318664976
+    wikidata: Q79794
+    gbif: 2440958
+    taxref: 61000
+    europe_observations: 20459
+    countries:
+      at:
+        observations: 394
+        introduced: false
+      be:
+        observations: 161
+        introduced: false
+      bg:
+        observations: 59
+        introduced: false
+      by:
+        observations: 205
+        introduced: false
+      ch:
+        observations: 349
+        introduced: false
+      cz:
+        observations: 170
+        introduced: false
+      de:
+        observations: 913
+        introduced: false
+      dk:
+        observations: 774
+        introduced: false
+      es:
+        observations: 3654
+        introduced: false
+      fr:
+        observations: 2101
+        introduced: false
+      gb:
+        observations: 3893
+        introduced: false
+      gr:
+        observations: 54
+        introduced: false
+      hr:
+        observations: 979
+        introduced: false
+      hu:
+        observations: 206
+        introduced: false
+      ie:
+        observations: 183
+        introduced: false
+      it:
+        observations: 2760
+        introduced: false
+      lt:
+        observations: 160
+        introduced: false
+      lu:
+        observations: 73
+        introduced: false
+      lv:
+        observations: 54
+        introduced: false
+      nl:
+        observations: 342
+        introduced: false
+      'no':
+        observations: 127
+        introduced: false
+      pl:
+        observations: 1130
+        introduced: false
+      pt:
+        observations: 507
+        introduced: false
+      ro:
+        observations: 197
+        introduced: false
+      se:
+        observations: 63
+        introduced: false
+      si:
+        observations: 181
+        introduced: false
+      sk:
+        observations: 337
+        introduced: false
+      ua:
+        observations: 267
+        introduced: false
+  sp-000096:
+    inat_id: 44576
+    name: Rattus norvegicus
+    rank: species
+    family: Muridae
+    family_names:
+      fr: Muridés
+      en: Old World Mice and Rats
+    order: Rodentia
+    names:
+      fr: Rat surmulot
+      en: Brown rat
+    photos:
+    - id: 1937464
+      ext: jpg
+      license: cc-by
+      attribution: (c) Martin Cooper, some rights reserved (CC BY)
+    - id: 350526338
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Dave, some rights reserved (CC BY)
+      observation: 198834182
+    wikidata: Q184224
+    gbif: 2439261
+    taxref: 61585
+    europe_observations: 14131
+    countries:
+      at:
+        observations: 214
+        introduced: true
+      be:
+        observations: 303
+        introduced: true
+      by:
+        observations: 23
+        introduced: true
+      ch:
+        observations: 56
+        introduced: true
+      cz:
+        observations: 224
+        introduced: true
+      de:
+        observations: 1225
+        introduced: true
+      dk:
+        observations: 198
+        introduced: true
+      es:
+        observations: 615
+        introduced: true
+      fi:
+        observations: 153
+        introduced: true
+      fr:
+        observations: 1171
+        introduced: true
+      gb:
+        observations: 4506
+        introduced: true
+      gr:
+        observations: 89
+        introduced: true
+      hr:
+        observations: 45
+        introduced: true
+      hu:
+        observations: 71
+        introduced: true
+      ie:
+        observations: 143
+        introduced: true
+      it:
+        observations: 701
+        introduced: true
+      lt:
+        observations: 26
+        introduced: true
+      lu:
+        observations: 82
+        introduced: true
+      md:
+        observations: 39
+        introduced: true
+      nl:
+        observations: 316
+        introduced: true
+      'no':
+        observations: 45
+        introduced: true
+      pl:
+        observations: 270
+        introduced: true
+      pt:
+        observations: 466
+        introduced: true
+      ro:
+        observations: 136
+        introduced: true
+      rs:
+        observations: 32
+        introduced: true
+      se:
+        observations: 113
+        introduced: true
+      si:
+        observations: 45
+        introduced: true
+      sk:
+        observations: 35
+        introduced: true
+      ua:
+        observations: 299
+        introduced: true
+  sp-000097:
+    inat_id: 46970
+    name: Talpa europaea
+    rank: species
+    family: Talpidae
+    family_names:
+      fr: Taupes et apparentés
+      en: Moles and Desmans
+    order: Eulipotyphla
+    names:
+      fr: Taupe d'Europe
+      en: Mole
+    photos:
+    - id: 767170618
+      ext: jpg
+      license: cc-by
+      attribution: (c) Johannes S., some rights reserved (CC BY)
+      observation: 416555782
+    - id: 470760458
+      ext: jpg
+      license: cc-by
+      attribution: (c) Scott Shanks, some rights reserved (CC BY)
+      observation: 261981022
+    wikidata: Q209067
+    gbif: 7872906
+    taxref: 60249
+    europe_observations: 21462
+    countries:
+      at:
+        observations: 1515
+        introduced: false
+      be:
+        observations: 438
+        introduced: false
+      bg:
+        observations: 38
+        introduced: false
+      by:
+        observations: 138
+        introduced: false
+      ch:
+        observations: 188
+        introduced: false
+      cz:
+        observations: 706
+        introduced: false
+      de:
+        observations: 2947
+        introduced: false
+      dk:
+        observations: 833
+        introduced: false
+      ee:
+        observations: 90
+        introduced: false
+      fi:
+        observations: 108
+        introduced: false
+      fr:
+        observations: 776
+        introduced: false
+      gb:
+        observations: 4671
+        introduced: false
+      hr:
+        observations: 188
+        introduced: false
+      hu:
+        observations: 430
+        introduced: false
+      it:
+        observations: 900
+        introduced: false
+      lt:
+        observations: 721
+        introduced: false
+      lu:
+        observations: 212
+        introduced: false
+      lv:
+        observations: 112
+        introduced: false
+      nl:
+        observations: 639
+        introduced: false
+      pl:
+        observations: 1272
+        introduced: false
+      ro:
+        observations: 199
+        introduced: false
+      rs:
+        observations: 69
+        introduced: false
+      se:
+        observations: 81
+        introduced: false
+      si:
+        observations: 144
+        introduced: false
+      sk:
+        observations: 135
+        introduced: false
+      ua:
+        observations: 1667
+        introduced: false
+  sp-000098:
+    inat_id: 42134
+    name: Sus scrofa
+    rank: species
+    family: Suidae
+    family_names:
+      fr: Suidés
+      en: Suids
+    order: Artiodactyla
+    names:
+      fr: Sanglier
+      en: Wild boar
+    photos:
+    - id: 605143851
+      ext: jpg
+      license: cc-by
+      attribution: (c) Donald Davesne, some rights reserved (CC BY)
+      observation: 333334542
+    - id: 444999443
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Javier Sánchez Álvarez, some rights reserved (CC BY)
+      observation: 248988583
+    wikidata: Q58697
+    gbif: 7705930
+    taxref: 60981
+    europe_observations: 22738
+    countries:
+      at:
+        observations: 644
+        introduced: false
+      be:
+        observations: 333
+        introduced: false
+      bg:
+        observations: 50
+        introduced: false
+      by:
+        observations: 52
+        introduced: false
+      ch:
+        observations: 122
+        introduced: false
+      cz:
+        observations: 367
+        introduced: false
+      de:
+        observations: 1781
+        introduced: false
+      es:
+        observations: 3805
+        introduced: false
+      fr:
+        observations: 3250
+        introduced: false
+      gr:
+        observations: 293
+        introduced: false
+      hr:
+        observations: 1505
+        introduced: false
+      hu:
+        observations: 247
+        introduced: false
+      it:
+        observations: 4265
+        introduced: false
+      lt:
+        observations: 148
+        introduced: false
+      lu:
+        observations: 295
+        introduced: false
+      lv:
+        observations: 44
+        introduced: false
+      nl:
+        observations: 251
+        introduced: false
+      pl:
+        observations: 1371
+        introduced: false
+      pt:
+        observations: 1213
+        introduced: false
+      ro:
+        observations: 132
+        introduced: false
+      rs:
+        observations: 43
+        introduced: false
+      se:
+        observations: 187
+        introduced: false
+      si:
+        observations: 83
+        introduced: false
+      sk:
+        observations: 120
+        introduced: false
+      ua:
+        observations: 523
+        introduced: false
+  sp-000099:
+    inat_id: 43042
+    name: Erinaceus europaeus
+    rank: species
+    family: Erinaceidae
+    family_names:
+      fr: Hérissons et gymnures
+      en: Hedgehogs and Gymnures
+    order: Eulipotyphla
+    names:
+      fr: Hérisson d'Europe
+      en: European hedgehog
+    photos:
+    - id: 132296376
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Michael Gäbler, some rights reserved (CC BY-SA)
+    - id: 123442290
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Codrin Bucur, some rights reserved (CC BY), uploaded by Codrin
+        Bucur
+    wikidata: Q6145
+    gbif: 5219616
+    taxref: 60015
+    europe_observations: 41633
+    countries:
+      ax:
+        observations: 22
+        introduced: false
+      be:
+        observations: 581
+        introduced: false
+      ch:
+        observations: 660
+        introduced: false
+      cz:
+        observations: 504
+        introduced: false
+      de:
+        observations: 5195
+        introduced: false
+      dk:
+        observations: 1463
+        introduced: false
+      ee:
+        observations: 38
+        introduced: false
+      es:
+        observations: 1842
+        introduced: false
+      fi:
+        observations: 1129
+        introduced: false
+      fr:
+        observations: 4868
+        introduced: false
+      gb:
+        observations: 16561
+        introduced: false
+      gg:
+        observations: 20
+        introduced: false
+      ie:
+        observations: 158
+        introduced: true
+      im:
+        observations: 36
+        introduced: true
+      it:
+        observations: 3510
+        introduced: false
+      je:
+        observations: 21
+        introduced: true
+      lu:
+        observations: 433
+        introduced: false
+      nl:
+        observations: 959
+        introduced: false
+      'no':
+        observations: 179
+        introduced: false
+      pl:
+        observations: 161
+        introduced: false
+      pt:
+        observations: 1745
+        introduced: false
+      se:
+        observations: 728
+        introduced: false
+  sp-000100:
+    inat_id: 43793
+    name: Castor fiber
+    rank: species
+    family: Castoridae
+    family_names:
+      fr: Castors
+      en: Beavers
+    order: Rodentia
+    names:
+      fr: Castor d'Europe
+      en: Eurasian beaver
+    photos:
+    - id: 120665558
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved, uploaded by Nicolás Tamargo
+    - id: 356624125
+      ext: jpg
+      license: cc-by
+      attribution: (c) Pavel Kacl, some rights reserved (CC BY)
+      observation: 201974516
+    wikidata: Q181191
+    gbif: 4409131
+    taxref: 61212
+    europe_observations: 26214
+    countries:
+      at:
+        observations: 3281
+        introduced: false
+      ba:
+        observations: 23
+        introduced: false
+      be:
+        observations: 746
+        introduced: false
+      by:
+        observations: 278
+        introduced: false
+      ch:
+        observations: 528
+        introduced: false
+      cz:
+        observations: 826
+        introduced: false
+      de:
+        observations: 5038
+        introduced: false
+      dk:
+        observations: 133
+        introduced: false
+      ee:
+        observations: 70
+        introduced: false
+      fr:
+        observations: 1098
+        introduced: false
+      hr:
+        observations: 521
+        introduced: false
+      hu:
+        observations: 331
+        introduced: false
+      lt:
+        observations: 525
+        introduced: false
+      lu:
+        observations: 1232
+        introduced: false
+      lv:
+        observations: 107
+        introduced: false
+      nl:
+        observations: 337
+        introduced: false
+      'no':
+        observations: 163
+        introduced: false
+      pl:
+        observations: 2655
+        introduced: false
+      ro:
+        observations: 109
+        introduced: false
+      se:
+        observations: 404
+        introduced: false
+      si:
+        observations: 453
+        introduced: false
+      sk:
+        observations: 290
+        introduced: false
+      ua:
+        observations: 1212
+        introduced: false
+  sp-000101:
+    inat_id: 41850
+    name: Lutra lutra
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Loutre d'Europe
+      en: Otter
+    photos:
+    - id: 474812609
+      ext: jpg
+      license: cc-by
+      attribution: (c) Diego González Dopico, some rights reserved (CC BY)
+      observation: 226887382
+    - id: 606127323
+      ext: jpg
+      license: cc-by
+      attribution: (c) Diego González Dopico, some rights reserved (CC BY)
+      observation: 333843911
+    wikidata: Q29995
+    gbif: 2433753
+    taxref: 60630
+    europe_observations: 7466
+    countries:
+      at:
+        observations: 234
+        introduced: false
+      bg:
+        observations: 76
+        introduced: false
+      by:
+        observations: 20
+        introduced: false
+      cz:
+        observations: 77
+        introduced: false
+      de:
+        observations: 398
+        introduced: false
+      dk:
+        observations: 134
+        introduced: false
+      es:
+        observations: 1177
+        introduced: false
+      fi:
+        observations: 382
+        introduced: false
+      fr:
+        observations: 521
+        introduced: false
+      gb:
+        observations: 1568
+        introduced: false
+      gr:
+        observations: 40
+        introduced: false
+      hr:
+        observations: 357
+        introduced: false
+      hu:
+        observations: 39
+        introduced: false
+      ie:
+        observations: 110
+        introduced: false
+      nl:
+        observations: 28
+        introduced: false
+      'no':
+        observations: 224
+        introduced: false
+      pl:
+        observations: 257
+        introduced: false
+      pt:
+        observations: 802
+        introduced: false
+      ro:
+        observations: 134
+        introduced: false
+      se:
+        observations: 52
+        introduced: false
+      si:
+        observations: 193
+        introduced: false
+      sk:
+        observations: 43
+        introduced: false
+      ua:
+        observations: 88
+        introduced: false
+  sp-000102:
+    inat_id: 41796
+    name: Martes martes
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Martre des pins
+      en: Pine marten
+    photos:
+    - id: 43249476
+      ext: jpg
+      license: cc-by
+      attribution: (c) nevwright, some rights reserved (CC BY)
+      observation: 27774693
+    - id: 60067274
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Christoph Moning, some rights reserved (CC BY)
+      observation: 37840983
+    wikidata: Q26046
+    gbif: 5218878
+    taxref: 60658
+    europe_observations: 4040
+    countries:
+      at:
+        observations: 113
+        introduced: false
+      be:
+        observations: 41
+        introduced: false
+      ch:
+        observations: 70
+        introduced: false
+      cz:
+        observations: 51
+        introduced: false
+      de:
+        observations: 268
+        introduced: false
+      dk:
+        observations: 69
+        introduced: false
+      ee:
+        observations: 20
+        introduced: false
+      es:
+        observations: 351
+        introduced: false
+      fi:
+        observations: 79
+        introduced: false
+      fr:
+        observations: 577
+        introduced: false
+      gb:
+        observations: 395
+        introduced: false
+      hr:
+        observations: 53
+        introduced: false
+      hu:
+        observations: 36
+        introduced: false
+      ie:
+        observations: 48
+        introduced: false
+      it:
+        observations: 591
+        introduced: false
+      lt:
+        observations: 57
+        introduced: false
+      lu:
+        observations: 47
+        introduced: false
+      lv:
+        observations: 23
+        introduced: false
+      nl:
+        observations: 38
+        introduced: false
+      'no':
+        observations: 32
+        introduced: false
+      pl:
+        observations: 175
+        introduced: false
+      ro:
+        observations: 35
+        introduced: false
+      se:
+        observations: 45
+        introduced: false
+      ua:
+        observations: 107
+        introduced: false
+  sp-000103:
+    inat_id: 42161
+    name: Dama dama
+    rank: species
+    family: Cervidae
+    family_names:
+      fr: Cervidés
+      en: Deer
+    order: Artiodactyla
+    names:
+      fr: Daim
+      en: Fallow deer
+    photos:
+    - id: 143741
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 98728
+    - id: 267646589
+      ext: jpg
+      license: cc-by
+      attribution: (c) Tina Ellegaard Poulsen, some rights reserved (CC BY)
+      observation: 154875035
+    wikidata: Q159857
+    gbif: 5220136
+    taxref: 61028
+    europe_observations: 12402
+    countries:
+      be:
+        observations: 82
+        introduced: true
+      bg:
+        observations: 24
+        introduced: true
+      cz:
+        observations: 299
+        introduced: true
+      de:
+        observations: 869
+        introduced: true
+      dk:
+        observations: 840
+        introduced: true
+      es:
+        observations: 1462
+        introduced: true
+      gb:
+        observations: 3994
+        introduced: true
+      gr:
+        observations: 106
+        introduced: false
+      hr:
+        observations: 679
+        introduced: true
+      hu:
+        observations: 132
+        introduced: true
+      ie:
+        observations: 117
+        introduced: true
+      it:
+        observations: 1224
+        introduced: true
+      lt:
+        observations: 84
+        introduced: true
+      nl:
+        observations: 790
+        introduced: true
+      pl:
+        observations: 256
+        introduced: true
+      pt:
+        observations: 515
+        introduced: true
+      ro:
+        observations: 32
+        introduced: true
+      se:
+        observations: 423
+        introduced: true
+      sk:
+        observations: 146
+        introduced: true
+  sp-000104:
+    inat_id: 569428
+    name: Mustela nivalis
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Belette
+      en: Weasel
+    photos:
+    - id: 312567063
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 179528448
+    - id: 771532414
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 418733030
+    wikidata: Q25311
+    gbif: 5218987
+    taxref: 60716
+    europe_observations: 3592
+    countries:
+      at:
+        observations: 110
+        introduced: false
+      be:
+        observations: 30
+        introduced: false
+      ch:
+        observations: 47
+        introduced: false
+      cz:
+        observations: 91
+        introduced: false
+      de:
+        observations: 331
+        introduced: false
+      dk:
+        observations: 126
+        introduced: false
+      es:
+        observations: 216
+        introduced: false
+      fi:
+        observations: 137
+        introduced: false
+      fr:
+        observations: 319
+        introduced: false
+      gb:
+        observations: 485
+        introduced: false
+      gr:
+        observations: 43
+        introduced: false
+      hu:
+        observations: 30
+        introduced: false
+      it:
+        observations: 204
+        introduced: false
+      lt:
+        observations: 22
+        introduced: false
+      lu:
+        observations: 40
+        introduced: false
+      nl:
+        observations: 55
+        introduced: false
+      pl:
+        observations: 91
+        introduced: false
+      pt:
+        observations: 148
+        introduced: false
+      ro:
+        observations: 35
+        introduced: false
+      sk:
+        observations: 23
+        introduced: false
+      ua:
+        observations: 124
+        introduced: false
+  sp-000105:
+    inat_id: 43997
+    name: Myocastor coypus
+    rank: species
+    family: Echimyidae
+    family_names:
+      fr: Rats épineux, hutias et ragondins
+      en: Spiny Rats and Hutias
+    order: Rodentia
+    names:
+      fr: Ragondin
+      en: Coypu
+    photos:
+    - id: 191036443
+      ext: jpg
+      license: cc-by
+      attribution: (c) euqirneto, some rights reserved (CC BY), uploaded by euqirneto
+    - id: 647532994
+      ext: jpg
+      license: cc-by
+      attribution: (c) Dan Vickers, some rights reserved (CC BY), uploaded by Dan
+        Vickers
+    wikidata: Q187704
+    gbif: 4264680
+    taxref: 61667
+    europe_observations: 23752
+    countries:
+      at:
+        observations: 519
+        introduced: true
+      be:
+        observations: 76
+        introduced: true
+      bg:
+        observations: 59
+        introduced: true
+      cz:
+        observations: 3106
+        introduced: true
+      de:
+        observations: 5112
+        introduced: true
+      es:
+        observations: 557
+        introduced: true
+      fr:
+        observations: 7222
+        introduced: true
+      gr:
+        observations: 194
+        introduced: true
+      hr:
+        observations: 213
+        introduced: true
+      hu:
+        observations: 114
+        introduced: true
+      it:
+        observations: 5365
+        introduced: true
+      lu:
+        observations: 124
+        introduced: true
+      rs:
+        observations: 81
+        introduced: true
+      si:
+        observations: 217
+        introduced: true
+      sk:
+        observations: 180
+        introduced: true
+  sp-000106:
+    inat_id: 41733
+    name: Halichoerus grypus
+    rank: species
+    family: Phocidae
+    family_names:
+      fr: Phoques
+      en: Earless Seals
+    order: Carnivora
+    names:
+      fr: Phoque gris
+      en: Grey seal
+    photos:
+    - id: 27179788
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Dean Hester, some rights reserved (CC BY), uploaded by Dean
+        Hester
+    - id: 83153847
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Kevin Lynch, some rights reserved (CC BY)
+      observation: 52313525
+    wikidata: Q27370
+    gbif: 2434806
+    taxref: 60776
+    europe_observations: 7192
+    countries:
+      be:
+        observations: 38
+        introduced: false
+      de:
+        observations: 969
+        introduced: false
+      dk:
+        observations: 166
+        introduced: false
+      fi:
+        observations: 77
+        introduced: false
+      fo:
+        observations: 28
+        introduced: false
+      fr:
+        observations: 628
+        introduced: false
+      gb:
+        observations: 3741
+        introduced: false
+      gg:
+        observations: 21
+        introduced: false
+      ie:
+        observations: 471
+        introduced: false
+      im:
+        observations: 68
+        introduced: false
+      is:
+        observations: 140
+        introduced: false
+      je:
+        observations: 22
+        introduced: false
+      lv:
+        observations: 27
+        introduced: false
+      nl:
+        observations: 309
+        introduced: false
+      'no':
+        observations: 103
+        introduced: false
+      pl:
+        observations: 156
+        introduced: false
+      se:
+        observations: 75
+        introduced: false
+  sp-000107:
+    inat_id: 43151
+    name: Oryctolagus cuniculus
+    rank: species
+    family: Leporidae
+    family_names:
+      fr: Lièvres et Lapins
+      en: Hares and Rabbits
+    order: Lagomorpha
+    names:
+      fr: Lapin de garenne
+      en: Rabbit
+    photos:
+    - id: 137362674
+      ext: jpg
+      license: cc-by
+      attribution: (c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis
+        Lours
+    - id: 529217699
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) jirau, some rights reserved (CC BY-SA)
+    wikidata: Q25851
+    gbif: 2436940
+    taxref: 61714
+    europe_observations: 31986
+    countries:
+      be:
+        observations: 488
+        introduced: true
+      de:
+        observations: 3480
+        introduced: true
+      es:
+        observations: 8477
+        introduced: false
+      fi:
+        observations: 258
+        introduced: true
+      fr:
+        observations: 2989
+        introduced: false
+      gb:
+        observations: 11623
+        introduced: true
+      ie:
+        observations: 433
+        introduced: true
+      im:
+        observations: 41
+        introduced: true
+      is:
+        observations: 31
+        introduced: true
+      it:
+        observations: 716
+        introduced: true
+      je:
+        observations: 57
+        introduced: true
+      nl:
+        observations: 808
+        introduced: true
+      pt:
+        observations: 1686
+        introduced: false
+      se:
+        observations: 583
+        introduced: true
+  sp-000108:
+    inat_id: 46082
+    name: Marmota marmota
+    rank: species
+    family: Sciuridae
+    family_names:
+      fr: Écureuils, tamias et marmottes
+      en: Squirrels
+    order: Rodentia
+    names:
+      fr: Marmotte des Alpes
+      en: Alpine marmot
+    photos:
+    - id: 60420721
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Christoph Moning, some rights reserved (CC BY), uploaded by
+        Christoph Moning
+    - id: 395222399
+      ext: jpg
+      license: cc-by
+      attribution: (c) Nils, some rights reserved (CC BY)
+      observation: 223075477
+    wikidata: Q285884
+    gbif: 2437377
+    taxref: 61143
+    europe_observations: 14100
+    countries:
+      ad:
+        observations: 200
+        introduced: true
+      at:
+        observations: 1785
+        introduced: false
+      ch:
+        observations: 1882
+        introduced: false
+      es:
+        observations: 991
+        introduced: true
+      fr:
+        observations: 4364
+        introduced: false
+      it:
+        observations: 4337
+        introduced: false
+      li:
+        observations: 38
+        introduced: false
+      ro:
+        observations: 41
+        introduced: true
+      si:
+        observations: 49
+        introduced: false
+      sk:
+        observations: 47
+        introduced: false
+  sp-000109:
+    inat_id: 42347
+    name: Rupicapra rupicapra
+    rank: species
+    family: Bovidae
+    family_names:
+      fr: Bovidés
+      en: Bovids
+    order: Artiodactyla
+    names:
+      fr: Chamois
+      en: Chamois
+    photos:
+    - id: 456684191
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Giles Laurent, some rights reserved (CC BY-SA)
+    - id: 91065438
+      ext: jpg
+      license: cc-by
+      attribution: (c) Nils, some rights reserved (CC BY), uploaded by Nils
+    wikidata: Q131340
+    gbif: 5220170
+    taxref: 61119
+    europe_observations: 12185
+    countries:
+      at:
+        observations: 2008
+        introduced: false
+      bg:
+        observations: 22
+        introduced: false
+      ch:
+        observations: 1385
+        introduced: false
+      de:
+        observations: 687
+        introduced: false
+      fr:
+        observations: 2713
+        introduced: false
+      it:
+        observations: 4840
+        introduced: false
+      me:
+        observations: 26
+        introduced: false
+      si:
+        observations: 192
+        introduced: false
+      sk:
+        observations: 144
+        introduced: false
+  sp-000110:
+    inat_id: 522193
+    name: Alces alces
+    rank: species
+    family: Cervidae
+    family_names:
+      fr: Cervidés
+      en: Deer
+    order: Artiodactyla
+    names:
+      fr: Élan
+      en: Moose
+    photos:
+    - id: 181526223
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Kazimieras Martinaitis, some rights reserved (CC BY)
+      observation: 107879465
+    - id: 88072849
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Thomas Galewski, some rights reserved (CC BY)
+      observation: 55315562
+    wikidata: Q35517
+    gbif: 2440940
+    taxref: 61046
+    europe_observations: 8933
+    countries:
+      by:
+        observations: 190
+        introduced: false
+      ee:
+        observations: 68
+        introduced: false
+      fi:
+        observations: 927
+        introduced: false
+      lt:
+        observations: 217
+        introduced: false
+      lv:
+        observations: 40
+        introduced: false
+      'no':
+        observations: 682
+        introduced: false
+      pl:
+        observations: 810
+        introduced: false
+      se:
+        observations: 1022
+        introduced: false
+      ua:
+        observations: 219
+        introduced: false
+  sp-000111:
+    inat_id: 42357
+    name: Capra ibex
+    rank: species
+    family: Bovidae
+    family_names:
+      fr: Bovidés
+      en: Bovids
+    order: Artiodactyla
+    names:
+      fr: Bouquetin des Alpes
+      en: Alpine ibex
+    photos:
+    - id: 602532351
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Romain Boisseau, some rights reserved (CC BY-SA)
+      observation: 332059833
+    - id: 81234373
+      ext: jpeg
+      license: cc-by
+      attribution: (c) Jacek Pietruszewski, some rights reserved (CC BY)
+      observation: 51139552
+    wikidata: Q168327
+    gbif: 2441055
+    taxref: 61098
+    europe_observations: 8685
+    countries:
+      at:
+        observations: 978
+        introduced: false
+      ch:
+        observations: 1342
+        introduced: false
+      fr:
+        observations: 2881
+        introduced: false
+      it:
+        observations: 3190
+        introduced: false
+      si:
+        observations: 148
+        introduced: false
+  sp-000112:
+    inat_id: 46017
+    name: Sciurus carolinensis
+    rank: species
+    family: Sciuridae
+    family_names:
+      fr: Écureuils, tamias et marmottes
+      en: Squirrels
+    order: Rodentia
+    names:
+      fr: Écureuil gris
+      en: Grey squirrel
+    photos:
+    - id: 50537045
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 32233844
+    - id: 417859533
+      ext: jpeg
+      license: cc0
+      attribution: no rights reserved
+      observation: 234997502
+    wikidata: Q468500
+    gbif: 5219681
+    taxref: 61171
+    europe_observations: 31523
+    countries:
+      gb:
+        observations: 28189
+        introduced: true
+      ie:
+        observations: 789
+        introduced: true
+      it:
+        observations: 2541
+        introduced: true
+  sp-000113:
+    inat_id: 41800
+    name: Martes foina
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Fouine
+      en: Stone marten
+    photos:
+    - id: 2935232
+      ext: jpeg
+      license: cc-by-sa
+      attribution: (c) M.zlinko, some rights reserved (CC BY-SA)
+    - id: 398534794
+      ext: jpg
+      license: cc0
+      attribution: no rights reserved
+      observation: 224829306
+    wikidata: Q27366
+    gbif: 5218887
+    taxref: 60674
+    europe_observations: 6163
+    countries:
+      at:
+        observations: 415
+        introduced: false
+      be:
+        observations: 208
+        introduced: false
+      bg:
+        observations: 50
+        introduced: false
+      ch:
+        observations: 110
+        introduced: false
+      cz:
+        observations: 135
+        introduced: false
+      de:
+        observations: 1057
+        introduced: false
+      dk:
+        observations: 201
+        introduced: false
+      es:
+        observations: 587
+        introduced: false
+      fr:
+        observations: 763
+        introduced: false
+      gr:
+        observations: 328
+        introduced: false
+      hr:
+        observations: 97
+        introduced: false
+      hu:
+        observations: 135
+        introduced: false
+      it:
+        observations: 1030
+        introduced: false
+      lu:
+        observations: 86
+        introduced: false
+      nl:
+        observations: 113
+        introduced: false
+      pl:
+        observations: 165
+        introduced: false
+      pt:
+        observations: 337
+        introduced: false
+      ro:
+        observations: 49
+        introduced: false
+      si:
+        observations: 87
+        introduced: false
+      sk:
+        observations: 24
+        introduced: false
+      ua:
+        observations: 53
+        introduced: false
+  sp-000114:
+    inat_id: 41808
+    name: Mustela erminea
+    rank: species
+    family: Mustelidae
+    family_names:
+      fr: Mustélidés
+      en: Mustelids
+    order: Carnivora
+    names:
+      fr: Hermine
+      en: Stoat
+    photos:
+    - id: 567868927
+      ext: jpg
+      license: cc-by
+      attribution: (c) Ian Ballam, some rights reserved (CC BY)
+      observation: 314407938
+    - id: 114544303
+      ext: jpeg
+      license: cc-by
+      attribution: (c) E. A., some rights reserved (CC BY), uploaded by E. A.
+    wikidata: Q25345
+    gbif: 5219019
+    taxref: 60686
+    europe_observations: 2618
+    countries:
+      at:
+        observations: 196
+        introduced: false
+      be:
+        observations: 34
+        introduced: false
+      ch:
+        observations: 201
+        introduced: false
+      cz:
+        observations: 23
+        introduced: false
+      de:
+        observations: 411
+        introduced: false
+      dk:
+        observations: 57
+        introduced: false
+      es:
+        observations: 40
+        introduced: false
+      fi:
+        observations: 134
+        introduced: false
+      fr:
+        observations: 319
+        introduced: false
+      gb:
+        observations: 525
+        introduced: false
+      it:
+        observations: 139
+        introduced: false
+      lu:
+        observations: 30
+        introduced: false
+      nl:
+        observations: 25
+        introduced: false
+      'no':
+        observations: 110
+        introduced: false
+      pl:
+        observations: 31
+        introduced: false
+      si:
+        observations: 31
+        introduced: false
+  sp-000115:
+    inat_id: 41708
+    name: Phoca vitulina
+    rank: species
+    family: Phocidae
+    family_names:
+      fr: Phoques
+      en: Earless Seals
+    order: Carnivora
+    names:
+      fr: Phoque veau-marin
+      en: Harbour seal
+    photos:
+    - id: 7517869
+      ext: png
+      license: cc-by-sa
+      attribution: (c) David Badke, some rights reserved (CC BY-SA)
+      observation: 6009752
+    - id: 412227485
+      ext: jpeg
+      license: cc-by
+      attribution: (c) coasterbloom, some rights reserved (CC BY)
+      observation: 232057932
+    wikidata: Q26913
+    gbif: 2434793
+    taxref: 60811
+    europe_observations: 5169
+    countries:
+      be:
+        observations: 140
+        introduced: false
+      de:
+        observations: 667
+        introduced: false
+      dk:
+        observations: 635
+        introduced: false
+      fr:
+        observations: 473
+        introduced: false
+      gb:
+        observations: 1363
+        introduced: false
+      ie:
+        observations: 116
+        introduced: false
+      is:
+        observations: 774
+        introduced: false
+      nl:
+        observations: 602
+        introduced: false
+      'no':
+        observations: 122
+        introduced: false
+      se:
+        observations: 105
+        introduced: false
+      sj:
+        observations: 132
+        introduced: false
+  sp-000116:
+    inat_id: 45763
+    name: Ondatra zibethicus
+    rank: species
+    family: Cricetidae
+    family_names:
+      fr: Hamsters, campagnols et lemmings
+      en: Hamsters, Voles, Lemmings, and Allies
+    order: Rodentia
+    names:
+      fr: Rat musqué
+      en: Muskrat
+    photos:
+    - id: 27994600
+      ext: jpg
+      license: cc-by
+      attribution: (c) Owen Strickland, some rights reserved (CC BY), uploaded by
+        Owen Strickland
+    - id: 147844114
+      ext: jpg
+      license: cc-by
+      attribution: (c) Katie Gipson, some rights reserved (CC BY)
+      observation: 89522805
+    wikidata: Q26283
+    gbif: 5219858
+    taxref: 61448
+    europe_observations: 7024
+    countries:
+      at:
+        observations: 125
+        introduced: true
+      be:
+        observations: 75
+        introduced: true
+      by:
+        observations: 154
+        introduced: true
+      ch:
+        observations: 24
+        introduced: true
+      cz:
+        observations: 75
+        introduced: true
+      de:
+        observations: 978
+        introduced: true
+      fi:
+        observations: 69
+        introduced: true
+      fr:
+        observations: 444
+        introduced: true
+      hu:
+        observations: 28
+        introduced: true
+      lu:
+        observations: 168
+        introduced: true
+      nl:
+        observations: 55
+        introduced: true
+      pl:
+        observations: 103
+        introduced: true
+      ro:
+        observations: 75
+        introduced: true
+      ua:
+        observations: 341
+        introduced: true

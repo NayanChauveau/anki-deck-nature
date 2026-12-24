@@ -1,0 +1,522 @@
+species:
+  - id: sp-000090
+    inat_taxon: 46001 # Sciurus vulgaris
+    names: { en: "Red squirrel" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Pelage roux, mais parfois brun sombre à presque noir ; ventre blanc crème.\nTouffes de poils au bout des oreilles, bien visibles en hiver, absentes en été.\nLongue queue touffue, de la couleur du dos."
+      en: "Red coat, but sometimes dark brown to almost black; creamy-white belly.\nTufts of hair on the ear tips, conspicuous in winter, gone in summer.\nLong bushy tail, the same colour as the back."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Forêts de conifères comme de feuillus, riches en grands arbres porteurs de graines et de noisettes ; passe la plus grande partie de son temps actif dans les arbres, où il construit ses nids."
+        en: "Conifer and broadleaf forest alike, with plenty of large trees bearing seeds and nuts; spends most of its active time in the trees, where it builds its nests."
+      sources:
+        - { title: "The Mammal Society : Red squirrel", url: "https://www.mammal.org.uk/british-mammals/red-squirrel" }
+        - { title: "Animal Diversity Web (University of Michigan) : Sciurus vulgaris", url: "https://animaldiversity.org/accounts/Sciurus_vulgaris/" }
+    confusions:
+      - with: sp-000112
+        criterion:
+          fr: "Écureuil roux : plus petit ; touffes de poils aux oreilles en hiver ; pelage roux à brun sombre.\nÉcureuil gris : plus grand, à la tête et au corps plus massifs ; jamais de touffes aux oreilles ; queue grise bordée de blanc.\nLa couleur seule trompe : un écureuil gris peut paraître roussâtre, et un roux grisâtre."
+          en: "Red squirrel: smaller; ear tufts in winter; red to dark brown coat.\nGrey squirrel: bigger, with a heavier head and body; never any ear tufts; grey tail fringed with white.\nColour alone can mislead: a grey squirrel can look reddish, and a red one greyish."
+        sources:
+          - { title: "The Mammal Society : Grey squirrel", url: "https://www.mammal.org.uk/british-mammals/grey-squirrel" }
+
+  - id: sp-000091
+    inat_taxon: 42184 # Capreolus capreolus
+    photos: [{observation: 287703482, photo: 517308169}, {observation: 335100929, photo: 608694556}] # brocard en été, puis vue de dos en hiver (tache blanche des fesses) ; les photos par défaut montraient un chevreuil blanc et deux silhouettes lointaines
+    native_in: [hr] # iNaturalist le marque introduit en Croatie, où il est indigène
+    names: { fr: "Chevreuil", en: "Roe deer" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Petit cervidé élancé, roux en été, gris-brun en hiver, sans taches.\nMuseau noir, menton blanc ; pas de queue visible, mais une tache blanc crème sur les fesses, qui s'étale quand il est alarmé.\nChez le mâle seulement, des bois courts et droits, à trois pointes au plus."
+      en: "Small, slender deer, reddish in summer and grey-brown in winter, with no spots.\nBlack nose, white chin; no visible tail, but a creamy-white rump patch that flares when alarmed.\nOnly males carry antlers: short and upright, with no more than three points."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, farmland]
+      text:
+        fr: "Peut vivre presque partout, mais préfère les lisières des bois de feuillus, de conifères ou mixtes ; sort aussi dans les champs et les landes, et jusqu'aux abords des villes et des jardins."
+        en: "Can live almost anywhere, but prefers the edges of broadleaf, conifer or mixed woodland; also comes out into fields and heathland, and right up to the edges of towns and gardens."
+      sources:
+        - { title: "The Mammal Society : Roe deer", url: "https://www.mammal.org.uk/british-mammals/roe-deer" }
+        - { title: "OFB (Office français de la biodiversité) : Chevreuil", url: "https://ofb.gouv.fr/especes/chevreuil-capreolus-capreolus" }
+    confusions:
+      - with: sp-000095
+        criterion:
+          fr: "Chevreuil : petit (60 à 75 cm au garrot) ; museau noir et menton blanc ; fesses blanc crème, sans queue visible ; bois courts, à trois pointes au plus.\nCerf élaphe : bien plus grand (jusqu'à 1,40 m au garrot) ; fesses beige clair avec une courte queue ; bois grands et très ramifiés.\nLa biche est la femelle du cerf, pas celle du chevreuil (la chevrette)."
+          en: "Roe deer: small (60 to 75 cm at the shoulder); black nose and white chin; creamy-white rump with no visible tail; short antlers with no more than three points.\nRed deer: much bigger (up to 1.4 m at the shoulder); buff rump with a short tail; large, many-branched antlers.\nA hind is a female red deer, not a female roe deer (a roe doe)."
+        sources:
+          - { title: "The Mammal Society : Roe deer", url: "https://www.mammal.org.uk/british-mammals/roe-deer" }
+          - { title: "The Mammal Society : Red deer", url: "https://www.mammal.org.uk/british-mammals/red-deer" }
+      - with: sp-000103
+        photo: 2 # chevreuil vu de dos (fesses)
+        criterion:
+          fr: "Chevreuil : robe unie, sans taches ; fesses blanc crème, sans queue visible ; bois courts et pointus.\nDaim : robe en général tachetée de blanc ; fesses blanches bordées de noir et longue queue rayée de noir, qu'il agite sans cesse ; bois aplatis en palettes."
+          en: "Roe deer: plain coat with no spots; creamy-white rump with no visible tail; short, pointed antlers.\nFallow deer: coat usually spotted with white; white rump edged with black and a long, black-striped tail that keeps twitching; flattened, palm-shaped antlers."
+        sources:
+          - { title: "The Mammal Society : Fallow deer", url: "https://www.mammal.org.uk/british-mammals/fallow-deer" }
+
+  - id: sp-000092
+    inat_taxon: 42069 # Vulpes vulpes
+    photos: [{observation: 301768846, photo: 543807440}, {observation: 123220953, photo: 208721083}] # adultes roux typiques ; la 1re photo par défaut était un renard argenté (forme d'élevage)
+    countries: {include: [nl]} # le renard est courant aux Pays-Bas ; la correction de l'effort d'observation l'en retirait
+    names: { en: "Red fox" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Pelage roux orangé ; museau, gorge et ventre blancs ; arrière des oreilles noir.\nLongue queue très touffue, terminée de blanc.\nMuseau fin et pointu, grandes oreilles dressées, bas des pattes sombre."
+      en: "Reddish-orange coat; white muzzle, throat and belly; backs of the ears black.\nLong, very bushy tail with a white tip.\nSlim, pointed muzzle, large upright ears, dark lower legs."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, farmland, towns-gardens]
+      text:
+        fr: "Presque tous les milieux, des bois et des campagnes aux côtes, aux marais et aux montagnes ; très présent en ville (jardins, parcs, friches), pourvu qu'il trouve un couvert dense et un coin où creuser son terrier."
+        en: "Almost every habitat, from woods and farmland to coasts, marshes and mountains; very common in towns (gardens, parks, waste ground), as long as it finds dense cover and a place to dig its den."
+      sources:
+        - { title: "The Mammal Society : Red fox", url: "https://www.mammal.org.uk/british-mammals/red-fox" }
+
+  - id: sp-000093
+    inat_taxon: 855297 # Meles meles
+    photos: [172054371, {observation: 5723, photo: 11100}] # la 2e photo par défaut était un crâne
+    names: { fr: "Blaireau", en: "Badger" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Tête blanche barrée de deux larges bandes noires qui passent sur les yeux.\nCorps trapu, bas sur pattes ; dos gris, pattes et dessous noirs.\nSurtout actif la nuit ; vit en groupe dans un terrier aux nombreuses entrées."
+      en: "White head with two broad black stripes running over the eyes.\nStocky, short-legged body; grey back, black legs and underparts.\nMostly active at night; lives in groups in a burrow system with many entrances."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, farmland]
+      text:
+        fr: "Mosaïque de bois et de campagne ouverte, où il creuse ses terriers en réseau, parfois occupés depuis des générations ; aussi en ville, quand un couvert abrite le terrier près de jardins ou de parcs où se nourrir."
+        en: "A patchwork of woodland and open countryside, where it digs networks of burrows (setts), some used for generations; also in towns, where cover hides the sett close to gardens or parks to feed in."
+      sources:
+        - { title: "The Mammal Society : Badger", url: "https://www.mammal.org.uk/british-mammals/badger" }
+
+  - id: sp-000094
+    inat_taxon: 43128 # Lepus europaeus
+    names: { en: "Brown hare" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Très longues oreilles, terminées de noir.\nLongues pattes, grandes pattes arrière, yeux ambrés.\nPelage roux-brun, flancs orangés, dessus de la queue noir."
+      en: "Very long, black-tipped ears.\nLong legs with big hind legs, amber eyes.\nRed-brown fur, orange-brown flanks, black top to the tail."
+    habitat:
+      milieus: [grassland, farmland]
+      text:
+        fr: "Prairies et cultures des basses terres ; ne creuse pas de terrier : il se repose le jour dans un gîte, simple creux dans l'herbe haute, et se nourrit à découvert la nuit."
+        en: "Lowland grassland and farmland; it digs no burrow: it rests by day in a form, a shallow hollow in long grass, and feeds in the open at night."
+      sources:
+        - { title: "The Mammal Society : Brown hare", url: "https://www.mammal.org.uk/british-mammals/brown-hare" }
+    confusions:
+      - with: sp-000107
+        criterion:
+          fr: "Lièvre : plus grand, aux pattes plus longues ; oreilles très longues, à pointe noire ; yeux ambrés ; vit à découvert, sans terrier.\nLapin : plus petit, gris-brun ; oreilles plus courtes, sans pointe noire ; yeux bruns ; vit en colonies dans des terriers."
+          en: "Hare: bigger, with longer legs; very long, black-tipped ears; amber eyes; lives in the open, with no burrow.\nRabbit: smaller, grey-brown; shorter ears with no black tips; brown eyes; lives in colonies in burrows."
+        sources:
+          - { title: "The Mammal Society : Brown hare", url: "https://www.mammal.org.uk/british-mammals/brown-hare" }
+          - { title: "The Mammal Society : European rabbit", url: "https://www.mammal.org.uk/british-mammals/european-rabbit" }
+
+  - id: sp-000095
+    inat_taxon: 204113 # Cervus elaphus
+    photos: [{observation: 321792336, photo: 582010792}, {observation: 318664976, photo: 575955642}] # cerf adulte, puis cerf et biches (Valais) ; les photos par défaut montraient des animaux tachetés (daims ou faons)
+    names: { en: "Red deer" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Grand cervidé à robe unie, brun-roux en été et gris-brun en hiver, sans taches.\nTache beige clair sur la croupe, avec une courte queue fauve.\nLe mâle porte de grands bois très ramifiés ; à l'automne, pendant le rut, il brame."
+      en: "Large deer with a plain coat, red-brown in summer and grey-brown in winter, with no spots.\nBuff patch on the rump, with a short fawn tail.\nStags carry large, many-branched antlers; in autumn, during the rut, they roar."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, scrub, mountain]
+      text:
+        fr: "Très adaptable : grands massifs forestiers comme milieux ouverts ou semi-ouverts, landes et alpages ; dans les Highlands d'Écosse, la plupart vivent toute l'année à découvert sur les landes."
+        en: "Very adaptable: large forests as well as open or semi-open country, heathland and mountain pastures; in the Scottish Highlands most live in open hill country all year round."
+      sources:
+        - { title: "OFB (Office français de la biodiversité) : Cerf élaphe", url: "https://ofb.gouv.fr/especes/cerf-elaphe-cervus-elaphus" }
+        - { title: "The Mammal Society : Red deer", url: "https://www.mammal.org.uk/british-mammals/red-deer" }
+    confusions:
+      - with: sp-000103
+        criterion:
+          fr: "Cerf élaphe : plus grand ; robe unie brun-roux, sans taches ; croupe beige et courte queue ; bois ramifiés.\nDaim : plus petit ; robe en général tachetée de blanc ; fesses blanches bordées de noir et longue queue rayée de noir ; bois aplatis en palettes."
+          en: "Red deer: bigger; plain red-brown coat with no spots; buff rump and short tail; branched antlers.\nFallow deer: smaller; coat usually spotted with white; white rump edged with black and a long, black-striped tail; flattened, palm-shaped antlers."
+        sources:
+          - { title: "The Mammal Society : Fallow deer", url: "https://www.mammal.org.uk/british-mammals/fallow-deer" }
+
+  - id: sp-000096
+    inat_taxon: 44576 # Rattus norvegicus
+    photos: [1937464, {observation: 198834182, photo: 350526338}] # la 2e photo par défaut montrait des ratons nouveau-nés
+    names: { en: "Brown rat" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Gros rat gris-brun, bien plus grand qu'une souris (15 à 27 cm sans la queue).\nQueue presque nue, à peu près aussi longue que la tête et le corps.\nMuseau pointu, oreilles bien visibles ; nage volontiers, parfois la tête seule hors de l'eau."
+      en: "Big grey-brown rat, much larger than any mouse (15 to 27 cm without the tail).\nAlmost hairless tail, roughly as long as the head and body.\nPointed snout, prominent ears; swims readily, sometimes with only its head above water."
+    habitat:
+      milieus: [towns-gardens, farmland, wetland]
+      text:
+        fr: "Vit surtout près de l'humain : villes, jardins, fermes et cultures ; aussi sur les côtes, dans les marais et les bois."
+        en: "Lives mostly close to people: towns, gardens, farms and arable land; also on coasts, in marshes and in woodland."
+      sources:
+        - { title: "The Mammal Society : Brown rat", url: "https://www.mammal.org.uk/british-mammals/brown-rat" }
+
+  - id: sp-000097
+    inat_taxon: 46970 # Talpa europaea
+    photos: [{observation: 416555782, photo: 767170618}, {observation: 261981022, photo: 470760458}] # taupe adulte, puis champ de taupinières ; les photos par défaut montraient des nouveau-nés et un animal mort
+    names: { en: "Mole" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Fourrure noire, courte et veloutée ; corps cylindrique, queue courte.\nÉnormes pattes avant en pelle, aux grandes griffes ; museau rose et pointu ; yeux minuscules, pas d'oreilles visibles.\nRarement vue : on la repère à ses taupinières, tas de terre fine poussés depuis ses galeries."
+      en: "Short, velvety black fur; cylindrical body, short tail.\nHuge spade-like front feet with big claws; pink, pointed snout; tiny eyes, no visible ears.\nSeldom seen: it gives itself away by its molehills, heaps of loose soil pushed up from its tunnels."
+    habitat:
+      milieus: [grassland, farmland, broadleaf-forest, towns-gardens]
+      text:
+        fr: "Partout où le sol est assez profond pour creuser : prairies, champs, bois mixtes, jardins et pelouses ; rare dans les forêts de conifères, les landes et les dunes, sans doute faute de nourriture."
+        en: "Wherever the soil is deep enough to dig: grassland, fields, mixed woodland, gardens and lawns; rare in conifer forest, moorland and sand dunes, probably for lack of food."
+      sources:
+        - { title: "The Mammal Society : Mole", url: "https://www.mammal.org.uk/british-mammals/mole" }
+
+  - id: sp-000098
+    inat_taxon: 42134 # Sus scrofa
+    photos: [{observation: 333334542, photo: 605143851}, {observation: 248988583, photo: 444999443}] # adultes de face et de profil ; la 2e photo par défaut montrait des cochons domestiques
+    names: { en: "Wild boar" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Porc sauvage au pelage gris-noir, raide et hirsute, avec une crinière le long du dos.\nTête allongée au groin étroit, petites oreilles ; le mâle adulte a des défenses qui sortent de la bouche.\nMarcassins rayés de beige et de brun ; il laisse des sols retournés et des bauges de boue."
+      en: "Wild pig with a coarse, bristly grey-black coat and a mane along the back.\nLong head with a narrow snout, small ears; adult males have tusks sticking out of the mouth.\nPiglets striped with cream and brown; it leaves turned-over ground and mud wallows."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, farmland, wetland]
+      text:
+        fr: "Surtout forestier, mais très adaptable : forêts de feuillus et de conifères, souvent près des cultures, bocage, prairies humides, marais et zones humides côtières, jusqu'en montagne."
+        en: "Mainly a forest animal, but very adaptable: broadleaf and conifer forest, often near farmland, hedged farmland, wet meadows, marshes and coastal wetlands, up into the mountains."
+      sources:
+        - { title: "OFB (Office français de la biodiversité) : Sanglier", url: "https://ofb.gouv.fr/especes/sanglier-sus-scrofa" }
+        - { title: "The Mammal Society : Wild boar", url: "https://www.mammal.org.uk/british-mammals/wild-boar" }
+
+  - id: sp-000099
+    inat_taxon: 43042 # Erinaceus europaeus
+    names: { en: "European hedgehog" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Dos et flancs couverts de milliers de piquants ; face, gorge et ventre couverts de poils gris-brun.\nMuseau pointu, petits yeux noirs, pattes et queue très courtes.\nActif la nuit ; on l'entend souvent souffler et renifler en cherchant sa nourriture."
+      en: "Back and sides covered in thousands of spines; face, throat and belly covered in grey-brown fur.\nPointed snout, small black eyes, very short legs and tail.\nActive at night; often heard huffing and snuffling as it forages."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest, farmland, towns-gardens]
+      text:
+        fr: "Bois, haies, campagne, parcs et jardins, là où buissons et haies lui offrent un abri, et la litière ou l'herbe haute de quoi manger ; hiberne d'octobre à avril environ. Dans l'est de l'Europe, de la Pologne et de l'Autriche aux Balkans, vit un proche sosie, le Hérisson de l'Est (Erinaceus roumanicus)."
+        en: "Woodland, hedgerows, farmland, parks and gardens, where bushes and hedges give cover and leaf litter or long grass give food; hibernates from about October to April. In eastern Europe, from Poland and Austria to the Balkans, lives a close look-alike, the northern white-breasted hedgehog (Erinaceus roumanicus)."
+      sources:
+        - { title: "The Mammal Society : European hedgehog", url: "https://www.mammal.org.uk/british-mammals/european-hedgehog" }
+        - { title: "Mammal Diversity Database (American Society of Mammalogists) : Erinaceus roumanicus", url: "https://www.mammaldiversity.org/taxon/1003811" }
+
+  - id: sp-000100
+    inat_taxon: 43793 # Castor fiber
+    photos: [120665558, {observation: 201974516, photo: 356624125}] # 2e : tronc rongé en sablier (indice de présence)
+    names: { fr: "Castor d'Europe", en: "Eurasian beaver" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Le plus gros rongeur d'Europe : trapu, pelage brun dense, tête ronde à petites oreilles.\nQueue large, plate, écailleuse et sans poils, en forme de pagaie.\nSes traces : arbres rongés en sablier, huttes de branches et de boue, barrages."
+      en: "Europe's biggest rodent: stocky, with dense brown fur and a blunt head with small ears.\nBroad, flat, scaly, hairless tail, shaped like a paddle.\nIts signs: trees gnawed into an hourglass shape, lodges of sticks and mud, dams."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Rivières lentes et profondes, lacs et zones humides bordés de feuillus ; reste en général à moins de 20 m de l'eau, et bâtit barrages, huttes ou terriers dans la berge, à entrée sous l'eau."
+        en: "Deep, slow rivers, lakes and wetlands lined with broadleaf trees; usually stays within 20 m of the water, and builds dams, lodges or bank burrows entered from underwater."
+      sources:
+        - { title: "The Mammal Society : Eurasian beaver", url: "https://www.mammal.org.uk/british-mammals/eurasian-beaver" }
+
+  - id: sp-000101
+    inat_taxon: 41850 # Lutra lutra
+    names: { en: "Otter" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Corps long et souple, plus grand qu'un chat ; pelage brun, gorge et poitrine plus claires.\nQueue épaisse et musclée, qui s'amincit vers la pointe.\nTête large au museau aplati, petites oreilles, yeux placés haut."
+      en: "Long, supple body, bigger than a cat; brown fur, paler throat and chest.\nThick, muscular tail that tapers to the tip.\nBroad head with a flattened muzzle, small ears, eyes set high."
+    habitat:
+      milieus: [fresh-water, wetland, coast]
+      text:
+        fr: "Rivières, lacs, marais et canaux aux eaux propres, avec des berges où s'abriter ; sur certaines côtes, elle chasse aussi en mer."
+        en: "Rivers, lakes, marshes and canals with clean water and banks for cover; on some coasts it also hunts at sea."
+      sources:
+        - { title: "The Mammal Society : Otter", url: "https://www.mammal.org.uk/british-mammals/otter" }
+
+  - id: sp-000102
+    inat_taxon: 41796 # Martes martes
+    photos: [{observation: 27774693, photo: 43249476}, 60067274] # tache de la gorge bien visible ; la 1re photo par défaut ne montrait qu'un tronc
+    names: { en: "Pine marten" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Pelage brun foncé, plus clair en hiver ; longue queue touffue.\nTache jaune crème à orangée sur la gorge, de forme irrégulière, non fourchue.\nOreilles bien visibles, bordées de clair ; nez sombre."
+      en: "Dark brown coat, paler in winter; long bushy tail.\nCreamy-yellow to orange patch on the throat, irregular in shape, not forked.\nConspicuous ears with pale edges; dark nose."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Forêts de conifères, de feuillus ou mixtes, bien couvertes, avec de vieux arbres creux où élever ses petits ; vient aussi dans les jardins proches des bois."
+        en: "Conifer, broadleaf or mixed woodland with good cover and old hollow trees to raise its young in; also visits gardens close to woodland."
+      sources:
+        - { title: "The Mammal Society : Pine marten", url: "https://www.mammal.org.uk/british-mammals/pine-marten" }
+        - { title: "waldwissen.net (FVA Bade-Wurtemberg) : Pine marten or stone marten?", url: "https://www.waldwissen.net/en/forest-ecology/forest-fauna/mammals/pine-marten-or-stone-marten" }
+    confusions:
+      - with: sp-000113
+        other_photo: 2 # fouine : tache blanche de la gorge visible
+        criterion:
+          fr: "Martre : tache de la gorge jaunâtre à orangée, irrégulière, non fourchue ; nez sombre ; oreilles plus longues, bordées de clair ; pelage brun assez uniforme.\nFouine : tache de la gorge blanche, souvent fourchue et descendant sur les pattes avant ; nez rose pâle ; pelage plus gris.\nLa tache varie d'un animal à l'autre, et le lieu (forêt ou village) ne suffit pas : il faut une vue nette."
+          en: "Pine marten: yellowish to orange throat patch, irregular, not forked; dark nose; longer, pale-edged ears; fairly even brown coat.\nStone marten: white throat patch, often forked and running down the forelegs; pale pink nose; greyer coat.\nThe patch varies from animal to animal, and the place (forest or village) is not enough: you need a clear view."
+        sources:
+          - { title: "waldwissen.net (FVA Bade-Wurtemberg) : Pine marten or stone marten?", url: "https://www.waldwissen.net/en/forest-ecology/forest-fauna/mammals/pine-marten-or-stone-marten" }
+
+  - id: sp-000103
+    inat_taxon: 42161 # Dama dama
+    photos: [{observation: 98728, photo: 143741}, {observation: 154875035, photo: 267646589}] # robe tachetée et fesses vues de dos, puis mâle aux bois en palettes ; la 1re photo par défaut était un daim blanc
+    names: { fr: "Daim", en: "Fallow deer" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Robe fauve tachetée de blanc, surtout en été ; certains animaux sont blancs ou presque noirs.\nFesses blanches bordées de noir ; longue queue traversée d'une ligne noire, qu'il agite sans cesse.\nLe mâle porte des bois aplatis en palettes."
+      en: "Fawn coat spotted with white, especially in summer; some animals are white or almost black.\nWhite rump edged with black; long tail with a black stripe, which it keeps twitching.\nMales carry flattened, palm-shaped antlers."
+    habitat:
+      milieus: [broadleaf-forest, grassland, farmland]
+      text:
+        fr: "Bois de feuillus ou mixtes, bois clairs, prairies et grands parcs ; passe souvent le jour dans les petits bois et sort la nuit se nourrir dans les champs voisins. Originaire du sud-ouest de l'Asie, il a été introduit autour de la Méditerranée il y a des milliers d'années."
+        en: "Broadleaf or mixed woodland, open woods, grassland and large parks; often spends the day in small woods and feeds on nearby farmland at night. Native to south-west Asia, it was brought to the Mediterranean thousands of years ago."
+      sources:
+        - { title: "The Mammal Society : Fallow deer", url: "https://www.mammal.org.uk/british-mammals/fallow-deer" }
+
+  - id: sp-000104
+    inat_taxon: 569428 # Mustela nivalis
+    photos: [{observation: 179528448, photo: 312567063}, {observation: 418733030, photo: 771532414}] # profil (ligne brun/blanc, queue sans bout noir), puis dressée ; les photos par défaut montraient un animal tenu en main
+    names: { fr: "Belette", en: "Weasel" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Tout petit carnivore au corps très long et fin, sur des pattes courtes.\nDessus roux-brun, dessous blanc crème, séparés par une ligne irrégulière.\nQueue courte, de la couleur du dos, sans bout noir."
+      en: "Tiny carnivore with a very long, slim body on short legs.\nRed-brown upperparts, creamy-white underparts, divided by an uneven line.\nShort tail, the same colour as the back, with no black tip."
+    habitat:
+      milieus: [grassland, farmland, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Presque tous les milieux où abondent les petits rongeurs : prairies, champs, haies, bois, berges et jardins ; plus rare en altitude et dans les bois denses sans végétation au sol."
+        en: "Almost any habitat with plenty of small rodents: grassland, fields, hedgerows, woodland, riverbanks and gardens; scarcer at high altitude and in dense woods with little ground cover."
+      sources:
+        - { title: "The Mammal Society : Weasel", url: "https://www.mammal.org.uk/british-mammals/weasel" }
+    confusions:
+      - with: sp-000114
+        criterion:
+          fr: "Belette : plus petite ; queue courte, sans bout noir ; limite entre le brun et le blanc irrégulière.\nHermine : plus grande ; queue plus longue, toujours terminée de noir, même quand le pelage devient blanc en hiver ; limite entre le brun et le blanc nette et droite."
+          en: "Weasel: smaller; short tail with no black tip; uneven line between brown and white.\nStoat: bigger; longer tail, always black-tipped, even when the coat turns white in winter; neat, straight line between brown and white."
+        sources:
+          - { title: "The Mammal Society : Stoat", url: "https://www.mammal.org.uk/british-mammals/stoat" }
+          - { title: "The Mammal Society : Weasel", url: "https://www.mammal.org.uk/british-mammals/weasel" }
+
+  - id: sp-000105
+    inat_taxon: 43997 # Myocastor coypus
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Gros rongeur aquatique brun, au corps de 45 à 60 cm sans la queue.\nMenton et moustaches blancs, grandes incisives orange.\nQueue longue, ronde et presque nue, comme celle d'un rat."
+      en: "Big brown water rodent, 45 to 60 cm long without the tail.\nWhite chin and whiskers, large orange front teeth.\nLong, round, almost hairless tail, like a rat's."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Marais, bords d'étangs et cours d'eau lents aux berges bien fournies en végétation, surtout en plaine. Originaire d'Amérique du Sud, il s'est installé en Europe à partir d'animaux échappés ou relâchés d'élevages pour la fourrure."
+        en: "Marshes, lake shores and slow streams with well-vegetated banks, mostly in the lowlands. Native to South America, it has settled in Europe from animals that escaped or were released from fur farms."
+      sources:
+        - { title: "Animal Diversity Web (University of Michigan) : Myocastor coypus", url: "https://animaldiversity.org/accounts/Myocastor_coypus/" }
+        - { title: "Ministère de l'Environnement du Luxembourg : Ragondin, fiche d'identification", url: "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/fiches-identification/Ragondin-FR.pdf" }
+    confusions:
+      - with: sp-000100
+        criterion:
+          fr: "Ragondin : queue ronde et presque nue ; moustaches et menton blancs ; nettement plus petit (5 à 9 kg).\nCastor : queue large et plate, en pagaie ; moustaches peu visibles ; bien plus grand et massif (11 à 30 kg)."
+          en: "Coypu: round, almost hairless tail; white whiskers and chin; clearly smaller (5 to 9 kg).\nBeaver: broad, flat, paddle-shaped tail; inconspicuous whiskers; much bigger and heavier (11 to 30 kg)."
+        sources:
+          - { title: "Ministère de l'Environnement du Luxembourg : Ragondin, fiche d'identification", url: "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/fiches-identification/Ragondin-FR.pdf" }
+      - with: sp-000116
+        criterion:
+          fr: "Ragondin : grand (environ 50 cm sans la queue) ; queue ronde ; moustaches blanches ; incisives orange.\nRat musqué : bien plus petit (environ 30 cm, 1 kg) ; queue aplatie sur les côtés, presque nue ; museau et ventre plus clairs que le reste du corps."
+          en: "Coypu: big (about 50 cm without the tail); round tail; white whiskers; orange front teeth.\nMuskrat: much smaller (about 30 cm, 1 kg); tail flattened from side to side, almost hairless; muzzle and belly paler than the rest of the body."
+        sources:
+          - { title: "Ministère de l'Environnement du Luxembourg : Rat musqué, fiche d'identification", url: "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/fiches-identification/Rat-musque-FR.pdf" }
+
+  - id: sp-000106
+    inat_taxon: 41733 # Halichoerus grypus
+    names: { en: "Grey seal" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Grand phoque au long museau droit et au front plat : un profil de chien.\nNarines presque parallèles, bien écartées.\nPelage gris, brun ou crème, marbré de grandes taches ; le petit naît couvert d'une longue fourrure blanche."
+      en: "Large seal with a long, straight muzzle and a flat forehead: a dog-like profile.\nNostrils almost parallel and set well apart.\nGrey, brown or cream coat with large blotches; pups are born in long white fur."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Côtes de l'Atlantique Nord, de la mer du Nord et de la Baltique ; passe l'essentiel de son temps en mer, près des côtes, et se repose à terre sur des plages, des îlots, des grottes ou des criques isolées, où les femelles mettent bas."
+        en: "Coasts of the North Atlantic, the North Sea and the Baltic; spends most of its time at sea, close inshore, and hauls out on beaches, islets, caves or remote coves, where females give birth."
+      sources:
+        - { title: "The Mammal Society : Grey seal", url: "https://www.mammal.org.uk/british-mammals/grey-seal" }
+    confusions:
+      - with: sp-000115
+        criterion:
+          fr: "Phoque gris : plus grand ; long museau droit, front plat, profil de chien ; narines presque parallèles ; pelage à grandes taches.\nPhoque veau-marin : plus petit ; tête ronde, museau court, front bombé, profil de chat ; narines en V qui se touchent presque en bas ; pelage finement tacheté."
+          en: "Grey seal: bigger; long, straight muzzle, flat forehead, dog-like profile; nostrils almost parallel; coat with large blotches.\nHarbour seal: smaller; round head, short muzzle, domed forehead, cat-like profile; V-shaped nostrils that almost meet at the bottom; finely spotted coat."
+        sources:
+          - { title: "The Mammal Society : Grey seal", url: "https://www.mammal.org.uk/british-mammals/grey-seal" }
+          - { title: "The Mammal Society : Harbour seal", url: "https://www.mammal.org.uk/british-mammals/harbour-seal" }
+
+  - id: sp-000107
+    inat_taxon: 43151 # Oryctolagus cuniculus
+    native_in: [fr] # aire d'origine : péninsule Ibérique et sud de la France (Animal Diversity Web)
+    names: { en: "Rabbit" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Plus petit que le lièvre ; pelage gris-brun.\nOreilles plus courtes que celles du lièvre, sans pointe noire ; yeux bruns.\nQueue blanche dessous, bien visible quand il détale ; vit en colonies dans des terriers."
+      en: "Smaller than a hare; grey-brown fur.\nEars shorter than a hare's, with no black tips; brown eyes.\nTail white underneath, easy to see as it bolts; lives in colonies in burrows."
+    habitat:
+      milieus: [grassland, hedges-edges, coast, towns-gardens]
+      text:
+        fr: "Partout où il peut creuser ses garennes près de sa nourriture : lisières et haies, prairies rases, dunes, talus des voies ferrées, jusqu'en ville ; évite les sols détrempés et les forêts de conifères denses."
+        en: "Wherever it can dig its warrens close to food: woodland edges and hedgerows, short grassland, sand dunes, railway banks, right into towns; avoids waterlogged ground and dense conifer forest."
+      sources:
+        - { title: "The Mammal Society : European rabbit", url: "https://www.mammal.org.uk/british-mammals/european-rabbit" }
+
+  - id: sp-000108
+    inat_taxon: 46082 # Marmota marmota
+    names: { en: "Alpine marmot" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Gros rongeur trapu, au pelage blond, roux ou gris-brun, et à la queue courte.\nVit en colonies familiales autour de ses terriers, dans les pelouses alpines.\nAu moindre danger, une sentinelle pousse un sifflement aigu et toutes filent au terrier."
+      en: "Big, stocky rodent with blond, reddish or grey-brown fur and a short tail.\nLives in family colonies around its burrows, on alpine grassland.\nAt the first sign of danger a lookout gives a shrill whistle and they all dash for their burrows."
+    habitat:
+      milieus: [mountain, grassland]
+      text:
+        fr: "Pelouses alpines et prairies subalpines au-dessus de la limite des forêts, où elle creuse des terriers longs de plusieurs mètres ; hiberne en famille de l'automne au printemps, dans un terrier bouché de foin et d'herbe."
+        en: "Alpine and subalpine grassland above the tree line, where it digs burrows many metres long; hibernates as a family from autumn to spring, in a burrow sealed with hay and grass."
+      sources:
+        - { title: "Parc national suisse : Marmot", url: "https://nationalpark.ch/en/flora-and-fauna/marmot/" }
+        - { title: "Animal Diversity Web (University of Michigan) : Marmota marmota", url: "https://animaldiversity.org/accounts/Marmota_marmota/" }
+
+  - id: sp-000109
+    inat_taxon: 42347 # Rupicapra rupicapra
+    names: { fr: "Chamois", en: "Chamois" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Chèvre de montagne svelte, au pelage brun-roux en été, brun très sombre en hiver.\nTête blanche, barrée d'une bande sombre du museau à l'œil et à l'oreille.\nCornes courtes, dressées puis recourbées en crochet vers l'arrière, chez le mâle comme chez la femelle."
+      en: "Slender mountain goat, reddish-brown in summer, very dark brown in winter.\nWhite head with a dark band from the muzzle through the eye to the ear.\nShort horns rising straight up, then hooked backwards at the tip, in both males and females."
+    habitat:
+      milieus: [mountain, conifer-forest]
+      text:
+        fr: "Falaises, pentes rocheuses, pâturages et forêts de montagne ; l'été sur les pelouses au-dessus de la limite des arbres, l'hiver dans les forêts et sur les pentes raides où la neige ne tient pas."
+        en: "Cliffs, rocky slopes, pastures and mountain forests; in summer on the grassland above the tree line, in winter in forests and on steep slopes where snow does not settle."
+      sources:
+        - { title: "Parc national suisse : Chamois", url: "https://nationalpark.ch/en/flora-and-fauna/chamois/" }
+        - { title: "Animal Diversity Web (University of Michigan) : Rupicapra rupicapra", url: "https://animaldiversity.org/accounts/Rupicapra_rupicapra/" }
+    confusions:
+      - with: sp-000111
+        criterion:
+          fr: "Chamois : plus svelte ; tête blanche barrée d'une bande sombre ; cornes courtes en crochet, semblables chez le mâle et la femelle.\nBouquetin : plus trapu, tête sans bande ; le mâle porte de très grandes cornes épaisses en arc vers l'arrière, à bourrelets sur l'avant ; la femelle, des cornes courtes et fines, sans crochet."
+          en: "Chamois: slimmer; white head with a dark band; short hooked horns, alike in males and females.\nIbex: stockier, head without a band; males carry huge, thick horns curving back in an arc, ridged on the front; females short, thin horns with no hook."
+        sources:
+          - { title: "Animal Diversity Web (University of Michigan) : Rupicapra rupicapra", url: "https://animaldiversity.org/accounts/Rupicapra_rupicapra/" }
+          - { title: "OFB (Office français de la biodiversité) : Bouquetin des Alpes", url: "https://ofb.gouv.fr/especes/bouquetin-des-alpes-capra-ibex-ibex" }
+
+  - id: sp-000110
+    inat_taxon: 522193 # Alces alces
+    photos: [{observation: 107879465, photo: 181526223}, {observation: 55315562, photo: 88072849}] # de face (museau, fanon), puis de profil ; la 2e photo par défaut était un selfie avec un bois
+    names: { en: "Moose" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Le plus grand des cervidés, de la taille d'un cheval : haut sur pattes, aux épaules en bosse.\nGros museau tombant au-dessus de la lèvre ; souvent un repli de peau poilu sous la gorge.\nPelage brun très sombre, bas des pattes plus clair ; le mâle porte de grands bois."
+      en: "The largest of all deer, the size of a horse: long-legged, with a humped shoulder.\nBig, drooping muzzle overhanging the lip; often a furry flap of skin under the throat.\nVery dark brown coat with paler lower legs; males carry large antlers."
+    habitat:
+      milieus: [conifer-forest, wetland, fresh-water]
+      text:
+        fr: "Forêt boréale (taïga) et forêts mixtes du nord, près des lacs, des rivières et des marais, là où poussent les saules et les bouleaux dont il se nourrit."
+        en: "Boreal forest (taiga) and northern mixed forest, near lakes, rivers and marshes, where the willows and birches it feeds on grow."
+      sources:
+        - { title: "Animal Diversity Web (University of Michigan) : Alces alces", url: "https://animaldiversity.org/accounts/Alces_alces/" }
+
+  - id: sp-000111
+    inat_taxon: 42357 # Capra ibex
+    photos: [{observation: 332059833, photo: 602532351}, {observation: 51139552, photo: 81234373}] # mâle aux grandes cornes, puis femelle
+    names: { en: "Alpine ibex" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Chèvre de montagne trapue, au pelage fauve à brun-gris, plus sombre en hiver.\nMâle : très grandes cornes épaisses, en arc vers l'arrière, ornées de bourrelets sur l'avant ; une barbe sous le menton.\nFemelle nettement plus petite, aux cornes courtes et fines."
+      en: "Stocky mountain goat with a fawn to grey-brown coat, darker in winter.\nMale: huge, thick horns curving back in an arc, with ridges on the front; a beard under the chin.\nFemale much smaller, with short, thin horns."
+    habitat:
+      milieus: [mountain]
+      text:
+        fr: "Falaises, pentes rocheuses escarpées, pelouses et landes de haute montagne, surtout au-dessus de 1 500 m ; change de secteur selon les saisons et gagne les plus hauts sommets en été."
+        en: "Cliffs, steep rocky slopes, grassland and heath in the high mountains, mostly above 1,500 m; moves between seasonal ranges and climbs to the highest peaks in summer."
+      sources:
+        - { title: "OFB (Office français de la biodiversité) : Bouquetin des Alpes", url: "https://ofb.gouv.fr/especes/bouquetin-des-alpes-capra-ibex-ibex" }
+        - { title: "Animal Diversity Web (University of Michigan) : Capra ibex", url: "https://animaldiversity.org/accounts/Capra_ibex/" }
+
+  - id: sp-000112
+    inat_taxon: 46017 # Sciurus carolinensis
+    photos: [{observation: 32233844, photo: 50537045}, {observation: 234997502, photo: 417859533}] # photos prises au Royaume-Uni ; les photos par défaut venaient d'Amérique du Nord
+    names: { en: "Grey squirrel" }
+    level: 1
+    region: europe
+    group: mammiferes
+    status: reviewed
+    note:
+      fr: "Pelage gris argenté, souvent teinté de brun sur la face, les pattes et le dos, surtout en été.\nPlus grand et plus massif que l'écureuil roux, sans touffes aux oreilles.\nQueue grise et touffue, bordée d'une frange blanche."
+      en: "Silver-grey coat, often tinged with brown on the face, feet and back, especially in summer.\nBigger and heavier than the red squirrel, with no ear tufts.\nBushy grey tail with a white fringe."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens]
+      text:
+        fr: "Bois de feuillus et bois mixtes, mais aussi parcs, jardins et banlieues. Originaire d'Amérique du Nord, il a été introduit en Grande-Bretagne à la fin du XIXe siècle et y concurrence fortement l'écureuil roux."
+        en: "Broadleaf and mixed woodland, but also parks, gardens and suburbs. Native to North America, it was brought to Britain in the late 19th century and strongly outcompetes the red squirrel there."
+      sources:
+        - { title: "The Mammal Society : Grey squirrel", url: "https://www.mammal.org.uk/british-mammals/grey-squirrel" }
