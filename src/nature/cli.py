@@ -15,7 +15,7 @@ from nature.base.validate import forbidden_in, validate
 from nature.deck.build import build_apkg, build_engrami, build_preview
 from nature.deck.cards import Card, generate
 from nature.deck.editions import EDITIONS
-from nature.fetch import fetch_catalog, load_catalog, save_catalog
+from nature.fetch import fetch_catalog, load_catalog, recountry, save_catalog
 from nature.propose import propose, write_proposals
 from nature.release_check import release_check, write_report
 from nature.sources.http import LiveTransport, NetworkError, Transport
@@ -80,6 +80,20 @@ def cmd_fetch(args) -> int:
     path.parent.mkdir(parents=True, exist_ok=True)
     save_catalog(catalog, path)
     print(f"{len(catalog.taxa)} espèces dans {CATALOG}")
+    return 0
+
+
+def cmd_recountry(args) -> int:
+    base = load_base(args.root)
+    path = args.root / CATALOG
+    if not path.exists():
+        raise ValueError(f"{CATALOG} absent : lancer `make fetch`")
+    catalog = load_catalog(path)
+    updated = recountry(base, catalog)
+    changed = [i for i, t in updated.taxa.items() if t != catalog.taxa[i]]
+    if changed:
+        save_catalog(updated, path)
+    print(f"{len(changed)} espèce(s) mise(s) à jour dans {CATALOG}")
     return 0
 
 
@@ -186,6 +200,7 @@ def _parser() -> argparse.ArgumentParser:
         return sub
 
     add("fetch", cmd_fetch, "interroge iNaturalist et écrit data/catalog.yml")
+    add("recountry", cmd_recountry, "réapplique `countries` au catalogue, sans réseau")
     sub = add("propose", cmd_propose, "propose des espèces à classer (CSV)")
     sub.add_argument("--region", default="europe")
     sub.add_argument("--group", required=True)

@@ -13,9 +13,9 @@ from test_cards import make, sp, taxon
 
 from nature import cli
 from nature.base.load import load_base
-from nature.base.models import Habitat, Source, Text
+from nature.base.models import CountryOverrides, Habitat, Presence, Source, Text
 from nature.deck.cards import Card, generate
-from nature.fetch import fetch_catalog, save_catalog
+from nature.fetch import fetch_catalog, load_catalog, save_catalog
 from nature.release_check import release_check
 from nature.sources.http import NetworkError, RecordedTransport
 
@@ -315,3 +315,34 @@ def test_cards_with_a_forbidden_word_are_reported_with_the_names_hint():
     base, cat = make([sp(1)], {"sp-000001": taxon(1, names={"fr": "Plante sans danger"})})
     cards = {"fr": generate(base, cat, "fr")}
     assert any("sans danger" in i for i in cli._card_issues(cards, base))
+
+
+def test_recountry_reapplies_the_overrides_offline(root, monkeypatch, capsys):
+    catalog_path = root / "data" / "catalog.yml"
+    before = load_catalog(catalog_path)
+    sp_id = next(i for i, t in before.taxa.items() if "fr" in t.countries)
+    base = load_base(root)
+    species = [
+        s.model_copy(update={"countries": CountryOverrides(exclude=["fr"], include=["be"])})
+        if s.id == sp_id
+        else s
+        for s in base.species
+    ]
+    monkeypatch.setattr(
+        cli, "load_base", lambda _root: base.model_copy(update={"species": species})
+    )
+    monkeypatch.setattr(cli, "TRANSPORT_FACTORY", lambda: pytest.fail("no network"))
+    assert run("recountry", "--root", root) == 0
+    after = load_catalog(catalog_path)
+    countries = after.taxa[sp_id].countries
+    assert "fr" not in countries and "be" in countries
+    if "be" not in before.taxa[sp_id].countries:
+        assert countries["be"] == Presence(observations=0, introduced=False)
+    else:
+        assert countries["be"] == before.taxa[sp_id].countries["be"]
+    assert after.fetched_on == before.fetched_on
+    assert not (root / "data" / "catalog.tmp").exists()
+    assert all(after.taxa[i] == before.taxa[i] for i in before.taxa if i != sp_id)
+    assert "1 espèce" in capsys.readouterr().out
+    assert run("recountry", "--root", root) == 0  # idempotent
+    assert load_catalog(catalog_path) == after

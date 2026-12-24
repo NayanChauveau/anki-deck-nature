@@ -65,6 +65,12 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    Pays : `native_in: [fr, be]` (facultatif) force l'espèce à ne jamais être marquée
    introduite dans ces pays, quoi que disent les drapeaux d'iNaturalist (décision éditoriale ;
    les codes doivent exister dans la région de la fiche).
+   `countries: {exclude: [fr], include: [be]}` (facultatif, deux listes facultatives) corrige
+   la liste calculée des pays courants : `exclude` retire, `include` ajoute (présence à 0
+   observation, introduite seulement si iNaturalist le dit et que `native_in` ne s'y oppose pas).
+   Un code ne peut être dans les deux listes. Appliqué par `make fetch` et `make release-check` ;
+   `make recountry` le réapplique au catalogue sans réseau (rapide), mais retirer une exclusion
+   exige `make fetch`. `make validate` signale « catalogue périmé » si le catalogue ne suit pas.
 4. Passer la fiche en `status: reviewed` : seules les fiches relues entrent dans le deck.
 
 ## Qui valide quoi

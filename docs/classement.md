@@ -23,6 +23,10 @@ Calibrage (comptes réels, `tests/fixtures/country_effort.json`, test `tests/tes
 
 Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règle ; `make fetch`, `make propose` et `make release-check` l'utilisent, sans duplication. Les totaux des pays coûtent une requête par pays (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, lecture de `total_results`), faite une seule fois par exécution. Un pays sans aucune observation n'est jamais courant. Fonction pure testable : `select_common`.
 
+### Correction éditoriale : `countries`
+
+Une fiche peut corriger la liste calculée : `countries: {exclude: [codes], include: [codes]}` (les deux listes sont facultatives). `exclude` retire des pays de la liste ; `include` en ajoute (un pays ajouté sans présence chez iNaturalist reçoit 0 observation, et n'est « introduit » que si les données le disent, `native_in` l'emportant toujours). Les codes doivent exister dans la région de l'espèce et ne peuvent figurer dans les deux listes. La correction s'applique là où le catalogue est construit (`make fetch`) et dans la comparaison de `make release-check` (pas de faux `countries-changed`). `make recountry` la réapplique à `data/catalog.yml` hors ligne, depuis les comptes déjà stockés ; si on retire une exclusion, il faut un `make fetch`, car les pays écartés ne sont pas gardés. `make validate` signale « catalogue périmé, lancer make fetch » quand le catalogue ne correspond pas aux corrections.
+
 ## Lot de candidats
 
 Le lot n'est plus seulement le haut de la région : c'est l'**union** de

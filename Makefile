@@ -1,5 +1,5 @@
-.PHONY: fetch validate build check review release-check propose new-id test format record
-fetch validate build check review release-check propose new-id:
+.PHONY: fetch recountry validate build check review release-check propose new-id test format record
+fetch recountry validate build check review release-check propose new-id:
 	uv run --frozen nature $@ $(ARGS)
 test:
 	uv run --frozen pytest
