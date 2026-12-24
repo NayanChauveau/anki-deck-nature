@@ -281,7 +281,7 @@ taxa:
       en: Sunflowers, Daisies, Asters, and Allies
     order: Asterales
     names:
-      fr: Pâquerette vivace
+      fr: Pâquerette
       en: Common daisy
     photos:
     - id: 515847774
@@ -2418,11 +2418,11 @@ taxa:
       license: cc-by
       attribution: (c) Pavel Kacl, some rights reserved (CC BY), uploaded by Pavel
         Kacl
-    - id: 657145606
-      ext: jpg
+    - id: 265537175
+      ext: jpeg
       license: cc0
       attribution: no rights reserved
-      observation: 360139012
+      observation: 153724868
     wikidata: Q129018
     gbif: 3023221
     taxref: 116142
@@ -3240,7 +3240,7 @@ taxa:
     wikidata: Q329046
     gbif: 2882803
     taxref: 83481
-    europe_observations: 16402
+    europe_observations: 16403
     countries:
       al:
         observations: 45
@@ -3252,7 +3252,7 @@ taxa:
         observations: 3298
         introduced: false
       gr:
-        observations: 652
+        observations: 653
         introduced: false
       hr:
         observations: 712
@@ -3294,7 +3294,7 @@ taxa:
     wikidata: Q25348
     gbif: 9761484
     taxref: 1966
-    europe_observations: 301506
+    europe_observations: 301507
     countries:
       ad:
         observations: 33
@@ -3351,7 +3351,7 @@ taxa:
         observations: 82
         introduced: false
       fr:
-        observations: 17514
+        observations: 17515
         introduced: false
       gb:
         observations: 42790
@@ -3943,7 +3943,7 @@ taxa:
     wikidata: Q25273
     gbif: 9797180
     taxref: 2506
-    europe_observations: 185221
+    europe_observations: 185222
     countries:
       al:
         observations: 150
@@ -3997,7 +3997,7 @@ taxa:
         observations: 17361
         introduced: false
       gb:
-        observations: 29630
+        observations: 29631
         introduced: false
       gr:
         observations: 1498
@@ -4252,7 +4252,7 @@ taxa:
     wikidata: Q25485
     gbif: 9705453
     taxref: 3764
-    europe_observations: 202651
+    europe_observations: 202652
     countries:
       ad:
         observations: 26
@@ -4324,7 +4324,7 @@ taxa:
         observations: 23
         introduced: false
       it:
-        observations: 7153
+        observations: 7154
         introduced: false
       lt:
         observations: 1057
@@ -5004,7 +5004,7 @@ taxa:
     wikidata: Q25405
     gbif: 2482515
     taxref: null
-    europe_observations: 122748
+    europe_observations: 122749
     countries:
       al:
         observations: 183
@@ -5100,7 +5100,7 @@ taxa:
         observations: 2049
         introduced: false
       si:
-        observations: 646
+        observations: 647
         introduced: false
       sk:
         observations: 479
@@ -5210,7 +5210,7 @@ taxa:
     wikidata: Q25307
     gbif: 5229490
     taxref: 4474
-    europe_observations: 148416
+    europe_observations: 148418
     countries:
       al:
         observations: 190
@@ -5225,7 +5225,7 @@ taxa:
         observations: 63
         introduced: false
       be:
-        observations: 1695
+        observations: 1696
         introduced: false
       bg:
         observations: 472
@@ -5261,7 +5261,7 @@ taxa:
         observations: 10743
         introduced: false
       gb:
-        observations: 26462
+        observations: 26463
         introduced: false
       gr:
         observations: 2596
@@ -5509,7 +5509,7 @@ taxa:
     wikidata: Q25402
     gbif: 2498343
     taxref: 2706
-    europe_observations: 134295
+    europe_observations: 134296
     countries:
       al:
         observations: 44
@@ -5611,7 +5611,7 @@ taxa:
         observations: 2057
         introduced: false
       si:
-        observations: 704
+        observations: 705
         introduced: false
       sk:
         observations: 639
@@ -6337,7 +6337,7 @@ taxa:
     wikidata: Q26209
     gbif: 2477968
     taxref: 3611
-    europe_observations: 124572
+    europe_observations: 124573
     countries:
       am:
         observations: 47
@@ -6361,7 +6361,7 @@ taxa:
         observations: 1456
         introduced: false
       cz:
-        observations: 3349
+        observations: 3350
         introduced: false
       de:
         observations: 17406
@@ -7333,7 +7333,7 @@ taxa:
     wikidata: Q25354
     gbif: 5229493
     taxref: 4466
-    europe_observations: 87541
+    europe_observations: 87542
     countries:
       ad:
         observations: 44
@@ -7438,7 +7438,7 @@ taxa:
         observations: 569
         introduced: false
       si:
-        observations: 303
+        observations: 304
         introduced: false
       sk:
         observations: 252
@@ -8659,7 +8659,7 @@ taxa:
       en: lythrum family
     order: Myrtales
     names:
-      fr: Salicaire commune
+      fr: Salicaire
       en: purple loosestrife
     photos:
     - id: 536113824
@@ -8801,7 +8801,7 @@ taxa:
       en: Sunflowers, Daisies, Asters, and Allies
     order: Asterales
     names:
-      fr: Tussilage pas-d'âne
+      fr: Tussilage
       en: Coltsfoot
     photos:
     - id: 449237
@@ -9222,15 +9222,16 @@ taxa:
       fr: Achillée millefeuille
       en: Yarrow
     photos:
-    - id: 1203420
+    - id: 328702748
       ext: jpg
       license: cc-by
-      attribution: (c) Jon Sullivan, some rights reserved (CC BY), uploaded by Jon
-        Sullivan
-    - id: 60794
+      attribution: (c) Kieran Roy Powell, some rights reserved (CC BY)
+      observation: 187897900
+    - id: 328702758
       ext: jpg
-      license: cc-by-sa
-      attribution: (c) Frank Mayfield, some rights reserved (CC BY-SA)
+      license: cc-by
+      attribution: (c) Kieran Roy Powell, some rights reserved (CC BY)
+      observation: 187897900
     wikidata: Q25408
     gbif: 3120060
     taxref: 79908
@@ -9750,7 +9751,7 @@ taxa:
       en: Sunflowers, Daisies, Asters, and Allies
     order: Asterales
     names:
-      fr: Pissenlit officinal
+      fr: Pissenlit
       en: common dandelion
     photos:
     - id: 127729932
@@ -9883,15 +9884,15 @@ taxa:
       fr: Callune
       en: Heather
     photos:
-    - id: 4882011
-      ext: jpg
-      license: cc-by-sa
-      attribution: (c) Andreas Rockstein, some rights reserved (CC BY-SA)
     - id: 347704574
       ext: jpg
       license: cc-by
       attribution: (c) Sylvain Montagner, some rights reserved (CC BY)
       observation: 197419264
+    - id: 4882011
+      ext: jpg
+      license: cc-by-sa
+      attribution: (c) Andreas Rockstein, some rights reserved (CC BY-SA)
     wikidata: Q26615
     gbif: 2882482
     taxref: 87501
@@ -10543,14 +10544,16 @@ taxa:
       fr: Renoncule rampante
       en: Creeping buttercup
     photos:
-    - id: 49054910
+    - id: 37596121
       ext: jpg
-      license: cc-by-sa
-      attribution: (c) Jörg Hempel, some rights reserved (CC BY-SA)
-    - id: 49054917
+      license: cc-by
+      attribution: (c) Jon Mortin, some rights reserved (CC BY)
+      observation: 24314735
+    - id: 288854895
       ext: jpg
-      license: cc-by-sa
-      attribution: (c) Frank Vincentz, some rights reserved (CC BY-SA)
+      license: cc-by
+      attribution: (c) Stanislav Murashkin, some rights reserved (CC BY)
+      observation: 166786362
     wikidata: Q213356
     gbif: 3033339
     taxref: 117201
@@ -10756,16 +10759,16 @@ taxa:
       fr: Romarin
       en: Rosemary
     photos:
-    - id: 447962790
-      ext: jpeg
-      license: cc-by
-      attribution: (c) zebedeugalinha, some rights reserved (CC BY)
-      observation: 250469708
     - id: 61200313
       ext: jpg
       license: cc-by
       attribution: (c) Ryan McMinds, some rights reserved (CC BY)
       observation: 38501793
+    - id: 447962790
+      ext: jpeg
+      license: cc-by
+      attribution: (c) zebedeugalinha, some rights reserved (CC BY)
+      observation: 250469708
     wikidata: Q102240169
     gbif: 10902460
     taxref: null

@@ -5,7 +5,7 @@ species:
     region: europe
     group: fleurs
     status: reviewed
-    names: { en: "Common daisy" }
+    names: { fr: "Pâquerette", en: "Common daisy" }
     note:
       fr: "Rosette de feuilles en spatule à la base de la plante.\nTige sans feuille, haute de 5 à 15 cm, portant une seule tête fleurie.\nLanguettes blanches souvent teintées de pourpre, autour d'un cœur jaune."
       en: "Rosette of spoon-shaped leaves at the base of the plant.\nLeafless stem, 5–15 cm tall, carrying a single flower head.\nWhite rays often tinged purple, around a yellow centre."
@@ -150,6 +150,7 @@ species:
     region: europe
     group: fleurs
     status: reviewed
+    names: { fr: "Salicaire" }
     note:
       fr: "Longs épis de fleurs rose pourpre vif, au sommet de tiges de 30 à 120 cm.\nFleurs d'environ 1 cm à 6 pétales, en étages serrés le long de l'épi.\nFeuilles étroites en lance, sans pétiole ; celles du bas opposées ou par trois."
       en: "Long spikes of bright pinkish-purple flowers, topping stems 30–120 cm tall.\nFlowers about 1 cm across with 6 petals, in close tiers along the spike.\nNarrow, stalkless, lance-shaped leaves; the lower ones opposite or in threes."
@@ -167,7 +168,7 @@ species:
     region: europe
     group: fleurs
     status: reviewed
-    names: { en: "Coltsfoot" }
+    names: { fr: "Tussilage", en: "Coltsfoot" }
     note:
       fr: "Fleurit à la fin de l'hiver, avant l'apparition des feuilles.\nTiges couvertes d'écailles brunâtres, chacune portant une seule tête jaune d'or.\nPlus tard, grandes feuilles presque rondes en forme de cœur, feutrées de blanc dessous."
       en: "Flowers in late winter, before the leaves appear.\nStems clad in brownish scales, each bearing a single golden-yellow flower head.\nLater, large, almost round, heart-shaped leaves, white and felted underneath."
@@ -217,19 +218,19 @@ species:
     confusions:
       - with: sp-000087
         criterion:
-          fr: "Carotte sauvage : tige poilue, sans taches ; sous l'ombelle, longues bractées découpées en lanières ; souvent une fleur pourpre au centre.\nGrande ciguë (mortelle) : tige lisse, bleutée, tachée de pourpre à la base ; quelques bractées courtes rabattues ; odeur de souris quand on froisse la plante."
-          en: "Wild carrot: hairy stem without spots; under the umbel, long bracts cut into strips; often one purple floret at the centre.\nHemlock (deadly): smooth, bluish stem blotched with purple at the base; a few short, turned-back bracts; mousy smell when crushed."
+          fr: "Carotte sauvage : tige poilue, sans taches ; sous l'ombelle, longues bractées découpées en lanières ; souvent une fleur pourpre au centre.\nGrande ciguë (mortelle) : tige lisse, bleutée, tachée de pourpre à la base ; quelques bractées courtes rabattues ; odeur de souris quand on froisse la plante ; haute de 0,5 à 2 m.\nD'autres ombellifères blanches sont mortelles : ce critère ne sépare que ces deux-là."
+          en: "Wild carrot: hairy stem without spots; under the umbel, long bracts cut into strips; often one purple floret at the centre.\nHemlock (deadly): smooth, bluish stem blotched with purple at the base; a few short, turned-back bracts; mousy smell when crushed; 0.5–2 m tall.\nOther white umbellifers are deadly too: this only tells these two apart."
 
   - id: sp-000073
     inat_taxon: 52821 # Achillea millefolium
-    photos: [1203420, 60794] # touffes blanches dans une prairie, puis feuille ; la 1re photo par défaut était une forme rose en gros plan
+    photos: [{observation: 187897900, photo: 328702748}, {observation: 187897900, photo: 328702758}] # bouquet blanc, puis feuilles (pays de Galles) ; la 1re photo par défaut était une forme rose en gros plan
     level: 1
     region: europe
     group: fleurs
     status: reviewed
     names: { en: "Yarrow" }
     note:
-      fr: "Feuilles très finement découpées, comme une plume, d'où son nom de « millefeuille ».\nNombreuses petites têtes blanches, parfois rosées, groupées en un large bouquet plat.\nChaque tête : 5 courtes languettes autour d'un cœur crème."
+      fr: "Feuilles très finement découpées, comme une plume.\nNombreuses petites têtes blanches, parfois rosées, groupées en un large bouquet plat.\nChaque tête : 5 courtes languettes autour d'un cœur crème."
       en: "Very finely divided, feathery leaves.\nMany small white, sometimes pinkish, flower heads grouped into a broad, flat-topped cluster.\nEach head has 5 short rays around a cream centre."
     habitat:
       milieus: [grassland, hedges-edges]
@@ -311,6 +312,7 @@ species:
     region: europe
     group: fleurs
     status: reviewed
+    names: { fr: "Pissenlit" }
     note:
       fr: "Rosette de feuilles profondément dentées, aux lobes tournés vers le bas.\nTige creuse et lisse, sans feuille ni écaille, portant une seule grosse tête jaune ; cassée, elle laisse couler un latex blanc.\nAprès la fleur, une boule blanche de graines à aigrettes, qui s'envolent au vent."
       en: "Rosette of deeply toothed leaves, with the lobes pointing back towards the base.\nSmooth, hollow stem without leaves or scales, bearing a single large yellow head; broken, it oozes white latex.\nAfter flowering, a white ball of plumed seeds that blow away in the wind."
@@ -329,6 +331,7 @@ species:
 
   - id: sp-000078
     inat_taxon: 119450 # Calluna vulgaris (sous-arbrisseau, laissé aux fleurs par le groupe arbres)
+    photos: [{observation: 197419264, photo: 347704574}, 4882011] # fleurs fraîches d'abord
     level: 1
     region: europe
     group: fleurs
@@ -364,13 +367,15 @@ species:
         - { title: "Info Flora : Allium ursinum L.", url: "https://www.infoflora.ch/fr/flore/allium-ursinum.html" }
     confusions:
       - with: sp-000085
+        photo: 2 # feuilles de l'ail des ours
         criterion:
-          fr: "Ail des ours : feuilles séparées, chacune sur son propre pétiole ; boule de fleurs blanches en étoile ; odeur d'ail.\nMuguet (toxique) : 2 feuilles dont les bases s'emboîtent autour de la tige ; clochettes blanches pendantes, d'un seul côté ; aucune odeur d'ail."
-          en: "Wild garlic: separate leaves, each on its own stalk; ball of white star-shaped flowers; garlic smell.\nLily of the valley (poisonous): 2 leaves whose bases sheathe the stem; drooping white bells, all on one side; no garlic smell."
+          fr: "Ail des ours : feuilles séparées, chacune sur son propre pétiole ; boule de fleurs blanches en étoile ; odeur d'ail.\nMuguet (toxique) : 2 feuilles dont les bases s'emboîtent autour de la tige ; clochettes blanches pendantes, d'un seul côté ; aucune odeur d'ail.\nL'odeur ne suffit pas : elle reste sur les doigts, et les deux plantes poussent parfois mêlées."
+          en: "Wild garlic: separate leaves, each on its own stalk; ball of white star-shaped flowers; garlic smell.\nLily of the valley (poisonous): 2 leaves whose bases sheathe the stem; drooping white bells, all on one side; no garlic smell.\nSmell is not enough: it stays on your fingers, and the two plants often grow together."
       - with: sp-000088
+        photo: 2 # feuilles de l'ail des ours : le moment dangereux, quand seules les feuilles sont visibles
         criterion:
-          fr: "Ail des ours : feuilles souples sur un pétiole, odeur d'ail ; fleurs blanches en étoile au printemps.\nColchique (mortel) : feuilles épaisses, raides et luisantes, sans pétiole, qui sortent directement du sol, avec au printemps une grosse capsule verte au centre ; fleurs mauves seulement en automne, sans feuilles."
-          en: "Wild garlic: soft leaves on a stalk, garlic smell; white star-shaped flowers in spring.\nAutumn crocus (deadly): thick, stiff, glossy leaves without a stalk, rising straight from the ground, with a large green capsule in the middle in spring; mauve flowers only in autumn, without leaves."
+          fr: "Ail des ours : feuilles souples sur un pétiole, odeur d'ail ; fleurs blanches en étoile au printemps ; surtout dans les bois de feuillus humides.\nColchique (mortel) : feuilles épaisses, raides et luisantes, sans pétiole, qui sortent directement du sol, souvent avec une grosse capsule verte au centre au printemps ; fleurs mauves seulement en automne, sans feuilles ; surtout dans les prés humides.\nL'odeur ne suffit pas : elle reste sur les doigts, et les deux plantes poussent parfois mêlées."
+          en: "Wild garlic: soft leaves on a stalk, garlic smell; white star-shaped flowers in spring; mostly in damp broadleaf woods.\nAutumn crocus (deadly): thick, stiff, glossy leaves without a stalk, rising straight from the ground, often with a large green capsule in the middle in spring; mauve flowers only in autumn, without leaves; mostly in damp meadows.\nSmell is not enough: it stays on your fingers, and the two plants often grow together."
 
   - id: sp-000080
     inat_taxon: 950603 # Anemonoides nemorosa (ex-Anemone nemorosa)
@@ -443,6 +448,8 @@ species:
         - { title: "The Wildlife Trusts : Oxeye daisy", url: "https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/oxeye-daisy" }
     confusions:
       - with: sp-000003
+        photo: 2 # marguerite : haute tige feuillée
+        other_photo: 2 # pâquerette : rosette au ras du sol
         criterion:
           fr: "Pâquerette : petite tête sur une tige sans feuille de 5 à 15 cm, au-dessus d'une rosette de feuilles au ras du sol.\nGrande marguerite : grande tête au sommet d'une haute tige feuillée, jusqu'à 60 cm."
           en: "Common daisy: small head on a leafless stem 5–15 cm tall, above a rosette of leaves flat on the ground.\nOxeye daisy: large head at the top of a tall, leafy stem, up to 60 cm."
@@ -481,7 +488,7 @@ species:
 
   - id: sp-000084
     inat_taxon: 48229 # Ranunculus repens
-    photos: [49054910, 49054917] # touffe fleurie, puis fleur ; les photos par défaut montraient une feuille et un fruit
+    photos: [{observation: 24314735, photo: 37596121}, {observation: 166786362, photo: 288854895}] # feuilles tachées de clair et fleur, puis tapis fleuri au ras du sol ; les photos par défaut montraient une feuille et un fruit
     level: 1
     region: europe
     group: fleurs
@@ -543,7 +550,7 @@ species:
 
   - id: sp-000086
     inat_taxon: 636795 # Salvia rosmarinus
-    photos: [{observation: 250469708, photo: 447962790}, {observation: 38501793, photo: 61200313}] # rameau fleuri, puis touffe sur rocher ; les photos par défaut étaient floues ou dans une main
+    photos: [{observation: 38501793, photo: 61200313}, {observation: 250469708, photo: 447962790}] # touffe fleurie sur rocher (Aspremont, garrigue), puis rameau fleuri ; les photos par défaut étaient floues ou dans une main
     level: 1
     region: europe
     group: fleurs
