@@ -83,6 +83,19 @@ def _role(base: Base, s: Species) -> list[Issue]:
     return issues
 
 
+def _native_in(base: Base, s: Species) -> list[Issue]:
+    """`native_in` names countries of the species' region (any region for a reference)."""
+    if not s.native_in:
+        return []
+    regions = [r for r in base.regions if s.role == "reference" or r.id == s.region]
+    known = {c.code for r in regions for c in r.countries}
+    return [
+        Issue(f"{s.id}.native_in", f"pays inconnu dans la région : {code}")
+        for code in s.native_in
+        if code not in known
+    ]
+
+
 def _reviewed(base: Base, s: Species) -> list[Issue]:
     issues: list[Issue] = []
     if s.role != "deck" or s.status != "reviewed":
@@ -155,6 +168,10 @@ def _drift(s: Species, taxon: Taxon) -> list[Issue]:
         return [stale]
     if s.photos is not None and not _photos_match(s.photos, taxon):
         return [stale]
+    if any(
+        taxon.countries[code].introduced for code in s.native_in or () if code in taxon.countries
+    ):
+        return [stale]
     if any(taxon.names.get(lang) != name for lang, name in (s.names or {}).items()):
         return [stale]
     return []
@@ -165,6 +182,7 @@ def validate(base: Base, catalog: Catalog | None = None) -> list[Issue]:
     issues = _unique_and_retired(base)
     for s in base.species:
         issues += _role(base, s)
+        issues += _native_in(base, s)
         issues += _reviewed(base, s)
         issues += _forbidden_words(s)
         issues += _confusions(base, s)

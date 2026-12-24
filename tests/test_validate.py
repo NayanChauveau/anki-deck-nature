@@ -4,11 +4,13 @@ from nature.base.models import (
     Base,
     Catalog,
     Confusion,
+    Country,
     Group,
     Habitat,
     Level,
     ObservationPhoto,
     Photo,
+    Presence,
     Region,
     Species,
     Taxon,
@@ -351,3 +353,28 @@ def test_pinned_observation_photo_must_match_the_catalog_observation():
     assert check(7, 70) == []
     assert check(8, 70) == [Issue("sp-000001", STALE)]
     assert check(7, 71) == [Issue("sp-000001", STALE)]
+
+
+def _france_base(**species_kw) -> Base:
+    europe = Region(
+        id="europe",
+        name=txt("Europe", "Europe"),
+        inat_place_id=97391,
+        countries=[Country(code="fr", name=txt("France", "France"), inat_place_id=6753)],
+    )
+    return make_base(regions=[europe], species=[robur(**species_kw)])
+
+
+def test_native_in_must_name_countries_of_the_region():
+    base = _france_base(native_in=["fr", "zz"])
+    assert validate(base) == [Issue("sp-000001.native_in", "pays inconnu dans la région : zz")]
+    assert validate(_france_base(native_in=["fr"])) == []
+
+
+def test_catalog_marking_a_native_country_as_introduced_is_stale():
+    taxon = _taxon(1).model_copy(
+        update={"countries": {"fr": Presence(observations=50, introduced=True)}}
+    )
+    catalog = _catalog(**{"sp-000001": taxon})
+    assert validate(_france_base(native_in=["fr"]), catalog) == [Issue("sp-000001", STALE)]
+    assert validate(make_base(species=[robur()]), catalog) == []

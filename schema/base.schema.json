@@ -405,6 +405,22 @@
           ],
           "default": null,
           "title": "Names"
+        },
+        "native_in": {
+          "anyOf": [
+            {
+              "items": {
+                "pattern": "^[a-z]{2}$",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Native In"
         }
       },
       "required": [

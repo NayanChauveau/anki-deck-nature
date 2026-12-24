@@ -62,6 +62,9 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    Un entier est une photo du taxon ; `{observation, photo}` désigne la photo d'une observation
    précise (stable, contrairement au classement par votes), lue directement chez iNaturalist :
    elle doit y être attachée, sous licence admise, et l'observation doit montrer cette espèce.
+   Pays : `native_in: [fr, be]` (facultatif) force l'espèce à ne jamais être marquée
+   introduite dans ces pays, quoi que disent les drapeaux d'iNaturalist (décision éditoriale ;
+   les codes doivent exister dans la région de la fiche).
 4. Passer la fiche en `status: reviewed` : seules les fiches relues entrent dans le deck.
 
 ## Qui valide quoi

@@ -1,7 +1,7 @@
 """Editorial models of the naturalist base (species fiches, levels, groups, regions)."""
 
 from datetime import date
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, TypeAdapter, field_validator
 
@@ -93,6 +93,8 @@ class Species(Strict):
     confusions: list[Confusion] = Field(default_factory=list)
     photos: list[PhotoChoice] | None = None  # int: taxon photo; else pinned to an observation
     names: dict[str, str] | None = None
+    # countries where the species is never shown as introduced, whatever iNaturalist's flags say
+    native_in: list[Annotated[str, Field(pattern=r"^[a-z]{2}$")]] | None = None
 
 
 class Country(Strict):

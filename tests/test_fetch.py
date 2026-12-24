@@ -553,3 +553,17 @@ def test_a_country_without_observations_is_never_common():
     counts = {(97391, False): {1: 100}, (6753, False): {1: 100}, (7008, False): {1: 50}}
     stub = StubTransport({1: raw_taxon()}, counts, totals={7008: 0})
     assert set(fetch_catalog(one_species_base(), stub, TODAY).taxa[ROBUR].countries) == {"fr"}
+
+
+def test_native_in_overrides_inat_introduced_flag_for_those_countries_only():
+    counts = {
+        (97391, False): {1: 500},
+        (6753, False): {1: 100},
+        (7008, False): {1: 100},
+        (6753, True): {1: 90},
+        (7008, True): {1: 90},
+    }
+    stub = StubTransport({1: raw_taxon()}, counts)
+    cat = fetch_catalog(one_species_base(native_in=["fr"]), stub, TODAY)
+    countries = cat.taxa[ROBUR].countries
+    assert countries["fr"].introduced is False and countries["be"].introduced is True

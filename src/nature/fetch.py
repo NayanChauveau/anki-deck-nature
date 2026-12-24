@@ -214,6 +214,7 @@ def observations(
     regions_of = _regions_of(base)
     europe: dict[str, int] = {}
     countries: dict[str, dict[str, Presence]] = {s.id: {} for s in base.species}
+    native = {s.id: set(s.native_in or ()) for s in base.species}
     for region in base.regions:
         members = [sp for sp, rs in regions_of.items() if region in rs]
         if not members:
@@ -226,7 +227,7 @@ def observations(
         common = common_countries(inat, region, ids)
         for country in region.countries:
             present = [sp for sp in members if country.code in common[taxon_of[sp]]]
-            for sp, presence in _presence(inat, country, present, taxon_of, common).items():
+            for sp, presence in _presence(inat, country, present, taxon_of, common, native).items():
                 countries[sp][country.code] = presence
     return europe, countries
 
@@ -237,6 +238,7 @@ def _presence(
     present: list[str],
     taxon_of: dict[str, int],
     common: dict[int, dict[str, int]],
+    native: dict[str, set[str]],
 ) -> dict[str, Presence]:
     if not present:
         return {}
@@ -245,9 +247,11 @@ def _presence(
     found = {}
     for sp in present:
         total = common[taxon_of[sp]][country.code]
-        # « introduite » : plus de la moitié des observations du pays le sont.
+        # « introduite » : plus de la moitié des observations du pays le sont, sauf si la fiche
+        # déclare l'espèce indigène (`native_in`) : l'éditorial l'emporte sur les drapeaux d'iNat.
+        flagged = introduced.get(taxon_of[sp], 0) * 2 > total
         found[sp] = Presence(
-            observations=total, introduced=introduced.get(taxon_of[sp], 0) * 2 > total
+            observations=total, introduced=flagged and country.code not in native[sp]
         )
     return found
 
