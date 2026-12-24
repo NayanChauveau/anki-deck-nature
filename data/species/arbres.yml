@@ -27,7 +27,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     note:
       fr: "Aiguilles plates et souples, vert sombre, sur deux rangs ; dessous mat, sans lignes blanches.\nPas de cône écailleux : chaque graine est entourée d'une coupe charnue rouge, l'arille.\nÉcorce brun rougeâtre qui s'écaille."
       en: "Flat, soft, dark green needles in two rows; dull underneath, with no white lines.\nNo scaly cone: each seed sits in a fleshy red cup, the aril.\nReddish-brown bark that peels off in flakes."
@@ -196,7 +196,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     names: { en: "Horse chestnut" }
     note:
       fr: "Grandes feuilles composées en éventail, de 5 à 7 folioles.\nFleurs blanches en grandes grappes dressées, en forme de chandelle.\nBogue verte, épaisse, à pointes courtes et espacées, contenant en général un seul gros marron brun et luisant."
@@ -251,7 +251,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     names: { en: "Rowan" }
     note:
       fr: "Feuilles composées de 11 à 19 folioles dentées presque jusqu'à la base.\nFleurs blanches en larges bouquets plats, au printemps.\nPetits fruits ronds rouge écarlate, en grappes, qui restent sur l'arbre en hiver."
@@ -389,7 +389,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     names: { en: "Elder" }
     note:
       fr: "Feuilles opposées, composées en général de 5 folioles dentées.\nRameaux à moelle blanche, qui sentent mauvais quand on les froisse.\nLarges bouquets plats de petites fleurs blanc crème parfumées, puis baies noires en grappes pendantes."
@@ -423,7 +423,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     note:
       fr: "Liane toujours verte qui rampe au sol ou grimpe aux arbres et aux murs, accrochée par de petits crampons.\nFeuilles coriaces et luisantes : à 3 ou 5 lobes sur les tiges sans fleurs, entières et ovales sur les rameaux fleuris.\nFleurit en automne ; baies noires mûres à la fin de l'hiver et au printemps."
       en: "Evergreen climber that creeps on the ground or climbs trees and walls, gripping with tiny rootlets.\nTough, glossy leaves: 3 to 5 lobes on non-flowering stems, whole and oval on flowering shoots.\nFlowers in autumn; black berries ripen in late winter and spring."
@@ -452,7 +452,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     note:
       fr: "Rameaux verts, souvent carrés, bordés de petites crêtes de liège.\nPetites feuilles opposées, ovales et pointues, finement dentées.\nEn automne, fruits rose violacé à 4 lobes, qui s'ouvrent sur des graines orange vif."
       en: "Green twigs, often square, edged with small corky ridges.\nSmall opposite leaves, oval and pointed, finely toothed.\nIn autumn, pinkish-purple four-lobed fruits that split open to show bright orange seeds."
@@ -482,7 +482,7 @@ species:
     level: 1
     region: europe
     group: arbres
-    status: draft # reste draft tant que Nayan n'a pas validé la toxicité (make review)
+    status: reviewed
     names: { en: "Holly" }
     note:
       fr: "Feuilles persistantes, coriaces, vert foncé luisant, ondulées et bordées de dents épineuses ; souvent sans épines en haut des vieux arbres.\nBaies rouge écarlate en hiver, seulement sur les pieds femelles.\nPetites fleurs blanches à 4 pétales, groupées à l'aisselle des feuilles."

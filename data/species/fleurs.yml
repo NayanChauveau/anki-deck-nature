@@ -40,7 +40,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     note:
       fr: "Fleurs jaune vif, très luisantes, à 8 à 11 pétales étroits, dès la fin de l'hiver.\nFeuilles vert foncé brillant, en forme de cœur, sur de longs pétioles.\nForme souvent des tapis au pied des haies et dans les sous-bois humides."
       en: "Bright yellow, very glossy flowers with 8–11 narrow petals, from late winter.\nShiny dark green, heart-shaped leaves on long stalks.\nOften forms carpets at the foot of hedges and in damp woodland."
@@ -285,7 +285,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     note:
       fr: "La moindre cassure de la tige ou d'une feuille laisse couler un latex jaune orangé.\nFleurs jaunes à 4 pétales, d'environ 2 cm, en petits bouquets.\nFeuilles découpées en lobes arrondis, vert bleuté dessous ; fruits en longues gousses fines."
       en: "The slightest break in a stem or leaf lets out an orange-yellow latex.\nYellow flowers with 4 petals, about 2 cm across, in small clusters.\nLeaves cut into rounded lobes, bluish-green underneath; fruit long, slender pods."
@@ -395,7 +395,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     note:
       fr: "Une seule fleur blanche, souvent teintée de rose dehors, à 6 à 8 pétales, au début du printemps.\nSous la fleur, une collerette de 3 feuilles découpées en 3 lobes dentés.\nForme de grands tapis blancs dans les bois de feuillus, avant que les arbres ne se couvrent de feuilles."
       en: "A single white flower, often pink-tinged outside, with 6–8 petals, in early spring.\nBelow the flower, a ruff of 3 leaves, each cut into 3 toothed lobes.\nForms wide white carpets in broadleaf woods before the trees come into leaf."
@@ -472,7 +472,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     names: { en: "Foxglove" }
     note:
       fr: "Haute hampe de 40 à 150 cm, portant d'un seul côté une longue grappe de fleurs pendantes.\nFleurs en doigt de gant, rose pourpre, tachetées à l'intérieur de points pourpre foncé cerclés de blanc.\nLa première année, seulement une rosette de grandes feuilles ovales, grises et laineuses dessous."
@@ -505,7 +505,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     note:
       fr: "Fleurs jaune d'or de 2 à 3 cm, à 5 pétales luisants comme vernis.\nLongues tiges rampantes qui s'enracinent aux nœuds et colonisent le sol.\nFeuilles divisées en 3 segments portés chacun par un petit pétiole, eux-mêmes découpés en 3 lobes dentés."
       en: "Golden-yellow flowers 2–3 cm across, with 5 petals that shine as if varnished.\nLong creeping runners that root at the nodes and spread across the ground.\nLeaves divided into 3 segments, each on its own short stalk and cut into 3 toothed lobes."
@@ -535,7 +535,7 @@ species:
     level: 1
     region: europe
     group: fleurs
-    status: draft # toxicité en attente de validation par Nayan
+    status: reviewed
     names: { fr: "Muguet", en: "Lily of the valley" }
     note:
       fr: "2 feuilles larges en ellipse, dont les bases s'emboîtent l'une dans l'autre autour de la tige.\nGrappe d'un seul côté de 5 à 10 clochettes blanches pendantes, très parfumées, en mai.\nEn été, baies rondes rouge vif."
