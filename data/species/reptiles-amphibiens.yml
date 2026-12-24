@@ -105,7 +105,7 @@ species:
           fr: "Grenouille rousse : museau plus court et arrondi ; tympan nettement plus petit que l'œil et un peu en retrait ; teinte très variable, souvent très tachée ; ventre souvent marbré ; pattes arrière moins longues.\nGrenouille agile : museau plus pointu ; tympan presque aussi grand que l'œil et tout contre lui ; brun-jaune à roux, couleur de feuille morte ; ventre blanc uni ; pattes arrière plus longues.\nLes deux ont une tache sombre derrière l'œil : elle ne les départage pas."
           en: "Common frog: shorter, rounded snout; eardrum clearly smaller than the eye and set slightly back from it; very variable colour, often heavily blotched; belly often mottled; shorter hind legs.\nAgile frog: more pointed snout; eardrum almost as big as the eye and right next to it; yellowish to reddish brown, the colour of dead leaves; plain white belly; longer hind legs.\nBoth have a dark patch behind the eye: it does not tell them apart."
         sources:
-          - { title: "Naturalis Biodiversity Center (Reptiles and Amphibians of the British Isles) : Rana dalmatina", url: "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98990" }
+          - { title: "Wikipédia : Grenouille agile", url: "https://fr.wikipedia.org/wiki/Grenouille_agile" }
           - { title: "Animal Diversity Web (University of Michigan) : Rana temporaria", url: "https://animaldiversity.org/accounts/Rana_temporaria/" }
       - with: sp-000120
         criterion:
