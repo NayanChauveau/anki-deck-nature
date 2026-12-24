@@ -18,7 +18,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.4.3 | nouveau style + contrôles adaptés à la CI — **publiée par la CI**, style validé par toi | 342 |
 | v0.5.0 | + mammifères (23 espèces + 4 sosies) — **publiée par la CI** | 445 |
 | v0.6.1 | + reptiles et amphibiens (23 espèces + 6 sosies), 5 toxicités validées par toi — **publiée par la CI** | 559 |
-| v0.7.0 | + papillons (25 espèces + 6 sosies), processionnaire validée par toi | 671 |
+| v0.7.0 | + papillons (25 espèces + 6 sosies), processionnaire validée par toi — **publiée par la CI** | 671 |
 
 (Le tableau est complété au fil de la nuit.)
 
