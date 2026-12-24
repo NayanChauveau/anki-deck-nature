@@ -6,7 +6,15 @@ import pytest
 from pydantic import ValidationError
 
 from nature.base.load import BaseError, load_base
-from nature.base.models import Confusion, Habitat, Text, Toxicity, base_json_schema
+from nature.base.models import (
+    Confusion,
+    Habitat,
+    ObservationPhoto,
+    Species,
+    Text,
+    Toxicity,
+    base_json_schema,
+)
 
 ROOT = Path(__file__).parent.parent
 FIXTURE = Path(__file__).parent / "fixtures" / "base"
@@ -164,3 +172,12 @@ def test_real_families_cover_the_catalog_with_both_languages():
     families = {t["family"] for t in catalog["taxa"].values() if t["family"]}
     assert families <= set(base.families)
     assert base.families["Oleaceae"].fr == "Oléacées"
+
+
+def test_photos_accept_plain_ids_and_pinned_observation_photos():
+    species = Species.model_validate(
+        {"id": "sp-000001", "inat_taxon": 1, "photos": [5, {"observation": 7, "photo": 70}]}
+    )
+    assert species.photos == [5, ObservationPhoto(observation=7, photo=70)]
+    with pytest.raises(ValidationError):
+        Species.model_validate({"id": "sp-000001", "inat_taxon": 1, "photos": [{"observation": 7}]})

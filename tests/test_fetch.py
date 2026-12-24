@@ -12,6 +12,7 @@ from nature.base.models import (
     Base,
     Catalog,
     Confusion,
+    ObservationPhoto,
     Photo,
     Presence,
     Region,
@@ -37,8 +38,9 @@ ROBUR = "sp-000001"
 class StubTransport:
     """Answers the iNaturalist, Wikidata and TAXREF calls of fetch_catalog from plain dicts."""
 
-    def __init__(self, taxa, counts=None, observations=None):
+    def __init__(self, taxa, counts=None, observations=None, by_id=None):
         self.taxa = taxa  # inat id -> raw /taxa result
+        self.by_id = by_id or {}  # observation id -> raw /observations/<id> result
         self.observations = observations or {}  # taxon id -> raw /observations results
         self.counts = counts or {}  # (place, introduced) -> {taxon id: count}
         self.calls = []
@@ -48,6 +50,10 @@ class StubTransport:
         if "/taxa/" in url:
             ids = [int(i) for i in url.rsplit("/", 1)[-1].split(",")]
             return {"results": [self.taxa[i] for i in ids]}
+        last = url.rsplit("/", 1)[-1]
+        if "/observations/" in url and last.replace(",", "").isdigit():
+            ids = [int(i) for i in last.split(",")]
+            return {"results": [self.by_id[i] for i in ids if i in self.by_id]}
         if url.endswith("/v1/observations"):
             return {"results": self.observations.get(params["taxon_id"], [])}
         if "species_counts" in url:
@@ -86,10 +92,11 @@ def raw_photo(photo_id, license_code):
     }
 
 
-def raw_observation(observation_id, *photos):
-    """An /observations result; photos are (id, license) pairs."""
+def raw_observation(observation_id, *photos, taxon=None):
+    """An /observations result; photos are (id, license) pairs; taxon is (id, ancestor ids)."""
     return {
         "id": observation_id,
+        "taxon": None if taxon is None else {"id": taxon[0], "ancestor_ids": [*taxon[1], taxon[0]]},
         "photos": [
             {
                 "id": pid,
@@ -442,3 +449,56 @@ def test_observation_field_is_saved_only_when_set(tmp_path):
     text = path.read_text(encoding="utf-8")
     assert text.count("observation:") == 1
     assert load_catalog(path) == cat
+
+
+def pinned(observation, photo):
+    return ObservationPhoto(observation=observation, photo=photo)
+
+
+def pinned_stub(raw, **kw):
+    """Taxon 1 has one taxon photo (1); observation 7 is the pinned one, as `raw`."""
+    return StubTransport(
+        {1: raw_taxon(photos=[raw_photo(1, "cc0")])}, by_id={7: raw} if raw else {}, **kw
+    )
+
+
+def test_pinned_observation_photo_is_read_from_its_observation_not_the_top_votes():
+    stub = pinned_stub(raw_observation(7, (70, "cc-by"), taxon=(1, [])))
+    cat = fetch_catalog(one_species_base(photos=[pinned(7, 70), 1]), stub, TODAY)
+    assert [(p.id, p.observation, p.license) for p in cat.taxa[ROBUR].photos] == [
+        (70, 7, "cc-by"),
+        (1, None, "cc0"),
+    ]
+    assert observation_calls(stub) == []  # the votes ranking is never consulted
+    assert [u for u, _ in stub.calls if u.endswith("/observations/7")]
+
+
+def test_pinned_observations_are_read_in_one_call_per_thirty():
+    raws = {n: raw_observation(n, (n * 10, "cc0"), taxon=(1, [])) for n in range(1, 32)}
+    stub = StubTransport({1: raw_taxon()}, by_id=raws)
+    refs = [pinned(n, n * 10) for n in range(1, 32)]
+    fetch_catalog(one_species_base(photos=refs), stub, TODAY)
+    urls = [u for u, _ in stub.calls if "/observations/" in u and "species_counts" not in u]
+    assert [u.rsplit("/", 1)[-1].count(",") + 1 for u in urls] == [30, 1]
+
+
+def test_pinned_photo_of_a_descendant_taxon_is_accepted():
+    stub = pinned_stub(raw_observation(7, (70, "cc0"), taxon=(99, [1])))
+    cat = fetch_catalog(one_species_base(photos=[pinned(7, 70)]), stub, TODAY)
+    assert cat.taxa[ROBUR].photos[0].observation == 7
+
+
+@pytest.mark.parametrize(
+    ("raw", "reason"),
+    [
+        (None, "introuvable"),
+        (raw_observation(7, (71, "cc0"), taxon=(1, [])), "n'est pas attachée"),
+        (raw_observation(7, (70, "cc-by-nc"), taxon=(1, [])), "licence"),
+        (raw_observation(7, (70, "cc0"), taxon=(2, [3])), "autre taxon"),
+        (raw_observation(7, (70, "cc0")), "autre taxon"),
+    ],
+)
+def test_pinned_photo_problems_name_the_fiche(raw, reason):
+    stub = pinned_stub(raw)
+    with pytest.raises(FetchError, match=rf"sp-000001.*observation 7.*{reason}"):
+        fetch_catalog(one_species_base(photos=[pinned(7, 70)]), stub, TODAY)

@@ -58,6 +58,10 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    + au moins une source), la toxicité si elle est dangereuse (source obligatoire), les
    confusions. Un sosie hors du deck va dans `species/references.yml` avec `role: reference`.
 3. `make fetch`, puis `make validate` et `make build` ; vérifier l'aperçu.
+   Photos : `photos: [123, {observation: 456, photo: 789}]` impose les photos, dans cet ordre.
+   Un entier est une photo du taxon ; `{observation, photo}` désigne la photo d'une observation
+   précise (stable, contrairement au classement par votes), lue directement chez iNaturalist :
+   elle doit y être attachée, sous licence admise, et l'observation doit montrer cette espèce.
 4. Passer la fiche en `status: reviewed` : seules les fiches relues entrent dans le deck.
 
 ## Qui valide quoi

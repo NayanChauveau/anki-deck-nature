@@ -4,7 +4,15 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 
-from nature.base.models import Base, Catalog, Species, Taxon, Text
+from nature.base.models import (
+    Base,
+    Catalog,
+    ObservationPhoto,
+    Species,
+    Taxon,
+    Text,
+    photo_choice_id,
+)
 from nature.base.review import toxicity_state
 
 FORBIDDEN_WORDS = ("comestible", "sans danger", "inoffensi", "edible", "safe to eat", "harmless")
@@ -129,12 +137,23 @@ def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
     return issues
 
 
+def _photos_match(wanted: list, taxon: Taxon) -> bool:
+    """Same photos in the same order; a pinned photo must also come from its observation."""
+    if [photo_choice_id(c) for c in wanted] != [p.id for p in taxon.photos]:
+        return False
+    return all(
+        c.observation == p.observation
+        for c, p in zip(wanted, taxon.photos, strict=True)
+        if isinstance(c, ObservationPhoto)
+    )
+
+
 def _drift(s: Species, taxon: Taxon) -> list[Issue]:
     """The catalog no longer matches what the species file asks for."""
     stale = Issue(s.id, "catalogue périmé, lancer make fetch")
     if taxon.inat_id != s.inat_taxon:
         return [stale]
-    if s.photos is not None and s.photos != [p.id for p in taxon.photos]:
+    if s.photos is not None and not _photos_match(s.photos, taxon):
         return [stale]
     if any(taxon.names.get(lang) != name for lang, name in (s.names or {}).items()):
         return [stale]

@@ -65,6 +65,20 @@ class Confusion(Strict):
     criterion: Text
 
 
+class ObservationPhoto(Strict):
+    """A photo pinned to the observation it comes from: stable, unlike a ranking of votes."""
+
+    observation: int
+    photo: int
+
+
+PhotoChoice = int | ObservationPhoto
+
+
+def photo_choice_id(choice: PhotoChoice) -> int:
+    return choice.photo if isinstance(choice, ObservationPhoto) else choice
+
+
 class Species(Strict):
     id: str = Field(pattern=r"^sp-\d{6}$")
     inat_taxon: int
@@ -77,7 +91,7 @@ class Species(Strict):
     habitat: Habitat | None = None
     toxicity: Toxicity | None = None
     confusions: list[Confusion] = Field(default_factory=list)
-    photos: list[int] | None = None
+    photos: list[PhotoChoice] | None = None  # int: taxon photo; else pinned to an observation
     names: dict[str, str] | None = None
 
 

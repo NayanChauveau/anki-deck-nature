@@ -7,6 +7,7 @@ from nature.base.models import (
     Group,
     Habitat,
     Level,
+    ObservationPhoto,
     Photo,
     Region,
     Species,
@@ -336,3 +337,17 @@ def test_photo_override_naming_an_observation_photo_is_consistent_with_the_catal
     catalog = _catalog(**{"sp-000001": base_taxon.model_copy(update={"photos": [observed]})})
     assert validate(make_base(species=[robur(photos=[70])]), catalog) == []
     assert validate(make_base(species=[robur(photos=[71])]), catalog) == [Issue("sp-000001", STALE)]
+
+
+def test_pinned_observation_photo_must_match_the_catalog_observation():
+    base_taxon = _taxon(1)
+    observed = base_taxon.photos[0].model_copy(update={"id": 70, "observation": 7})
+    catalog = _catalog(**{"sp-000001": base_taxon.model_copy(update={"photos": [observed]})})
+
+    def check(observation, photo):
+        pinned = ObservationPhoto(observation=observation, photo=photo)
+        return validate(make_base(species=[robur(photos=[pinned])]), catalog)
+
+    assert check(7, 70) == []
+    assert check(8, 70) == [Issue("sp-000001", STALE)]
+    assert check(7, 71) == [Issue("sp-000001", STALE)]

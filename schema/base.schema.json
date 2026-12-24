@@ -221,6 +221,26 @@
       "title": "Habitat",
       "type": "object"
     },
+    "ObservationPhoto": {
+      "additionalProperties": false,
+      "description": "A photo pinned to the observation it comes from: stable, unlike a ranking of votes.",
+      "properties": {
+        "observation": {
+          "title": "Observation",
+          "type": "integer"
+        },
+        "photo": {
+          "title": "Photo",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "observation",
+        "photo"
+      ],
+      "title": "ObservationPhoto",
+      "type": "object"
+    },
     "Source": {
       "additionalProperties": false,
       "properties": {
@@ -353,7 +373,14 @@
           "anyOf": [
             {
               "items": {
-                "type": "integer"
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "$ref": "#/$defs/ObservationPhoto"
+                  }
+                ]
               },
               "type": "array"
             },

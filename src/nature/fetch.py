@@ -8,9 +8,25 @@ from pathlib import Path
 import yaml
 from pydantic import ValidationError
 
-from nature.base.models import Base, Catalog, Country, Photo, Presence, Region, Species, Taxon
+from nature.base.models import (
+    Base,
+    Catalog,
+    Country,
+    ObservationPhoto,
+    Photo,
+    Presence,
+    Region,
+    Species,
+    Taxon,
+)
 from nature.sources.http import Transport
-from nature.sources.inaturalist import ALLOWED_LICENSES, Inat, InatPhoto, InatTaxon
+from nature.sources.inaturalist import (
+    ALLOWED_LICENSES,
+    Inat,
+    InatObservation,
+    InatPhoto,
+    InatTaxon,
+)
 from nature.sources.taxref import TaxrefMissing, french_name
 from nature.sources.wikidata import ExternalIds, external_ids
 
@@ -51,7 +67,29 @@ def _usable(photos: Sequence[InatPhoto]) -> list[InatPhoto]:
     return [p for p in photos if p.license in ALLOWED_LICENSES]
 
 
-def _photos(species: Species, taxon: InatTaxon, inat: Inat) -> list[Photo]:
+def _pinned(
+    species: Species, taxon: InatTaxon, choice: ObservationPhoto, record: InatObservation | None
+) -> tuple[InatPhoto, int]:
+    """La photo d'une observation désignée : rattachée, sous licence admise, du bon taxon."""
+    where = f"{species.id} : observation {choice.observation}, photo {choice.photo}"
+    if record is None:
+        raise FetchError(f"{where} : observation introuvable chez iNaturalist")
+    photo = next((p for p in record.photos if p.id == choice.photo), None)
+    if photo is None:
+        raise FetchError(f"{where} : la photo n'est pas attachée à cette observation")
+    if photo.license not in ALLOWED_LICENSES:
+        raise FetchError(f"{where} : licence non admise ({photo.license or 'aucune'})")
+    if not record.is_of(taxon.id):
+        raise FetchError(f"{where} : l'observation montre un autre taxon que {taxon.name}")
+    return photo, choice.observation
+
+
+def _photos(
+    species: Species,
+    taxon: InatTaxon,
+    inat: Inat,
+    pinned: dict[int, InatObservation] | None = None,
+) -> list[Photo]:
     """Photos du taxon d'abord ; observations research-grade seulement si elles manquent."""
     observed: list[tuple[int, InatPhoto]] | None = None
 
@@ -64,7 +102,13 @@ def _photos(species: Species, taxon: InatTaxon, inat: Inat) -> list[Photo]:
     chosen: list[tuple[InatPhoto, int | None]] = []
     if species.photos is not None:
         by_id = {p.id: p for p in taxon.photos}
-        for photo_id in species.photos:
+        for choice in species.photos:
+            if isinstance(choice, ObservationPhoto):
+                chosen.append(
+                    _pinned(species, taxon, choice, (pinned or {}).get(choice.observation))
+                )
+                continue
+            photo_id = choice
             found: tuple[InatPhoto, int | None] | None = None
             if photo_id in by_id:
                 found = (by_id[photo_id], None)
@@ -180,6 +224,16 @@ def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
     if problems:
         raise FetchError("\n".join(problems))
     externals: dict[int, ExternalIds] = external_ids(transport, ids)
+    pinned = inat.observation_records(
+        sorted(
+            {
+                c.observation
+                for s in base.species
+                for c in s.photos or ()
+                if isinstance(c, ObservationPhoto)
+            }
+        )
+    )
     taxon_of = {s.id: s.inat_taxon for s in base.species}
     europe, countries = observations(inat, base, taxon_of)
 
@@ -204,7 +258,7 @@ def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
             names=_names(
                 s, {lang: by_lang[lang][s.inat_taxon] for lang in LANGS}, ext.taxref, transport
             ),
-            photos=_photos(s, fr, inat),
+            photos=_photos(s, fr, inat, pinned),
             wikidata=ext.wikidata,
             gbif=ext.gbif,
             taxref=ext.taxref,

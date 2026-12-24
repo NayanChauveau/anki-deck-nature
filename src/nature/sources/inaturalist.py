@@ -35,6 +35,18 @@ class InatTaxon:
     photos: tuple[InatPhoto, ...]
 
 
+@dataclass(frozen=True)
+class InatObservation:
+    id: int
+    taxon_id: int | None
+    ancestor_ids: tuple[int, ...]
+    photos: tuple[InatPhoto, ...]
+
+    def is_of(self, taxon_id: int) -> bool:
+        """The observation is identified as this taxon or one of its descendants."""
+        return self.taxon_id == taxon_id or taxon_id in self.ancestor_ids
+
+
 class PhotoRef(Protocol):
     """Toute photo identifiée par id et extension (InatPhoto ou photo du catalogue)."""
 
@@ -125,17 +137,27 @@ class Inat:
                 found.append((raw["id"], usable[0]))
         return found
 
-    def observations(self, ids: Sequence[int]) -> dict[int, tuple[InatPhoto, ...]]:
-        """Photos actuelles de chaque observation encore visible ; les absentes manquent."""
-        found: dict[int, tuple[InatPhoto, ...]] = {}
+    def observation_records(self, ids: Sequence[int]) -> dict[int, InatObservation]:
+        """Chaque observation encore visible (taxon, photos) ; les absentes manquent."""
+        found: dict[int, InatObservation] = {}
         for batch in _batches(list(ids), OBSERVATIONS_BATCH):
             joined = ",".join(str(i) for i in batch)
             data = self._transport.get_json(
                 f"{API}/observations/{joined}", {"per_page": OBSERVATIONS_BATCH}
             )
             for raw in data["results"]:
-                found[raw["id"]] = _observation_photos(raw)
+                taxon = raw.get("taxon") or {}
+                found[raw["id"]] = InatObservation(
+                    id=raw["id"],
+                    taxon_id=taxon.get("id"),
+                    ancestor_ids=tuple(taxon.get("ancestor_ids") or ()),
+                    photos=_observation_photos(raw),
+                )
         return found
+
+    def observations(self, ids: Sequence[int]) -> dict[int, tuple[InatPhoto, ...]]:
+        """Photos actuelles de chaque observation encore visible ; les absentes manquent."""
+        return {i: o.photos for i, o in self.observation_records(ids).items()}
 
     def species_counts(
         self,
