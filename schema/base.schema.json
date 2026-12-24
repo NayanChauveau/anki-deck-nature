@@ -178,6 +178,30 @@
       "title": "Confusion",
       "type": "object"
     },
+    "CountryOverrides": {
+      "additionalProperties": false,
+      "description": "Editorial correction of the computed common countries of a species.",
+      "properties": {
+        "exclude": {
+          "items": {
+            "pattern": "^[a-z]{2}$",
+            "type": "string"
+          },
+          "title": "Exclude",
+          "type": "array"
+        },
+        "include": {
+          "items": {
+            "pattern": "^[a-z]{2}$",
+            "type": "string"
+          },
+          "title": "Include",
+          "type": "array"
+        }
+      },
+      "title": "CountryOverrides",
+      "type": "object"
+    },
     "Habitat": {
       "additionalProperties": false,
       "properties": {
@@ -422,6 +446,17 @@
           ],
           "default": null,
           "title": "Native In"
+        },
+        "countries": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CountryOverrides"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [

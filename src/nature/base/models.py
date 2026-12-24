@@ -1,5 +1,6 @@
 """Editorial models of the naturalist base (species fiches, levels, groups, regions)."""
 
+from collections.abc import Iterable
 from datetime import date
 from typing import Annotated, Literal
 
@@ -80,6 +81,19 @@ def photo_choice_id(choice: PhotoChoice) -> int:
     return choice.photo if isinstance(choice, ObservationPhoto) else choice
 
 
+CountryCode = Annotated[str, Field(pattern=r"^[a-z]{2}$")]
+
+
+class CountryOverrides(Strict):
+    """Editorial correction of the computed common countries of a species."""
+
+    exclude: list[CountryCode] = Field(default_factory=list)
+    include: list[CountryCode] = Field(default_factory=list)
+
+    def apply(self, computed: Iterable[str]) -> set[str]:
+        return (set(computed) - set(self.exclude)) | set(self.include)
+
+
 class Species(Strict):
     id: str = Field(pattern=r"^sp-\d{6}$")
     inat_taxon: int
@@ -95,7 +109,9 @@ class Species(Strict):
     photos: list[PhotoChoice] | None = None  # int: taxon photo; else pinned to an observation
     names: dict[str, str] | None = None
     # countries where the species is never shown as introduced, whatever iNaturalist's flags say
-    native_in: list[Annotated[str, Field(pattern=r"^[a-z]{2}$")]] | None = None
+    native_in: list[CountryCode] | None = None
+    # countries removed from / added to the computed common countries (see docs/classement.md)
+    countries: CountryOverrides | None = None
 
 
 class Country(Strict):

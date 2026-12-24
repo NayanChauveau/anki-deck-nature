@@ -12,6 +12,7 @@ from nature.base.models import (
     Base,
     Catalog,
     Confusion,
+    CountryOverrides,
     ObservationPhoto,
     Photo,
     Presence,
@@ -575,3 +576,51 @@ def test_native_in_overrides_inat_introduced_flag_for_those_countries_only():
     cat = fetch_catalog(one_species_base(native_in=["fr"]), stub, TODAY)
     countries = cat.taxa[ROBUR].countries
     assert countries["fr"].introduced is False and countries["be"].introduced is True
+
+
+def _three_countries_counts():
+    return {
+        (97391, False): {1: 500},
+        (6753, False): {1: 100},
+        (7008, False): {1: 100},
+        (6753, True): {1: 90},
+        (7008, True): {1: 90},
+    }
+
+
+def test_countries_exclude_removes_a_common_country():
+    stub = StubTransport({1: raw_taxon()}, _three_countries_counts())
+    base = one_species_base(countries=CountryOverrides(exclude=["be"]))
+    assert set(fetch_catalog(base, stub, TODAY).taxa[ROBUR].countries) == {"fr"}
+
+
+def test_countries_include_adds_a_country_without_presence():
+    counts = {(97391, False): {1: 500}, (6753, False): {1: 100}}
+    stub = StubTransport({1: raw_taxon()}, counts)
+    base = one_species_base(countries=CountryOverrides(include=["be"]))
+    countries = fetch_catalog(base, stub, TODAY).taxa[ROBUR].countries
+    assert set(countries) == {"fr", "be"}
+    assert countries["be"] == Presence(observations=0, introduced=False)
+
+
+def test_countries_include_keeps_the_real_count_of_a_common_country():
+    stub = StubTransport({1: raw_taxon()}, _three_countries_counts())
+    base = one_species_base(countries=CountryOverrides(include=["be"]))
+    assert fetch_catalog(base, stub, TODAY).taxa[ROBUR].countries["be"].observations == 100
+
+
+def test_countries_include_takes_introduced_from_the_data_but_native_in_wins():
+    counts = {(97391, False): {1: 500}, (6753, False): {1: 100}, (7008, True): {1: 5}}
+    stub = StubTransport({1: raw_taxon()}, counts)
+    base = one_species_base(countries=CountryOverrides(include=["be"]))
+    be = fetch_catalog(base, stub, TODAY).taxa[ROBUR].countries["be"]
+    assert be == Presence(observations=0, introduced=True)
+    base = one_species_base(countries=CountryOverrides(include=["be"]), native_in=["be"])
+    be = fetch_catalog(base, stub, TODAY).taxa[ROBUR].countries["be"]
+    assert be.introduced is False
+
+
+def test_countries_exclude_does_not_change_other_species_of_the_region():
+    stub = StubTransport({1: raw_taxon()}, _three_countries_counts())
+    cat = fetch_catalog(one_species_base(), stub, TODAY)
+    assert set(cat.taxa[ROBUR].countries) == {"fr", "be"}

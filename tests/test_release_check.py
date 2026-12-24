@@ -8,7 +8,7 @@ import pytest
 from support import with_reachable_sources
 
 from nature.base.load import load_base
-from nature.base.models import Base, Catalog, Habitat, Presence, Source
+from nature.base.models import Base, Catalog, CountryOverrides, Habitat, Presence, Source
 from nature.fetch import COMMON_THRESHOLD, fetch_catalog
 from nature.release_check import BLOCKING, WARNING, Problem, Report, release_check, write_report
 from nature.sources.http import MissingFixture, NetworkError, RecordedTransport
@@ -169,6 +169,20 @@ def test_extra_country_is_a_non_blocking_warning():
     report = run(stub)
     assert kinds(report) == ["countries-changed"]
     assert report.problems[0].detail == "+be" and report.blocking() == []
+
+
+def test_country_overrides_are_applied_to_the_recomputed_list():
+    stub = StubTransport()
+    stub.counts[(7008, False)] = {1: COMMON_THRESHOLD + 10}
+    base = one_species_base()
+    species = base.species[0].model_copy(update={"countries": CountryOverrides(exclude=["be"])})
+    base = base.model_copy(update={"species": [species]})
+    assert kinds(run(stub, base=base)) == []
+    stub.counts[(7008, False)] = {}
+    included = CountryOverrides(include=["be"])
+    species = species.model_copy(update={"countries": included})
+    base = base.model_copy(update={"species": [species]})
+    assert kinds(run(stub, base=base)) == []
 
 
 def test_country_rule_is_the_same_as_fetch_effort_normalised():

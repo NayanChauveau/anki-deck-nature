@@ -13,6 +13,7 @@ from nature.base.models import (
     Base,
     Catalog,
     Country,
+    CountryOverrides,
     ObservationPhoto,
     Photo,
     Presence,
@@ -233,6 +234,7 @@ def observations(
     europe: dict[str, int] = {}
     countries: dict[str, dict[str, Presence]] = {s.id: {} for s in base.species}
     native = {s.id: set(s.native_in or ()) for s in base.species}
+    overrides = {s.id: s.countries for s in base.species if s.countries}
     for region in base.regions:
         members = [sp for sp, rs in regions_of.items() if region in rs]
         if not members:
@@ -244,10 +246,19 @@ def observations(
                 europe[sp] = totals.get(taxon_of[sp], 0)
         common = common_countries(inat, region, ids)
         for country in region.countries:
-            present = [sp for sp in members if country.code in common[taxon_of[sp]]]
+            present = [
+                sp
+                for sp in members
+                if _is_present(country.code, common[taxon_of[sp]], overrides.get(sp))
+            ]
             for sp, presence in _presence(inat, country, present, taxon_of, common, native).items():
                 countries[sp][country.code] = presence
     return europe, countries
+
+
+def _is_present(code: str, common: dict[str, int], overrides: CountryOverrides | None) -> bool:
+    """Computed common countries, with the editorial `countries` overrides applied."""
+    return code in (overrides.apply(common) if overrides else common)
 
 
 def _presence(
@@ -264,7 +275,7 @@ def _presence(
     introduced = inat.species_counts(place_id=country.inat_place_id, taxon_ids=ids, introduced=True)
     found = {}
     for sp in present:
-        total = common[taxon_of[sp]][country.code]
+        total = common[taxon_of[sp]].get(country.code, 0)  # 0 for an included country
         # « introduite » : plus de la moitié des observations du pays le sont, sauf si la fiche
         # déclare l'espèce indigène (`native_in`) : l'éditorial l'emporte sur les drapeaux d'iNat.
         flagged = introduced.get(taxon_of[sp], 0) * 2 > total
@@ -272,6 +283,27 @@ def _presence(
             observations=total, introduced=flagged and country.code not in native[sp]
         )
     return found
+
+
+def recountry(base: Base, catalog: Catalog) -> Catalog:
+    """Réapplique les `countries` des fiches au catalogue, sans réseau.
+
+    Le catalogue ne garde que les pays retenus : un pays exclu disparaît, un pays inclus absent
+    entre avec Presence(0, False) (un `fetch` complet lira ses vrais drapeaux). Retirer une
+    exclusion d'une fiche exige un `make fetch` : la donnée du pays n'est plus stockée."""
+    order = {c.code: i for r in base.regions for i, c in enumerate(r.countries)}
+    taxa = dict(catalog.taxa)
+    for s in base.species:
+        taxon = taxa.get(s.id)
+        if taxon is None or not s.countries:
+            continue
+        wanted = s.countries.apply(taxon.countries)
+        countries = {c: p for c, p in taxon.countries.items() if c in wanted}
+        for code in wanted - set(countries):
+            countries[code] = Presence(observations=0, introduced=False)
+        countries = dict(sorted(countries.items(), key=lambda kv: order.get(kv[0], len(order))))
+        taxa[s.id] = taxon.model_copy(update={"countries": countries})
+    return catalog.model_copy(update={"taxa": taxa})
 
 
 def fetch_catalog(base: Base, transport: Transport, today: date) -> Catalog:
