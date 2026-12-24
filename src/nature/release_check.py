@@ -80,6 +80,9 @@ def _source_urls(base: Base) -> dict[str, str]:
         for part in (s.habitat, s.toxicity):
             for source in part.sources if part else ():
                 urls.setdefault(str(source.url), s.id)
+        for confusion in s.confusions:
+            for source in confusion.sources:
+                urls.setdefault(str(source.url), s.id)
     return urls
 
 

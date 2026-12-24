@@ -183,6 +183,13 @@
           "minimum": 1,
           "title": "Other Photo",
           "type": "integer"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Source"
+          },
+          "title": "Sources",
+          "type": "array"
         }
       },
       "required": [

@@ -67,6 +67,10 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    n'existe pas, la carte retombe sur la photo 1 ; `make validate` le signale pour une espèce
    relue. Quand deux fiches se citent, la fiche d'id le plus petit décide du critère et des photos.
    L'id de la carte ne change pas.
+   Une confusion accepte aussi `sources: [{title, url}]` (facultatif) : références du critère,
+   listées dans le champ Sources de la carte de paire avant les liens iNaturalist (réunies si les
+   deux fiches se citent, sans doublon) et contrôlées par `release-check` comme les sources
+   d'habitat et de toxicité.
    Pays : `native_in: [fr, be]` (facultatif) force l'espèce à ne jamais être marquée
    introduite dans ces pays, quoi que disent les drapeaux d'iNaturalist (décision éditoriale ;
    les codes doivent exister dans la région de la fiche).

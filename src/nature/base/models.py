@@ -68,6 +68,8 @@ class Confusion(Strict):
     # Which catalog photo (1 or 2) the pair card shows for the citing species / the other one.
     photo: int = Field(default=1, ge=1, le=2)
     other_photo: int = Field(default=1, ge=1, le=2)
+    # Optional references backing the criterion (shown on the pair card, checked at release).
+    sources: list[Source] = Field(default_factory=list)
 
 
 class ObservationPhoto(Strict):

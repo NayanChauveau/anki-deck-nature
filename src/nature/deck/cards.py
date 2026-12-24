@@ -233,6 +233,7 @@ class _Generator:
 
     def pairs(self) -> list[tuple[tuple[int, int, int], Card]]:
         criteria: dict[tuple[str, str], tuple[Text, int, int]] = {}
+        refs: dict[tuple[str, str], list[str]] = {}
         for sp in sorted(self.kept, key=lambda s: s.id):  # smallest retained id wins
             for conf in sp.confusions:
                 other = self.by_id.get(conf.with_)
@@ -246,8 +247,11 @@ class _Generator:
                 mine, theirs = conf.photo, conf.other_photo
                 chosen = (mine, theirs) if sp.id == key[0] else (theirs, mine)
                 criteria.setdefault(key, (conf.criterion, *chosen))
+                urls = refs.setdefault(key, [])
+                urls.extend(u for u in map(str, (s.url for s in conf.sources)) if u not in urls)
         found = []
         for (a, b), (criterion, index_a, index_b) in criteria.items():
+            confusion_sources = tuple(refs[(a, b)])
             deck = [self.by_id[i] for i in (a, b) if i in self.kept_ids]
             if not deck:
                 continue
@@ -273,7 +277,7 @@ class _Generator:
                 answer=self.t["pair_answer"].format(a=self.name(a), b=self.name(b)),
                 details=(_text(criterion, self.lang),),
                 credits=(_credit(first), _credit(second)),
-                sources=tuple(f"{INAT_TAXA}/{t.inat_id}" for t in taxa if t),
+                sources=(*confusion_sources, *(f"{INAT_TAXA}/{t.inat_id}" for t in taxa if t)),
             )
             order = (self.position[carrier.id], KINDS.index("pair"), 0)
             found.append((order, card))

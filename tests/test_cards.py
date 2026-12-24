@@ -13,6 +13,7 @@ from nature.base.models import (
     Photo,
     Presence,
     Region,
+    Source,
     Species,
     Taxon,
     Text,
@@ -505,3 +506,26 @@ def test_pair_cited_both_ways_takes_the_photos_of_the_smallest_citing_id():
     (card,) = by_kind(generate(base, cat, "fr"), "pair")
     assert card.details == ("A.",)
     assert "/11/" in card.images[0] and "/20/" in card.images[1]
+
+
+def test_pair_sources_list_confusion_sources_before_taxon_links():
+    src = [Source(title="Page", url="https://example.org/a")]
+    src2 = [
+        Source(title="Page", url="https://example.org/a"),
+        Source(title="B", url="https://example.org/b"),
+    ]
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("A.", "A."), sources=src)])
+    b = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("B.", "B."), sources=src2)])
+    taxa = {
+        "sp-000001": taxon(1, photos=two_photos(1)),
+        "sp-000002": taxon(2, photos=two_photos(2)),
+    }
+    base, cat = make([a, b], taxa)
+    (card,) = by_kind(generate(base, cat, "fr"), "pair")
+    assert card.sources[:2] == ("https://example.org/a", "https://example.org/b")
+    assert len(card.sources) == 4 and all("inaturalist" in u for u in card.sources[2:])
+
+
+def test_pair_without_confusion_sources_keeps_only_taxon_links():
+    card = _pair_photo_fixture()
+    assert len(card.sources) == 2 and all("inaturalist" in u for u in card.sources)

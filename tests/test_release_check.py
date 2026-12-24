@@ -485,3 +485,18 @@ def test_observation_network_failure_is_check_failed():
     stub.observation_error = NetworkError("down")
     report = run(stub, mutate=observed_catalog)
     assert kinds(report) == ["check-failed"] and report.checked["species"] == 0
+
+
+def test_confusion_sources_are_checked_once_with_the_others():
+    from nature.base.models import Confusion
+    from nature.release_check import _source_urls
+
+    base = one_species_base()
+    species = base.species[0]
+    shared = [Source(title="a", url="https://conf.example/a")]
+    conf = Confusion(with_="sp-000009", criterion=species.note, sources=shared)
+    twin = species.model_copy(update={"id": "sp-000009", "confusions": [conf]})
+    first = species.model_copy(update={"confusions": [conf]})
+    urls = _source_urls(base.model_copy(update={"species": [first, twin]}))
+    assert list(urls).count("https://conf.example/a") == 1
+    assert urls["https://conf.example/a"] == first.id
