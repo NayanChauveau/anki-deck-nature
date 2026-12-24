@@ -1,0 +1,680 @@
+species:
+  # --- Coléoptères ----------------------------------------------------------------------------
+
+  - id: sp-000213
+    inat_taxon: 51702 # Coccinella septempunctata
+    photos: [220339613, {observation: 99555685, photo: 165986335}] # de trois quarts avec les taches blanches du corselet, puis de dessus avec les sept points (Ancône)
+    names: { fr: "Coccinelle à sept points", en: "Seven-spot ladybird" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Petite coccinelle ronde (6 à 8 mm), aux élytres rouge vif portant sept points noirs : trois de chaque côté et un à cheval sur les deux, juste derrière la tête.\nCorselet noir avec une tache blanche à chaque coin avant.\nPattes noires."
+      en: "Small round ladybird (6 to 8 mm) with bright red wing cases bearing seven black spots: three on each side and one shared across both, just behind the head.\nBlack thorax with a white patch on each front corner.\nBlack legs."
+    habitat:
+      milieus: [towns-gardens, grassland, hedges-edges, broadleaf-forest, farmland]
+      text:
+        fr: "Partout où il y a des pucerons : jardins, parcs, prairies, haies, lisières et cultures. Adultes et larves mangent surtout des pucerons. L'adulte passe l'hiver caché dans la végétation, les tiges creuses ou un abri de jardin."
+        en: "Anywhere there are aphids: gardens, parks, meadows, hedgerows, woodland edges and crops. Adults and larvae feed mainly on aphids. The adult spends the winter hidden in vegetation, hollow stems or a garden shed."
+      sources:
+        - { title: "Woodland Trust : 7-spot ladybird", url: "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/7-spot-ladybird/" }
+        - { title: "Buglife : Seven-spot Ladybird", url: "https://buglife.org.uk/bugs/bug-directory/seven-spot-ladybird" }
+    confusions:
+      - with: sp-000214
+        criterion:
+          fr: "Coccinelle à sept points : toujours rouge, avec exactement sept points noirs ; corselet noir taché de blanc à chaque coin avant ; pattes noires.\nCoccinelle asiatique : un peu plus grande ; couleur et nombre de points très variables (de zéro à une vingtaine, parfois noire à taches rouges) ; corselet souvent blanc avec un dessin noir en M ; pattes orange ou brunes."
+          en: "Seven-spot ladybird: always red, with exactly seven black spots; black thorax with a white patch on each front corner; black legs.\nHarlequin ladybird: a little larger; colour and number of spots very variable (from none to about twenty, sometimes black with red spots); thorax often white with a black M-shaped mark; orange or brown legs."
+        sources:
+          - { title: "Woodland Trust : 7-spot ladybird", url: "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/7-spot-ladybird/" }
+          - { title: "Buglife : Harlequin Ladybird", url: "https://www.buglife.org.uk/bugs/bug-directory/harlequin-ladybird/" }
+
+  - id: sp-000214
+    inat_taxon: 48484 # Harmonia axyridis
+    photos: [482125768, {observation: 104711672, photo: 175514615}] # forme rouge à nombreux points et corselet blanc marqué d'un M, puis forme orange (Berlin) ; les larves et les spécimens derrière du plastique sont écartés
+    names: { fr: "Coccinelle asiatique", en: "Harlequin ladybird" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Grande coccinelle (jusqu'à 8 ou 9 mm), de couleur très variable : rouge ou orange à nombreux points noirs, ou noire à deux taches rouges ou plus.\nCorselet souvent blanc, marqué d'un dessin noir en forme de M.\nPattes orange ou brunes ; en automne, elle se rassemble par dizaines sur les murs et entre dans les maisons."
+      en: "Large ladybird (up to 8 or 9 mm), very variable in colour: red or orange with many black spots, or black with two or more red spots.\nThorax often white with a black M-shaped mark.\nOrange or brown legs; in autumn it gathers in dozens on walls and comes into houses."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, broadleaf-forest, farmland]
+      text:
+        fr: "Originaire d'Asie, lâchée contre les pucerons puis devenue envahissante : elle s'est répandue très vite dans presque toute l'Europe. On la voit surtout dans les jardins, les parcs et les villes, mais aussi à la campagne ; elle mange aussi les œufs et les larves d'autres coccinelles. L'hiver, elle se cache souvent dans les bâtiments."
+        en: "Native to Asia, released to control aphids and now invasive: it has spread very fast across almost all of Europe. Seen above all in gardens, parks and towns, but also in the countryside; it also eats the eggs and larvae of other ladybirds. In winter it often hides in buildings."
+      sources:
+        - { title: "Buglife : Harlequin Ladybird", url: "https://www.buglife.org.uk/bugs/bug-directory/harlequin-ladybird/" }
+        - { title: "First Nature : Harmonia axyridis, Harlequin Ladybird", url: "https://www.first-nature.com/insects/c-harmonia-axyridis.php" }
+
+  - id: sp-000215
+    inat_taxon: 52402 # Cetonia aurata
+    photos: [{observation: 81501077, photo: 133688105}, {observation: 289049049, photo: 519849299}] # de dessus sur des fleurs de cornouiller (Basse-Autriche), puis de profil avec les traits blancs (Allemagne) ; les spécimens de collection et les insectes tenus en main sont écartés
+    names: { fr: "Cétoine dorée", en: "Rose chafer" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Gros scarabée trapu (environ 2 cm), d'un vert métallique doré, parfois à reflets cuivrés.\nÉlytres marqués de quelques petits traits blancs irréguliers ; un V net au milieu du dos, là où se rejoignent les élytres.\nSouvent immobile au cœur d'une fleur, surtout les roses ; vol lourd et bruyant, comme un bourdon."
+      en: "Large, stocky beetle (about 2 cm), metallic golden green, sometimes with a coppery sheen.\nWing cases marked with a few small, irregular white streaks; a clear V in the middle of the back, where the wing cases meet.\nOften sits still in the heart of a flower, especially roses; heavy, noisy flight, like a bumblebee."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, grassland, broadleaf-forest]
+      text:
+        fr: "Jardins, haies, lisières et prairies fleuries, au soleil, de mai à l'automne. L'adulte se nourrit de fleurs, de nectar et de pollen. La larve, gros ver blanc courbé en C, vit plus d'un an dans le compost, le terreau de feuilles ou le bois pourri ; elle ne s'attaque pas aux racines."
+        en: "Gardens, hedgerows, woodland edges and flowery meadows, in the sun, from May to autumn. The adult feeds on flowers, nectar and pollen. The larva, a fat white grub curled in a C, lives for more than a year in compost, leaf mould or rotten wood; it does not attack roots."
+      sources:
+        - { title: "Woodland Trust : rose chafer", url: "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/rose-chafer/" }
+        - { title: "INRAE Ephytia (JardiBiodiv) : larves de cétoine dorée", url: "https://ephytia.inrae.fr/en/C/25159/JardiBiodiv-Scarab-beetle-larvae-cetoine-golden" }
+
+  - id: sp-000216
+    inat_taxon: 61749 # Lucanus cervus
+    photos: [{observation: 377908216, photo: 691121128}, {observation: 236789078, photo: 421314111}] # mâle aux grandes mandibules sur une écorce (Cantabrie), puis femelle de dessus (Catalogne), pour la paire avec la petite biche
+    names: { fr: "Lucane cerf-volant", en: "Stag beetle" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Très grand coléoptère : le mâle mesure jusqu'à 7 ou 8 cm, avec d'énormes mandibules rouge-brun en forme de bois de cerf.\nTête et corselet noirs, élytres brun châtaigne brillants.\nLa femelle, plus petite (3 à 5 cm), n'a que de courtes mandibules."
+      en: "A very large beetle: the male is up to 7 or 8 cm long, with huge red-brown jaws shaped like a stag's antlers.\nBlack head and thorax, glossy chestnut-brown wing cases.\nThe female, smaller (3 to 5 cm), has only short jaws."
+    habitat:
+      milieus: [broadleaf-forest, towns-gardens, hedges-edges]
+      text:
+        fr: "Forêts de feuillus, surtout les chênaies, mais aussi parcs, vergers et jardins riches en vieux arbres et en souches. La larve vit plusieurs années sous terre dans le bois mort en décomposition ; les adultes volent les soirs chauds de mai à août et ne vivent que quelques semaines."
+        en: "Broadleaf woodland, especially oak woods, but also parks, orchards and gardens with old trees and stumps. The larva lives for several years underground in rotting dead wood; the adults fly on warm evenings from May to August and live only a few weeks."
+      sources:
+        - { title: "Woodland Trust : stag beetle", url: "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/" }
+        - { title: "People's Trust for Endangered Species : Stag beetles", url: "https://www.ptes.org/campaigns/stag-beetles/" }
+    confusions:
+      - with: sp-000239
+        photo: 2
+        criterion:
+          fr: "Lucane cerf-volant (ici une femelle) : élytres brun châtaigne et brillants ; tête plus étroite que le corselet. Le mâle se reconnaît tout de suite à ses grandes mandibules.\nPetite biche : entièrement noire et mate, plus petite et plus carrée ; tête large, mandibules courtes."
+          en: "Stag beetle (here a female): glossy chestnut-brown wing cases; head narrower than the thorax. The male is recognised at once by its huge jaws.\nLesser stag beetle: matt black all over, smaller and squarer; broad head, short jaws."
+        sources:
+          - { title: "Woodland Trust : stag beetle", url: "https://woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/" }
+          - { title: "People's Trust for Endangered Species : Stag beetles", url: "https://www.ptes.org/campaigns/stag-beetles/" }
+
+  - id: sp-000217
+    inat_taxon: 82109 # Meloe proscarabaeus
+    photos: [{observation: 266607288, photo: 479029878}, {observation: 201561358, photo: 355828794}] # femelle de dessus dans l'herbe sèche (Vienne), puis de profil avec l'abdomen gonflé (Abruzzes)
+    names: { fr: "Méloé printanier", en: "Black oil beetle" }
+    level: 1
+    region: europe
+    group: insectes
+    status: draft
+    note:
+      fr: "Coléoptère noir bleuté (jusqu'à 3 cm), qui marche lentement au sol au printemps, dans l'herbe ou sur les chemins.\nÉlytres très courts, qui laissent à nu un gros abdomen mou et gonflé ; il ne vole pas.\nAntennes en chapelet de perles, coudées au milieu chez le mâle."
+      en: "Blue-black beetle (up to 3 cm) that walks slowly on the ground in spring, in grass or on paths.\nVery short wing cases that leave a large, soft, swollen abdomen bare; it cannot fly.\nBead-like antennae, kinked in the middle in the male."
+    habitat:
+      milieus: [grassland, coast, hedges-edges]
+      text:
+        fr: "Prairies non amendées et pelouses fleuries, hauts de falaises et talus, parfois lisières de bois ; les adultes mangent feuilles et fleurs au printemps. Sa larve parasite les nids d'abeilles solitaires terricoles. Il recule dans plusieurs régions, où il est protégé."
+        en: "Unimproved meadows and flowery grassland, cliff tops and banks, sometimes woodland edges; the adults eat leaves and flowers in spring. Its larva is a parasite in the nests of ground-nesting solitary bees. It is declining in several regions, where it is protected."
+      sources:
+        - { title: "Buglife : Black Oil Beetle", url: "https://www.buglife.org.uk/bugs/bug-directory/black-oil-beetle/" }
+        - { title: "Wikipédia (fr) : Meloe proscarabaeus", url: "https://fr.wikipedia.org/wiki/Meloe_proscarabaeus" }
+    toxicity:
+      parts:
+        fr: "Le liquide que l'insecte laisse perler aux articulations de ses pattes quand on le dérange ; il contient de la cantharidine."
+        en: "The fluid the beetle oozes from its leg joints when disturbed; it contains cantharidin."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Ne pas le prendre en main ni l'écraser. Sur la peau, ce liquide fait apparaître des cloques douloureuses, parfois quelques heures plus tard ; dans un œil, il peut abîmer la cornée. Avalé, par exemple par un jeune enfant, il irrite la bouche, la gorge et le tube digestif et peut atteindre les reins. Après un contact : rincer tout de suite la peau ou l'œil à l'eau, laver au savon et ne pas se frotter les yeux. Insecte avalé, ou œil atteint : appeler un centre antipoison ou un médecin sans attendre ; gonflement de la bouche ou de la gorge, malaise : appeler le 112 (le 15 en France)."
+        en: "Do not pick it up or crush it. On the skin, the fluid raises painful blisters, sometimes a few hours later; in an eye, it can damage the cornea. Swallowed, for example by a young child, it irritates the mouth, throat and gut and can harm the kidneys. After contact: rinse the skin or eye with water at once, wash with soap and do not rub your eyes. If the beetle was swallowed or an eye is affected, call a poison control centre or a doctor without delay; for swelling of the mouth or throat, or if the person feels faint, call 112."
+      sources:
+        - { title: "America's Poison Centers (Poison Control) : Blister Beetles: Do Not Touch", url: "https://www.poison.org/articles/blister-beetles-do-not-touch-194" }
+        - { title: "Wikipédia (fr) : Cantharidine", url: "https://fr.wikipedia.org/wiki/Cantharidine" }
+
+  # --- Punaises -------------------------------------------------------------------------------
+
+  - id: sp-000218
+    inat_taxon: 55610 # Pyrrhocoris apterus
+    photos: [3933538, {observation: 263424292, photo: 473232133}] # deux adultes de dessus (le second au Burgenland) ; les groupes de larves sont écartés
+    names: { fr: "Gendarme", en: "Firebug" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Punaise rouge et noire d'environ 1 cm, au corps lisse et allongé.\nSur le dos, un triangle noir au centre et deux gros points noirs ronds sur fond rouge ; ailes le plus souvent courtes, sans bout membraneux.\nVit en groupes serrés, adultes et larves mêlés, au pied des tilleuls et des mauves."
+      en: "Red-and-black bug about 1 cm long, with a smooth, elongated body.\nOn the back, a black triangle in the middle and two large round black spots on a red background; wings usually short, with no membranous tip.\nLives in dense groups, adults and young together, at the foot of lime trees and mallows."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Très courant au pied des tilleuls et des plantes de la famille des mauves, dont il suce les graines tombées, jusque dans les parcs et les jardins. Au premier soleil de printemps, on le voit en grappes sur les troncs et les murs."
+        en: "Very common at the foot of lime trees and plants of the mallow family, whose fallen seeds it sucks, even in parks and gardens. In the first spring sunshine it is seen in clusters on tree trunks and walls."
+      sources:
+        - { title: "British Bugs : Pyrrhocoris apterus (Firebug)", url: "https://www.britishbugs.org.uk/heteroptera/Pyrrhocoridae/p_apterus.html" }
+    confusions:
+      - with: sp-000240
+        criterion:
+          fr: "Gendarme : corps lisse, sans poils ; ailes courtes sans bout membraneux : le dos montre un triangle noir et deux gros points noirs ronds sur fond rouge.\nCorise de la jusquiame : corps couvert de poils fins ; ailes complètes, terminées par une membrane brune parcourue de nombreuses nervures ; dessin noir plus découpé."
+          en: "Firebug: smooth, hairless body; short wings with no membranous tip: the back shows a black triangle and two large round black spots on red.\nCinnamon bug: body covered in fine hairs; full wings ending in a brown membrane with many veins; more broken black pattern."
+        sources:
+          - { title: "British Bugs : Corizus hyoscyami", url: "https://www.britishbugs.org.uk/heteroptera/Rhopalidae/corizus_hyoscyami.html" }
+          - { title: "British Bugs : Pyrrhocoris apterus (Firebug)", url: "https://www.britishbugs.org.uk/heteroptera/Pyrrhocoridae/p_apterus.html" }
+
+  - id: sp-000219
+    inat_taxon: 62060 # Palomena prasina
+    photos: [{observation: 73519834, photo: 120036194}, {observation: 316279328, photo: 571423063}] # adulte vert de dessus (Graz), puis de profil avec le bout des ailes brun (Aberystwyth) ; les larves et les insectes posés sur une main sont écartés
+    names: { fr: "Punaise verte", en: "Green shieldbug" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Punaise verte en forme de bouclier, de 12 à 14 mm.\nVert vif au printemps et en été, finement piqueté de points sombres ; bout des ailes (la membrane) brun sombre.\nAvant l'hiver, elle devient brun bronze."
+      en: "Green, shield-shaped bug, 12 to 14 mm long.\nBright green in spring and summer, finely pitted with dark dots; wing tips (the membrane) dark brown.\nBefore winter it turns bronze-brown."
+    habitat:
+      milieus: [hedges-edges, towns-gardens, broadleaf-forest]
+      text:
+        fr: "Commune dans les haies, les lisières, les jardins et les parcs : les larves se nourrissent sur de nombreux arbres et arbustes à feuilles caduques. Une génération par an ; l'adulte passe l'hiver caché dans la végétation."
+        en: "Common in hedgerows, woodland edges, gardens and parks: the young feed on many deciduous trees and shrubs. One generation a year; the adult spends the winter hidden in vegetation."
+      sources:
+        - { title: "British Bugs : Palomena prasina (Common Green Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/palomena_prasina.html" }
+    confusions:
+      - with: sp-000241
+        photo: 2
+        criterion:
+          fr: "Punaise verte : bout des ailes (membrane) brun sombre ; vert semé de fins points sombres ; antennes rougeâtres vers le bout.\nPunaise verte ponctuée : membrane pâle ; vert uni, sans points sombres ; une rangée de 3 à 5 petits points blancs au bord avant de l'écusson (le grand triangle du dos) ; chez certaines, la tête et l'avant du corselet sont crème."
+          en: "Green shieldbug: dark brown wing tips (membrane); green flecked with fine dark dots; antennae reddish towards the tip.\nSouthern green shieldbug: pale membrane; plain green, with no dark dots; a row of 3 to 5 small white spots along the front edge of the scutellum (the large triangle on the back); in some, the head and the front of the thorax are cream."
+        sources:
+          - { title: "British Bugs : Nezara viridula (Southern Green Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/nezara_viridula.html" }
+          - { title: "British Bugs : Palomena prasina (Common Green Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/palomena_prasina.html" }
+
+  - id: sp-000220
+    inat_taxon: 81923 # Halyomorpha halys
+    photos: [325725647, {observation: 186133121, photo: 325216589}] # adulte de dessus sur une feuille, puis adulte sur du bois (Bulgarie) ; les larves et les insectes à travers une vitre sont écartés
+    names: { fr: "Punaise diabolique", en: "Brown marmorated stink bug" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Grande punaise brun-gris marbré (12 à 17 mm), en forme de bouclier.\nAntennes sombres à anneaux blancs ; bords de l'abdomen tachés de clair et de sombre en alternance.\nEn automne, elle entre en nombre dans les maisons pour y passer l'hiver."
+      en: "Large, marbled grey-brown, shield-shaped bug (12 to 17 mm).\nDark antennae with white rings; edges of the abdomen banded light and dark.\nIn autumn it comes into houses in numbers to spend the winter."
+    habitat:
+      milieus: [towns-gardens, farmland, hedges-edges]
+      text:
+        fr: "Originaire d'Asie, arrivée en Europe par le commerce et devenue envahissante. Elle se nourrit sur une foule de plantes et abîme les arbres fruitiers et d'autres cultures. Très présente en ville et dans les vergers ; l'hiver, elle se rassemble dans les bâtiments."
+        en: "Native to Asia, it reached Europe through trade and has become invasive. It feeds on a host of plants and damages fruit trees and other crops. Very present in towns and orchards; in winter it gathers in buildings."
+      sources:
+        - { title: "British Bugs : Halyomorpha halys (Brown Marmorated Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/halyomorpha_halys.html" }
+    confusions:
+      - with: sp-000242
+        criterion:
+          fr: "Les deux ont des antennes annelées de clair : il faut regarder de près.\nPunaise diabolique : tête rectangulaire, aux côtés parallèles ; souvent une rangée de petites marques pâles au bord avant de l'écusson ; pas d'épine sous le ventre.\nPunaise grise : une épine pointée vers l'avant sous le ventre, entre les pattes (visible de profil) ; bout des ailes taché de petits ronds sombres."
+          en: "Both have pale-ringed antennae: you need to look closely.\nBrown marmorated stink bug: rectangular head with parallel sides; often a row of small pale marks along the front edge of the scutellum; no spine under the belly.\nMottled shieldbug: a forward-pointing spine under the belly, between the legs (visible from the side); wing tips marked with small dark rings."
+        sources:
+          - { title: "British Bugs : Halyomorpha halys (Brown Marmorated Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/halyomorpha_halys.html" }
+          - { title: "British Bugs : Rhaphigaster nebulosa (Mottled Shieldbug)", url: "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/rhaphigaster_nebulosa.html" }
+
+  # --- Abeilles, bourdons, guêpes et frelons ---------------------------------------------------
+
+  - id: sp-000221
+    inat_taxon: 47219 # Apis mellifera
+    photos: [{observation: 27871831, photo: 43409415}, {observation: 302358798, photo: 544908933}] # ouvrière sur une scabieuse (Bavière), puis sur une centaurée (pays de Galles) ; essaims, nids, captures d'écran et abeilles tenues en main sont écartés
+    names: { fr: "Abeille domestique", en: "Honey bee" }
+    level: 1
+    region: europe
+    group: insectes
+    status: draft
+    note:
+      fr: "Abeille brun-doré d'environ 1,2 cm, peu velue, à l'abdomen rayé de bandes brunes et orangées plus ou moins nettes.\nAntennes coudées, yeux sur les côtés de la tête ; quatre ailes.\nRevient sans cesse sur les fleurs, les pattes arrière souvent chargées de pelotes de pollen."
+      en: "Golden-brown bee about 1.2 cm long, not very hairy, with an abdomen banded brown and orange, more or less clearly.\nElbowed antennae, eyes on the sides of the head; four wings.\nVisits flower after flower, its hind legs often loaded with balls of pollen."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, hedges-edges]
+      text:
+        fr: "Partout où il y a des fleurs, des villes aux prairies et aux cultures. La plupart des colonies vivent dans les ruches des apiculteurs ; d'autres, sauvages, s'installent dans un arbre creux ou un mur. Au printemps, une colonie qui se divise forme un essaim, une grappe de milliers d'abeilles accrochée à une branche."
+        en: "Anywhere there are flowers, from towns to meadows and crops. Most colonies live in beekeepers' hives; others, wild, settle in a hollow tree or a wall. In spring a colony that divides forms a swarm, a cluster of thousands of bees hanging from a branch."
+      sources:
+        - { title: "BWARS : Apis mellifera", url: "https://www.bwars.com/bee/apidae/apis-mellifera" }
+        - { title: "Wikipédia (fr) : Abeille domestique", url: "https://fr.wikipedia.org/wiki/Abeille_domestique" }
+    confusions:
+      - with: sp-000229
+        other_photo: 2
+        criterion:
+          fr: "Abeille domestique : antennes longues et coudées ; yeux sur les côtés de la tête ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nÉristale gluant : une mouche : antennes très courtes ; énormes yeux qui se touchent presque sur le dessus de la tête ; pas de taille fine ; deux ailes seulement ; fait souvent du vol sur place."
+          en: "Honey bee: long, elbowed antennae; eyes on the sides of the head; narrow waist between thorax and abdomen; four wings.\nDrone fly: a fly: very short antennae; huge eyes that almost meet on top of the head; no narrow waist; only two wings; often hovers on the spot."
+        sources:
+          - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://journals.flvc.org/edis/article/view/117788" }
+          - { title: "Natural History Museum : Why Asian hornets are bad news for British bees (mouches imitatrices)", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+    toxicity:
+      parts:
+        fr: "Le dard de l'ouvrière, qui reste planté dans la peau avec sa poche à venin."
+        en: "The worker's sting, which stays in the skin with its venom sac."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "La piqûre fait mal, rougit et gonfle, parfois sur plusieurs centimètres pendant deux ou trois jours ; le plus souvent, c'est sans gravité. Le danger vient de l'allergie : chez une personne allergique, une seule piqûre peut provoquer une réaction grave. De nombreuses piqûres à la fois, près d'une ruche ou d'un essaim dérangé, sont dangereuses pour tous, surtout pour un enfant. Retirer le dard au plus vite en le raclant de côté avec l'ongle ou le bord d'une carte, sans pince à épiler pour ne pas presser la poche à venin ; laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
+        en: "The sting hurts, reddens and swells, sometimes over several centimetres for two or three days; most often it is not serious. The danger comes from allergy: in an allergic person a single sting can cause a severe reaction. Many stings at once, near a disturbed hive or swarm, are dangerous for anyone, above all for a child. Remove the sting as fast as possible by scraping it sideways with a fingernail or the edge of a card, not with tweezers, so as not to squeeze the venom sac; wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+      sources:
+        - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
+        - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
+
+  - id: sp-000222
+    inat_taxon: 57516 # Bombus terrestris
+    photos: [{observation: 386199156, photo: 707092687}, {observation: 151475610, photo: 261367084}] # ouvrière sur une cataire (Galway), puis reine à queue chamois (Rhénanie-Palatinat)
+    names: { fr: "Bourdon terrestre", en: "Buff-tailed bumblebee" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Gros bourdon noir, avec une bande jaune foncé sur le devant du thorax et une autre sur l'abdomen.\nLa reine a le bout de l'abdomen chamois (beige orangé) ; l'ouvrière l'a blanc, souvent bordé d'une fine ligne chamois.\nLes ouvrières se distinguent très mal de celles du bourdon des forêts (Bombus lucorum) ; les reines, plus faciles, sortent dès la fin de l'hiver."
+      en: "Large black bumblebee with a dark yellow band across the front of the thorax and another on the abdomen.\nThe queen has a buff (orange-beige) tail; the worker's tail is white, often with a thin buff border.\nWorkers are very hard to tell from those of the white-tailed bumblebee (Bombus lucorum); queens, easier, come out from late winter."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, hedges-edges]
+      text:
+        fr: "Partout en plaine : jardins, parcs, prairies, haies et cultures. Il niche sous terre, souvent dans un ancien terrier de rongeur. Dans les régions douces, des colonies restent actives en hiver sur les fleurs des jardins. Des colonies d'élevage servent à polliniser les serres."
+        en: "Anywhere in the lowlands: gardens, parks, meadows, hedgerows and crops. It nests underground, often in an old rodent burrow. In mild areas, some colonies stay active in winter on garden flowers. Reared colonies are used to pollinate greenhouses."
+      sources:
+        - { title: "BWARS : Bombus terrestris", url: "https://www.bwars.com/bee/apidae/bombus-terrestris" }
+
+  - id: sp-000223
+    inat_taxon: 57619 # Bombus lapidarius
+    photos: [72907211, {observation: 351128039, photo: 640722288}] # femelle de dessus, puis sur une jacinthe (Galway) ; les mâles à bandes jaunes ne sont pas montrés
+    names: { fr: "Bourdon des pierres", en: "Red-tailed bumblebee" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Bourdon tout noir et velouté, avec le dernier quart de l'abdomen rouge orangé vif.\nLa reine et les ouvrières n'ont aucune bande jaune.\nLe mâle garde la queue rouge mais porte du jaune sur la face et le thorax."
+      en: "All-black, velvety bumblebee with the last quarter of the abdomen bright orange-red.\nThe queen and workers have no yellow band at all.\nThe male keeps the red tail but has yellow on the face and thorax."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, broadleaf-forest]
+      text:
+        fr: "Très répandu, des jardins à la campagne ouverte et aux bois clairs ; il visite volontiers les fleurs jaunes. Le nid est sous terre, souvent dans un ancien nid de mammifère, et compte de 100 à 300 ouvrières. Les jeunes reines hivernent dans des talus exposés au nord."
+        en: "Widespread, from gardens to open countryside and open woodland; it is fond of yellow flowers. The nest is underground, often in an old mammal nest, with 100 to 300 workers. Young queens overwinter in north-facing banks."
+      sources:
+        - { title: "BWARS : Bombus lapidarius", url: "https://www.bwars.com/bee/apidae/bombus-lapidarius" }
+
+  - id: sp-000224
+    inat_taxon: 55637 # Bombus pascuorum
+    photos: [10968015, {observation: 112949451, photo: 190827246}] # ouvrière sur une centaurée, puis sur une fleur bleue (Bedfordshire)
+    names: { fr: "Bourdon des champs", en: "Common carder bee" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Bourdon de taille moyenne, couvert d'un pelage roux à fauve, sans bout blanc ni rouge.\nThorax roux vif ; abdomen plus terne, souvent avec des poils sombres sur les côtés.\nVole d'avril à octobre, l'un des derniers bourdons visibles à l'automne."
+      en: "Medium-sized bumblebee with a ginger to tawny coat and no white or red tail.\nBright ginger thorax; duller abdomen, often with dark hairs on the sides.\nFlies from April to October, one of the last bumblebees still about in autumn."
+    habitat:
+      milieus: [towns-gardens, grassland, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Presque tous les milieux pourvu qu'il y ait des fleurs toute la saison, et souvent les jardins ; il aime les fleurs à corolle profonde (trèfles, lamiers, sauges). Il construit son nid à la surface du sol, dans l'herbe haute ou sous une haie, en le couvrant de mousse et d'herbe sèche."
+        en: "Almost any habitat as long as there are flowers all season, and often gardens; it likes flowers with deep corollas (clovers, dead-nettles, sages). It builds its nest on the ground, in tall grass or under a hedge, covering it with moss and dry grass."
+      sources:
+        - { title: "BWARS : Bombus pascuorum", url: "https://www.bwars.com/bee/apidae/bombus-pascuorum" }
+
+  - id: sp-000225
+    inat_taxon: 124145 # Xylocopa violacea
+    photos: [{observation: 227880034, photo: 404310301}, {observation: 141894010, photo: 243181735}] # de dessus sur une gesse, ailes bleues (Namur), puis sur un chardon (Bergame) ; les abeilles tenues en main sont écartées
+    names: { fr: "Xylocope violet", en: "Violet carpenter bee" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Très grande abeille (jusqu'à 2,5 cm), plus grosse qu'un bourdon, entièrement noire.\nAiles sombres à reflets bleu-violet métalliques.\nVol puissant et bourdonnant ; creuse son nid dans le bois mort."
+      en: "Very large bee (up to 2.5 cm), bigger than a bumblebee, entirely black.\nDark wings with a metallic blue-violet sheen.\nPowerful, buzzing flight; digs its nest in dead wood."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, broadleaf-forest, scrub]
+      text:
+        fr: "Lieux chauds et ensoleillés riches en fleurs et en bois mort : vergers, jardins, parcs, lisières et bois clairs. Commune dans le sud de l'Europe, elle gagne le nord depuis les années 2000. La femelle creuse ses galeries dans des branches, des piquets ou des poutres déjà fragilisés ; les larves mangent du pollen, pas le bois."
+        en: "Warm, sunny places rich in flowers and dead wood: orchards, gardens, parks, woodland edges and open woods. Common in southern Europe, it has been spreading north since the 2000s. The female digs her tunnels in branches, posts or beams that are already weakened; the larvae eat pollen, not wood."
+      sources:
+        - { title: "waldwissen.net (LWF Bayern) : The violet carpenter bee", url: "https://www.waldwissen.net/en/forest-ecology/forest-fauna/insects-invertebrates/the-violet-carpenter-bee-imposing-but-harmless" }
+        - { title: "NABU : Die Blauschwarze Holzbiene", url: "https://www.nabu.de/natur-und-artenwissen/insekten/insektenportraets/die-blauschwarze-holzbiene" }
+
+  - id: sp-000226
+    inat_taxon: 54327 # Vespa crabro
+    photos: [{observation: 294510915, photo: 530111419}, {observation: 82178409, photo: 134854488}] # de profil sur un tas de bois (Lituanie), puis sur une feuille (Vladimir) ; nids et insectes morts sont écartés
+    names: { fr: "Frelon européen", en: "European hornet" }
+    level: 1
+    region: europe
+    group: insectes
+    status: draft
+    note:
+      fr: "Très grande guêpe (ouvrière jusqu'à 3 cm, reine 3,5 cm).\nTête et thorax roux et brun sombre ; abdomen jaune, rayé et pointé de noir vers l'avant.\nPattes brunes ; peut chasser aussi la nuit."
+      en: "Very large wasp (worker up to 3 cm, queen 3.5 cm).\nReddish and dark brown head and thorax; yellow abdomen, banded and spotted with black towards the front.\nBrown legs; can also hunt at night."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens, farmland]
+      text:
+        fr: "Forêts de feuillus, surtout les vieilles chênaies, bocages, vergers et abords des fermes, parfois en ville. Le nid de carton est le plus souvent dans un arbre creux, mais aussi dans un grenier ou une remise. Il chasse d'autres insectes, dont des guêpes et des abeilles ; la colonie meurt en automne."
+        en: "Broadleaf woodland, especially old oak woods, hedged farmland, orchards and farm buildings, sometimes in towns. The paper nest is usually in a hollow tree, but also in a loft or a shed. It hunts other insects, including wasps and bees; the colony dies in autumn."
+      sources:
+        - { title: "BWARS : Vespa crabro", url: "https://www.bwars.com/wasp/vespidae/vespinae/vespa-crabro" }
+        - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+    confusions:
+      - with: sp-000227
+        criterion:
+          fr: "Frelon européen : le plus grand ; abdomen surtout jaune, rayé de noir ; tête et thorax roux et bruns ; pattes brunes.\nFrelon asiatique : presque noir ; abdomen sombre avec un seul large anneau orangé vers l'arrière ; face orange ; bout des pattes jaune."
+          en: "European hornet: the larger one; abdomen mostly yellow, banded with black; reddish and brown head and thorax; brown legs.\nAsian hornet: almost black; dark abdomen with a single broad orange band near the rear; orange face; yellow leg tips."
+        sources:
+          - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+          - { title: "Buglife : Yellow-legged Hornet", url: "https://www.buglife.org.uk/bugs/bug-directory/yellow-legged-hornet/" }
+      - with: sp-000243
+        criterion:
+          fr: "Frelon européen : antennes longues ; yeux en haricot sur les côtés de la tête ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nVolucelle zonée : une grosse mouche : antennes minuscules, très gros yeux, pas de taille fine, deux ailes ; thorax brun-roux et abdomen jaune barré de noir."
+          en: "European hornet: long antennae; bean-shaped eyes on the sides of the head; narrow waist between thorax and abdomen; four wings.\nHornet mimic hoverfly: a large fly: tiny antennae, very big eyes, no narrow waist, two wings; reddish-brown thorax and yellow abdomen banded with black."
+        sources:
+          - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+    toxicity:
+      parts:
+        fr: "Le dard de la femelle (ouvrière ou reine), qui peut piquer plusieurs fois."
+        en: "The female's sting (worker or queen), which can sting several times."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Plutôt calme loin de son nid, il pique surtout si on le saisit ou si l'on dérange le nid : ne pas s'en approcher. La piqûre est très douloureuse et gonfle ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Les frelons ne laissent pas de dard : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
+        en: "Rather calm away from its nest, it stings mainly when grabbed or when the nest is disturbed: keep away from it. The sting is very painful and swells; the danger comes from allergy, where a single sting can be enough, and from multiple stings. Hornets do not leave their sting behind: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+      sources:
+        - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
+        - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
+        - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+
+  - id: sp-000227
+    inat_taxon: 119019 # Vespa velutina
+    photos: [703844392, 39392134] # de dessus sur une feuille, puis de profil avec les pattes jaunes ; nids, pièges et insectes morts sont écartés
+    names: { fr: "Frelon asiatique", en: "Asian hornet" }
+    countries: { include: [it, gb] } # sous le seuil du calcul ; installé dans le nord de l'Italie depuis 2012 (plan de gestion du ministère italien de l'Environnement, MASE) et nids trouvés chaque année en Angleterre, 74 en 2026 (Natural History Museum) ; carte danger
+    level: 1
+    region: europe
+    group: insectes
+    status: draft
+    note:
+      fr: "Frelon presque noir, un peu plus petit que le frelon européen (ouvrière jusqu'à 2,5 cm).\nAbdomen sombre avec un seul large anneau orangé vers l'arrière ; face orange.\nBout des pattes jaune, d'où son autre nom de frelon à pattes jaunes."
+      en: "Almost black hornet, a little smaller than the European hornet (worker up to 2.5 cm).\nDark abdomen with a single broad orange band near the rear; orange face.\nYellow leg tips, hence its other name, yellow-legged hornet."
+    habitat:
+      milieus: [towns-gardens, broadleaf-forest, hedges-edges, farmland]
+      text:
+        fr: "Arrivé de Chine en France vers 2004, il s'est répandu dans une grande partie de l'Europe de l'Ouest ; espèce envahissante. Le grand nid de papier, en forme de boule, est souvent construit à découvert, haut dans le feuillage d'un arbre. Il chasse les abeilles en vol stationnaire devant les ruches. Actif d'avril à novembre, jamais la nuit."
+        en: "It arrived in France from China around 2004 and has spread over much of western Europe; an invasive species. The large, ball-shaped paper nest is often built in the open, high in a tree's foliage. It hunts honey bees by hovering in front of the hives. Active from April to November, never at night."
+      sources:
+        - { title: "Natural History Museum : Why Asian hornets are bad news for British bees", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+        - { title: "Buglife : Yellow-legged Hornet", url: "https://www.buglife.org.uk/bugs/bug-directory/yellow-legged-hornet/" }
+    toxicity:
+      parts:
+        fr: "Le dard de la femelle (ouvrière ou reine), qui peut piquer plusieurs fois."
+        en: "The female's sting (worker or queen), which can sting several times."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Il défend son nid : en s'en approchant, on risque de nombreuses piqûres à la fois. Ne jamais toucher un nid et garder ses distances ; le signaler aux autorités locales. La piqûre est très douloureuse ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Pas de dard à retirer : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
+        en: "It defends its nest: going near it risks many stings at once. Never touch a nest and keep your distance; report it to the local authorities. The sting is very painful; the danger comes from allergy, where a single sting can be enough, and from multiple stings. There is no sting to remove: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+      sources:
+        - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
+        - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
+        - { title: "Buglife : Yellow-legged Hornet", url: "https://www.buglife.org.uk/bugs/bug-directory/yellow-legged-hornet/" }
+
+  - id: sp-000228
+    inat_taxon: 126155 # Vespula germanica
+    photos: [276576436, {observation: 100997149, photo: 168624623}] # de dessus, puis la face aux trois petits points noirs (Berlin)
+    names: { fr: "Guêpe germanique", en: "German wasp" }
+    level: 1
+    region: europe
+    group: insectes
+    status: draft
+    note:
+      fr: "Guêpe jaune vif et noire d'environ 1,5 cm, à la taille fine et aux antennes noires.\nAbdomen jaune barré de bandes noires, souvent avec des points noirs détachés.\nFace jaune marquée d'un à trois petits points noirs : c'est ce qui la sépare de la guêpe commune (Vespula vulgaris), presque identique, dont la face porte un trait noir en forme d'ancre."
+      en: "Bright yellow and black wasp about 1.5 cm long, with a narrow waist and black antennae.\nYellow abdomen with black bands, often with separate black dots.\nYellow face marked with one to three small black dots: this is what separates it from the almost identical common wasp (Vespula vulgaris), whose face bears an anchor-shaped black mark."
+    habitat:
+      milieus: [towns-gardens, grassland, hedges-edges, farmland]
+      text:
+        fr: "Très commune dans presque tous les milieux tempérés, et souvent près des maisons, des jardins et des aires de pique-nique, où elle cherche viande et aliments sucrés. Le nid est le plus souvent sous terre, dans une pelouse ou une lande ; les ouvrières volent de mai à novembre."
+        en: "Very common in almost every temperate habitat, and often near houses, gardens and picnic areas, where it looks for meat and sweet food. The nest is usually underground, in a lawn or on heathland; workers fly from May to November."
+      sources:
+        - { title: "BWARS : Vespula germanica", url: "https://www.bwars.com/wasp/vespidae/vespinae/vespula-germanica" }
+        - { title: "NatureSpot : German Wasp", url: "https://naturespot.org.uk/species/german-wasp" }
+    confusions:
+      - with: sp-000230
+        criterion:
+          fr: "Guêpe germanique : jaune vif et noire ; antennes longues et noires ; taille fine entre le thorax et l'abdomen ; quatre ailes.\nSyrphe ceinturé : une mouche à l'abdomen orangé, barré de bandes noires doubles (une large et une fine) ; antennes minuscules ; gros yeux ; pas de taille fine ; deux ailes ; fait du vol sur place."
+          en: "German wasp: bright yellow and black; long black antennae; narrow waist between thorax and abdomen; four wings.\nMarmalade hoverfly: a fly with an orange abdomen crossed by double black bands (one broad, one thin); tiny antennae; big eyes; no narrow waist; two wings; hovers on the spot."
+        sources:
+          - { title: "Natural History Museum : Why Asian hornets are bad news for British bees (mouches imitatrices)", url: "https://www.nhm.ac.uk/discover/why-asian-hornets-are-bad-news-for-british-bees.html" }
+          - { title: "Wikipédia (en) : Episyrphus balteatus", url: "https://en.wikipedia.org/wiki/Episyrphus_balteatus" }
+    toxicity:
+      parts:
+        fr: "Le dard de l'ouvrière, qui peut piquer plusieurs fois."
+        en: "The worker's sting, which can sting several times."
+      targets: [humans, children]
+      severity: toxic
+      text:
+        fr: "Elle pique quand on la gêne ou près de son nid, souvent caché dans le sol : une tondeuse ou un pied posé dessus peut déclencher de nombreuses piqûres. Attirée par les boissons sucrées, elle peut piquer dans la bouche ou la gorge : regarder dans son verre ou sa canette avant de boire dehors. La piqûre fait mal et gonfle ; le danger vient de l'allergie, où une seule piqûre peut suffire, et des piqûres multiples. Pas de dard à retirer : laver à l'eau et au savon, mettre du froid. Appeler le 112 (le 15 en France) en cas de gonflement des lèvres, de la langue ou de la gorge, de gêne pour respirer ou avaler, de malaise, ou de piqûre dans la bouche ou la gorge ; consulter vite après plusieurs piqûres ou si la personne a déjà fait une réaction grave."
+        en: "It stings when bothered or near its nest, often hidden in the ground: a lawnmower or a foot on it can set off many stings. Drawn to sweet drinks, it can sting in the mouth or throat: look into your glass or can before drinking outdoors. The sting hurts and swells; the danger comes from allergy, where a single sting can be enough, and from multiple stings. There is no sting to remove: wash with soap and water and apply something cold. Call 112 for swollen lips, tongue or throat, difficulty breathing or swallowing, feeling faint, or a sting in the mouth or throat; get medical help quickly after several stings or if the person has had a severe reaction before."
+      sources:
+        - { title: "NHS : Insect bites and stings", url: "https://www.nhs.uk/conditions/insect-bites-and-stings/" }
+        - { title: "Manuel MSD (grand public) : Piqûres d'abeilles, de guêpes, de frelons et de fourmis", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-abeilles-de-gu%C3%AApes-de-frelons-et-de-fourmis" }
+        - { title: "BWARS : Vespula germanica", url: "https://www.bwars.com/wasp/vespidae/vespinae/vespula-germanica" }
+
+  # --- Mouches (syrphes) ----------------------------------------------------------------------
+
+  - id: sp-000229
+    inat_taxon: 55719 # Eristalis tenax
+    photos: [16984655, {observation: 83483079, photo: 137117306}] # de dessus sur une fleur jaune, puis de profil avec les gros yeux et les antennes courtes (Hollande-Méridionale)
+    names: { fr: "Éristale gluant", en: "Drone fly" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Grosse mouche brune d'environ 1,5 cm qui imite l'abeille domestique, jusque dans sa façon de voler.\nÉnormes yeux qui se touchent presque sur le dessus de la tête ; antennes minuscules ; deux ailes seulement.\nAbdomen brun foncé à taches orangées sur les côtés ; fait souvent du vol sur place."
+      en: "Large brown fly about 1.5 cm long that mimics the honey bee, even in the way it flies.\nHuge eyes that almost meet on top of the head; tiny antennae; only two wings.\nDark brown abdomen with orange patches on the sides; often hovers on the spot."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, wetland]
+      text:
+        fr: "Partout où il y a des fleurs, jusqu'en ville et tard en automne ; l'adulte se nourrit de nectar et de pollen et pollinise beaucoup de plantes. Sa larve, le « ver à queue de rat », vit dans l'eau stagnante riche en matière en décomposition (mares, fossés, fumier) et respire par un long tube."
+        en: "Anywhere there are flowers, even in towns and late into autumn; the adult feeds on nectar and pollen and pollinates many plants. Its larva, the rat-tailed maggot, lives in stagnant water rich in rotting matter (ponds, ditches, manure) and breathes through a long tube."
+      sources:
+        - { title: "University of Florida, Featured Creatures : Drone Fly, Rat-Tailed Maggot, Eristalis tenax", url: "https://journals.flvc.org/edis/article/view/117788" }
+        - { title: "Wikipédia (fr) : Eristalis tenax", url: "https://fr.wikipedia.org/wiki/Eristalis_tenax" }
+
+  - id: sp-000230
+    inat_taxon: 52482 # Episyrphus balteatus
+    photos: [{observation: 251413504, photo: 449851666}, 99038941] # de dessus sur un pissenlit (Marches), puis de profil ; les larves et pupes sont écartées
+    names: { fr: "Syrphe ceinturé", en: "Marmalade hoverfly" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Petite mouche fine (environ 1 cm) à l'abdomen orangé.\nSur chaque anneau, une large bande noire suivie d'une bande noire fine : des « moustaches » doubles.\nGros yeux rougeâtres ; reste en vol sur place au-dessus des fleurs."
+      en: "Small, slim fly (about 1 cm) with an orange abdomen.\nOn each segment, a broad black band followed by a thin one: double \"moustaches\".\nBig reddish eyes; hangs in the air over flowers."
+    habitat:
+      milieus: [towns-gardens, grassland, farmland, hedges-edges]
+      text:
+        fr: "Le syrphe le plus abondant en Europe : jardins, parcs, prairies, haies et cultures, souvent jusqu'à la fin de l'automne. Grand migrateur, il traverse l'Europe en masse au printemps et en automne. Sa larve dévore des centaines de pucerons."
+        en: "The most abundant hoverfly in Europe: gardens, parks, meadows, hedgerows and crops, often until late autumn. A great migrant, it crosses Europe in large numbers in spring and autumn. Its larva eats hundreds of aphids."
+      sources:
+        - { title: "Wikipédia (en) : Episyrphus balteatus", url: "https://en.wikipedia.org/wiki/Episyrphus_balteatus" }
+        - { title: "Wikipédia (fr) : Episyrphus balteatus", url: "https://fr.wikipedia.org/wiki/Episyrphus_balteatus" }
+
+  # --- Libellules et demoiselles --------------------------------------------------------------
+
+  - id: sp-000231
+    inat_taxon: 51824 # Calopteryx splendens
+    photos: [{observation: 279739447, photo: 502333945}, {observation: 362070036, photo: 660791194}] # deux mâles de Bretagne, la bande sombre au milieu de l'aile ; les mâles des Balkans, à la bande plus large, ne sont pas montrés
+    names: { fr: "Caloptéryx éclatant", en: "Banded demoiselle" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Demoiselle au corps fin, bleu métallique chez le mâle, vert métallique chez la femelle.\nLe mâle porte une large bande bleu sombre au milieu de chaque aile ; la base et le bout restent clairs.\nAiles de la femelle vert pâle translucide ; vol papillonnant au ras de l'eau."
+      en: "Slender damselfly, metallic blue in the male, metallic green in the female.\nThe male has a broad dark blue band across the middle of each wing; the base and tip stay clear.\nThe female's wings are translucent pale green; fluttering flight just above the water."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Rivières et ruisseaux de plaine au cours lent, souvent à fond vaseux, bordés de hautes herbes ; on le voit posé sur la végétation des berges. La pollution, le curage et la disparition des plantes des rives lui nuisent."
+        en: "Slow-flowing lowland rivers and streams, often with muddy beds, fringed with tall vegetation; it is seen perched on bankside plants. Pollution, dredging and the loss of bankside plants harm it."
+      sources:
+        - { title: "British Dragonfly Society : Banded Demoiselle", url: "https://british-dragonflies.org.uk/species/banded-demoiselle/" }
+    confusions:
+      - with: sp-000244
+        criterion:
+          fr: "Caloptéryx éclatant (mâle) : une large bande sombre au milieu de chaque aile, base et bout clairs. Femelle : ailes vert pâle.\nCaloptéryx vierge (mâle) : ailes sombres presque en entier, bleu-brun. Femelle : ailes brunâtres."
+          en: "Banded demoiselle (male): a broad dark band across the middle of each wing, base and tip clear. Female: pale green wings.\nBeautiful demoiselle (male): wings dark almost all over, blue-brown. Female: brownish wings."
+        sources:
+          - { title: "British Dragonfly Society : Beautiful Demoiselle", url: "https://british-dragonflies.org.uk/species/beautiful-demoiselle/" }
+          - { title: "British Dragonfly Society : Banded Demoiselle", url: "https://british-dragonflies.org.uk/species/banded-demoiselle/" }
+
+  - id: sp-000232
+    inat_taxon: 94043 # Anax imperator
+    photos: [205761223, 45937582] # mâle posé, puis en vol
+    names: { fr: "Anax empereur", en: "Emperor dragonfly" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Très grande libellule (près de 8 cm), au thorax vert pomme.\nAbdomen bleu vif chez le mâle, vert chez la femelle, parcouru d'une ligne noire sur le dessus.\nSe pose rarement ; en vol, le bout de l'abdomen pend un peu vers le bas."
+      en: "Very large dragonfly (nearly 8 cm) with an apple-green thorax.\nBright blue abdomen in the male, green in the female, with a black line running along the top.\nRarely settles; in flight, the tip of the abdomen droops slightly."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Grandes mares, étangs et lacs riches en plantes aquatiques, parfois canaux et rivières lentes. Le mâle patrouille sans relâche au-dessus de l'eau et chasse les autres libellules ; il mange ses proies en vol. La femelle pond seule dans les herbiers flottants."
+        en: "Large ponds and lakes rich in water plants, sometimes canals and slow rivers. The male patrols tirelessly over the water and chases off other dragonflies; it eats its prey on the wing. The female lays her eggs alone in floating weed."
+      sources:
+        - { title: "British Dragonfly Society : Emperor Dragonfly", url: "https://british-dragonflies.org.uk/species/emperor-dragonfly/" }
+
+  - id: sp-000233
+    inat_taxon: 61508 # Ischnura elegans
+    photos: [{observation: 395523878, photo: 725243483}, 896151] # mâle (Cracovie), puis femelle de la forme orangée à point bleu
+    names: { fr: "Ischnure élégante", en: "Blue-tailed damselfly" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Petite demoiselle (3 cm) à l'abdomen presque entièrement noir.\nUn seul anneau bleu vif près du bout de l'abdomen, comme un feu arrière.\nThorax bleu chez le mâle ; la femelle a plusieurs formes de couleur (bleue, violette, olive, rose orangé)."
+      en: "Small damselfly (3 cm) with an almost entirely black abdomen.\nA single bright blue ring near the tip of the abdomen, like a tail light.\nBlue thorax in the male; the female comes in several colour forms (blue, violet, olive, orange-pink)."
+    habitat:
+      milieus: [fresh-water, wetland, towns-gardens]
+      text:
+        fr: "L'une des demoiselles les plus communes : mares, étangs, fossés, rivières lentes et mares de jardin, même saumâtres ou un peu polluées, où elle est parfois la seule espèce présente."
+        en: "One of the commonest damselflies: ponds, lakes, ditches, slow rivers and garden ponds, even brackish or somewhat polluted ones, where it is sometimes the only species present."
+      sources:
+        - { title: "British Dragonfly Society : Blue-tailed Damselfly", url: "https://british-dragonflies.org.uk/species/blue-tailed-damselfly/" }
+
+  - id: sp-000234
+    inat_taxon: 563098 # Libellula depressa
+    photos: [16473, {observation: 251942805, photo: 450901253}] # mâle bleu de dessus, puis femelle dorée (Portugal)
+    names: { fr: "Libellule déprimée", en: "Broad-bodied chaser" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Libellule trapue à l'abdomen très large et aplati.\nMâle bleu poudré, aux bords de l'abdomen tachés de jaune ; femelle brun doré.\nUne tache brun sombre à la base des quatre ailes ; revient toujours au même perchoir."
+      en: "Stocky dragonfly with a very broad, flattened abdomen.\nPowder-blue male, with yellow spots along the edges of the abdomen; golden-brown female.\nA dark brown patch at the base of all four wings; keeps returning to the same perch."
+    habitat:
+      milieus: [fresh-water, towns-gardens, wetland]
+      text:
+        fr: "Mares et petits plans d'eau, y compris les mares de jardin ; c'est souvent la première libellule à coloniser une mare toute neuve. Le mâle guette depuis un perchoir bas au bord de l'eau et y revient après chaque vol."
+        en: "Ponds and small lakes, including garden ponds; it is often the first dragonfly to colonise a brand-new pond. The male watches from a low perch at the water's edge and returns to it after each flight."
+      sources:
+        - { title: "British Dragonfly Society : Broad-bodied Chaser", url: "https://british-dragonflies.org.uk/species/broad-bodied-chaser/" }
+    confusions:
+      - with: sp-000245
+        criterion:
+          fr: "Libellule déprimée : abdomen très large et aplati, bleu poudré bordé de taches jaunes chez le mâle ; une tache brun sombre à la base des quatre ailes.\nOrthétrum réticulé : abdomen plus étroit, bleu chez le mâle avec le bout noir ; base des ailes claire."
+          en: "Broad-bodied chaser: very broad, flat abdomen, powder blue edged with yellow spots in the male; a dark brown patch at the base of all four wings.\nBlack-tailed skimmer: narrower abdomen, blue in the male with a black tip; clear wing bases."
+        sources:
+          - { title: "British Dragonfly Society : Broad-bodied Chaser", url: "https://british-dragonflies.org.uk/species/broad-bodied-chaser/" }
+          - { title: "British Dragonfly Society : Black-tailed Skimmer", url: "https://british-dragonflies.org.uk/species/black-tailed-skimmer/" }
+
+  - id: sp-000235
+    inat_taxon: 55625 # Sympetrum striolatum
+    photos: [49426670, {observation: 57477488, photo: 91683154}] # mâle rouge orangé de profil, puis de dessus (Londres)
+    names: { fr: "Sympétrum strié", en: "Common darter" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Libellule de taille moyenne (4 cm) à l'abdomen fin.\nMâle rouge orangé, avec des panneaux jaunâtres sur les côtés du thorax ; femelle et jeunes jaune ocre.\nPattes noires rayées de jaune pâle ; vole jusqu'en novembre."
+      en: "Medium-sized dragonfly (4 cm) with a slim abdomen.\nOrange-red male, with yellowish panels on the sides of the thorax; female and young ochre-yellow.\nBlack legs with pale yellow stripes; flies until November."
+    habitat:
+      milieus: [fresh-water, wetland, towns-gardens, hedges-edges]
+      text:
+        fr: "Mares, étangs et autres eaux calmes, même saumâtres, et souvent les mares de jardin. On le trouve aussi loin de l'eau, posé au sommet des plantes dans les allées forestières et les lisières, jusqu'à la fin de l'automne."
+        en: "Ponds, lakes and other still waters, even brackish ones, and often garden ponds. It is also found far from water, perched on plant tops in forest rides and along edges, until late autumn."
+      sources:
+        - { title: "British Dragonfly Society : Common Darter", url: "https://british-dragonflies.org.uk/species/common-darter/" }
+    confusions:
+      - with: sp-000246
+        criterion:
+          fr: "Sympétrum strié : abdomen fin, rouge orangé chez le mâle ; pattes noires rayées de jaune pâle ; panneaux jaunâtres sur les côtés du thorax.\nCrocothémis écarlate : abdomen large et aplati, rouge vif chez le mâle, comme la tête, les pattes et les nervures du bord des ailes ; tache orangée à la base des ailes arrière."
+          en: "Common darter: slim abdomen, orange-red in the male; black legs with pale yellow stripes; yellowish panels on the sides of the thorax.\nScarlet darter: broad, flat abdomen, bright red in the male, like the head, the legs and the veins along the front of the wings; orange patch at the base of the hindwings."
+        sources:
+          - { title: "British Dragonfly Society : Scarlet Darter", url: "https://british-dragonflies.org.uk/species/scarlet-darter/" }
+          - { title: "British Dragonfly Society : Common Darter", url: "https://british-dragonflies.org.uk/species/common-darter/" }
+
+  # --- Sauterelles, criquets et mante ---------------------------------------------------------
+
+  - id: sp-000236
+    inat_taxon: 133250 # Tettigonia viridissima
+    photos: [{observation: 173731197, photo: 301740177}, {observation: 139743900, photo: 239075786}] # femelle adulte de profil, ailes et oviscapte visibles (Hesse), puis adulte sur le sable ; les larves sans ailes et les insectes tenus en main sont écartés
+    names: { fr: "Grande sauterelle verte", en: "Great green bush-cricket" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Très grande sauterelle (4 à 5,5 cm), vert feuille, avec une bande brune le long du dos.\nAntennes plus longues que le corps ; ailes qui dépassent le bout de l'abdomen.\nLa femelle porte un long oviscapte en sabre, un peu courbé ; chant fort et continu, du soir à la nuit."
+      en: "Very large bush-cricket (4 to 5.5 cm), leaf green, with a brown stripe along the back.\nAntennae longer than the body; wings that reach beyond the tip of the abdomen.\nThe female has a long, slightly curved, sword-shaped ovipositor; loud, continuous song from evening into the night."
+    habitat:
+      milieus: [hedges-edges, scrub, grassland, towns-gardens]
+      text:
+        fr: "Haies touffues, ronciers, fougeraies, friches et broussailles, jusque dans les jardins ; souvent haut perchée dans les buissons et les arbres. Elle mange des plantes et des insectes. Les œufs passent l'hiver dans le sol ; les adultes se voient de fin juillet au début de l'hiver."
+        en: "Thick hedges, brambles, bracken, waste ground and scrub, even in gardens; often perched high in bushes and trees. It eats plants and insects. The eggs spend the winter in the soil; adults are seen from late July to early winter."
+      sources:
+        - { title: "Orthoptera and Allied Insects : Great Green Bush Cricket", url: "https://www.orthoptera.org.uk/species/tettigonia-viridissima" }
+
+  - id: sp-000237
+    inat_taxon: 53905 # Mantis religiosa
+    photos: [264035768, {observation: 31791411, photo: 49794998}] # adulte de profil, pattes ravisseuses repliées, puis de face dans les herbes sèches (Allemagne) ; les insectes tenus en main, les oothèques et les photos en noir et blanc sont écartés
+    names: { fr: "Mante religieuse", en: "Praying mantis" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Grand insecte allongé (5 à 7 cm), vert ou brun, au long cou.\nPattes avant repliées comme pour prier, armées d'épines pour saisir les proies.\nTête triangulaire très mobile, aux gros yeux ; les deux sexes ont des ailes."
+      en: "Large, elongated insect (5 to 7 cm), green or brown, with a long neck.\nFront legs folded as if praying, armed with spines to seize prey.\nTriangular, very mobile head with big eyes; both sexes have wings."
+    habitat:
+      milieus: [grassland, scrub, hedges-edges]
+      text:
+        fr: "Espèce du sud et du centre de l'Europe, qui gagne le nord : prairies non fauchées, friches, talus et buissons, dans les endroits chauds et ensoleillés. Elle chasse à l'affût d'autres insectes, dont des sauterelles et des criquets. Les adultes se voient de juillet à novembre."
+        en: "A species of southern and central Europe that is moving north: uncut grassland, waste ground, banks and scrub, in warm, sunny places. It ambushes other insects, including grasshoppers and bush-crickets. Adults are seen from July to November."
+      sources:
+        - { title: "Orthoptera and Allied Insects : Mantis religiosa", url: "https://www.orthoptera.org.uk/species/mantis-religiosa" }
+        - { title: "Wikipédia (fr) : Mante religieuse", url: "https://fr.wikipedia.org/wiki/Mante_religieuse" }
+
+  - id: sp-000238
+    inat_taxon: 326052 # Oedipoda caerulescens
+    photos: [49121618, {observation: 233383648, photo: 414757847}] # de profil sur le sable, puis sur une tige (Rhénanie) ; les photos d'ailes ouvertes sont prises en main et sont écartées
+    names: { fr: "Œdipode turquoise", en: "Blue-winged grasshopper" }
+    level: 1
+    region: europe
+    group: insectes
+    status: reviewed
+    note:
+      fr: "Criquet gris-brun de 1,5 à 2,8 cm, de la couleur du sol où il se pose.\nAiles de devant barrées de bandes sombres ; une crête marquée sur le dessus du corselet.\nEn s'envolant, il dévoile des ailes arrière bleu vif bordées d'une bande noire, puis disparaît en se posant."
+      en: "Grey-brown grasshopper, 1.5 to 2.8 cm, the colour of the ground it lands on.\nForewings crossed by dark bands; a clear ridge along the top of the thorax.\nWhen it takes off, it flashes bright blue hindwings edged with a black band, then vanishes when it lands."
+    habitat:
+      milieus: [grassland, coast, scrub]
+      text:
+        fr: "Lieux secs, chauds et à nu : pelouses rases et pierreuses, dunes, falaises exposées au sud, carrières abandonnées, friches et champs caillouteux. Les adultes se voient de fin juillet à novembre."
+        en: "Dry, warm, bare places: short, stony grassland, dunes, south-facing cliffs, disused quarries, waste ground and stony fields. Adults are seen from late July to November."
+      sources:
+        - { title: "Orthoptera and Allied Insects : Oedipoda caerulescens", url: "https://www.orthoptera.org.uk/species/oedipoda-caerulescens" }

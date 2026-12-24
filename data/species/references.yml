@@ -204,3 +204,51 @@ species:
     photos: [{observation: 331712958, photo: 601819229}, {observation: 67388752, photo: 108866392}] # étages orange sur une souche (Portugal), puis bords ondulés et dessous lisse (Bulgarie) ; la 1re photo par défaut est NC
     names: { fr: "Stérée hirsute", en: "Hairy curtain crust" }
     role: reference
+
+  - id: sp-000239
+    inat_taxon: 123920 # Dorcus parallelipipedus, sosie de la femelle du lucane cerf-volant (sp-000216)
+    photos: [{observation: 59208102, photo: 94590508}, {observation: 389295953, photo: 713071886}] # mâle à tête large sur une pierre (Prague), puis de dessus sur des graviers (Argovie) ; les insectes tenus en main sont écartés
+    names: { fr: "Petite biche", en: "Lesser stag beetle" }
+    role: reference
+
+  - id: sp-000240
+    inat_taxon: 51707 # Corizus hyoscyami, sosie du gendarme (sp-000218)
+    photos: [{observation: 271285952, photo: 487968286}, {observation: 8171637, photo: 10822277}] # adulte de dessus sur une feuille (Autriche), puis sur une fleur (Macédoine-Centrale) ; les larves sont écartées
+    names: { fr: "Corise de la jusquiame", en: "Cinnamon bug" }
+    role: reference
+
+  - id: sp-000241
+    inat_taxon: 141725 # Nezara viridula, sosie de la punaise verte (sp-000219)
+    photos: [{observation: 98371522, photo: 163766324}, {observation: 41166429, photo: 65282039}] # adulte vert de dessus (Bulgarie), puis de profil (Dordogne) ; les larves tachetées et les formes brunes d'hiver sont écartées
+    names: { fr: "Punaise verte ponctuée", en: "Southern green shieldbug" }
+    role: reference
+
+  - id: sp-000242
+    inat_taxon: 142936 # Rhaphigaster nebulosa, sosie de la punaise diabolique (sp-000220)
+    photos: [{observation: 217922632, photo: 385575633}, {observation: 206307177, photo: 364880285}] # adulte gris sur une feuille (Cracovie), puis adulte brun marbré (Berlin)
+    names: { fr: "Punaise grise", en: "Mottled shieldbug" }
+    role: reference
+
+  - id: sp-000243
+    inat_taxon: 343983 # Volucella zonaria, sosie du frelon européen (sp-000226)
+    photos: [{observation: 322106668, photo: 582634043}, {observation: 322106668, photo: 582634011}] # de dessus sur du lierre en fleur, thorax roux et abdomen rayé (Ancône)
+    names: { fr: "Volucelle zonée", en: "Hornet mimic hoverfly" }
+    role: reference
+
+  - id: sp-000244
+    inat_taxon: 61536 # Calopteryx virgo, sosie du caloptéryx éclatant (sp-000231)
+    photos: [138053890, 201609169] # mâle aux ailes sombres, puis femelle aux ailes brunes
+    names: { fr: "Caloptéryx vierge", en: "Beautiful demoiselle" }
+    role: reference
+
+  - id: sp-000245
+    inat_taxon: 62067 # Orthetrum cancellatum, sosie de la libellule déprimée (sp-000234)
+    photos: [{observation: 53374660, photo: 84885217}, {observation: 87872545, photo: 144923673}] # mâle bleu au bout noir (Lombardie), puis posé sur une pierre (Berkshire)
+    names: { fr: "Orthétrum réticulé", en: "Black-tailed skimmer" }
+    role: reference
+
+  - id: sp-000246
+    inat_taxon: 85030 # Crocothemis erythraea, sosie du sympétrum strié (sp-000235)
+    photos: [{observation: 305750334, photo: 551312969}, {observation: 240736872, photo: 428944962}] # mâle de dessus, abdomen large et base des ailes orangée, puis de profil (Bulgarie)
+    names: { fr: "Crocothémis écarlate", en: "Scarlet darter" }
+    role: reference
