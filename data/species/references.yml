@@ -79,6 +79,6 @@ species:
 
   - id: sp-000116
     inat_taxon: 45763 # Ondatra zibethicus, sosie de Myocastor coypus
-    photos: [{observation: 133444053, photo: 227304029}] # queue visible ; la photo par défaut ne montrait ni la queue ni la taille
+    photos: [{observation: 161641480, photo: 279410860}] # rat musqué vivant qui nage (Bollingen), longue queue nue bien visible ; la photo par défaut ne montrait ni la queue ni la taille
     names: { en: "Muskrat" }
     role: reference
