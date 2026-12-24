@@ -1,0 +1,638 @@
+species:
+  # --- Amphibiens -----------------------------------------------------------------------------
+
+  - id: sp-000117
+    inat_taxon: 326296 # Bufo bufo
+    photos: [{observation: 137780944, photo: 235371826}, {observation: 302939781, photo: 545983301}] # crapaud dans la mousse, puis adulte en Autriche (glandes derrière l'œil) ; la 2e photo par défaut montrait un crapaud tenu en main
+    names: { fr: "Crapaud commun", en: "Common toad" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: draft # toxicité en attente de la validation de Nayan
+    note:
+      fr: "Corps trapu et peau couverte de verrues, d'aspect sec ; brun à gris-brun, parfois roussâtre.\nDeux grosses glandes allongées derrière les yeux ; œil doré à cuivré, à pupille horizontale.\nPattes arrière courtes, museau arrondi."
+      en: "Stocky body with warty skin that looks dry; brown to grey-brown, sometimes reddish.\nTwo large, elongated glands behind the eyes; golden to copper eye with a horizontal pupil.\nShort hind legs, rounded snout."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens, fresh-water]
+      text:
+        fr: "Vit à terre dans les bois, les haies, les prairies et les jardins ; au printemps, migre en masse les nuits douces et pluvieuses vers les étangs et les lacs profonds où il pond ses cordons d'œufs."
+        en: "Lives on land in woods, hedgerows, grassland and gardens; in spring it migrates in large numbers on mild, rainy nights to the deep ponds and lakes where it lays its strings of eggs."
+      sources:
+        - { title: "karch (Centre de coordination pour la protection des amphibiens et des reptiles de Suisse) : Le Crapaud commun", url: "https://www.infofauna.ch/sites/default/files/files/publications/crapaud_commun.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Common toad", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/common-toad/" }
+    toxicity:
+      parts:
+        fr: "Le liquide blanchâtre sécrété par les glandes de la peau, surtout les deux grosses glandes derrière les yeux."
+        en: "The whitish fluid made by the skin glands, above all the two large glands behind the eyes."
+      targets: [dogs, cats, humans]
+      severity: toxic
+      text:
+        fr: "Ce liquide irrite les yeux et la bouche, y compris chez l'humain : se laver les mains après avoir touché un crapaud. Un chien qui mord ou lèche un crapaud bave beaucoup, secoue la tête et vomit ; plus rarement, son cœur s'emballe ou il tremble et convulse, et un cas mortel est décrit chez un chiot. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "This fluid irritates the eyes and mouth, in people too: wash your hands after touching a toad. A dog that bites or licks a toad drools heavily, shakes its head and vomits; more rarely its heart rhythm goes wrong or it trembles and has fits, and a fatal case is on record in a puppy. If this happens, call a vet or a poison control centre at once."
+      sources:
+        - { title: "karch : Le Crapaud commun", url: "https://www.infofauna.ch/sites/default/files/files/publications/crapaud_commun.pdf" }
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+        - { title: "MSD Veterinary Manual : Toad Poisoning in Animals", url: "https://www.msdvetmanual.com/toxicology/toad-poisoning/overview-of-toad-poisoning" }
+    confusions:
+      - with: sp-000119
+        criterion:
+          fr: "Crapaud commun : peau verruqueuse et sèche ; deux grosses glandes derrière les yeux ; pattes arrière courtes.\nGrenouille rousse : peau lisse et humide ; tache sombre derrière l'œil ; longues pattes arrière, avance par grands sauts."
+          en: "Common toad: warty, dry skin; two large glands behind the eyes; short hind legs.\nCommon frog: smooth, moist skin; dark patch behind the eye; long hind legs, moves in long jumps."
+        sources:
+          - { title: "Amphibian and Reptile Conservation : Common frog", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/common-frog/" }
+      - with: sp-000140
+        criterion:
+          fr: "Crapaud commun : plus grand ; brun uni ou presque, sans ligne sur le dos ; œil doré à cuivré.\nCrapaud calamite : plus petit (5 à 7 cm), aux pattes plus courtes ; dos marbré d'olive avec une fine ligne jaune au milieu (elle manque parfois) ; court comme une souris plutôt qu'il ne saute."
+          en: "Common toad: bigger; plain or almost plain brown, with no line on the back; golden to copper eye.\nNatterjack: smaller (5 to 7 cm), with shorter legs; back marbled with olive and a thin yellow line down the middle (sometimes missing); runs like a mouse rather than hopping."
+        sources:
+          - { title: "karch : Le Crapaud calamite", url: "https://www.infofauna.ch/sites/default/files/files/publications/crapaud_calamite.pdf" }
+          - { title: "Amphibian and Reptile Conservation : Natterjack toad", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/natterjack-toad/" }
+
+  - id: sp-000118
+    inat_taxon: 1453013 # Bufotes viridis
+    photos: [{observation: 81833890, photo: 134251438}, {observation: 406259875, photo: 746374621}] # mâle qui chante, puis adulte en Serbie (taches vertes) ; la 2e photo par défaut montrait une statue de fontaine
+    names: { fr: "Crapaud vert", en: "Green toad" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: draft # toxicité en attente de la validation de Nayan
+    note:
+      fr: "Crapaud gris pâle à blanchâtre, couvert de taches vertes bien délimitées.\nPeau verruqueuse, avec de petites verrues rougeâtres surtout chez la femelle.\nŒil jaune citron à verdâtre ; le mâle chante d'un long trille aigu."
+      en: "Pale grey to whitish toad, covered in clear-cut green patches.\nWarty skin, with small reddish warts, above all on females.\nLemon-yellow to greenish eye; the male sings a long, high trill."
+    habitat:
+      milieus: [grassland, towns-gardens, fresh-water]
+      text:
+        fr: "Milieux secs et ouverts au sol sableux, souvent des friches en ville, avec des cachettes (tas de pierres, terriers) ; pond dans des eaux peu envahies par la végétation, même un peu salées."
+        en: "Dry, open places with sandy soil, often waste ground in towns, with hiding places (piles of stones, burrows); it spawns in water with little vegetation, even slightly salty water."
+      sources:
+        - { title: "Museum für Naturkunde Berlin (Naturblick) : European green toad", url: "https://naturblick.museumfuernaturkunde.berlin/species/portrait/16?lang=en" }
+    toxicity:
+      parts:
+        fr: "Le liquide sécrété par les glandes de la peau, surtout les deux grosses glandes derrière les yeux."
+        en: "The fluid made by the skin glands, above all the two large glands behind the eyes."
+      targets: [dogs, cats, humans]
+      severity: toxic
+      text:
+        fr: "Comme tous les crapauds, il produit un venin qui irrite les yeux et la bouche : se laver les mains après l'avoir touché. Un chien qui le mord ou le lèche bave, secoue la tête et vomit ; plus rarement apparaissent des troubles du rythme cardiaque ou des convulsions. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "Like all toads, it makes a venom that irritates the eyes and mouth: wash your hands after touching one. A dog that bites or licks it drools, shakes its head and vomits; more rarely, heart rhythm problems or fits follow. If this happens, call a vet or a poison control centre at once."
+      sources:
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+        - { title: "MSD Veterinary Manual : Toad Poisoning in Animals", url: "https://www.msdvetmanual.com/toxicology/toad-poisoning/overview-of-toad-poisoning" }
+
+  - id: sp-000119
+    inat_taxon: 25591 # Rana temporaria
+    names: { fr: "Grenouille rousse", en: "Common frog" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Grenouille brune, de teinte très variable (gris, olive, jaunâtre ou rougeâtre), souvent tachée de sombre.\nLarge tache brun-noir autour du tympan, derrière l'œil.\nPeau lisse et humide ; au printemps, le mâle prend des taches bleuâtres sur la gorge."
+      en: "Brown frog of very variable colour (grey, olive, yellowish or reddish), often blotched with dark.\nLarge dark brown patch around the eardrum, behind the eye.\nSmooth, moist skin; in spring the male develops bluish patches on the throat."
+    habitat:
+      milieus: [wetland, fresh-water, broadleaf-forest, towns-gardens]
+      text:
+        fr: "Presque tous les milieux humides, des jardins et des prairies aux forêts et aux lacs de montagne ; elle pond ses amas d'œufs dans les mares très tôt, dès janvier dans les régions douces. Monte jusqu'au cercle polaire en Scandinavie."
+        en: "Almost every damp habitat, from gardens and meadows to forests and mountain lakes; it lays its clumps of spawn in ponds very early, from January in mild areas. Reaches the Arctic Circle in Scandinavia."
+      sources:
+        - { title: "Animal Diversity Web (University of Michigan) : Rana temporaria", url: "https://animaldiversity.org/accounts/Rana_temporaria/" }
+        - { title: "Amphibian and Reptile Conservation : Common frog", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/common-frog/" }
+    confusions:
+      - with: sp-000141
+        criterion:
+          fr: "Grenouille rousse : large tache sombre autour du tympan ; teinte très variable, souvent tachée.\nGrenouille agile : museau plus pointu ; tympan presque aussi grand que l'œil et tout contre lui ; brun-jaune à roux, couleur de feuille morte ; ventre blanc uni ; pattes arrière plus longues."
+          en: "Common frog: large dark patch around the eardrum; very variable colour, often blotched.\nAgile frog: more pointed snout; eardrum almost as big as the eye and right next to it; yellowish to reddish brown, the colour of dead leaves; plain white belly; longer hind legs."
+        sources:
+          - { title: "Naturalis Biodiversity Center (Reptiles and Amphibians of the British Isles) : Rana dalmatina", url: "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98990" }
+          - { title: "Animal Diversity Web (University of Michigan) : Rana temporaria", url: "https://animaldiversity.org/accounts/Rana_temporaria/" }
+      - with: sp-000120
+        criterion:
+          fr: "Grenouille rousse : brune ; tache sombre autour du tympan ; hors de la saison de ponte, vit surtout à terre ; le mâle n'a pas de sacs vocaux visibles.\nGrenouille rieuse : verte à brun-vert, tachée de sombre ; se chauffe au soleil sur les berges et saute à l'eau au moindre danger ; le mâle gonfle un sac vocal de chaque côté de la bouche."
+          en: "Common frog: brown; dark patch around the eardrum; outside the spawning season it lives mostly on land; the male has no visible vocal sacs.\nMarsh frog: green to brownish green, spotted with dark; basks on banks and jumps into the water at the slightest alarm; the male inflates a vocal sac on each side of the mouth."
+        sources:
+          - { title: "karch : Les grenouilles vertes", url: "https://www.infofauna.ch/sites/default/files/files/publications/grenouilles_vertes.pdf" }
+          - { title: "Amphibian and Reptile Conservation : Northern pool frog", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/northern-pool-frog/" }
+
+  - id: sp-000120
+    inat_taxon: 1319807 # Pelophylax ridibundus
+    names: { en: "Marsh frog" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Grande grenouille verte à brun-vert, tachée de sombre, souvent avec une ligne claire au milieu du dos ; pattes arrière très palmées.\nLe mâle chante fort, de jour comme de nuit, en gonflant un sac vocal de chaque côté de la bouche.\nLes grenouilles vertes se ressemblent beaucoup : seul un examen de près les départage."
+      en: "Large green to brownish-green frog, spotted with dark, often with a pale line down the middle of the back; heavily webbed hind feet.\nThe male calls loudly, by day and by night, inflating a vocal sac on each side of the mouth.\nGreen frogs look very alike: only a close look tells them apart."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Vie étroitement liée à l'eau : préfère les grands plans d'eau profonds et ensoleillés, mais colonise tous les plans d'eau là où elle a été introduite ; en Suisse, introduite au XXe siècle, elle a pris la place des grenouilles vertes locales dans plusieurs régions."
+        en: "A life closely tied to water: it prefers large, deep, sunny waters, but takes over every kind of pond where it has been introduced; in Switzerland, introduced in the 20th century, it has taken the place of the local green frogs in several regions."
+      sources:
+        - { title: "karch : Les grenouilles vertes", url: "https://www.infofauna.ch/sites/default/files/files/publications/grenouilles_vertes.pdf" }
+
+  - id: sp-000121
+    inat_taxon: 424147 # Hyla arborea
+    photos: [{observation: 302881387, photo: 545872607}, 498069278] # rainette sur une tige (bande sombre sur le flanc), puis couple dans l'eau ; ordre inversé
+    names: { fr: "Rainette verte", en: "European tree frog" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Petite grenouille (5 cm au plus) à la peau lisse, vert vif.\nBande brun-noir de chaque côté, de la narine à l'œil puis le long des flancs.\nGrimpe dans les buissons et les arbustes ; le mâle chante très fort, gorge gonflée en un gros sac vocal."
+      en: "Small frog (5 cm at most) with smooth, bright green skin.\nDark brown stripe on each side, from the nostril through the eye and along the flanks.\nClimbs in bushes and shrubs; the male calls very loudly, its throat blown up into a large vocal sac."
+    habitat:
+      milieus: [fresh-water, wetland, hedges-edges]
+      text:
+        fr: "Mares, étangs et bras morts bien ensoleillés, riches en plantes aquatiques ; le reste de l'année dans les buissons, les haies, les roselières, les prairies humides et les forêts claires proches de l'eau."
+        en: "Sunny ponds, pools and oxbow lakes rich in water plants; the rest of the year in bushes, hedgerows, reedbeds, wet meadows and open woodland near water."
+      sources:
+        - { title: "OFB (Office français de la biodiversité) : Rainette verte", url: "https://ofb.gouv.fr/especes/rainette-verte-hyla-arborea" }
+
+  - id: sp-000122
+    inat_taxon: 27726 # Salamandra salamandra
+    names: { fr: "Salamandre tachetée", en: "Fire salamander" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: draft # toxicité en attente de la validation de Nayan
+    note:
+      fr: "Gros amphibien à queue (environ 20 cm), noir luisant comme laqué, à grandes taches jaunes.\nTaches dispersées, ou alignées en deux bandes sur le dos selon les régions.\nElle sort surtout la nuit, par temps humide ou pluvieux."
+      en: "Large tailed amphibian (about 20 cm), glossy black as if lacquered, with big yellow patches.\nPatches scattered, or lined up in two bands along the back depending on the region.\nIt comes out mostly at night, in damp or rainy weather."
+    habitat:
+      milieus: [broadleaf-forest, fresh-water]
+      text:
+        fr: "Forêts humides de feuillus, surtout près des ruisseaux frais où la femelle dépose des larves déjà formées ; le jour, elle se cache sous les souches, les pierres ou dans les terriers ; parfois dans les jardins proches de la forêt."
+        en: "Damp broadleaf woods, above all near cool streams where the female gives birth to ready-formed larvae; by day it hides under stumps, stones or in burrows; sometimes in gardens near woodland."
+      sources:
+        - { title: "karch : La Salamandre tachetée", url: "https://www.infofauna.ch/sites/default/files/files/publications/salamandre_tachetee.pdf" }
+    toxicity:
+      parts:
+        fr: "Les sécrétions des glandes de la peau, surtout sur la tête et le long du dos ; elle peut aussi en projeter."
+        en: "The secretions of the skin glands, above all on the head and along the back; it can also spray them."
+      targets: [dogs, cats, humans]
+      severity: toxic
+      text:
+        fr: "Ses toxines (samandarine) irritent les muqueuses et agissent sur le système nerveux. Un chien qui la mord ou la lèche peut avoir la bouche irritée, des tremblements, des convulsions et des difficultés à respirer ; ces intoxications sont graves et parfois mortelles. Chez l'humain, éviter tout contact avec les yeux et la bouche et se laver les mains après l'avoir touchée. Chien exposé : appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "Its toxins (samandarine) irritate the mucous membranes and act on the nervous system. A dog that bites or licks one can suffer an irritated mouth, trembling, fits and difficulty breathing; these poisonings are serious and sometimes fatal. In people, keep it away from the eyes and mouth and wash your hands after touching one. If a dog is exposed, call a vet or a poison control centre at once."
+      sources:
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+
+  - id: sp-000123
+    inat_taxon: 556656 # Lissotriton vulgaris
+    names: { fr: "Triton ponctué", en: "Smooth newt" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Petit triton brun (environ 10 cm), au ventre jaune orangé semé de petites taches noires.\nGorge tachetée de noir, chez le mâle comme chez la femelle.\nAu printemps, le mâle porte une crête ondulée continue du dos au bout de la queue."
+      en: "Small brown newt (about 10 cm) with a yellow-orange belly dotted with small black spots.\nThroat spotted with black, in both males and females.\nIn spring the male grows a wavy crest running unbroken from the back to the tail tip."
+    habitat:
+      milieus: [fresh-water, wetland, towns-gardens, hedges-edges]
+      text:
+        fr: "Se reproduit au printemps dans les mares et les étangs, y compris les mares de jardin ; le reste de l'année, il vit à terre dans des coins humides, sous les bûches et les débris."
+        en: "Breeds in spring in ponds and pools, garden ponds included; the rest of the year it lives on land in damp spots, under logs and debris."
+      sources:
+        - { title: "Amphibian and Reptile Conservation : Smooth newt", url: "https://www.arc-trust.org/amphibians-reptiles/newts/smooth-newt/" }
+    confusions:
+      - with: sp-000142
+        criterion:
+          fr: "Triton ponctué : gorge tachetée de noir ; au printemps, le mâle a une haute crête ondulée et des pattes arrière sans palmure.\nTriton palmé : gorge rose ou jaune pâle sans taches ; au printemps, le mâle a un fin filament au bout de la queue et des pattes arrière palmées de noir."
+          en: "Smooth newt: throat spotted with black; in spring the male has a tall, wavy crest and hind feet with no webbing.\nPalmate newt: plain pink or pale yellow throat; in spring the male has a thin filament at the tail tip and black-webbed hind feet."
+        sources:
+          - { title: "Amphibian and Reptile Conservation : Palmate newt", url: "https://www.arc-trust.org/amphibians-reptiles/newts/palmate-newt/" }
+      - with: sp-000143
+        criterion:
+          fr: "Triton ponctué : petit (environ 10 cm) ; peau lisse brune ; ventre jaune orangé à petites taches noires.\nTriton crêté : bien plus grand (14 à 17 cm) ; peau sombre, presque noire, granuleuse ; ventre orange vif à grosses taches noires ; au printemps, le mâle a une haute crête dentelée."
+          en: "Smooth newt: small (about 10 cm); smooth brown skin; yellow-orange belly with small black spots.\nGreat crested newt: much bigger (14 to 17 cm); dark, almost black, rough skin; bright orange belly with large black blotches; in spring the male has a tall, jagged crest."
+        sources:
+          - { title: "Amphibian and Reptile Conservation : Great crested newt", url: "https://www.arc-trust.org/amphibians-reptiles/newts/great-crested-newt/" }
+
+  # --- Lézards ---------------------------------------------------------------------------------
+
+  - id: sp-000124
+    inat_taxon: 55990 # Podarcis muralis
+    photos: [{observation: 73133256, photo: 119357537}, {observation: 224902132, photo: 398657007}] # adulte brun typique (Gironde), puis sur un muret (Vienne) ; les photos par défaut montraient une forme verte d'Italie et un lézard minuscule au loin
+    names: { fr: "Lézard des murailles", en: "Common wall lizard" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Petit lézard svelte et plat (20 cm au plus), gris, brun ou verdâtre ; tête pointue, longs doigts.\nQueue fine, environ deux fois plus longue que le corps.\nSe chauffe sur les murs et les rochers et file dans la fente la plus proche au moindre danger."
+      en: "Small, slim, flat lizard (20 cm at most), grey, brown or greenish; pointed head, long toes.\nThin tail, about twice the length of the body.\nBasks on walls and rocks and darts into the nearest crack at the slightest alarm."
+    habitat:
+      milieus: [towns-gardens, mountain, scrub]
+      text:
+        fr: "Lieux secs, chauds et pierreux exposés au soleil : murs, rochers, éboulis, carrières, talus de voie ferrée, vignes et ruines ; vit volontiers près des maisons, même en ville."
+        en: "Dry, warm, stony places in full sun: walls, rocks, scree, quarries, railway banks, vineyards and ruins; happy to live close to houses, even in towns."
+      sources:
+        - { title: "karch : Le Lézard des murailles", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_murailles.pdf" }
+    confusions:
+      - with: sp-000125
+        criterion:
+          fr: "Lézard des murailles : corps plat et svelte ; tête pointue ; queue fine, deux fois plus longue que le corps ; surtout sur les murs et les rochers.\nLézard vivipare : plus petit, moins plat ; tête moins pointue ; dos brun semé de petits points clairs en lignes ; souvent au sol, dans des lieux plus frais et humides (lisières, tourbières, montagne)."
+          en: "Common wall lizard: flat, slim body; pointed head; thin tail twice the length of the body; mostly on walls and rocks.\nCommon lizard: smaller, less flattened; less pointed head; brown back dotted with small pale spots in lines; often on the ground, in cooler, damper places (woodland edges, bogs, mountains)."
+        sources:
+          - { title: "karch : Le Lézard des murailles", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_murailles.pdf" }
+          - { title: "karch : Le Lézard vivipare", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_vivipare.pdf" }
+
+  - id: sp-000125
+    inat_taxon: 35453 # Zootoca vivipara
+    names: { fr: "Lézard vivipare", en: "Common lizard" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Petit lézard brun : 15 cm au plus, dont 5 cm pour la tête et le corps.\nDos semé de petits points clairs en lignes, souvent avec une raie sombre au milieu ; flancs plus foncés.\nVentre orangé tacheté de noir chez le mâle, pâle chez la femelle ; elle met au monde des petits tout formés."
+      en: "Small brown lizard: 15 cm at most, of which 5 cm is head and body.\nBack dotted with small pale spots in lines, often with a dark stripe down the middle; darker flanks.\nBelly orange spotted with black in males, pale in females; females give birth to fully formed young."
+    habitat:
+      milieus: [hedges-edges, wetland, mountain, scrub]
+      text:
+        fr: "Lisières, clairières, bords de chemins forestiers, landes, marais et tourbières ; en montagne, murets et pierriers jusqu'à plus de 2000 m. C'est le reptile qui monte le plus au nord, et le seul reptile indigène d'Irlande."
+        en: "Woodland edges, clearings, forest tracks, heaths, marshes and bogs; in the mountains, stone walls and scree up to over 2,000 m. It is the reptile that reaches furthest north, and the only native reptile in Ireland."
+      sources:
+        - { title: "karch : Le Lézard vivipare", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_vivipare.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Common lizard", url: "https://www.arc-trust.org/amphibians-reptiles/lizards/common-lizard/" }
+
+  - id: sp-000126
+    inat_taxon: 35912 # Lacerta agilis
+    photos: [{observation: 164201201, photo: 284080479}, {observation: 204444991, photo: 361370692}] # mâle aux flancs verts (Marburg), puis femelle brune à ocelles (Pologne) ; les photos par défaut montraient un individu tout noir et un lézard caché dans l'herbe
+    names: { en: "Sand lizard" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Lézard trapu (20 à 25 cm), à tête courte et museau arrondi ; queue épaisse, à peine plus longue que le corps.\nDos brun avec des lignes claires et des taches sombres à centre clair (ocelles) sur les flancs.\nAu printemps, les flancs et la gorge du mâle deviennent vert vif."
+      en: "Stocky lizard (20 to 25 cm) with a short head and rounded snout; thick tail, barely longer than the body.\nBrown back with pale lines and dark spots with pale centres (eyespots) on the flanks.\nIn spring the male's flanks and throat turn bright green."
+    habitat:
+      milieus: [scrub, grassland, hedges-edges]
+      text:
+        fr: "Lieux secs et ensoleillés à végétation haute mais clairsemée : landes, dunes, friches, talus de voie ferrée, lisières et haies ; il lui faut un sol meuble ou sableux pour pondre."
+        en: "Dry, sunny places with tall but patchy vegetation: heaths, dunes, waste ground, railway banks, woodland edges and hedges; it needs loose or sandy soil to lay its eggs."
+      sources:
+        - { title: "karch : Le Lézard agile", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_agile.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Sand lizard", url: "https://www.arc-trust.org/amphibians-reptiles/lizards/sand-lizard/" }
+    confusions:
+      - with: sp-000125
+        criterion:
+          fr: "Lézard des souches : plus grand et plus massif ; ocelles sur les flancs ; flancs verts chez le mâle au printemps.\nLézard vivipare : plus petit et plus fin ; points clairs en lignes sur le dos ; jamais de vert."
+          en: "Sand lizard: bigger and heavier; eyespots on the flanks; males have green flanks in spring.\nCommon lizard: smaller and slimmer; pale dots in lines along the back; never any green."
+        sources:
+          - { title: "karch : Le Lézard agile", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_agile.pdf" }
+
+  - id: sp-000127
+    inat_taxon: 35900 # Lacerta bilineata
+    names: { fr: "Lézard vert", en: "Western green lizard" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Grand lézard (25 à 32 cm en général), le plus souvent vert vif.\nMâle vert émeraude piqueté de jaune et de noir, à la tête large ; au printemps, sa gorge devient bleu vif.\nFemelle plus variable, verte ou brune, parfois avec deux lignes claires le long du dos."
+      en: "Large lizard (usually 25 to 32 cm), most often bright green.\nMale emerald green speckled with yellow and black, with a broad head; in spring his throat turns bright blue.\nFemale more variable, green or brown, sometimes with two pale lines along the back."
+    habitat:
+      milieus: [scrub, hedges-edges, broadleaf-forest]
+      text:
+        fr: "Lieux chauds à couvert dense : versants buissonnants, ronciers, lisières de chênaies et de châtaigneraies, friches au bord des vignes, souvent près d'éboulis ou de murs de pierres sèches."
+        en: "Warm places with dense cover: scrubby slopes, bramble patches, edges of oak and chestnut woods, rough ground by vineyards, often near scree or dry-stone walls."
+      sources:
+        - { title: "karch : Le Lézard vert", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_vert.pdf" }
+    confusions:
+      - with: sp-000144
+        criterion:
+          fr: "Lézard vert : 25 à 32 cm ; vert uni piqueté de jaune et de noir ; gorge bleue chez le mâle.\nLézard ocellé : bien plus grand et massif (jusqu'à 70 cm) ; dos vert et jaune réticulé de noir ; rangées de taches bleues sur les flancs."
+          en: "Western green lizard: 25 to 32 cm; plain green speckled with yellow and black; blue throat in males.\nOcellated lizard: much bigger and heavier (up to 70 cm); green and yellow back with a black network; rows of blue spots on the flanks."
+        sources:
+          - { title: "Enciclopedia Virtual de los Vertebrados Españoles (Museo Nacional de Ciencias Naturales) : Timon lepidus", url: "https://www.vertebradosibericos.org/reptiles/timlep.html" }
+          - { title: "karch : Le Lézard vert", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_vert.pdf" }
+
+  - id: sp-000128
+    inat_taxon: 343021 # Anguis fragilis
+    photos: [{observation: 204449478, photo: 361378491}, {observation: 258400460, photo: 463596860}] # orvet adulte brillant dans l'herbe, puis tête (paupières) ; ordre inversé
+    names: { fr: "Orvet fragile", en: "Slow worm" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Lézard sans pattes qui ressemble à un serpent : corps cylindrique, lisse et brillant, brun, gris ou cuivré.\nPaupières mobiles (il cligne des yeux, ce que ne fait aucun serpent) ; tête peu distincte du corps.\nFemelle aux flancs sombres et à fine ligne foncée sur le dos ; jeunes dorés ou argentés."
+      en: "Legless lizard that looks like a snake: cylindrical, smooth, shiny body, brown, grey or coppery.\nMovable eyelids (it blinks, which no snake can); head barely distinct from the body.\nFemales have dark flanks and a thin dark line along the back; young are golden or silvery."
+    habitat:
+      milieus: [towns-gardens, hedges-edges, grassland, broadleaf-forest]
+      text:
+        fr: "Presque partout où il trouve une litière épaisse et des abris : lisières, haies, prairies peu fauchées, talus, et plus qu'aucun autre reptile les jardins, les parcs et les cimetières ; se tient caché sous les bûches, les pierres et dans les tas de compost."
+        en: "Almost anywhere with deep leaf litter and shelter: woodland edges, hedges, rarely mown grassland, banks, and more than any other reptile gardens, parks and cemeteries; stays hidden under logs, stones and in compost heaps."
+      sources:
+        - { title: "karch : L'Orvet", url: "https://www.infofauna.ch/sites/default/files/files/publications/orvet.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Slow-worm", url: "https://www.arc-trust.org/amphibians-reptiles/lizards/slow-worms/" }
+    confusions:
+      - with: sp-000133
+        criterion:
+          fr: "Orvet : cligne des yeux (paupières) ; corps lisse et brillant, de même épaisseur de la tête à la queue.\nCoronelle lisse : serpent, sans paupières ; tête un peu distincte du cou, marquée d'une tache sombre sur le dessus et d'une bande sombre qui traverse l'œil ; deux rangées de petites taches sombres sur le dos."
+          en: "Slow worm: blinks (eyelids); smooth, shiny body of even thickness from head to tail.\nSmooth snake: a snake, with no eyelids; head slightly distinct from the neck, with a dark patch on top and a dark stripe through the eye; two rows of small dark spots along the back."
+        sources:
+          - { title: "karch : L'Orvet", url: "https://www.infofauna.ch/sites/default/files/files/publications/orvet.pdf" }
+          - { title: "Amphibian and Reptile Conservation : Smooth snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/smooth-snake/" }
+
+  - id: sp-000129
+    inat_taxon: 33602 # Tarentola mauritanica
+    photos: [{observation: 222283811, photo: 393731832}, {observation: 408611304, photo: 751142758}] # vue de dessus (tubercules, doigts élargis), puis sur un mur ; les photos par défaut étaient sombres ou floues
+    names: { fr: "Tarente de Maurétanie", en: "Moorish gecko" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Gecko trapu (jusqu'à 19 cm), gris à brun.\nDos couvert de rangées de gros tubercules ; pupille verticale.\nDoigts élargis en larges coussinets adhésifs : il chasse sur les murs, la nuit, près des lampes."
+      en: "Stocky gecko (up to 19 cm), grey to brown.\nBack covered in rows of large bumps; vertical pupil.\nToes widened into broad sticky pads: it hunts on walls at night, near lamps."
+    habitat:
+      milieus: [towns-gardens, scrub, coast]
+      text:
+        fr: "Rochers, éboulis, murs et maisons des campagnes, des villages et des villes du pourtour méditerranéen ; le soir, il guette les insectes attirés par les lampadaires et les lumières des façades."
+        en: "Rocks, scree, walls and houses in the countryside, villages and towns around the Mediterranean; in the evening it lies in wait for insects drawn to street lamps and house lights."
+      sources:
+        - { title: "Enciclopedia Virtual de los Vertebrados Españoles (Museo Nacional de Ciencias Naturales) : Tarentola mauritanica", url: "https://www.vertebradosibericos.org/reptiles/tarmau.html" }
+    confusions:
+      - with: sp-000145
+        criterion:
+          fr: "Tarente : plus grande et trapue ; gris-brun ; rangées de gros tubercules sur le dos.\nHémidactyle verruqueux : plus petit (12 cm au plus) et plus fin ; peau rosée à beige, presque translucide ; queue annelée de clair et de sombre ; vit plus près du sol et de la végétation."
+          en: "Moorish gecko: bigger and stockier; grey-brown; rows of large bumps on the back.\nTurkish gecko: smaller (12 cm at most) and slimmer; pinkish to beige, almost see-through skin; tail ringed pale and dark; lives closer to the ground and to plant cover."
+        sources:
+          - { title: "Enciclopedia Virtual de los Vertebrados Españoles : Tarentola mauritanica", url: "https://www.vertebradosibericos.org/reptiles/tarmau.html" }
+          - { title: "Enciclopedia Virtual de los Vertebrados Españoles : Hemidactylus turcicus", url: "https://www.vertebradosibericos.org/reptiles/hemtur.html" }
+
+  # --- Serpents --------------------------------------------------------------------------------
+
+  - id: sp-000130
+    inat_taxon: 966787 # Natrix natrix
+    names: { fr: "Couleuvre à collier", en: "Grass snake" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Grande couleuvre (le mâle dépasse rarement 1 m, la femelle atteint 1,3 m), grise à noire.\nCollier de deux croissants jaunes, bordés de noir, à l'arrière de la tête.\nPupille ronde ; non venimeuse, elle fuit vite, fait parfois la morte et dégage une odeur forte si on la saisit."
+      en: "Large snake (males rarely over 1 m, females up to 1.3 m), grey to black.\nCollar of two yellow crescents, edged with black, at the back of the head.\nRound pupil; not venomous, it flees quickly, sometimes plays dead and gives off a strong smell if picked up."
+    habitat:
+      milieus: [wetland, fresh-water, hedges-edges]
+      text:
+        fr: "Toujours près de l'eau, où elle chasse grenouilles et poissons : rives d'étangs, de lacs et de rivières, marais, gravières ; aussi dans les clairières, les lisières et les jardins proches. Vit à l'est du Rhin ; à l'ouest, c'est la couleuvre helvétique."
+        en: "Always near water, where it hunts frogs and fish: banks of ponds, lakes and rivers, marshes, gravel pits; also in nearby clearings, woodland edges and gardens. Lives east of the Rhine; to the west it is replaced by the barred grass snake."
+      sources:
+        - { title: "karch : La Couleuvre à collier", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_collier.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Grass snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/grass-snake/" }
+    confusions:
+      - with: sp-000131
+        criterion:
+          fr: "Sur photo, la différence est mince : l'endroit est le meilleur indice. La couleuvre à collier vit à l'est du Rhin, la couleuvre helvétique à l'ouest (dont la France, le Royaume-Uni et la plus grande partie de la Suisse).\nCouleuvre à collier : flancs souvent sans barres nettes.\nCouleuvre helvétique : barres noirâtres sur les flancs ; en moyenne plus longue et plus robuste."
+          en: "On a photo the difference is slight: the place is the best clue. The grass snake lives east of the Rhine, the barred grass snake to the west (including France, the UK and most of Switzerland).\nGrass snake: flanks often with no clear bars.\nBarred grass snake: blackish bars along the flanks; on average longer and more heavily built."
+        sources:
+          - { title: "karch : La Couleuvre à collier", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_collier.pdf" }
+          - { title: "Amphibian and Reptile Conservation : Grass snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/grass-snake/" }
+
+  - id: sp-000131
+    inat_taxon: 851211 # Natrix helvetica
+    photos: [{observation: 200837556, photo: 354414233}, 30157610] # adulte enroulé (collier et barres des flancs, France), puis couleuvre qui fait la morte ; la 1re photo par défaut était un gros plan de la tête
+    names: { en: "Barred grass snake" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Grande couleuvre (souvent plus d'1 m), gris-vert, aux barres noires bien marquées le long des flancs.\nCollier jaune et noir à l'arrière de la tête, parfois peu visible.\nPupille ronde ; non venimeuse, elle fuit vite, fait parfois la morte et dégage une odeur forte si on la saisit."
+      en: "Large snake (often over 1 m), grey-green, with bold black bars along the flanks.\nYellow and black collar at the back of the head, sometimes faint.\nRound pupil; not venomous, it flees quickly, sometimes plays dead and gives off a strong smell if picked up."
+    habitat:
+      milieus: [wetland, fresh-water, hedges-edges, towns-gardens]
+      text:
+        fr: "Près de l'eau, où elle chasse surtout les amphibiens et les poissons : étangs, rivières, marais ; visite les mares de jardin en été. C'est la couleuvre à collier de l'ouest de l'Europe, traitée comme une espèce à part depuis une étude de 2017."
+        en: "Near water, where it hunts mainly amphibians and fish: ponds, rivers, marshes; visits garden ponds in summer. It is the grass snake of western Europe, treated as a separate species since a 2017 study."
+      sources:
+        - { title: "Amphibian and Reptile Conservation : Grass snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/grass-snake/" }
+        - { title: "karch : La Couleuvre à collier", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_collier.pdf" }
+    confusions:
+      - with: sp-000135
+        criterion:
+          fr: "Couleuvre helvétique : longue et fine ; collier jaune et noir derrière la tête ; barres noires sur les flancs ; pupille ronde.\nVipère péliade : courte (50 à 60 cm) et trapue ; zigzag sombre continu le long du dos ; pupille verticale, en fente."
+          en: "Barred grass snake: long and slim; yellow and black collar behind the head; black bars along the flanks; round pupil.\nAdder: short (50 to 60 cm) and stocky; continuous dark zigzag along the back; vertical, slit-shaped pupil."
+        sources:
+          - { title: "Amphibian and Reptile Conservation : Adder", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/adder/" }
+          - { title: "karch : La Vipère péliade", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_peliade_2014.pdf" }
+
+  - id: sp-000132
+    inat_taxon: 64346 # Natrix tessellata
+    names: { en: "Dice snake" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Couleuvre aquatique (le mâle dépasse rarement 70 cm, la femelle atteint 1,3 m), grise à beige, marquée de taches sombres carrées en damier.\nTête étroite et anguleuse, aux yeux tournés vers le haut ; pupille ronde.\nNon venimeuse ; presque toujours dans l'eau ou sur la berge."
+      en: "Water snake (males rarely over 70 cm, females up to 1.3 m), grey to beige, marked with square dark blotches like a chequerboard.\nNarrow, angular head with upward-facing eyes; round pupil.\nNot venomous; almost always in the water or on the bank."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Très liée à l'eau : rives pierreuses d'étangs, de lacs et de rivières lentes, digues et vieux murs de berge bien ensoleillés ; en basse altitude. De l'Italie et des Balkans au pourtour de la mer Noire."
+        en: "Closely tied to water: stony banks of ponds, lakes and slow rivers, sunny embankments and old bank walls; at low altitude. From Italy and the Balkans to the shores of the Black Sea."
+      sources:
+        - { title: "karch : La Couleuvre tessellée", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_tessellee.pdf" }
+    confusions:
+      - with: sp-000136
+        criterion:
+          fr: "Couleuvre tessellée : tête étroite et anguleuse ; pupille ronde ; taches en damier ; presque toujours dans l'eau ou sur la berge.\nVipère aspic : corps trapu ; museau retroussé ; pupille verticale ; plutôt sur les versants secs et pierreux."
+          en: "Dice snake: narrow, angular head; round pupil; chequerboard blotches; almost always in the water or on the bank.\nAsp viper: stocky body; upturned snout; vertical pupil; mostly on dry, stony slopes."
+        sources:
+          - { title: "karch : La Couleuvre tessellée", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_tessellee.pdf" }
+          - { title: "karch : La Vipère aspic", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_aspic.pdf" }
+
+  - id: sp-000133
+    inat_taxon: 26904 # Coronella austriaca
+    photos: [{observation: 407584809, photo: 749032400}, {observation: 334196136, photo: 606844480}] # adulte entier (deux rangées de taches, Pologne), puis tête (bande à travers l'œil) ; la 2e photo par défaut montrait un serpent minuscule dans un paysage
+    names: { fr: "Coronelle lisse", en: "Smooth snake" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Petite couleuvre fine (60 à 70 cm), grise ou brune, à deux rangées de petites taches sombres sur le dos.\nTache sombre sur le dessus de la tête et bande sombre qui traverse l'œil ; pupille ronde.\nÉcailles lisses et brillantes ; non venimeuse, elle se cache sous les pierres plus qu'elle ne s'expose."
+      en: "Small, slender snake (60 to 70 cm), grey or brown, with two rows of small dark spots along the back.\nDark patch on top of the head and a dark stripe through the eye; round pupil.\nSmooth, shiny scales; not venomous, it hides under stones rather than basking in the open."
+    habitat:
+      milieus: [scrub, hedges-edges, mountain]
+      text:
+        fr: "Lieux secs, chauds et pierreux à couvert bas : landes à bruyère, pierriers, murs de pierres sèches, talus et lisières, jusqu'en montagne ; discrète, elle reste souvent cachée sous les pierres et le bois chauffés par le soleil."
+        en: "Dry, warm, stony places with low cover: heather heaths, scree, dry-stone walls, banks and woodland edges, up into the mountains; secretive, it often stays hidden under sun-warmed stones and logs."
+      sources:
+        - { title: "Amphibian and Reptile Conservation : Smooth snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/smooth-snake/" }
+        - { title: "karch : Protéger et favoriser les reptiles indigènes", url: "https://infofauna.ch/sites/default/files/files/publications/proteger_et_favoriser_les_reptiles_15072013_f.pdf" }
+    confusions:
+      - with: sp-000135
+        criterion:
+          fr: "Coronelle lisse : fine ; deux rangées de petites taches sur le dos ; bande sombre à travers l'œil ; pupille ronde ; écailles lisses.\nVipère péliade : trapue ; zigzag sombre continu le long du dos ; pupille verticale ; écailles carénées (une arête au milieu), d'aspect rugueux."
+          en: "Smooth snake: slender; two rows of small spots along the back; dark stripe through the eye; round pupil; smooth scales.\nAdder: stocky; continuous dark zigzag along the back; vertical pupil; keeled scales (a ridge down the middle) that look rough."
+        sources:
+          - { title: "Amphibian and Reptile Conservation : Smooth snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/smooth-snake/" }
+          - { title: "karch : La Vipère péliade", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_peliade_2014.pdf" }
+
+  - id: sp-000134
+    inat_taxon: 74009 # Zamenis longissimus
+    names: { fr: "Couleuvre d'Esculape", en: "Aesculapian snake" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Très longue couleuvre fine (jusqu'à plus de 1,5 m), brun-jaune luisant, plus claire vers l'avant.\nNombreuses écailles bordées de blanc ; ventre jaune ; tête petite et étroite, pupille ronde.\nNon venimeuse ; les jeunes portent deux taches claires derrière la tête, comme la couleuvre à collier."
+      en: "Very long, slender snake (up to over 1.5 m), glossy yellowish brown, paler towards the front.\nMany scales edged with white; yellow belly; small, narrow head, round pupil.\nNot venomous; the young have two pale patches behind the head, like the grass snake."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, scrub]
+      text:
+        fr: "La plus forestière des couleuvres : sous-bois clairs de chênes et de châtaigniers, mais surtout lisières, éboulis buissonnants, ronciers, haies et vieux murs, dans les régions chaudes."
+        en: "The most woodland-loving of the snakes: open oak and chestnut woods, but above all woodland edges, scrubby scree, bramble patches, hedges and old walls, in warm areas."
+      sources:
+        - { title: "karch : La Couleuvre d'Esculape", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_esculape.pdf" }
+
+  - id: sp-000135
+    inat_taxon: 966698 # Vipera berus
+    photos: [{observation: 151768450, photo: 261912341}, {observation: 177130397, photo: 308031078}] # mâle au zigzag noir (Danemark), puis adulte entier (Suède) ; les photos par défaut montraient un renard et une vipère de Mongolie avec du texte incrusté
+    names: { en: "Adder" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: draft # toxicité en attente de la validation de Nayan
+    note:
+      fr: "Serpent court et trapu (50 à 60 cm), au zigzag sombre continu le long du dos et à une rangée de taches sur chaque flanc.\nMâle gris clair à dessin noir contrasté, femelle brune à dessin brun foncé ; certains individus sont entièrement noirs.\nPupille verticale, en fente ; museau arrondi, non retroussé."
+      en: "Short, stocky snake (50 to 60 cm) with a continuous dark zigzag along the back and a row of spots on each flank.\nMales pale grey with a bold black pattern, females brown with a dark brown pattern; some are all black.\nVertical, slit-shaped pupil; rounded snout, not upturned."
+    habitat:
+      milieus: [scrub, wetland, mountain, hedges-edges]
+      text:
+        fr: "Milieux ouverts et ensoleillés riches en abris au sol : landes, tourbières, forêts claires, pâturages de montagne jusqu'à plus de 2000 m, falaises maritimes ; entre rarement dans les jardins. Le serpent terrestre à la plus vaste aire du monde, du Royaume-Uni à la Sibérie et au-delà du cercle polaire."
+        en: "Open, sunny places with plenty of shelter at ground level: heaths, bogs, open woodland, mountain pastures up to over 2,000 m, sea cliffs; rarely enters gardens. The land snake with the largest range in the world, from Britain to Siberia and beyond the Arctic Circle."
+      sources:
+        - { title: "karch : La Vipère péliade", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_peliade_2014.pdf" }
+        - { title: "Amphibian and Reptile Conservation : Adder", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/adder/" }
+    toxicity:
+      parts:
+        fr: "Le venin, injecté par morsure."
+        en: "The venom, injected by a bite."
+      targets: [humans, children, dogs, horses]
+      severity: very-toxic
+      text:
+        fr: "Elle ne mord que si on la dérange, la saisit ou marche dessus, et une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement qui s'étend, parfois vomissements, malaise et chute de tension ; les décès sont très rares, mais toute morsure demande un passage à l'hôpital, l'enfant étant plus exposé. Appeler les secours (112), garder le membre immobile, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
+        en: "It only bites when disturbed, picked up or trodden on, and a bite does not always inject venom. Otherwise there is sharp pain and spreading swelling, sometimes vomiting, faintness and low blood pressure; deaths are very rare, but every bite needs a hospital check, and children are at greater risk. Call the emergency services (112), keep the limb still, take off rings and bracelets; do not cut, suck or put on a tourniquet, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
+      sources:
+        - { title: "Amphibian and Reptile Conservation : Adder", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/adder/" }
+        - { title: "NHS : Snake bites", url: "https://www.nhs.uk/conditions/snake-bites/" }
+        - { title: "ARS Auvergne-Rhône-Alpes : Morsure de serpents, comment se protéger ?", url: "https://www.auvergne-rhone-alpes.ars.sante.fr/morsure-de-serpents-comment-se-proteger" }
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+    confusions:
+      - with: sp-000136
+        criterion:
+          fr: "Vipère péliade : museau arrondi ; trois grandes écailles au milieu du dessus de la tête ; zigzag continu le long du dos ; du Royaume-Uni et de la France à toute l'Europe du Nord et de l'Est.\nVipère aspic : bout du museau un peu retroussé ; dessus de la tête couvert de petites écailles ; dessin dorsal très variable, parfois presque absent ; plus au sud (nord-est de l'Espagne, sud de la France, Italie, Suisse)."
+          en: "Adder: rounded snout; three large scales in the middle of the top of the head; continuous zigzag along the back; from Britain and France across northern and eastern Europe.\nAsp viper: snout tip slightly upturned; top of the head covered in small scales; very variable back pattern, sometimes almost absent; further south (north-east Spain, southern France, Italy, Switzerland)."
+        sources:
+          - { title: "karch : La Vipère péliade", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_peliade_2014.pdf" }
+          - { title: "karch : La Vipère aspic", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_aspic.pdf" }
+
+  - id: sp-000136
+    inat_taxon: 30929 # Vipera aspis
+    photos: [{observation: 89009656, photo: 146935719}, {observation: 285880603, photo: 513887258}] # tête de profil (museau retroussé, Rhône-Alpes), puis adulte enroulé (Île-de-France) ; la 2e photo par défaut ne montrait que le dessus de la tête
+    names: { fr: "Vipère aspic", en: "Asp viper" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: draft # toxicité en attente de la validation de Nayan
+    note:
+      fr: "Serpent trapu (70 cm au plus), au bout du museau un peu retroussé.\nTeinte de fond grise, beige, jaunâtre ou rouge brique, avec un dessin sombre très variable sur le dos ; parfois entièrement noire en montagne.\nPupille verticale, en fente ; dessus de la tête couvert de petites écailles."
+      en: "Stocky snake (70 cm at most) with a slightly upturned snout tip.\nGround colour grey, beige, yellowish or brick red, with a very variable dark pattern along the back; sometimes all black in the mountains.\nVertical, slit-shaped pupil; top of the head covered in small scales."
+    habitat:
+      milieus: [scrub, mountain, hedges-edges]
+      text:
+        fr: "Versants chauds, pierreux et buissonnants exposés au sud, de la plaine à plus de 2000 m : forêts claires et rocheuses, éboulis, landes, murs de pierres sèches, haies, lisières et prairies sèches. Du nord-est de l'Espagne à l'Italie, en passant par la France et la Suisse."
+        en: "Warm, stony, scrubby south-facing slopes, from the lowlands to over 2,000 m: open rocky woods, scree, heaths, dry-stone walls, hedges, woodland edges and dry meadows. From north-east Spain to Italy, through France and Switzerland."
+      sources:
+        - { title: "karch : La Vipère aspic", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_aspic.pdf" }
+    toxicity:
+      parts:
+        fr: "Le venin, injecté par morsure."
+        en: "The venom, injected by a bite."
+      targets: [humans, children, dogs, horses]
+      severity: very-toxic
+      text:
+        fr: "Elle mord surtout quand on la saisit à la main ; une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement, parfois retardé de quelques heures ; si la dose de venin est forte, troubles digestifs, chute de tension ou atteinte nerveuse (paralysie du visage, troubles de la vue) ; la morsure est très rarement mortelle mais demande toujours un passage à l'hôpital, l'enfant étant plus exposé. Appeler les secours (112) ou un centre antipoison, garder le membre immobile et bas, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
+        en: "It bites mostly when grabbed by hand; a bite does not always inject venom. Otherwise there is sharp pain and swelling, sometimes delayed by a few hours; with a large dose of venom, stomach upset, low blood pressure or nerve effects (facial paralysis, vision problems); the bite is very rarely fatal but always needs a hospital check, and children are at greater risk. Call the emergency services (112) or a poison control centre, keep the limb still and low, take off rings and bracelets; do not cut, suck or put on a tourniquet, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
+      sources:
+        - { title: "ARS Auvergne-Rhône-Alpes : Morsure de serpents, comment se protéger ?", url: "https://www.auvergne-rhone-alpes.ars.sante.fr/morsure-de-serpents-comment-se-proteger" }
+        - { title: "karch : La Vipère aspic", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_aspic.pdf" }
+        - { title: "NHS : Snake bites", url: "https://www.nhs.uk/conditions/snake-bites/" }
+        - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
+
+  # --- Tortues ---------------------------------------------------------------------------------
+
+  - id: sp-000137
+    inat_taxon: 39867 # Emys orbicularis
+    photos: [{observation: 108292588, photo: 182302649}, {observation: 211769394, photo: 374306595}] # adulte (points jaunes sur la tête et les pattes, Lombardie), puis cistudes au soleil sur un tronc (Autriche) ; les photos par défaut portaient du texte incrusté ou montraient un jeune
+    names: { fr: "Cistude d'Europe", en: "European pond turtle" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Tortue d'eau douce à carapace sombre, presque noire, lisse chez l'adulte.\nCarapace, tête et pattes semées de petits points ou de traits jaunes.\nAucune tache rouge sur la tête ; se chauffe longuement au soleil, étendue sur les pierres et les berges."
+      en: "Freshwater turtle with a dark, almost black shell, smooth in adults.\nShell, head and legs dotted with small yellow spots or streaks.\nNo red patch on the head; basks for long spells, stretched out on stones and banks."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Étangs, marais, lacs et cours d'eau lents, peu profonds et riches en végétation, avec des berges ensoleillées ; pond à terre, dans un sol sableux bien exposé. Surtout dans le sud et le centre de l'Europe, où elle a beaucoup régressé."
+        en: "Shallow ponds, marshes, lakes and slow streams rich in vegetation, with sunny banks; it lays its eggs on land, in sunny sandy soil. Mainly in southern and central Europe, where it has declined sharply."
+      sources:
+        - { title: "Animal Diversity Web (University of Michigan) : Emys orbicularis", url: "https://animaldiversity.org/accounts/Emys_orbicularis/" }
+    confusions:
+      - with: sp-000138
+        criterion:
+          fr: "Cistude d'Europe : carapace sombre, presque noire, semée de points jaunes ; tête sombre à points jaunes, sans rouge.\nTortue de Floride : carapace brun olive, plus bombée ; tête rayée de jaune avec une tache rouge (ou jaune) allongée derrière l'œil ; plastron jaune."
+          en: "European pond turtle: dark, almost black shell dotted with yellow; dark head with yellow dots, no red.\nPond slider: olive-brown, more domed shell; head striped with yellow, with a long red (or yellow) patch behind the eye; yellow underside."
+        sources:
+          - { title: "Ministère de l'Environnement du Luxembourg : Tortue de Floride, fiche d'identification", url: "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/Tortue-floride-FR.pdf" }
+          - { title: "Animal Diversity Web (University of Michigan) : Emys orbicularis", url: "https://animaldiversity.org/accounts/Emys_orbicularis/" }
+
+  - id: sp-000138
+    inat_taxon: 39782 # Trachemys scripta
+    names: { fr: "Tortue de Floride", en: "Pond slider" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Tortue d'eau douce à carapace bombée brun olive, au plastron jaune.\nTête et pattes rayées de jaune ; tache allongée derrière l'œil, rouge chez la forme la plus courante (« tempes rouges »), jaune chez une autre.\nAnimal de compagnie relâché dans la nature, venu d'Amérique du Nord."
+      en: "Freshwater turtle with a domed olive-brown shell and a yellow underside.\nHead and legs striped with yellow; long patch behind the eye, red in the commonest form (red-eared slider), yellow in another.\nA pet released into the wild, from North America."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Plans d'eau et cours d'eau lents, riches en végétation et en places pour se chauffer, où elle a été relâchée ; elle est inscrite sur la liste des espèces envahissantes de l'Union européenne et concurrence les tortues d'eau indigènes."
+        en: "Ponds and slow-moving water with vegetation and basking spots, where it was released; it is on the European Union's list of invasive species and competes with native freshwater turtles."
+      sources:
+        - { title: "Ministère de l'Environnement du Luxembourg : Tortue de Floride, fiche d'identification", url: "https://environnement.public.lu/dam-assets/documents/natur/biodiversite/especes_invasives/Tortue-floride-FR.pdf" }
+        - { title: "Animal Diversity Web (University of Michigan) : Trachemys scripta", url: "https://animaldiversity.org/accounts/Trachemys_scripta/" }
+
+  - id: sp-000139
+    inat_taxon: 71212 # Testudo hermanni
+    photos: [{observation: 8233172, photo: 10917334}, {observation: 12327608, photo: 17744755}] # adultes (Italie, Thrace) ; la 2e photo par défaut montrait un jeune
+    names: { en: "Hermann's tortoise" }
+    level: 1
+    region: europe
+    group: reptiles-amphibiens
+    status: reviewed
+    note:
+      fr: "Tortue terrestre (12 à 23 cm) à carapace bombée, de couleur variable, plus vive dans l'ouest que dans l'est.\nÉcaille au-dessus de la queue divisée en deux ; queue terminée par un ongle corné.\nDessous marqué de deux bandes noires."
+      en: "Land tortoise (12 to 23 cm) with a domed shell of variable colour, brighter in the west than in the east.\nShell plate above the tail split in two; tail tipped with a horny claw.\nUnderside marked with two black bands."
+    habitat:
+      milieus: [scrub, broadleaf-forest, grassland]
+      text:
+        fr: "Forêts côtières et de l'intérieur, où la femelle pond dans le sol ; aussi, faute de mieux, collines sèches herbeuses, cultures et abords des villages. Le long de la Méditerranée, du sud de l'Espagne à la Grèce et à la Roumanie ; jusqu'à un quart des effectifs vivent en Italie."
+        en: "Coastal and inland woodland, where females lay their eggs in the soil; also, for want of better, dry grassy hills, farmland and the edges of villages. Along the Mediterranean, from southern Spain to Greece and Romania; up to a quarter of the population lives in Italy."
+      sources:
+        - { title: "Animal Diversity Web (University of Michigan) : Testudo hermanni", url: "https://animaldiversity.org/accounts/Testudo_hermanni/" }

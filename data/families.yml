@@ -3,6 +3,7 @@
 Accipitridae: {fr: Accipitridés, en: hawks and eagles}
 Amaryllidaceae: {fr: Amaryllidacées, en: amaryllis family}
 Anatidae: {fr: Anatidés, en: "ducks, geese and swans"}
+Anguidae: {fr: Anguidés, en: slow worms and glass lizards}
 Apiaceae: {fr: Apiacées, en: carrot family}
 Apodidae: {fr: Apodidés, en: swifts}
 Aquifoliaceae: {fr: Aquifoliacées, en: holly family}
@@ -12,6 +13,7 @@ Asparagaceae: {fr: Asparagacées, en: asparagus family}
 Asteraceae: {fr: Astéracées, en: daisy family}
 Betulaceae: {fr: Bétulacées, en: birch family}
 Bovidae: {fr: Bovidés, en: bovids}
+Bufonidae: {fr: Bufonidés, en: true toads}
 Canidae: {fr: Canidés, en: dogs and foxes}
 Caryophyllaceae: {fr: Caryophyllacées, en: pink family}
 Castoridae: {fr: Castoridés, en: beavers}
@@ -19,19 +21,24 @@ Celastraceae: {fr: Célastracées, en: staff-vine family}
 Cervidae: {fr: Cervidés, en: deer}
 Ciconiidae: {fr: Ciconiidés, en: storks}
 Colchicaceae: {fr: Colchicacées, en: colchicum family}
+Colubridae: {fr: Colubridés, en: colubrid snakes}
 Columbidae: {fr: Columbidés, en: pigeons and doves}
 Convolvulaceae: {fr: Convolvulacées, en: bindweed family}
 Corvidae: {fr: Corvidés, en: crows}
 Cricetidae: {fr: Cricétidés, en: "voles, hamsters and muskrats"}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
 Echimyidae: {fr: Échimyidés, en: spiny rats and coypu}
+Emydidae: {fr: Émydidés, en: pond turtles}
 Ericaceae: {fr: Éricacées, en: heath family}
 Erinaceidae: {fr: Érinacéidés, en: hedgehogs}
 Fabaceae: {fr: Fabacées, en: pea family}
 Fagaceae: {fr: Fagacées, en: beech family}
 Falconidae: {fr: Falconidés, en: falcons}
 Fringillidae: {fr: Fringillidés, en: finches}
+Gekkonidae: {fr: Gekkonidés, en: typical geckos}
 Hirundinidae: {fr: Hirundinidés, en: swallows and martins}
+Hylidae: {fr: Hylidés, en: tree frogs}
+Lacertidae: {fr: Lacertidés, en: wall lizards and relatives}
 Lamiaceae: {fr: Lamiacées, en: mint family}
 Laridae: {fr: Laridés, en: gulls and terns}
 Leporidae: {fr: Léporidés, en: hares and rabbits}
@@ -45,20 +52,25 @@ Papaveraceae: {fr: Papavéracées, en: poppy family}
 Paridae: {fr: Paridés, en: tits}
 Passeridae: {fr: Passéridés, en: Old World sparrows}
 Phocidae: {fr: Phocidés, en: true seals}
+Phyllodactylidae: {fr: Phyllodactylidés, en: leaf-toed geckos}
 Picidae: {fr: Picidés, en: woodpeckers}
 Pinaceae: {fr: Pinacées, en: pine family}
 Plantaginaceae: {fr: Plantaginacées, en: plantain family}
 Primulaceae: {fr: Primulacées, en: primrose family}
 Rallidae: {fr: Rallidés, en: rails}
+Ranidae: {fr: Ranidés, en: true frogs}
 Ranunculaceae: {fr: Renonculacées, en: buttercup family}
 Rosaceae: {fr: Rosacées, en: rose family}
+Salamandridae: {fr: Salamandridés, en: salamanders and newts}
 Sapindaceae: {fr: Sapindacées, en: soapberry family}
 Sciuridae: {fr: Sciuridés, en: "squirrels and marmots"}
 Sturnidae: {fr: Sturnidés, en: starlings}
 Suidae: {fr: Suidés, en: pigs}
 Talpidae: {fr: Talpidés, en: moles}
 Taxaceae: {fr: Taxacées, en: yew family}
+Testudinidae: {fr: Testudinidés, en: tortoises}
 Turdidae: {fr: Turdidés, en: thrushes}
 Upupidae: {fr: Upupidés, en: hoopoes}
 Urticaceae: {fr: Urticacées, en: nettle family}
 Viburnaceae: {fr: Viburnacées, en: viburnum family}
+Viperidae: {fr: Vipéridés, en: vipers}

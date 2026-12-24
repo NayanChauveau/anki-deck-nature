@@ -82,3 +82,38 @@ species:
     photos: [{observation: 161641480, photo: 279410860}] # rat musqué vivant qui nage (Bollingen), longue queue nue bien visible ; la photo par défaut ne montrait ni la queue ni la taille
     names: { en: "Muskrat" }
     role: reference
+
+  - id: sp-000140
+    inat_taxon: 65450 # Epidalea calamita, sosie de Bufo bufo (sp-000117)
+    photos: [{observation: 91536228, photo: 151428996}] # vu de dessus, ligne claire du dos (Belgique) ; la photo par défaut ne la montrait pas
+    names: { fr: "Crapaud calamite", en: "Natterjack" }
+    role: reference
+
+  - id: sp-000141
+    inat_taxon: 25669 # Rana dalmatina, sosie de Rana temporaria (sp-000119)
+    names: { fr: "Grenouille agile", en: "Agile frog" }
+    role: reference
+
+  - id: sp-000142
+    inat_taxon: 64377 # Lissotriton helveticus, sosie de Lissotriton vulgaris (sp-000123)
+    photos: [{observation: 342296338, photo: 623309220}] # mâle adulte (pieds palmés, Angleterre) ; la photo par défaut montrait un jeune sur fond blanc
+    names: { fr: "Triton palmé", en: "Palmate newt" }
+    role: reference
+
+  - id: sp-000143
+    inat_taxon: 27718 # Triturus cristatus, sosie de Lissotriton vulgaris (sp-000123)
+    photos: [{observation: 161701534, photo: 279513687}] # adulte sombre et granuleux au sol (Basse-Saxe) ; les photos par défaut montraient un animal sur fond blanc et une buse
+    names: { fr: "Triton crêté", en: "Great crested newt" }
+    role: reference
+
+  - id: sp-000144
+    inat_taxon: 73972 # Timon lepidus, sosie de Lacerta bilineata (sp-000127)
+    photos: [{observation: 113203652, photo: 191276377}] # adulte vert à taches bleues (Galice) ; la photo par défaut était retouchée
+    names: { fr: "Lézard ocellé", en: "Ocellated lizard" }
+    role: reference
+
+  - id: sp-000145
+    inat_taxon: 34435 # Hemidactylus turcicus, sosie de Tarentola mauritanica (sp-000129)
+    photos: [{observation: 14539462, photo: 21655537}] # adulte sur un mur (queue annelée, Italie) ; les photos par défaut montraient une araignée dévorant un gecko et un gecko hors d'Europe
+    names: { fr: "Hémidactyle verruqueux", en: "Turkish gecko" }
+    role: reference
