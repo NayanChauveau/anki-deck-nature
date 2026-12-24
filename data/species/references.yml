@@ -16,3 +16,25 @@ species:
     inat_taxon: 59979 # Sambucus ebulus, sosie toxique de Sambucus nigra
     photos: [289646369] # fleurs et feuilles ; la 1re photo par défaut était un paysage
     role: reference
+
+  - id: sp-000055
+    inat_taxon: 13851 # Passer montanus, sosie de Passer domesticus
+    role: reference
+
+  - id: sp-000056
+    inat_taxon: 5325 # Pernis apivorus, sosie de Buteo buteo
+    photos: [265281051, 256767737] # photos d'observations : en vol (dessous et queue), puis posée ; les photos par défaut étaient lointaines
+    names: { en: "European Honey Buzzard" }
+    role: reference
+
+  - id: sp-000057
+    inat_taxon: 8029 # Corvus frugilegus, sosie de Corvus corone
+    role: reference
+
+  - id: sp-000058
+    inat_taxon: 201282 # Gallinula chloropus, sosie de Fulica atra
+    role: reference
+
+  - id: sp-000059
+    inat_taxon: 6638 # Apus apus, sosie de Hirundo rustica
+    role: reference

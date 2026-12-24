@@ -1,17 +1,36 @@
 # Noms vernaculaires des familles (latin -> fr / en). Éditorial : prioritaire sur les noms
 # d'iNaturalist du catalogue, qui sont absents ou maladroits pour certaines familles.
+Accipitridae: {fr: Accipitridés, en: hawks and eagles}
+Anatidae: {fr: Anatidés, en: "ducks, geese and swans"}
+Apodidae: {fr: Apodidés, en: swifts}
 Aquifoliaceae: {fr: Aquifoliacées, en: holly family}
 Araliaceae: {fr: Araliacées, en: ivy family}
+Ardeidae: {fr: Ardéidés, en: herons}
 Asteraceae: {fr: Astéracées, en: daisy family}
 Betulaceae: {fr: Bétulacées, en: birch family}
 Celastraceae: {fr: Célastracées, en: staff-vine family}
+Ciconiidae: {fr: Ciconiidés, en: storks}
+Columbidae: {fr: Columbidés, en: pigeons and doves}
+Corvidae: {fr: Corvidés, en: crows}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
 Ericaceae: {fr: Éricacées, en: heath family}
 Fagaceae: {fr: Fagacées, en: beech family}
+Falconidae: {fr: Falconidés, en: falcons}
+Fringillidae: {fr: Fringillidés, en: finches}
+Hirundinidae: {fr: Hirundinidés, en: swallows and martins}
+Laridae: {fr: Laridés, en: gulls and terns}
+Motacillidae: {fr: Motacillidés, en: wagtails and pipits}
 Muscicapidae: {fr: Muscicapidés, en: Old World flycatchers}
 Oleaceae: {fr: Oléacées, en: olive family}
+Paridae: {fr: Paridés, en: tits}
+Passeridae: {fr: Passéridés, en: Old World sparrows}
+Picidae: {fr: Picidés, en: woodpeckers}
 Pinaceae: {fr: Pinacées, en: pine family}
+Rallidae: {fr: Rallidés, en: rails}
 Rosaceae: {fr: Rosacées, en: rose family}
 Sapindaceae: {fr: Sapindacées, en: soapberry family}
+Sturnidae: {fr: Sturnidés, en: starlings}
 Taxaceae: {fr: Taxacées, en: yew family}
+Turdidae: {fr: Turdidés, en: thrushes}
+Upupidae: {fr: Upupidés, en: hoopoes}
 Viburnaceae: {fr: Viburnacées, en: viburnum family}

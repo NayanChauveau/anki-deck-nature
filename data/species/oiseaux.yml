@@ -16,3 +16,456 @@ species:
       sources:
         - { title: "Oiseaux.net : Rougegorge familier", url: "https://www.oiseaux.net/oiseaux/rougegorge.familier.html" }
         - { title: "RSPB : Robin", url: "https://www.rspb.org.uk/birds-and-wildlife/robin" }
+
+  - id: sp-000031
+    inat_taxon: 6930 # Anas platyrhynchos
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Mâle : tête vert brillant, fin collier blanc, poitrine brun-roux et bec jaune.\nFemelle : brune, mouchetée de sombre, au bec orange taché de brun.\nDans les deux sexes, un miroir bleu bordé de blanc sur l'aile."
+      en: "Male: glossy green head, thin white collar, chestnut-brown breast and yellow bill.\nFemale: brown, mottled with dark, with an orange bill blotched with brown.\nBoth sexes have a blue wing patch edged with white."
+    habitat:
+      milieus: [fresh-water, wetland, towns-gardens]
+      text:
+        fr: "Toutes sortes d'eaux douces, calmes ou courantes, de la mare au grand lac et du ruisseau au fleuve, jusqu'aux bassins des parcs en ville ; en hiver, aussi les lagunes et les estuaires."
+        en: "All kinds of fresh water, still or flowing, from ponds to large lakes and from streams to big rivers, right up to park ponds in towns; in winter also lagoons and estuaries."
+      sources:
+        - { title: "Oiseaux.net : Canard colvert", url: "https://www.oiseaux.net/oiseaux/canard.colvert.html" }
+
+  - id: sp-000032
+    inat_taxon: 12716 # Turdus merula
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Mâle tout noir, avec le bec et le cercle autour de l'œil jaune orangé.\nFemelle brun sombre, à la gorge plus claire et à la poitrine vaguement tachetée.\nLe jeune est brun roux, moucheté de clair : on le prend parfois pour une grive."
+      en: "Male all black, with an orange-yellow bill and eye-ring.\nFemale dark brown, with a paler throat and a faintly spotted breast.\nJuveniles are rusty brown, speckled with buff, and are sometimes taken for a thrush."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens]
+      text:
+        fr: "Oiseau forestier à l'origine, présent dans presque tous les milieux boisés : forêts de feuillus ou mixtes, lisières, haies, et jusqu'aux parcs et jardins du cœur des villes."
+        en: "Originally a woodland bird, found in almost any wooded habitat: broadleaf or mixed forest, woodland edges, hedgerows, and right up to parks and gardens in the heart of cities."
+      sources:
+        - { title: "Oiseaux.net : Merle noir", url: "https://www.oiseaux.net/oiseaux/merle.noir.html" }
+
+  - id: sp-000033
+    inat_taxon: 13858 # Passer domesticus
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Mâle : calotte grise, nuque marron, joues gris clair et bavette noire.\nFemelle brun terne, au dos strié et au sourcil clair derrière l'œil.\nBec court et conique ; vit en bandes près des maisons."
+      en: "Male: grey crown, chestnut nape, pale grey cheeks and black bib.\nFemale dull brown, with a streaked back and a pale stripe behind the eye.\nShort, conical bill; lives in flocks close to houses."
+    habitat:
+      milieus: [towns-gardens, farmland]
+      text:
+        fr: "Vit presque partout où l'humain a construit, des grandes villes aux fermes isolées, s'il y trouve un peu de verdure ; absent des forêts fermées."
+        en: "Lives almost wherever people have built, from big cities to isolated farms, as long as there is some greenery; absent from closed forest."
+      sources:
+        - { title: "Oiseaux.net : Moineau domestique", url: "https://www.oiseaux.net/oiseaux/moineau.domestique.html" }
+    confusions:
+      - with: sp-000055
+        criterion:
+          fr: "Moineau domestique : calotte grise, joues gris clair sans tache ; mâle et femelle différents, la femelle brun terne.\nMoineau friquet : calotte entièrement marron, tache noire au milieu de la joue blanche ; mâle et femelle identiques."
+          en: "House sparrow: grey crown, pale grey cheeks with no spot; male and female look different, the female dull brown.\nTree sparrow: all-chestnut crown, black spot in the middle of a white cheek; male and female look alike."
+
+  - id: sp-000034
+    inat_taxon: 13695 # Motacilla alba
+    photos: [122039984, 491729001] # photos d'observations : adultes ; la 1re photo par défaut montrait une sous-espèce asiatique
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Plumage noir, blanc et gris, avec une bavette noire sur la poitrine.\nFront et joues blancs, calotte et nuque noires (moins de noir en hiver).\nLongue queue noire bordée de blanc, agitée sans cesse de haut en bas."
+      en: "Black, white and grey plumage, with a black bib on the breast.\nWhite forehead and cheeks, black crown and nape (less black in winter).\nLong black tail edged with white, constantly bobbing up and down."
+    habitat:
+      milieus: [farmland, fresh-water, towns-gardens]
+      text:
+        fr: "Milieux ouverts où le sol est dégagé, souvent près de l'eau : cultures, berges, pelouses, parkings et friches des villes ; niche dans des trous de murs, de bâtiments ou de berges."
+        en: "Open places with bare ground, often near water: farmland, riverbanks, lawns, car parks and waste ground in towns; nests in holes in walls, buildings or banks."
+      sources:
+        - { title: "Oiseaux.net : Bergeronnette grise", url: "https://www.oiseaux.net/oiseaux/bergeronnette.grise.html" }
+
+  - id: sp-000035
+    inat_taxon: 4954 # Ardea cinerea
+    photos: [73516715, 419239879] # la 2e photo par défaut était peu lisible ; 2e : tête en gros plan (observation)
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Grand échassier gris dessus et blanchâtre dessous, au long cou et aux longues pattes.\nBandeau noir au-dessus de l'œil, prolongé par une fine huppe ; long bec jaunâtre en poignard.\nVole le cou replié, ailes grises aux plumes de vol noires."
+      en: "Large wader, grey above and whitish below, with a long neck and long legs.\nBlack stripe above the eye ending in a thin crest; long, dagger-like yellowish bill.\nFlies with its neck drawn back, on grey wings with black flight feathers."
+    habitat:
+      milieus: [fresh-water, wetland, farmland]
+      text:
+        fr: "Toutes les eaux douces ou saumâtres riches en poissons : rivières, étangs, marais ; chasse aussi dans les prairies et les champs ; niche en colonies dans de grands arbres."
+        en: "Any fresh or brackish water with plenty of fish: rivers, ponds, marshes; also hunts in meadows and fields; nests in colonies in tall trees."
+      sources:
+        - { title: "Oiseaux.net : Héron cendré", url: "https://www.oiseaux.net/oiseaux/heron.cendre.html" }
+
+  - id: sp-000036
+    inat_taxon: 144510 # Chroicocephalus ridibundus
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Petite mouette au dos gris clair, au bec et aux pattes rouges.\nAu printemps, capuchon brun chocolat (noir de loin) qui laisse la nuque blanche.\nEn hiver, tête blanche avec une tache sombre derrière l'œil."
+      en: "Small gull with a pale grey back and red bill and legs.\nIn spring, a chocolate-brown hood (black from afar) that leaves the nape white.\nIn winter, a white head with a dark spot behind the eye."
+    habitat:
+      milieus: [wetland, fresh-water, coast, towns-gardens]
+      text:
+        fr: "Niche au bord des marais, des étangs et des lacs ; en hiver, sur les côtes, dans les ports et les estuaires, et en ville sur les plans d'eau des parcs."
+        en: "Breeds on the edges of marshes, ponds and lakes; in winter on coasts, in harbours and estuaries, and in towns on park lakes."
+      sources:
+        - { title: "Oiseaux.net : Mouette rieuse", url: "https://www.oiseaux.net/oiseaux/mouette.rieuse.html" }
+
+  - id: sp-000037
+    inat_taxon: 203153 # Parus major
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Tête noire et brillante, avec de grandes joues blanches.\nVentre jaune, coupé au milieu par une bande noire, plus large chez le mâle.\nDos vert olive, ailes gris-bleu marquées d'une barre blanche."
+      en: "Glossy black head with large white cheeks.\nYellow belly split down the middle by a black stripe, broader in the male.\nOlive-green back, blue-grey wings with a white bar."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Forêts de toutes sortes, surtout de feuillus comme les chênaies, mais aussi parcs, vergers, haies et jardins, jusqu'en ville."
+        en: "All kinds of forest, above all broadleaf woods such as oak woods, but also parks, orchards, hedgerows and gardens, right into towns."
+      sources:
+        - { title: "Oiseaux.net : Mésange charbonnière", url: "https://www.oiseaux.net/oiseaux/mesange.charbonniere.html" }
+
+  - id: sp-000038
+    inat_taxon: 10070 # Fringilla coelebs
+    photos: [729609564, 112941859] # mâle puis femelle
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Deux barres blanches sur chaque aile, bien visibles posé comme en vol.\nMâle : calotte et nuque gris-bleu, joues et poitrine rose orangé.\nFemelle gris-brun, plus terne, mais avec les mêmes barres blanches."
+      en: "Two white bars on each wing, easy to see both perched and in flight.\nMale: blue-grey crown and nape, pinkish-orange cheeks and breast.\nFemale greyish brown and duller, but with the same white bars."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Tous les milieux boisés, des forêts profondes aux parcs et jardins des villes, de la plaine à la limite des arbres ; en migration, aussi dans les champs, près des haies."
+        en: "Any wooded habitat, from deep forest to town parks and gardens, from the lowlands up to the tree line; on migration also in fields, close to hedges."
+      sources:
+        - { title: "Oiseaux.net : Pinson des arbres", url: "https://www.oiseaux.net/oiseaux/pinson.des.arbres.html" }
+
+  - id: sp-000039
+    inat_taxon: 14850 # Sturnus vulgaris
+    photos: [488854941, 118675313] # la 1re photo par défaut était une silhouette en vol
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Plumage noir à reflets verts et violets ; en hiver, couvert de petites taches blanches.\nBec pointu, jaune au printemps, sombre en hiver ; queue courte.\nSouvent en bandes, qui marchent au sol (sans sautiller) sur les pelouses."
+      en: "Black plumage with green and purple sheen; in winter, covered in small white spots.\nPointed bill, yellow in spring, dark in winter; short tail.\nOften in flocks that walk (rather than hop) across lawns."
+    habitat:
+      milieus: [grassland, farmland, towns-gardens]
+      text:
+        fr: "Milieux ouverts où il se nourrit au sol, prairies, cultures, pelouses et jardins, près de cavités pour nicher (trous d'arbres, toits) ; dort en grands rassemblements dans les arbres des parcs ou les roselières."
+        en: "Open places where it feeds on the ground, such as meadows, farmland, lawns and gardens, near holes to nest in (tree holes, roofs); roosts in large gatherings in park trees or reed beds."
+      sources:
+        - { title: "Oiseaux.net : Étourneau sansonnet", url: "https://www.oiseaux.net/oiseaux/etourneau.sansonnet.html" }
+
+  - id: sp-000040
+    inat_taxon: 472766 # Falco tinnunculus
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Petit rapace au dos roux tacheté de noir, aux ailes pointues et à longue queue.\nMâle : tête et queue gris-bleu, la queue terminée par une bande noire ; femelle rousse, barrée de sombre.\nFait souvent du vol sur place au-dessus des champs et des bords de routes."
+      en: "Small bird of prey with a rufous, black-spotted back, pointed wings and a long tail.\nMale: blue-grey head and tail, the tail tipped with a black band; female rufous, barred with dark.\nOften hovers over fields and roadside verges."
+    habitat:
+      milieus: [farmland, grassland, towns-gardens]
+      text:
+        fr: "Milieux ouverts où il chasse les petits rongeurs, campagnes agricoles, prairies, bords de routes, et jusqu'en ville ; niche dans un vieux nid de corvidé, une falaise ou un bâtiment."
+        en: "Open country where it hunts small rodents: farmland, meadows, roadsides, and even towns; nests in an old crow's nest, on a cliff or on a building."
+      sources:
+        - { title: "Oiseaux.net : Faucon crécerelle", url: "https://www.oiseaux.net/oiseaux/faucon.crecerelle.html" }
+
+  - id: sp-000041
+    inat_taxon: 204472 # Buteo buteo
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Rapace trapu aux ailes larges, à la tête ronde et à la queue courte, finement barrée.\nPlumage très variable, du presque blanc au brun sombre, souvent avec une bande claire en travers de la poitrine.\nSouvent perché sur un piquet ou un arbre au bord des routes ; plane en cercles, les ailes un peu relevées en V."
+      en: "Stocky bird of prey with broad wings, a round head and a short, finely barred tail.\nPlumage very variable, from almost white to dark brown, often with a pale band across the breast.\nOften perches on a post or a tree by the road; soars in circles with wings slightly raised in a V."
+    habitat:
+      milieus: [hedges-edges, broadleaf-forest, farmland]
+      text:
+        fr: "Niche dans les bois, les bosquets et les lisières, ou un arbre isolé, et chasse dans les milieux ouverts tout proches : prairies, cultures, zones humides."
+        en: "Nests in woods, copses and woodland edges, or in a lone tree, and hunts over nearby open ground: meadows, farmland, wetlands."
+      sources:
+        - { title: "Oiseaux.net : Buse variable", url: "https://www.oiseaux.net/oiseaux/buse.variable.html" }
+    confusions:
+      - with: sp-000056
+        criterion:
+          fr: "Buse variable : tête ronde et cou court ; plane les ailes un peu relevées en V ; queue courte, finement barrée ; présente toute l'année.\nBondrée apivore : petite tête au cou fin, avancée comme celle d'un pigeon ; plane les ailes à plat ou un peu abaissées ; queue plus longue, avec une large bande sombre au bout et deux plus fines vers la base ; absente en hiver."
+          en: "Common buzzard: round head and short neck; soars with wings slightly raised in a V; short, finely barred tail; present all year round.\nHoney buzzard: small head on a thin, pigeon-like protruding neck; soars on flat or slightly drooping wings; longer tail with a broad dark band at the tip and two thinner ones near the base; absent in winter."
+
+  - id: sp-000042
+    inat_taxon: 144757 # Corvus cornix
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Corps gris cendré ; tête, gorge, ailes et queue noires.\nGros bec noir et fort.\nC'est la corneille du nord et de l'est de l'Europe, de l'Irlande, de l'Écosse et de l'Italie ; ailleurs à l'ouest, la Corneille noire, toute noire, la remplace."
+      en: "Ash-grey body; black head, throat, wings and tail.\nStrong, heavy black bill.\nThis is the crow of northern and eastern Europe, Ireland, Scotland and Italy; elsewhere in the west the all-black carrion crow takes its place."
+    habitat:
+      milieus: [farmland, hedges-edges, coast, towns-gardens]
+      text:
+        fr: "Campagnes ouvertes avec arbres épars et bosquets, lisières et clairières, parcs urbains, et aussi falaises côtières, vasières et rivages."
+        en: "Open farmland with scattered trees and copses, woodland edges and clearings, town parks, and also sea cliffs, mudflats and shores."
+      sources:
+        - { title: "Oiseaux.net : Corneille mantelée", url: "https://www.oiseaux.net/oiseaux/corneille.mantelee.html" }
+
+  - id: sp-000043
+    inat_taxon: 204496 # Corvus corone
+    photos: [14518648, 472982598] # photos d'observations : oiseau posé ; les photos par défaut étaient des silhouettes en vol
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Entièrement noire, à reflets un peu métalliques, bec et pattes compris.\nBec fort, dont la base est couverte de plumes.\nSouvent seule ou en couple, au sol dans les champs et sur les pelouses."
+      en: "All black with a faint metallic sheen, bill and legs included.\nStrong bill, its base covered with feathers.\nOften alone or in pairs, on the ground in fields and on lawns."
+    habitat:
+      milieus: [farmland, grassland, towns-gardens]
+      text:
+        fr: "Tous les milieux ouverts et semi-ouverts avec quelques arbres pour nicher : cultures, prairies, littoral, pelouses de montagne et parcs des villes ; n'entre dans les forêts que par les lisières et les clairières."
+        en: "Any open or semi-open country with a few trees to nest in: farmland, meadows, coasts, mountain grassland and town parks; only enters forests along edges and clearings."
+      sources:
+        - { title: "Oiseaux.net : Corneille noire", url: "https://www.oiseaux.net/oiseaux/corneille.noire.html" }
+    confusions:
+      - with: sp-000057
+        criterion:
+          fr: "Corneille noire : base du bec noire, couverte de plumes ; plumes des cuisses bien plaquées ; souvent seule ou en couple.\nCorbeau freux : base du bec nue, gris blanchâtre, chez l'adulte ; plumes des cuisses lâches, comme une culotte ; vit en bandes et niche en colonies."
+          en: "Carrion crow: black bill base, covered with feathers; neat thigh feathers; often alone or in pairs.\nRook: bare, greyish-white bill base in adults; loose, baggy thigh feathers like shorts; lives in flocks and nests in colonies."
+
+  - id: sp-000044
+    inat_taxon: 891696 # Pica pica
+    photos: [461634119, 199815492] # la 2e photo par défaut montrait une pie leucique (blanche)
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Plumage noir et blanc : ventre et épaules blancs, tout le reste noir.\nTrès longue queue noire à reflets verts ; ailes à reflets bleus.\nEn vol, ailes courtes et arrondies, largement blanches au bout."
+      en: "Black and white plumage: white belly and shoulders, everything else black.\nVery long black tail with a green sheen; wings with a blue sheen.\nIn flight, short rounded wings with broad white tips."
+    habitat:
+      milieus: [farmland, hedges-edges, towns-gardens]
+      text:
+        fr: "Campagnes ouvertes ou semi-ouvertes, avec prairies, cultures, haies et arbres épars, jusqu'au cœur des villes, dans les parcs et les jardins ; absente des forêts denses."
+        en: "Open or semi-open country with meadows, farmland, hedgerows and scattered trees, right into city centres, in parks and gardens; absent from dense forest."
+      sources:
+        - { title: "Oiseaux.net : Pie bavarde", url: "https://www.oiseaux.net/oiseaux/pie.bavarde.html" }
+
+  - id: sp-000045
+    inat_taxon: 9398 # Carduelis carduelis
+    photos: [339051672, 87292093] # photos d'observations : adultes bien visibles
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Face rouge vif, entourée de blanc et de noir.\nAiles noires barrées d'une large bande jaune d'or.\nLe jeune a la tête grise, sans rouge, mais déjà la bande jaune sur l'aile."
+      en: "Bright red face, framed with white and black.\nBlack wings crossed by a broad golden-yellow band.\nJuveniles have a plain grey head with no red, but already the yellow wing band."
+    habitat:
+      milieus: [hedges-edges, towns-gardens, farmland]
+      text:
+        fr: "Milieux boisés ouverts : lisières, clairières, bocage, bords de routes, garrigue et maquis, parcs, vergers et jardins, s'il y a des arbres pour nicher et des friches riches en graines."
+        en: "Open wooded country: woodland edges, clearings, hedged farmland, roadsides, Mediterranean scrub, parks, orchards and gardens, wherever there are trees to nest in and weedy ground rich in seeds."
+      sources:
+        - { title: "Oiseaux.net : Chardonneret élégant", url: "https://www.oiseaux.net/oiseaux/chardonneret.elegant.html" }
+
+  - id: sp-000046
+    inat_taxon: 6921 # Cygnus olor
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Très grand oiseau d'eau entièrement blanc, au long cou souvent courbé en S.\nBec orange, avec une bosse noire à la base, plus grosse chez le mâle.\nLe jeune est gris-brun, au bec grisâtre."
+      en: "Very large, all-white waterbird with a long neck, often held in an S-curve.\nOrange bill with a black knob at the base, larger in the male.\nJuveniles are greyish brown, with a greyish bill."
+    habitat:
+      milieus: [fresh-water, wetland, coast]
+      text:
+        fr: "Lacs, étangs, marais et rivières calmes, où il se nourrit de plantes aquatiques ; en hiver, aussi sur les côtes, dans les baies abritées."
+        en: "Lakes, ponds, marshes and slow rivers, where it feeds on water plants; in winter also on coasts, in sheltered bays."
+      sources:
+        - { title: "Oiseaux.net : Cygne tuberculé", url: "https://www.oiseaux.net/oiseaux/cygne.tubercule.html" }
+
+  - id: sp-000047
+    inat_taxon: 482 # Fulica atra
+    photos: [484542849, 27400305] # photos d'observations ; la 1re photo par défaut montrait des œufs
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Oiseau d'eau tout noir et rond.\nBec blanc, prolongé sur le front par une plaque blanche.\nPlonge souvent ; à terre, pattes vertes aux doigts bordés de lobes."
+      en: "Round, all-black waterbird.\nWhite bill extending onto the forehead as a white shield.\nDives often; on land, green legs with lobed toes."
+    habitat:
+      milieus: [fresh-water, wetland]
+      text:
+        fr: "Étangs, lacs, retenues et rivières calmes, plutôt peu profonds et bordés de végétation ; en hiver, en grands groupes sur les grands plans d'eau."
+        en: "Ponds, lakes, reservoirs and slow rivers, preferably shallow and fringed with vegetation; in winter in large flocks on big lakes."
+      sources:
+        - { title: "Oiseaux.net : Foulque macroule", url: "https://www.oiseaux.net/oiseaux/foulque.macroule.html" }
+    confusions:
+      - with: sp-000058
+        criterion:
+          fr: "Foulque macroule : toute noire ; bec et plaque frontale blancs.\nGallinule poule-d'eau : brun-noir, avec une ligne blanche sur le flanc et du blanc sous la queue ; bec et plaque frontale rouges, bout du bec jaune."
+          en: "Coot: all black; white bill and frontal shield.\nMoorhen: brownish black, with a white line along the flank and white under the tail; red bill and frontal shield, yellow bill tip."
+
+  - id: sp-000048
+    inat_taxon: 2969 # Streptopelia decaocto
+    names: { en: "Eurasian Collared Dove" }
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Tourterelle beige grisâtre, assez claire et unie.\nFin demi-collier noir, bordé de blanc, sur l'arrière du cou.\nLongue queue ; vue de dessous, noire à la base et largement blanche au bout."
+      en: "Pale, plain greyish-buff dove.\nThin black half-collar, edged with white, on the back of the neck.\nLong tail; seen from below, black at the base and broadly white at the tip."
+    habitat:
+      milieus: [towns-gardens, farmland]
+      text:
+        fr: "Venue d'Asie et répandue en Europe au XXe siècle, elle vit près des maisons : fermes, villages, jardins, vergers, banlieues et parcs des villes."
+        en: "Having spread into Europe from Asia during the 20th century, it lives close to houses: farms, villages, gardens, orchards, suburbs and town parks."
+      sources:
+        - { title: "Oiseaux.net : Tourterelle turque", url: "https://www.oiseaux.net/oiseaux/tourterelle.turque.html" }
+
+  - id: sp-000049
+    inat_taxon: 3048 # Columba palumbus
+    names: { en: "Common Wood Pigeon" }
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Grand pigeon gris à la poitrine rosée.\nTache blanche sur le côté du cou et reflets verts sur la nuque (pas de tache blanche chez le jeune).\nEn vol, une bande blanche en travers de chaque aile."
+      en: "Large grey pigeon with a pinkish breast.\nWhite patch on the side of the neck and a green sheen on the nape (no white patch in juveniles).\nIn flight, a white band across each wing."
+    habitat:
+      milieus: [broadleaf-forest, farmland, towns-gardens]
+      text:
+        fr: "Niche dans les arbres, de la forêt profonde au petit jardin de banlieue, et se nourrit au sol dans les espaces dégagés : surtout les cultures, mais aussi les clairières et les pelouses des villes."
+        en: "Nests in trees, from deep forest to small suburban gardens, and feeds on the ground in open spaces: mostly farmland, but also clearings and town lawns."
+      sources:
+        - { title: "Oiseaux.net : Pigeon ramier", url: "https://www.oiseaux.net/oiseaux/pigeon.ramier.html" }
+    confusions:
+      - with: sp-000048
+        criterion:
+          fr: "Tourterelle turque : plus petite et plus fine, beige clair ; fin demi-collier noir sur la nuque ; pas de blanc sur le dessus de l'aile.\nPigeon ramier : plus gros, gris à poitrine rosée ; tache blanche sur le côté du cou ; bande blanche en travers de l'aile en vol."
+          en: "Collared dove: smaller and slimmer, pale buff; thin black half-collar on the nape; no white on the upperwing.\nWood pigeon: bigger, grey with a pinkish breast; white patch on the side of the neck; white band across the wing in flight."
+
+  - id: sp-000050
+    inat_taxon: 144849 # Cyanistes caeruleus
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Calotte bleu vif ; face blanche traversée d'un trait noir à travers l'œil.\nAiles et queue bleues, dos vert-jaune.\nVentre jaune, sans bande noire au milieu."
+      en: "Bright blue cap; white face crossed by a black line through the eye.\nBlue wings and tail, yellowish-green back.\nYellow belly with no black stripe down the middle."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, towns-gardens]
+      text:
+        fr: "Forêts de feuillus surtout, les chênaies en particulier, mais aussi bosquets, haies, vergers, parcs et jardins ; évite les forêts de conifères."
+        en: "Mostly broadleaf woods, oak woods in particular, but also copses, hedgerows, orchards, parks and gardens; avoids conifer forest."
+      sources:
+        - { title: "Oiseaux.net : Mésange bleue", url: "https://www.oiseaux.net/oiseaux/mesange.bleue.html" }
+    confusions:
+      - with: sp-000037
+        criterion:
+          fr: "Mésange charbonnière : plus grande ; tête noire avec de grandes joues blanches ; bande noire au milieu du ventre jaune.\nMésange bleue : plus petite ; calotte bleu vif et trait noir à travers l'œil sur une face blanche ; pas de bande noire sur le ventre."
+          en: "Great tit: bigger; black head with large white cheeks; black stripe down the middle of the yellow belly.\nBlue tit: smaller; bright blue cap and black line through the eye on a white face; no black stripe on the belly."
+
+  - id: sp-000051
+    inat_taxon: 11901 # Hirundo rustica
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Front et gorge rouge brique, bordés en dessous d'un collier bleu-noir.\nDessus bleu-noir brillant, ventre blanc à crème.\nQueue très fourchue, prolongée par de longs filets."
+      en: "Brick-red forehead and throat, edged below by a blue-black band.\nGlossy blue-black upperparts, white to cream underparts.\nDeeply forked tail with long streamers."
+    habitat:
+      milieus: [farmland, wetland]
+      text:
+        fr: "Chasse les insectes au-dessus des campagnes ouvertes et des plans d'eau ; niche dans les étables, les granges et les garages des fermes et des villages, rarement en ville."
+        en: "Hunts insects over open farmland and water; nests inside cowsheds, barns and garages on farms and in villages, rarely in towns."
+      sources:
+        - { title: "Oiseaux.net : Hirondelle rustique", url: "https://www.oiseaux.net/oiseaux/hirondelle.rustique.html" }
+    confusions:
+      - with: sp-000059
+        criterion:
+          fr: "Hirondelle rustique : ventre blanc et gorge rouge ; se pose volontiers sur les fils électriques ; vol souple, souvent au ras du sol.\nMartinet noir : tout brun-noir, sauf une gorge pâle ; longues ailes étroites en forme de faux ; ne se pose jamais sur un fil ni au sol."
+          en: "Barn swallow: white belly and red throat; readily perches on wires; supple flight, often low over the ground.\nCommon swift: all blackish brown apart from a pale throat; long, narrow, sickle-shaped wings; never perches on wires or lands on the ground."
+
+  - id: sp-000052
+    inat_taxon: 17871 # Dendrocopos major
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Plumage noir et blanc, avec une grande tache blanche ovale sur chaque épaule.\nDessous de la queue rouge vif.\nMâle : petite tache rouge sur la nuque ; le jeune a toute la calotte rouge."
+      en: "Black and white plumage, with a large white oval patch on each shoulder.\nBright red under the tail.\nMale: small red patch on the nape; juveniles have an all-red crown."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Toutes sortes de forêts, de feuillus surtout, de la plaine à la montagne, mais aussi parcs urbains, vieux vergers et haies d'arbres."
+        en: "All kinds of forest, above all broadleaf, from the lowlands to the mountains, but also town parks, old orchards and lines of trees."
+      sources:
+        - { title: "Oiseaux.net : Pic épeiche", url: "https://www.oiseaux.net/oiseaux/pic.epeiche.html" }
+
+  - id: sp-000053
+    inat_taxon: 4733 # Ciconia ciconia
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Très grand échassier blanc, aux plumes de vol noires.\nLong bec et longues pattes rouges.\nVole le cou tendu ; construit un gros nid sur un toit, un clocher, un pylône ou un grand arbre."
+      en: "Very large white wader with black flight feathers.\nLong red bill and long red legs.\nFlies with its neck stretched out; builds a big nest on a roof, church tower, pylon or tall tree."
+    habitat:
+      milieus: [grassland, wetland, farmland]
+      text:
+        fr: "Milieux ouverts à herbe rase, surtout humides : prairies inondables, marais, grandes vallées et cultures ; niche près des villages, sur les bâtiments ou les grands arbres ; absente des forêts."
+        en: "Open country with short grass, especially wet: flood meadows, marshes, wide valleys and farmland; nests near villages, on buildings or tall trees; absent from forests."
+      sources:
+        - { title: "Oiseaux.net : Cigogne blanche", url: "https://www.oiseaux.net/oiseaux/cigogne.blanche.html" }
+
+  - id: sp-000054
+    inat_taxon: 20969 # Upupa epops
+    level: 1
+    region: europe
+    group: oiseaux
+    status: reviewed
+    note:
+      fr: "Corps rose orangé ; ailes et queue rayées de noir et de blanc.\nGrande huppe orangée à pointes noires, qu'elle dresse en éventail.\nLong bec fin, un peu courbé."
+      en: "Pinkish-orange body; wings and tail barred black and white.\nLarge orange crest with black tips, raised like a fan.\nLong, thin, slightly curved bill."
+    habitat:
+      milieus: [grassland, farmland, hedges-edges]
+      text:
+        fr: "Milieux ouverts à sol nu ou à herbe rase : prés pâturés, vignes, vergers, oliveraies, landes sablonneuses ; niche dans un trou de vieil arbre, de mur ou de falaise."
+        en: "Open country with bare ground or short grass: grazed pastures, vineyards, orchards, olive groves, sandy heaths; nests in a hole in an old tree, a wall or a cliff."
+      sources:
+        - { title: "Oiseaux.net : Huppe fasciée", url: "https://www.oiseaux.net/oiseaux/huppe.fasciee.html" }
