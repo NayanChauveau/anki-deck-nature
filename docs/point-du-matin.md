@@ -13,6 +13,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.2.0 | + arbres et arbustes (30 espèces) | 80 |
 | v0.3.0 | + oiseaux (28 espèces + 5 sosies) | 197 |
 | v0.4.0 | + fleurs sauvages (25 espèces + 3 sosies) | 274 |
+| v0.4.1 | v0.4.0 + tes 13 toxicités validées — **publiée sur engrami.app** (en attente de modération) | 342 |
 
 (Le tableau est complété au fil de la nuit.)
 
