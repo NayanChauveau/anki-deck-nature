@@ -49,6 +49,10 @@ groupées :
 Avec 50 pays environ et P de l'ordre de 500, cela fait quelques centaines de requêtes : compter
 une dizaine de minutes au débit autorisé. `per_country=0` retrouve l'ancien comportement.
 
+## Complexes d'espèces : `--include-complexes`
+
+Les requêtes de comptes demandent `rank=species` : un taxon qu'iNaturalist observe surtout au rang « complexe » (rang `complex`, par exemple la renoncule âcre) n'y figure donc pas et n'est jamais proposé. `make propose ARGS="--group fleurs --include-complexes"` interroge aussi `rank=complex` (une requête de plus par appel de comptage) et garde ces taxons dans le CSV, marqués `complex` dans la colonne `rang taxonomique` (`species` sinon). Un complexe n'est pas une espèce du deck : l'humain choisit l'espèce membre à classer. Sans l'option, le comportement est inchangé. Le comportement réel de l'API pour ces taxons n'a pas pu être vérifié hors ligne (aucune fixture enregistrée) : vérifier à la prochaine proposition réelle.
+
 ## Biais corrigé
 
 Le simple nombre d'observations favorise les espèces très photographiées dans quelques pays (listes d'observateurs locaux très actifs). Multiplier par le nombre de pays courants fait passer devant une espèce répandue de partout une espèce abondante mais cantonnée à un seul pays. Le logarithme évite qu'un volume énorme écrase l'étendue.

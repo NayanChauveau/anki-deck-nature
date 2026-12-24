@@ -212,14 +212,14 @@ def select_common(
 
 
 def common_countries(
-    inat: Inat, region: Region, taxon_ids: Sequence[int]
+    inat: Inat, region: Region, taxon_ids: Sequence[int], ranks: Sequence[str] = ("species",)
 ) -> dict[int, dict[str, int]]:
     """Pays courants de chaque taxon : {taxon: {code du pays: observations}}.
 
     Règle unique, partagée par fetch, propose et release-check (voir `select_common`) ; les
     totaux des pays sont demandés une fois par `Inat`."""
     seen = {
-        c.code: inat.species_counts(place_id=c.inat_place_id, taxon_ids=taxon_ids)
+        c.code: inat.species_counts(place_id=c.inat_place_id, taxon_ids=taxon_ids, ranks=ranks)
         for c in region.countries
     }
     totals = {c.code: inat.country_total(c.inat_place_id) for c in region.countries}

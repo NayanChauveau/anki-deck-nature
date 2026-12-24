@@ -189,14 +189,16 @@ def test_release_check_blocking_problem_exits_1(root, monkeypatch):
 def test_propose_passes_region_group_and_limit(root, monkeypatch):
     seen = {}
 
-    def fake(base, transport, region_id, group_id, limit):
-        seen.update(region=region_id, group=group_id, limit=limit)
+    def fake(base, transport, region_id, group_id, limit, include_complexes=False):
+        seen.update(region=region_id, group=group_id, limit=limit, complexes=include_complexes)
         return []
 
     monkeypatch.setattr(cli, "propose", fake)
     assert run("propose", "--group", "arbres", "--limit", "7", "--root", root) == 0
-    assert seen == {"region": "europe", "group": "arbres", "limit": 7}
+    assert seen == {"region": "europe", "group": "arbres", "limit": 7, "complexes": False}
     assert (root / "build" / "proposals" / "europe-arbres.csv").is_file()
+    assert run("propose", "--group", "arbres", "--include-complexes", "--root", root) == 0
+    assert seen["complexes"] is True
 
 
 @pytest.mark.parametrize(

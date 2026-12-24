@@ -181,20 +181,23 @@ class Inat:
         taxon_ids: Sequence[int],
         introduced: bool | None = None,
         per_page: int = 500,
+        ranks: Sequence[str] = ("species",),
     ) -> dict[int, int]:
+        """Comptes par taxon, un rang à la fois (`rank=species` écarte les complexes d'espèces)."""
         counts: dict[int, int] = {}
-        for batch in _batches(list(taxon_ids), COUNTS_BATCH):
-            params: dict[str, str | int] = {
-                "place_id": place_id,
-                "taxon_id": ",".join(str(i) for i in batch),
-                "quality_grade": "research",
-                "captive": "false",
-                "rank": "species",
-                "per_page": per_page,
-            }
-            if introduced:
-                params["introduced"] = "true"
-            data = self._transport.get_json(f"{API}/observations/species_counts", params)
-            for row in data["results"]:
-                counts[row["taxon"]["id"]] = row["count"]
+        for rank in ranks:
+            for batch in _batches(list(taxon_ids), COUNTS_BATCH):
+                params: dict[str, str | int] = {
+                    "place_id": place_id,
+                    "taxon_id": ",".join(str(i) for i in batch),
+                    "quality_grade": "research",
+                    "captive": "false",
+                    "rank": rank,
+                    "per_page": per_page,
+                }
+                if introduced:
+                    params["introduced"] = "true"
+                data = self._transport.get_json(f"{API}/observations/species_counts", params)
+                for row in data["results"]:
+                    counts[row["taxon"]["id"]] = row["count"]
         return counts

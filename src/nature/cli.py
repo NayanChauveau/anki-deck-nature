@@ -103,7 +103,14 @@ def cmd_propose(args) -> int:
         raise ValueError(f"région inconnue : {args.region}")
     if args.group not in {g.id for g in base.groups}:
         raise ValueError(f"groupe inconnu : {args.group}")
-    candidates = propose(base, TRANSPORT_FACTORY(), args.region, args.group, args.limit)
+    candidates = propose(
+        base,
+        TRANSPORT_FACTORY(),
+        args.region,
+        args.group,
+        args.limit,
+        include_complexes=args.include_complexes,
+    )
     path = args.root / "build" / "proposals" / f"{args.region}-{args.group}.csv"
     write_proposals(candidates, path)
     print(f"{len(candidates)} candidats dans {path.relative_to(args.root)}")
@@ -205,6 +212,11 @@ def _parser() -> argparse.ArgumentParser:
     sub.add_argument("--region", default="europe")
     sub.add_argument("--group", required=True)
     sub.add_argument("--limit", type=int, default=200)
+    sub.add_argument(
+        "--include-complexes",
+        action="store_true",
+        help="garde aussi les complexes d'espèces (rang `complex`), marqués dans la colonne rang",
+    )
     add("validate", cmd_validate, "valide la base et les cartes")
     add("build", cmd_build, "construit .apkg, engrami et aperçu")
     add("check", cmd_check, "ruff, pytest puis validate")

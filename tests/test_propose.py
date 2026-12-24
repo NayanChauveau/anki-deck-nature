@@ -33,6 +33,7 @@ def make_base(species=()):
 
 
 SOUTH = 33
+COMPLEX = 44  # observed as a species complex: only a rank=complex query returns it
 
 
 class StubTransport:
@@ -47,7 +48,9 @@ class StubTransport:
             WIDE: ("Quercus robur", "Chêne pédonculé"),
             LOCAL: ("Pinus local", None),
             SOUTH: ("Quercus ilex", "Chêne vert"),
+            COMPLEX: ("Ranunculus acris", "Renoncule âcre"),
         }
+        self.complexes = {COMPLEX}
 
     def get_json(self, url, params=None, headers=None, retries=None):
         self.calls.append((url, params))
@@ -55,7 +58,11 @@ class StubTransport:
             return {"total_results": self.totals.get(params["place_id"], 1_000_000)}
         if "species_counts" in url:
             wanted = {int(i) for i in str(params["taxon_id"]).split(",")}
-            rows = self.counts[params["place_id"]]
+            rows = {
+                i: n
+                for i, n in self.counts[params["place_id"]].items()
+                if (i in self.complexes) == (params["rank"] == "complex")
+            }
             ranked = sorted(rows.items(), key=lambda kv: -kv[1])  # like iNaturalist: by count
             return {
                 "results": [
@@ -71,13 +78,44 @@ class StubTransport:
                     {
                         "id": i,
                         "name": self.names[i][0],
-                        "rank": "species",
+                        "rank": "complex" if i in self.complexes else "species",
                         "preferred_common_name": self.names[i][1],
                     }
                     for i in ids
                 ]
             }
         raise AssertionError(url)
+
+
+def with_complex(stub):
+    stub.counts[REGION_PLACE][COMPLEX] = 5000
+    for n in range(10):
+        stub.counts[100 + n][COMPLEX] = 100
+    return stub
+
+
+def test_complexes_are_dropped_by_default():
+    result = propose(make_base(), with_complex(StubTransport()), "europe", "arbres")
+    assert COMPLEX not in [c.inat_id for c in result]
+
+
+def test_include_complexes_keeps_them_marked_as_complex():
+    result = propose(
+        make_base(), with_complex(StubTransport()), "europe", "arbres", include_complexes=True
+    )
+    by_id = {c.inat_id: c for c in result}
+    assert by_id[COMPLEX].rank == "complex" and by_id[WIDE].rank == "species"
+    assert by_id[COMPLEX].common_countries == 10  # counted per country with the complex rank too
+
+
+def test_complex_rank_is_written_in_the_csv(tmp_path):
+    result = propose(
+        make_base(), with_complex(StubTransport()), "europe", "arbres", include_complexes=True
+    )
+    write_proposals(result, tmp_path / "p.csv")
+    rows = list(csv.reader((tmp_path / "p.csv").read_text(encoding="utf-8").splitlines()))
+    assert rows[0][-1] == "rang taxonomique"
+    assert {r[2]: r[-1] for r in rows[1:]}["Ranunculus acris"] == "complex"
 
 
 def test_score_is_zero_without_observations():
@@ -169,8 +207,8 @@ def test_write_proposals_csv(tmp_path):
     write_proposals(result, path)
     lines = path.read_text(encoding="utf-8").splitlines()
     assert (
-        lines[0]
-        == "rang,score,nom latin,inat_id,nom français,observations europe,pays courants,id existant"
+        lines[0] == "rang,score,nom latin,inat_id,nom français,observations europe,pays courants,"
+        "id existant,rang taxonomique"
     )
     rows = list(csv.reader(lines))
     assert rows[0] == HEADER

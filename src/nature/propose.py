@@ -19,6 +19,7 @@ HEADER = [
     "observations europe",
     "pays courants",
     "id existant",
+    "rang taxonomique",
 ]
 
 
@@ -31,6 +32,7 @@ class Candidate:
     common_countries: int
     score: float
     species_id: str | None  # déjà dans la base
+    rank: str = "species"  # "complex" : complexe d'espèces, pas une espèce du deck
 
 
 def score(europe_observations: int, common_countries: int) -> float:
@@ -44,6 +46,7 @@ def propose(
     group_id: str,
     limit: int = 200,
     per_country: int = 30,
+    include_complexes: bool = False,
 ) -> list[Candidate]:
     """Candidats = top `limit` de la région + top `per_country` de chaque pays de la région.
 
@@ -53,23 +56,29 @@ def propose(
     region = next(r for r in base.regions if r.id == region_id)
     group = next(g for g in base.groups if g.id == group_id)
     inat = Inat(transport)
+    ranks = ("species", "complex") if include_complexes else ("species",)
     europe = inat.species_counts(
-        place_id=region.inat_place_id, taxon_ids=group.inat_taxa, per_page=limit
+        place_id=region.inat_place_id, taxon_ids=group.inat_taxa, per_page=limit, ranks=ranks
     )
     pool = sorted(europe, key=lambda i: -europe[i])[:limit]
     europe = {i: europe[i] for i in pool}
     extra: set[int] = set()
     for country in region.countries if per_country > 0 else ():
         tops = inat.species_counts(
-            place_id=country.inat_place_id, taxon_ids=group.inat_taxa, per_page=per_country
+            place_id=country.inat_place_id,
+            taxon_ids=group.inat_taxa,
+            per_page=per_country,
+            ranks=ranks,
         )
         extra.update(sorted(tops, key=lambda i: -tops[i])[:per_country])
     missing = sorted(extra - europe.keys())
     if missing:  # une requête groupée pour les totaux Europe des espèces ajoutées
-        counts = inat.species_counts(place_id=region.inat_place_id, taxon_ids=missing)
+        counts = inat.species_counts(place_id=region.inat_place_id, taxon_ids=missing, ranks=ranks)
         europe.update({i: counts.get(i, 0) for i in missing})
     top = pool + missing
-    common = {i: len(countries) for i, countries in common_countries(inat, region, top).items()}
+    common = {
+        i: len(countries) for i, countries in common_countries(inat, region, top, ranks).items()
+    }
     taxa = inat.taxa(top, "fr")
     known = {s.inat_taxon: s.id for s in base.species}
     candidates = [
@@ -81,6 +90,7 @@ def propose(
             common_countries=common[i],
             score=score(europe[i], common[i]),
             species_id=known.get(i),
+            rank=taxa[i].rank if i in taxa else "species",
         )
         for i in top
     ]
@@ -103,5 +113,6 @@ def write_proposals(candidates: list[Candidate], path: Path) -> None:
                     c.europe_observations,
                     c.common_countries,
                     c.species_id or "",
+                    c.rank,
                 ]
             )
