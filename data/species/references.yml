@@ -85,7 +85,7 @@ species:
 
   - id: sp-000140
     inat_taxon: 65450 # Epidalea calamita, sosie de Bufo bufo (sp-000117)
-    photos: [{observation: 91536228, photo: 151428996}] # vu de dessus, ligne claire du dos (Belgique) ; la photo par défaut ne la montrait pas
+    photos: [{observation: 415444884, photo: 764987301}] # vu de dessus dans l'eau, ligne jaune du dos bien visible (Avignon) ; la photo par défaut ne la montrait pas
     names: { fr: "Crapaud calamite", en: "Natterjack" }
     role: reference
 
@@ -96,7 +96,7 @@ species:
 
   - id: sp-000142
     inat_taxon: 64377 # Lissotriton helveticus, sosie de Lissotriton vulgaris (sp-000123)
-    photos: [{observation: 342296338, photo: 623309220}] # mâle adulte (pieds palmés, Angleterre) ; la photo par défaut montrait un jeune sur fond blanc
+    photos: [{observation: 106993375, photo: 179861500}] # mâle nuptial : filament de la queue et pieds arrière palmés de noir (Languedoc, dans une boîte d'observation le temps de la photo) ; la photo par défaut ne montrait aucun critère
     names: { fr: "Triton palmé", en: "Palmate newt" }
     role: reference
 
@@ -115,5 +115,6 @@ species:
   - id: sp-000145
     inat_taxon: 34435 # Hemidactylus turcicus, sosie de Tarentola mauritanica (sp-000129)
     photos: [{observation: 14539462, photo: 21655537}] # adulte sur un mur (queue annelée, Italie) ; les photos par défaut montraient une araignée dévorant un gecko et un gecko hors d'Europe
+    native_in: [it] # l'iNaturalist le marque introduit en Italie ; le MNCN ne cite que des introductions hors d'Europe
     names: { fr: "Hémidactyle verruqueux", en: "Turkish gecko" }
     role: reference

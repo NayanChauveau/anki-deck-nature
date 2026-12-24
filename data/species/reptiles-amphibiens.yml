@@ -10,8 +10,8 @@ species:
     group: reptiles-amphibiens
     status: draft # toxicité en attente de la validation de Nayan
     note:
-      fr: "Corps trapu et peau couverte de verrues, d'aspect sec ; brun à gris-brun, parfois roussâtre.\nDeux grosses glandes allongées derrière les yeux ; œil doré à cuivré, à pupille horizontale.\nPattes arrière courtes, museau arrondi."
-      en: "Stocky body with warty skin that looks dry; brown to grey-brown, sometimes reddish.\nTwo large, elongated glands behind the eyes; golden to copper eye with a horizontal pupil.\nShort hind legs, rounded snout."
+      fr: "Gros crapaud brun, parfois roussâtre, massif et court sur pattes ; sa peau couverte de verrues a l'air sèche.\nDerrière chaque œil, une grosse glande allongée en relief.\nIris doré ou cuivré, pupille en fente horizontale."
+      en: "Big brown toad, sometimes reddish, heavy and short-legged; its warty skin looks dry.\nBehind each eye, a large raised, elongated gland.\nGolden or copper iris, pupil a horizontal slit."
     habitat:
       milieus: [broadleaf-forest, hedges-edges, towns-gardens, fresh-water]
       text:
@@ -24,11 +24,11 @@ species:
       parts:
         fr: "Le liquide blanchâtre sécrété par les glandes de la peau, surtout les deux grosses glandes derrière les yeux."
         en: "The whitish fluid made by the skin glands, above all the two large glands behind the eyes."
-      targets: [dogs, cats, humans]
+      targets: [dogs, cats]
       severity: toxic
       text:
-        fr: "Ce liquide irrite les yeux et la bouche, y compris chez l'humain : se laver les mains après avoir touché un crapaud. Un chien qui mord ou lèche un crapaud bave beaucoup, secoue la tête et vomit ; plus rarement, son cœur s'emballe ou il tremble et convulse, et un cas mortel est décrit chez un chiot. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
-        en: "This fluid irritates the eyes and mouth, in people too: wash your hands after touching a toad. A dog that bites or licks a toad drools heavily, shakes its head and vomits; more rarely its heart rhythm goes wrong or it trembles and has fits, and a fatal case is on record in a puppy. If this happens, call a vet or a poison control centre at once."
+        fr: "Ce liquide irrite les yeux et la bouche, y compris chez l'humain : ne pas manipuler les crapauds et, en cas de contact, se laver les mains. Un chien qui mord ou lèche un crapaud bave beaucoup, secoue la tête et vomit ; plus rarement, son cœur s'emballe ou il tremble et convulse, et un cas mortel est décrit chez un chiot. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "This fluid irritates the eyes and mouth, in people too: do not handle toads, and wash your hands after any contact. A dog that bites or licks a toad drools heavily, shakes its head and vomits; more rarely its heart rhythm goes wrong or it trembles and has fits, and a fatal case is on record in a puppy. If this happens, call a vet or a poison control centre at once."
       sources:
         - { title: "karch : Le Crapaud commun", url: "https://www.infofauna.ch/sites/default/files/files/publications/crapaud_commun.pdf" }
         - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
@@ -40,6 +40,7 @@ species:
           en: "Common toad: warty, dry skin; two large glands behind the eyes; short hind legs.\nCommon frog: smooth, moist skin; dark patch behind the eye; long hind legs, moves in long jumps."
         sources:
           - { title: "Amphibian and Reptile Conservation : Common frog", url: "https://www.arc-trust.org/amphibians-reptiles/frogs-toads-spawn/common-frog/" }
+          - { title: "Animal Diversity Web (University of Michigan) : Rana temporaria", url: "https://animaldiversity.org/accounts/Rana_temporaria/" }
       - with: sp-000140
         criterion:
           fr: "Crapaud commun : plus grand ; brun uni ou presque, sans ligne sur le dos ; œil doré à cuivré.\nCrapaud calamite : plus petit (5 à 7 cm), aux pattes plus courtes ; dos marbré d'olive avec une fine ligne jaune au milieu (elle manque parfois) ; court comme une souris plutôt qu'il ne saute."
@@ -51,14 +52,15 @@ species:
   - id: sp-000118
     inat_taxon: 1453013 # Bufotes viridis
     photos: [{observation: 81833890, photo: 134251438}, {observation: 406259875, photo: 746374621}] # mâle qui chante, puis adulte en Serbie (taches vertes) ; la 2e photo par défaut montrait une statue de fontaine
+    native_in: [fr] # indigène dans le nord-est de la France : TAXREF 701816, statut « présent (indigène) » en métropole (https://inpn.mnhn.fr/espece/cd_nom/701816)
     names: { fr: "Crapaud vert", en: "Green toad" }
     level: 1
     region: europe
     group: reptiles-amphibiens
     status: draft # toxicité en attente de la validation de Nayan
     note:
-      fr: "Crapaud gris pâle à blanchâtre, couvert de taches vertes bien délimitées.\nPeau verruqueuse, avec de petites verrues rougeâtres surtout chez la femelle.\nŒil jaune citron à verdâtre ; le mâle chante d'un long trille aigu."
-      en: "Pale grey to whitish toad, covered in clear-cut green patches.\nWarty skin, with small reddish warts, above all on females.\nLemon-yellow to greenish eye; the male sings a long, high trill."
+      fr: "Crapaud clair, presque blanc ou gris pâle, marbré de plaques vertes aux bords nets.\nPeau couverte de verrues, parsemée de petites verrues rouges surtout chez la femelle.\nYeux jaune vif à verts ; le chant du mâle est un trille long et aigu."
+      en: "Pale toad, almost white or light grey, marbled with sharp-edged green blotches.\nSkin covered in warts, with small red ones scattered over it, especially on females.\nBright yellow to green eyes; the male's call is a long, high trill."
     habitat:
       milieus: [grassland, towns-gardens, fresh-water]
       text:
@@ -70,11 +72,11 @@ species:
       parts:
         fr: "Le liquide sécrété par les glandes de la peau, surtout les deux grosses glandes derrière les yeux."
         en: "The fluid made by the skin glands, above all the two large glands behind the eyes."
-      targets: [dogs, cats, humans]
+      targets: [dogs, cats]
       severity: toxic
       text:
-        fr: "Comme tous les crapauds, il produit un venin qui irrite les yeux et la bouche : se laver les mains après l'avoir touché. Un chien qui le mord ou le lèche bave, secoue la tête et vomit ; plus rarement apparaissent des troubles du rythme cardiaque ou des convulsions. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
-        en: "Like all toads, it makes a venom that irritates the eyes and mouth: wash your hands after touching one. A dog that bites or licks it drools, shakes its head and vomits; more rarely, heart rhythm problems or fits follow. If this happens, call a vet or a poison control centre at once."
+        fr: "Comme tous les crapauds, il produit des toxines qui irritent les yeux et la bouche, y compris chez l'humain : ne pas le manipuler et, en cas de contact, se laver les mains. Un chien qui le mord ou le lèche bave, secoue la tête et vomit ; plus rarement apparaissent des troubles du rythme cardiaque ou des convulsions. Dans ce cas, appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "Like all toads, it makes skin toxins that irritate the eyes and mouth, in people too: do not handle it, and wash your hands after any contact. A dog that bites or licks it drools, shakes its head and vomits; more rarely, heart rhythm problems or fits follow. If this happens, call a vet or a poison control centre at once."
       sources:
         - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
         - { title: "MSD Veterinary Manual : Toad Poisoning in Animals", url: "https://www.msdvetmanual.com/toxicology/toad-poisoning/overview-of-toad-poisoning" }
@@ -100,8 +102,8 @@ species:
     confusions:
       - with: sp-000141
         criterion:
-          fr: "Grenouille rousse : large tache sombre autour du tympan ; teinte très variable, souvent tachée.\nGrenouille agile : museau plus pointu ; tympan presque aussi grand que l'œil et tout contre lui ; brun-jaune à roux, couleur de feuille morte ; ventre blanc uni ; pattes arrière plus longues."
-          en: "Common frog: large dark patch around the eardrum; very variable colour, often blotched.\nAgile frog: more pointed snout; eardrum almost as big as the eye and right next to it; yellowish to reddish brown, the colour of dead leaves; plain white belly; longer hind legs."
+          fr: "Grenouille rousse : museau plus court et arrondi ; tympan nettement plus petit que l'œil et un peu en retrait ; teinte très variable, souvent très tachée ; ventre souvent marbré ; pattes arrière moins longues.\nGrenouille agile : museau plus pointu ; tympan presque aussi grand que l'œil et tout contre lui ; brun-jaune à roux, couleur de feuille morte ; ventre blanc uni ; pattes arrière plus longues.\nLes deux ont une tache sombre derrière l'œil : elle ne les départage pas."
+          en: "Common frog: shorter, rounded snout; eardrum clearly smaller than the eye and set slightly back from it; very variable colour, often heavily blotched; belly often mottled; shorter hind legs.\nAgile frog: more pointed snout; eardrum almost as big as the eye and right next to it; yellowish to reddish brown, the colour of dead leaves; plain white belly; longer hind legs.\nBoth have a dark patch behind the eye: it does not tell them apart."
         sources:
           - { title: "Naturalis Biodiversity Center (Reptiles and Amphibians of the British Isles) : Rana dalmatina", url: "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98990" }
           - { title: "Animal Diversity Web (University of Michigan) : Rana temporaria", url: "https://animaldiversity.org/accounts/Rana_temporaria/" }
@@ -115,6 +117,7 @@ species:
 
   - id: sp-000120
     inat_taxon: 1319807 # Pelophylax ridibundus
+    photos: [11208, {observation: 163271337, photo: 282380833}] # adulte au bord de l'eau, puis mâle qui chante, sacs vocaux sortis (îles Ioniennes) ; la 2e photo par défaut venait du Kazakhstan
     names: { en: "Marsh frog" }
     level: 1
     region: europe
@@ -140,8 +143,8 @@ species:
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Petite grenouille (5 cm au plus) à la peau lisse, vert vif.\nBande brun-noir de chaque côté, de la narine à l'œil puis le long des flancs.\nGrimpe dans les buissons et les arbustes ; le mâle chante très fort, gorge gonflée en un gros sac vocal."
-      en: "Small frog (5 cm at most) with smooth, bright green skin.\nDark brown stripe on each side, from the nostril through the eye and along the flanks.\nClimbs in bushes and shrubs; the male calls very loudly, its throat blown up into a large vocal sac."
+      fr: "Petite grenouille grimpeuse (5 cm au plus), vert pomme brillant, à la peau lisse.\nDe chaque côté, un trait brun foncé part de la narine, traverse l'œil et longe le flanc.\nQuand le mâle chante, sa gorge enfle en une grosse bulle."
+      en: "Small climbing frog (5 cm at most), shiny apple green, with smooth skin.\nOn each side, a dark brown line starts at the nostril, crosses the eye and runs along the flank.\nWhen the male calls, its throat swells into a big bubble."
     habitat:
       milieus: [fresh-water, wetland, hedges-edges]
       text:
@@ -158,8 +161,8 @@ species:
     group: reptiles-amphibiens
     status: draft # toxicité en attente de la validation de Nayan
     note:
-      fr: "Gros amphibien à queue (environ 20 cm), noir luisant comme laqué, à grandes taches jaunes.\nTaches dispersées, ou alignées en deux bandes sur le dos selon les régions.\nElle sort surtout la nuit, par temps humide ou pluvieux."
-      en: "Large tailed amphibian (about 20 cm), glossy black as if lacquered, with big yellow patches.\nPatches scattered, or lined up in two bands along the back depending on the region.\nIt comes out mostly at night, in damp or rainy weather."
+      fr: "Gros amphibien à queue d'environ 20 cm, d'un noir brillant éclaboussé de grandes taches jaunes.\nTaches dispersées, ou alignées en deux bandes sur le dos selon les régions.\nElle sort surtout la nuit, par temps humide ou pluvieux."
+      en: "Large tailed amphibian about 20 cm long, shiny black splashed with big yellow patches.\nPatches scattered, or lined up in two bands along the back depending on the region.\nIt comes out mostly at night, in damp or rainy weather."
     habitat:
       milieus: [broadleaf-forest, fresh-water]
       text:
@@ -171,24 +174,26 @@ species:
       parts:
         fr: "Les sécrétions des glandes de la peau, surtout sur la tête et le long du dos ; elle peut aussi en projeter."
         en: "The secretions of the skin glands, above all on the head and along the back; it can also spray them."
-      targets: [dogs, cats, humans]
+      targets: [dogs, humans]
       severity: toxic
       text:
-        fr: "Ses toxines (samandarine) irritent les muqueuses et agissent sur le système nerveux. Un chien qui la mord ou la lèche peut avoir la bouche irritée, des tremblements, des convulsions et des difficultés à respirer ; ces intoxications sont graves et parfois mortelles. Chez l'humain, éviter tout contact avec les yeux et la bouche et se laver les mains après l'avoir touchée. Chien exposé : appeler sans attendre un vétérinaire ou un centre antipoison."
-        en: "Its toxins (samandarine) irritate the mucous membranes and act on the nervous system. A dog that bites or licks one can suffer an irritated mouth, trembling, fits and difficulty breathing; these poisonings are serious and sometimes fatal. In people, keep it away from the eyes and mouth and wash your hands after touching one. If a dog is exposed, call a vet or a poison control centre at once."
+        fr: "Ses toxines (samandarine) irritent les muqueuses et agissent sur le système nerveux. Un chien qui la mord ou la lèche peut avoir la bouche irritée, des tremblements, des convulsions et des difficultés à respirer ; ces intoxications sont graves et parfois mortelles. Chez l'humain : ne pas la manipuler ; en cas de contact, se laver les mains et ne pas se toucher les yeux ni la bouche. Chien exposé : appeler sans attendre un vétérinaire ou un centre antipoison."
+        en: "Its toxins (samandarine) irritate the mucous membranes and act on the nervous system. A dog that bites or licks one can suffer an irritated mouth, trembling, fits and difficulty breathing; these poisonings are serious and sometimes fatal. In people: do not handle it; after any contact, wash your hands and do not touch your eyes or mouth. If a dog is exposed, call a vet or a poison control centre at once."
       sources:
         - { title: "Nagy et al. 2024, Toxins (MDPI) : Zootoxins and Domestic Animals: A European View", url: "https://www.mdpi.com/2072-6651/16/1/48" }
 
   - id: sp-000123
     inat_taxon: 556656 # Lissotriton vulgaris
+    photos: [{observation: 37979629, photo: 60293320}, {observation: 202283727, photo: 357232295}] # mâle nuptial sous l'eau, puis adulte au ventre taché (Angleterre) ; la 2e photo par défaut montrait une larve à branchies
+    countries: {include: [fr]} # TAXREF 444431 (présent, indigène en France), répandu dans le nord et l'est
     names: { fr: "Triton ponctué", en: "Smooth newt" }
     level: 1
     region: europe
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Petit triton brun (environ 10 cm), au ventre jaune orangé semé de petites taches noires.\nGorge tachetée de noir, chez le mâle comme chez la femelle.\nAu printemps, le mâle porte une crête ondulée continue du dos au bout de la queue."
-      en: "Small brown newt (about 10 cm) with a yellow-orange belly dotted with small black spots.\nThroat spotted with black, in both males and females.\nIn spring the male grows a wavy crest running unbroken from the back to the tail tip."
+      fr: "Petit triton brun d'une dizaine de centimètres ; dessous jaune orangé, piqueté de petits points noirs.\nDes points noirs aussi sur la gorge, chez les deux sexes.\nMâle au printemps : crête ondulée d'un seul tenant, de la nuque au bout de la queue."
+      en: "Small brown newt, about 10 cm long; yellow-orange underside peppered with small black dots.\nBlack dots on the throat too, in both sexes.\nMale in spring: a wavy crest in one piece, from the nape to the tail tip."
     habitat:
       milieus: [fresh-water, wetland, towns-gardens, hedges-edges]
       text:
@@ -221,8 +226,8 @@ species:
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Petit lézard svelte et plat (20 cm au plus), gris, brun ou verdâtre ; tête pointue, longs doigts.\nQueue fine, environ deux fois plus longue que le corps.\nSe chauffe sur les murs et les rochers et file dans la fente la plus proche au moindre danger."
-      en: "Small, slim, flat lizard (20 cm at most), grey, brown or greenish; pointed head, long toes.\nThin tail, about twice the length of the body.\nBasks on walls and rocks and darts into the nearest crack at the slightest alarm."
+      fr: "Petit lézard plat et élancé, rarement plus de 20 cm, dont la queue fine fait environ les deux tiers.\nDos brun, gris ou un peu verdâtre ; tête effilée, doigts longs.\nAu soleil sur les murs et les rochers, il disparaît dans une fente au moindre mouvement."
+      en: "Small, flat, slender lizard, rarely over 20 cm, about two thirds of it thin tail.\nBrown, grey or slightly greenish back; tapering head, long toes.\nBasking on walls and rocks, it vanishes into a crack at the slightest movement."
     habitat:
       milieus: [towns-gardens, mountain, scrub]
       text:
@@ -241,14 +246,15 @@ species:
 
   - id: sp-000125
     inat_taxon: 35453 # Zootoca vivipara
+    photos: [{observation: 219567250, photo: 388647936}, 48751935] # adulte brun typique à points clairs en lignes (Suffolk), puis femelle ; la 1re photo par défaut montrait un individu très sombre
     names: { fr: "Lézard vivipare", en: "Common lizard" }
     level: 1
     region: europe
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Petit lézard brun : 15 cm au plus, dont 5 cm pour la tête et le corps.\nDos semé de petits points clairs en lignes, souvent avec une raie sombre au milieu ; flancs plus foncés.\nVentre orangé tacheté de noir chez le mâle, pâle chez la femelle ; elle met au monde des petits tout formés."
-      en: "Small brown lizard: 15 cm at most, of which 5 cm is head and body.\nBack dotted with small pale spots in lines, often with a dark stripe down the middle; darker flanks.\nBelly orange spotted with black in males, pale in females; females give birth to fully formed young."
+      fr: "Petit lézard brun, rarement plus de 15 cm queue comprise (tête et corps : 5 cm).\nFlancs plus sombres que le dos ; sur le dos, des rangées de petits points clairs et souvent une ligne foncée au centre.\nDessous orange taché de noir chez le mâle, plus pâle chez la femelle, qui donne naissance à des petits déjà formés."
+      en: "Small brown lizard, rarely over 15 cm including the tail (head and body: 5 cm).\nFlanks darker than the back; on the back, rows of small pale dots and often a dark central line.\nUnderside orange spotted with black in males, paler in females, which give birth to fully formed young."
     habitat:
       milieus: [hedges-edges, wetland, mountain, scrub]
       text:
@@ -261,14 +267,15 @@ species:
   - id: sp-000126
     inat_taxon: 35912 # Lacerta agilis
     photos: [{observation: 164201201, photo: 284080479}, {observation: 204444991, photo: 361370692}] # mâle aux flancs verts (Marburg), puis femelle brune à ocelles (Pologne) ; les photos par défaut montraient un individu tout noir et un lézard caché dans l'herbe
+    countries: {include: [fr, gb]} # TAXREF 77600 (présent, indigène en France) ; populations indigènes du sud de l'Angleterre et du Merseyside (ARC, Sand lizard)
     names: { en: "Sand lizard" }
     level: 1
     region: europe
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Lézard trapu (20 à 25 cm), à tête courte et museau arrondi ; queue épaisse, à peine plus longue que le corps.\nDos brun avec des lignes claires et des taches sombres à centre clair (ocelles) sur les flancs.\nAu printemps, les flancs et la gorge du mâle deviennent vert vif."
-      en: "Stocky lizard (20 to 25 cm) with a short head and rounded snout; thick tail, barely longer than the body.\nBrown back with pale lines and dark spots with pale centres (eyespots) on the flanks.\nIn spring the male's flanks and throat turn bright green."
+      fr: "Lézard robuste (20 à 25 cm) : tête courte au bout arrondi, queue épaisse et assez courte.\nSur le dos brun, des lignes claires ; sur les flancs, des taches sombres à cœur clair (ocelles).\nAu printemps, le mâle se pare de vert vif sur les flancs et la gorge."
+      en: "Sturdy lizard (20 to 25 cm): short head with a rounded tip, thick and fairly short tail.\nPale lines on the brown back; dark spots with pale centres (eyespots) on the flanks.\nIn spring the male puts on bright green on its flanks and throat."
     habitat:
       milieus: [scrub, grassland, hedges-edges]
       text:
@@ -280,8 +287,8 @@ species:
     confusions:
       - with: sp-000125
         criterion:
-          fr: "Lézard des souches : plus grand et plus massif ; ocelles sur les flancs ; flancs verts chez le mâle au printemps.\nLézard vivipare : plus petit et plus fin ; points clairs en lignes sur le dos ; jamais de vert."
-          en: "Sand lizard: bigger and heavier; eyespots on the flanks; males have green flanks in spring.\nCommon lizard: smaller and slimmer; pale dots in lines along the back; never any green."
+          fr: "Lézard des souches : plus grand et plus massif ; ocelles sur les flancs ; flancs verts chez le mâle au printemps.\nLézard vivipare : plus petit et plus fin ; points clairs en lignes sur le dos ; pas de vert."
+          en: "Sand lizard: bigger and heavier; eyespots on the flanks; males have green flanks in spring.\nCommon lizard: smaller and slimmer; pale dots in lines along the back; no green."
         sources:
           - { title: "karch : Le Lézard agile", url: "https://www.infofauna.ch/sites/default/files/files/publications/lezard_agile.pdf" }
 
@@ -293,8 +300,8 @@ species:
     group: reptiles-amphibiens
     status: reviewed
     note:
-      fr: "Grand lézard (25 à 32 cm en général), le plus souvent vert vif.\nMâle vert émeraude piqueté de jaune et de noir, à la tête large ; au printemps, sa gorge devient bleu vif.\nFemelle plus variable, verte ou brune, parfois avec deux lignes claires le long du dos."
-      en: "Large lizard (usually 25 to 32 cm), most often bright green.\nMale emerald green speckled with yellow and black, with a broad head; in spring his throat turns bright blue.\nFemale more variable, green or brown, sometimes with two pale lines along the back."
+      fr: "Grand lézard, en général de 25 à 32 cm.\nMâle vert brillant moucheté de noir et de jaune, à la tête forte ; gorge bleue au printemps.\nFemelle verte, ou grise tachée de noir, parfois rayée de deux lignes claires sur le dos."
+      en: "Large lizard, usually 25 to 32 cm long.\nMale bright green flecked with black and yellow, with a heavy head; blue throat in spring.\nFemale green, or grey spotted with black, sometimes with two pale lines down the back."
     habitat:
       milieus: [scrub, hedges-edges, broadleaf-forest]
       text:
@@ -341,7 +348,8 @@ species:
 
   - id: sp-000129
     inat_taxon: 33602 # Tarentola mauritanica
-    photos: [{observation: 222283811, photo: 393731832}, {observation: 408611304, photo: 751142758}] # vue de dessus (tubercules, doigts élargis), puis sur un mur ; les photos par défaut étaient sombres ou floues
+    photos: [{observation: 222283811, photo: 393731832}, {observation: 338124297, photo: 614825328}] # vue de dessus (tubercules, doigts élargis), puis adulte net sur un mur (Ourense) ; les photos par défaut étaient sombres ou floues
+    native_in: [fr, it, hr, gr] # aire d'origine selon la Reptile Database (https://reptile-database.reptarium.cz/species?genus=Tarentola&species=mauritanica) et TAXREF 77570 (présent, indigène en France) ; introduite seulement sur certaines îles
     names: { fr: "Tarente de Maurétanie", en: "Moorish gecko" }
     level: 1
     region: europe
@@ -360,8 +368,8 @@ species:
     confusions:
       - with: sp-000145
         criterion:
-          fr: "Tarente : plus grande et trapue ; gris-brun ; rangées de gros tubercules sur le dos.\nHémidactyle verruqueux : plus petit (12 cm au plus) et plus fin ; peau rosée à beige, presque translucide ; queue annelée de clair et de sombre ; vit plus près du sol et de la végétation."
-          en: "Moorish gecko: bigger and stockier; grey-brown; rows of large bumps on the back.\nTurkish gecko: smaller (12 cm at most) and slimmer; pinkish to beige, almost see-through skin; tail ringed pale and dark; lives closer to the ground and to plant cover."
+          fr: "Tarente : plus grande et trapue ; gris-brun ; rangées de gros tubercules sur le dos.\nHémidactyle verruqueux : plus petit (12 cm au plus) et plus fin ; peau rosée à beige, presque translucide ; queue annelée de clair et de sombre."
+          en: "Moorish gecko: bigger and stockier; grey-brown; rows of large bumps on the back.\nTurkish gecko: smaller (12 cm at most) and slimmer; pinkish to beige, almost see-through skin; tail ringed pale and dark."
         sources:
           - { title: "Enciclopedia Virtual de los Vertebrados Españoles : Tarentola mauritanica", url: "https://www.vertebradosibericos.org/reptiles/tarmau.html" }
           - { title: "Enciclopedia Virtual de los Vertebrados Españoles : Hemidactylus turcicus", url: "https://www.vertebradosibericos.org/reptiles/hemtur.html" }
@@ -381,16 +389,16 @@ species:
     habitat:
       milieus: [wetland, fresh-water, hedges-edges]
       text:
-        fr: "Toujours près de l'eau, où elle chasse grenouilles et poissons : rives d'étangs, de lacs et de rivières, marais, gravières ; aussi dans les clairières, les lisières et les jardins proches. Vit à l'est du Rhin ; à l'ouest, c'est la couleuvre helvétique."
-        en: "Always near water, where it hunts frogs and fish: banks of ponds, lakes and rivers, marshes, gravel pits; also in nearby clearings, woodland edges and gardens. Lives east of the Rhine; to the west it is replaced by the barred grass snake."
+        fr: "Toujours près de l'eau, où elle chasse grenouilles et poissons : rives d'étangs, de lacs et de rivières, marais, gravières ; aussi dans les clairières, les lisières et les jardins proches. Vit à l'est du Rhin ; à l'ouest et en Italie, c'est la couleuvre helvétique."
+        en: "Always near water, where it hunts frogs and fish: banks of ponds, lakes and rivers, marshes, gravel pits; also in nearby clearings, woodland edges and gardens. Lives east of the Rhine; to the west and in Italy it is replaced by the barred grass snake."
       sources:
         - { title: "karch : La Couleuvre à collier", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_collier.pdf" }
         - { title: "Amphibian and Reptile Conservation : Grass snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/grass-snake/" }
     confusions:
       - with: sp-000131
         criterion:
-          fr: "Sur photo, la différence est mince : l'endroit est le meilleur indice. La couleuvre à collier vit à l'est du Rhin, la couleuvre helvétique à l'ouest (dont la France, le Royaume-Uni et la plus grande partie de la Suisse).\nCouleuvre à collier : flancs souvent sans barres nettes.\nCouleuvre helvétique : barres noirâtres sur les flancs ; en moyenne plus longue et plus robuste."
-          en: "On a photo the difference is slight: the place is the best clue. The grass snake lives east of the Rhine, the barred grass snake to the west (including France, the UK and most of Switzerland).\nGrass snake: flanks often with no clear bars.\nBarred grass snake: blackish bars along the flanks; on average longer and more heavily built."
+          fr: "Sur photo, la différence est mince : l'endroit est le meilleur indice. La couleuvre à collier vit à l'est du Rhin, la couleuvre helvétique à l'ouest (dont la France, le Royaume-Uni, la plus grande partie de la Suisse et l'Italie).\nCouleuvre à collier : flancs souvent sans barres nettes.\nCouleuvre helvétique : barres noirâtres sur les flancs ; en moyenne plus longue et plus robuste."
+          en: "On a photo the difference is slight: the place is the best clue. The grass snake lives east of the Rhine, the barred grass snake to the west (including France, the UK, most of Switzerland and Italy).\nGrass snake: flanks often with no clear bars.\nBarred grass snake: blackish bars along the flanks; on average longer and more heavily built."
         sources:
           - { title: "karch : La Couleuvre à collier", url: "https://www.infofauna.ch/sites/default/files/files/publications/couleuvre_collier.pdf" }
           - { title: "Amphibian and Reptile Conservation : Grass snake", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/grass-snake/" }
@@ -425,6 +433,8 @@ species:
 
   - id: sp-000132
     inat_taxon: 64346 # Natrix tessellata
+    photos: [{observation: 15182844, photo: 22706646}, 1562517] # adulte enroulé, tête et damier visibles (Rhénanie-Palatinat), puis couleuvre avalant un poisson ; la 1re photo par défaut montrait un serpent minuscule qui nage
+    native_in: [ch] # indigène au Tessin et dans le sud des Grisons, introduite seulement au bord de quelques lacs au nord des Alpes (karch, Couleuvre tessellée)
     names: { en: "Dice snake" }
     level: 1
     region: europe
@@ -521,8 +531,8 @@ species:
       targets: [humans, children, dogs, horses]
       severity: very-toxic
       text:
-        fr: "Elle ne mord que si on la dérange, la saisit ou marche dessus, et une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement qui s'étend, parfois vomissements, malaise et chute de tension ; les décès sont très rares, mais toute morsure demande un passage à l'hôpital, l'enfant étant plus exposé. Appeler les secours (112), garder le membre immobile, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
-        en: "It only bites when disturbed, picked up or trodden on, and a bite does not always inject venom. Otherwise there is sharp pain and spreading swelling, sometimes vomiting, faintness and low blood pressure; deaths are very rare, but every bite needs a hospital check, and children are at greater risk. Call the emergency services (112), keep the limb still, take off rings and bracelets; do not cut, suck or put on a tourniquet, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
+        fr: "Elle ne mord que si on la dérange, la saisit ou marche dessus, et une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement qui s'étend, parfois vomissements, malaise et chute de tension ; les décès sont très rares, mais toute morsure demande un passage à l'hôpital. Appeler les secours (112), rester allongé et calme, garder le membre immobile et bas, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas prendre d'aspirine ni d'ibuprofène, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
+        en: "It only bites when disturbed, picked up or trodden on, and a bite does not always inject venom. Otherwise there is sharp pain and spreading swelling, sometimes vomiting, faintness and low blood pressure; deaths are very rare, but every bite needs a hospital check. Call the emergency services (112), lie down and stay calm, keep the limb still and low, take off rings and bracelets; do not cut, suck or put on a tourniquet, do not take aspirin or ibuprofen, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
       sources:
         - { title: "Amphibian and Reptile Conservation : Adder", url: "https://www.arc-trust.org/amphibians-reptiles/snakes/adder/" }
         - { title: "NHS : Snake bites", url: "https://www.nhs.uk/conditions/snake-bites/" }
@@ -546,8 +556,8 @@ species:
     group: reptiles-amphibiens
     status: draft # toxicité en attente de la validation de Nayan
     note:
-      fr: "Serpent trapu (70 cm au plus), au bout du museau un peu retroussé.\nTeinte de fond grise, beige, jaunâtre ou rouge brique, avec un dessin sombre très variable sur le dos ; parfois entièrement noire en montagne.\nPupille verticale, en fente ; dessus de la tête couvert de petites écailles."
-      en: "Stocky snake (70 cm at most) with a slightly upturned snout tip.\nGround colour grey, beige, yellowish or brick red, with a very variable dark pattern along the back; sometimes all black in the mountains.\nVertical, slit-shaped pupil; top of the head covered in small scales."
+      fr: "Vipère trapue, rarement plus de 70 cm, dont le bout du museau se relève légèrement.\nFond très variable (gris, beige, jaunâtre, rouge brique) sous un dessin sombre lui aussi variable ; en montagne, souvent toute noire.\nPupille en fente verticale ; sur le dessus de la tête, en général seulement de petites écailles."
+      en: "Stocky viper, rarely over 70 cm, whose snout tip turns up slightly.\nVery variable ground colour (grey, beige, yellowish, brick red) under a dark pattern that varies too; in the mountains, often all black.\nVertical slit pupil; on top of the head, usually only small scales."
     habitat:
       milieus: [scrub, mountain, hedges-edges]
       text:
@@ -562,8 +572,8 @@ species:
       targets: [humans, children, dogs, horses]
       severity: very-toxic
       text:
-        fr: "Elle mord surtout quand on la saisit à la main ; une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement, parfois retardé de quelques heures ; si la dose de venin est forte, troubles digestifs, chute de tension ou atteinte nerveuse (paralysie du visage, troubles de la vue) ; la morsure est très rarement mortelle mais demande toujours un passage à l'hôpital, l'enfant étant plus exposé. Appeler les secours (112) ou un centre antipoison, garder le membre immobile et bas, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
-        en: "It bites mostly when grabbed by hand; a bite does not always inject venom. Otherwise there is sharp pain and swelling, sometimes delayed by a few hours; with a large dose of venom, stomach upset, low blood pressure or nerve effects (facial paralysis, vision problems); the bite is very rarely fatal but always needs a hospital check, and children are at greater risk. Call the emergency services (112) or a poison control centre, keep the limb still and low, take off rings and bracelets; do not cut, suck or put on a tourniquet, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
+        fr: "Elle mord surtout quand on la saisit à la main ; une morsure n'injecte pas toujours de venin. Sinon, douleur vive et gonflement, parfois retardé de quelques heures ; si la dose de venin est forte, troubles digestifs, chute de tension ou atteinte nerveuse (paralysie du visage, troubles de la vue) ; la morsure est très rarement mortelle mais demande toujours un passage à l'hôpital. Appeler les secours (112) ou un centre antipoison, rester allongé et calme, garder le membre immobile et bas, retirer bagues et bracelets ; ne pas inciser, ne pas sucer, ne pas poser de garrot, ne pas prendre d'aspirine ni d'ibuprofène, ne pas chercher à attraper le serpent. Chien ou cheval mordu : chez le vétérinaire sans attendre."
+        en: "It bites mostly when grabbed by hand; a bite does not always inject venom. Otherwise there is sharp pain and swelling, sometimes delayed by a few hours; with a large dose of venom, stomach upset, low blood pressure or nerve effects (facial paralysis, vision problems); the bite is very rarely fatal but always needs a hospital check. Call the emergency services (112) or a poison control centre, lie down and stay calm, keep the limb still and low, take off rings and bracelets; do not cut, suck or put on a tourniquet, do not take aspirin or ibuprofen, and do not try to catch the snake. If a dog or horse is bitten, go to the vet at once."
       sources:
         - { title: "ARS Auvergne-Rhône-Alpes : Morsure de serpents, comment se protéger ?", url: "https://www.auvergne-rhone-alpes.ars.sante.fr/morsure-de-serpents-comment-se-proteger" }
         - { title: "karch : La Vipère aspic", url: "https://www.infofauna.ch/sites/default/files/files/publications/vipere_aspic.pdf" }
@@ -601,6 +611,7 @@ species:
 
   - id: sp-000138
     inat_taxon: 39782 # Trachemys scripta
+    photos: [120834277, {observation: 349028246, photo: 636630028}] # tempes rouges visibles sur les deux photos (2e : Vienne) ; la 2e photo par défaut montrait un vieil individu sombre sans tache
     names: { fr: "Tortue de Floride", en: "Pond slider" }
     level: 1
     region: europe
@@ -621,6 +632,8 @@ species:
   - id: sp-000139
     inat_taxon: 71212 # Testudo hermanni
     photos: [{observation: 8233172, photo: 10917334}, {observation: 12327608, photo: 17744755}] # adultes (Italie, Thrace) ; la 2e photo par défaut montrait un jeune
+    countries: {include: [fr]} # TAXREF 77433 (présent, indigène en France) : Var et Corse
+    native_in: [fr] # iNaturalist marque la plupart des observations françaises « introduites » ; TAXREF 77433 la donne indigène
     names: { en: "Hermann's tortoise" }
     level: 1
     region: europe
@@ -632,7 +645,7 @@ species:
     habitat:
       milieus: [scrub, broadleaf-forest, grassland]
       text:
-        fr: "Forêts côtières et de l'intérieur, où la femelle pond dans le sol ; aussi, faute de mieux, collines sèches herbeuses, cultures et abords des villages. Le long de la Méditerranée, du sud de l'Espagne à la Grèce et à la Roumanie ; jusqu'à un quart des effectifs vivent en Italie."
-        en: "Coastal and inland woodland, where females lay their eggs in the soil; also, for want of better, dry grassy hills, farmland and the edges of villages. Along the Mediterranean, from southern Spain to Greece and Romania; up to a quarter of the population lives in Italy."
+        fr: "Forêts côtières et de l'intérieur, où la femelle pond dans le sol ; aussi, faute de mieux, collines sèches herbeuses, cultures et abords des villages. Le long de la Méditerranée, du nord-est de l'Espagne et des Baléares à la Grèce et à la Roumanie ; jusqu'à un quart des effectifs vivent en Italie."
+        en: "Coastal and inland woodland, where females lay their eggs in the soil; also, for want of better, dry grassy hills, farmland and the edges of villages. Along the Mediterranean, from north-east Spain and the Balearics to Greece and Romania; up to a quarter of the population lives in Italy."
       sources:
         - { title: "Animal Diversity Web (University of Michigan) : Testudo hermanni", url: "https://animaldiversity.org/accounts/Testudo_hermanni/" }
