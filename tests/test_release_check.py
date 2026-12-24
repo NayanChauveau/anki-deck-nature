@@ -280,7 +280,7 @@ def test_each_source_is_checked_once_and_offline_is_blocking():
     assert len(offline) == 1 and "500" in offline[0].detail
 
 
-@pytest.mark.parametrize("refused", [403, 405])
+@pytest.mark.parametrize("refused", [403, 404, 405])
 def test_head_refused_falls_back_to_get(refused):
     stub = StubTransport()
     stub.statuses[OK_URL] = refused
@@ -339,6 +339,7 @@ def test_taxref_outage_is_a_warning_and_the_species_still_counts():
 
     stub = Flaky()
     stub.statuses[OK_URL] = 404
+    stub.get_statuses[OK_URL] = 404
 
     def with_taxref(catalog):
         taxon = catalog.taxa[ROBUR]

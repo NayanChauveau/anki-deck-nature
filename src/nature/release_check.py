@@ -44,7 +44,8 @@ WARNING = frozenset(
         "source-forbidden",
     }
 )
-HEAD_REFUSED = (403, 405)
+# Certains sites gèrent mal HEAD (Naturalis : 404 à HEAD, 200 à GET) : on confirme par un GET.
+HEAD_REFUSED = (403, 404, 405)
 SOURCES_PER_LINE = 10
 
 
