@@ -51,7 +51,7 @@ def _card_issues(cards: dict[str, list[Card]], base: Base) -> list[str]:
             if i in base.retired_cards
         ]
         for card in lang_cards:
-            shown = "\n".join((card.prompt, card.answer, *card.details))
+            shown = "\n".join((card.prompt, card.answer, *card.details, *card.credits))
             issues += [
                 f"{lang}: mot interdit « {word} » dans la carte {card.id} "
                 "(définir un override `names` dans la fiche)"

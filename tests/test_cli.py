@@ -1,3 +1,4 @@
+import dataclasses
 import json
 import shutil
 import sqlite3
@@ -317,6 +318,14 @@ def test_cards_with_a_forbidden_word_are_reported_with_the_names_hint():
     base, cat = make([sp(1)], {"sp-000001": taxon(1, names={"fr": "Plante sans danger"})})
     cards = {"fr": generate(base, cat, "fr")}
     assert any("sans danger" in i for i in cli._card_issues(cards, base))
+
+
+def test_forbidden_word_in_a_card_credit_is_reported():
+    base, cat = make([sp(1)], {"sp-000001": taxon(1)})
+    cards = {"en": generate(base, cat, "en")}
+    cards["en"][0] = dataclasses.replace(cards["en"][0], credits=("(c) Jo, safe to eat",))
+    issues = cli._card_issues(cards, base)
+    assert any("safe to eat" in i and cards["en"][0].id in i for i in issues)
 
 
 def test_recountry_reapplies_the_overrides_offline(root, monkeypatch, capsys):
