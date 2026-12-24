@@ -232,7 +232,7 @@ class _Generator:
     # -- pairs -------------------------------------------------------------------------------
 
     def pairs(self) -> list[tuple[tuple[int, int, int], Card]]:
-        criteria: dict[tuple[str, str], Text] = {}
+        criteria: dict[tuple[str, str], tuple[Text, int, int]] = {}
         for sp in sorted(self.kept, key=lambda s: s.id):  # smallest retained id wins
             for conf in sp.confusions:
                 other = self.by_id.get(conf.with_)
@@ -242,18 +242,25 @@ class _Generator:
                     continue  # draft or pending deck species never appear
                 other = other.id
                 key = (min(sp.id, other), max(sp.id, other))
-                criteria.setdefault(key, conf.criterion)
+                # photo indexes (1-based) for the sides (a, b) of the key
+                mine, theirs = conf.photo, conf.other_photo
+                chosen = (mine, theirs) if sp.id == key[0] else (theirs, mine)
+                criteria.setdefault(key, (conf.criterion, *chosen))
         found = []
-        for (a, b), criterion in criteria.items():
+        for (a, b), (criterion, index_a, index_b) in criteria.items():
             deck = [self.by_id[i] for i in (a, b) if i in self.kept_ids]
             if not deck:
                 continue
             taxa = [self.taxon(a), self.taxon(b)]
             if any(t is None for t in taxa):
                 continue
-            photos = [t.photos[:1] for t in taxa if t]
-            if not all(photos):
+            if not all(t and t.photos for t in taxa):
                 continue
+            photos = [
+                [t.photos[i - 1 if i <= len(t.photos) else 0]]
+                for t, i in zip(taxa, (index_a, index_b), strict=True)
+                if t
+            ]
             carrier = min(deck, key=lambda s: (-(s.level or 0), s.id))
             card_id = f"pair::{a}--{b}"
             first, second = photos[0][0], photos[1][0]

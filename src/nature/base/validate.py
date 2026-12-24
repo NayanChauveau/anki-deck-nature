@@ -179,7 +179,33 @@ def _catalog_issues(base: Base, catalog: Catalog) -> list[Issue]:
         if _family_names_missing(base, s, taxon) and taxon.family not in asked:
             asked.add(taxon.family)
             issues.append(Issue(s.id, f"ajouter {taxon.family} à data/families.yml (fr et en)"))
+        if any(not p.ext for p in taxon.photos):
+            issues.append(Issue(s.id, "catalogue périmé, lancer make fetch"))
+        issues += _confusion_photos(base, catalog, s)
         issues += _drift(s, taxon)
+    return issues
+
+
+def _confusion_photos(base: Base, catalog: Catalog, s: Species) -> list[Issue]:
+    """A chosen pair photo must exist in the catalog of each reviewed species."""
+    by_id = base.species_by_id()
+    issues: list[Issue] = []
+    for i, confusion in enumerate(s.confusions):
+        other = by_id.get(confusion.with_)
+        for owner, field, index in (
+            (s, "photo", confusion.photo),
+            (other, "other_photo", confusion.other_photo),
+        ):
+            if owner is None or owner.role != "deck" or owner.status != "reviewed":
+                continue
+            taxon = catalog.taxa.get(owner.id)
+            if taxon is not None and len(taxon.photos) < index:
+                issues.append(
+                    Issue(
+                        f"{s.id}.confusions[{i}].{field}",
+                        f"{owner.id} n'a pas de photo {index} dans le catalogue",
+                    )
+                )
     return issues
 
 

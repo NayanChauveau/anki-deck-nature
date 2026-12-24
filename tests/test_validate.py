@@ -1,5 +1,7 @@
 from datetime import date
 
+import pytest
+
 from nature.base.models import (
     Base,
     Catalog,
@@ -431,3 +433,45 @@ def test_catalog_not_matching_the_country_overrides_is_stale():
     assert validate(_france_base(countries=exclude), gone) == []
     assert validate(_france_base(countries=include), gone) == [Issue("sp-000001", STALE)]
     assert validate(_france_base(countries=include), kept) == []
+
+
+def test_confusion_photo_index_must_be_1_or_2():
+    from pydantic import ValidationError
+
+    for field in ("photo", "other_photo"):
+        for bad in (0, 3):
+            with pytest.raises(ValidationError):
+                Confusion(with_="sp-000002", criterion=txt(), **{field: bad})
+
+
+def test_confusion_photo_must_exist_in_the_catalog_for_a_reviewed_species():
+    base = make_base(
+        species=[
+            robur(
+                status="reviewed",
+                confusions=[Confusion(with_="sp-000004", criterion=txt(), photo=2)],
+            ),
+            taxus(status="reviewed"),
+        ]
+    )
+    one = _catalog(**{"sp-000001": _taxon(2), "sp-000004": _taxon(1, 1004)})
+    assert "sp-000001.confusions[0].photo" not in paths(validate(base, one))
+    short = _catalog(**{"sp-000001": _taxon(1), "sp-000004": _taxon(1, 1004)})
+    assert "sp-000001.confusions[0].photo" in paths(validate(base, short))
+    base = make_base(
+        species=[
+            robur(
+                status="reviewed",
+                confusions=[Confusion(with_="sp-000004", criterion=txt(), other_photo=2)],
+            ),
+            taxus(status="reviewed"),
+        ]
+    )
+    assert "sp-000001.confusions[0].other_photo" in paths(validate(base, short))
+
+
+def test_empty_photo_extension_in_the_catalog_is_stale():
+    taxon = _taxon(1)
+    taxon = taxon.model_copy(update={"photos": [taxon.photos[0].model_copy(update={"ext": ""})]})
+    issues = validate(make_base(), _catalog(**{"sp-000001": taxon}))
+    assert Issue("sp-000001", STALE) in issues

@@ -443,3 +443,65 @@ def test_family_card_falls_back_to_the_catalog_names_without_editorial_entry():
     base, cat = make([sp(1)])
     base = _with_families(base, {"Rosaceae": FamilyNames(fr="Rosacées", en="rose family")})
     assert by_kind(generate(base, cat, "en"), "family")[0].answer == "Fagaceae (Beeches)"
+
+
+def _pair_photo_fixture(**conf):
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("A.", "A."), **conf)])
+    b = sp(2)
+    taxa = {
+        "sp-000001": taxon(1, photos=two_photos(1)),
+        "sp-000002": taxon(2, photos=two_photos(2)),
+    }
+    base, cat = make([a, b], taxa)
+    (card,) = by_kind(generate(base, cat, "fr"), "pair")
+    return card
+
+
+def test_pair_uses_the_first_photos_by_default():
+    card = _pair_photo_fixture()
+    assert "/10/" in card.images[0] and "/20/" in card.images[1]
+
+
+def test_pair_photo_choice_of_the_citing_and_the_other_species():
+    card = _pair_photo_fixture(photo=2, other_photo=2)
+    assert "/11/" in card.images[0] and "/21/" in card.images[1]
+    assert "Auteur1" in card.credits[0] and "Auteur2" in card.credits[1]
+    assert card.id == "pair::sp-000001--sp-000002"
+
+
+def test_pair_photo_choice_follows_the_sides_when_the_citer_has_the_larger_id():
+    a = sp(1)
+    b = sp(2, confusions=[Confusion(with_="sp-000001", criterion=txt("B.", "B."), photo=2)])
+    taxa = {
+        "sp-000001": taxon(1, photos=two_photos(1)),
+        "sp-000002": taxon(2, photos=two_photos(2)),
+    }
+    base, cat = make([a, b], taxa)
+    (card,) = by_kind(generate(base, cat, "fr"), "pair")
+    assert "/10/" in card.images[0] and "/21/" in card.images[1]
+
+
+def test_pair_photo_falls_back_to_the_first_when_the_index_does_not_exist():
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("A.", "A."), photo=2)])
+    b = sp(2)
+    base, cat = make([a, b])  # one photo each
+    (card,) = by_kind(generate(base, cat, "fr"), "pair")
+    assert "/10/" in card.images[0] and "/20/" in card.images[1]
+
+
+def test_pair_cited_both_ways_takes_the_photos_of_the_smallest_citing_id():
+    a = sp(1, confusions=[Confusion(with_="sp-000002", criterion=txt("A.", "A."), photo=2)])
+    b = sp(
+        2,
+        confusions=[
+            Confusion(with_="sp-000001", criterion=txt("B.", "B."), photo=1, other_photo=1)
+        ],
+    )
+    taxa = {
+        "sp-000001": taxon(1, photos=two_photos(1)),
+        "sp-000002": taxon(2, photos=two_photos(2)),
+    }
+    base, cat = make([b, a], taxa)
+    (card,) = by_kind(generate(base, cat, "fr"), "pair")
+    assert card.details == ("A.",)
+    assert "/11/" in card.images[0] and "/20/" in card.images[1]

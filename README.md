@@ -62,6 +62,11 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    Un entier est une photo du taxon ; `{observation, photo}` désigne la photo d'une observation
    précise (stable, contrairement au classement par votes), lue directement chez iNaturalist :
    elle doit y être attachée, sous licence admise, et l'observation doit montrer cette espèce.
+   Cartes de paires : une entrée de `confusions` accepte `photo: 1|2` (photo du catalogue montrée
+   pour l'espèce qui cite) et `other_photo: 1|2` (pour l'autre espèce), 1 par défaut. Si l'indice
+   n'existe pas, la carte retombe sur la photo 1 ; `make validate` le signale pour une espèce
+   relue. Quand deux fiches se citent, la fiche d'id le plus petit décide du critère et des photos.
+   L'id de la carte ne change pas.
    Pays : `native_in: [fr, be]` (facultatif) force l'espèce à ne jamais être marquée
    introduite dans ces pays, quoi que disent les drapeaux d'iNaturalist (décision éditoriale ;
    les codes doivent exister dans la région de la fiche).

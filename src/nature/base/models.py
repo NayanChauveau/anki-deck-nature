@@ -65,6 +65,9 @@ class Confusion(Strict):
 
     with_: str = Field(alias="with")
     criterion: Text
+    # Which catalog photo (1 or 2) the pair card shows for the citing species / the other one.
+    photo: int = Field(default=1, ge=1, le=2)
+    other_photo: int = Field(default=1, ge=1, le=2)
 
 
 class ObservationPhoto(Strict):

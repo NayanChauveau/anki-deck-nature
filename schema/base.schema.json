@@ -169,6 +169,20 @@
         },
         "criterion": {
           "$ref": "#/$defs/Text"
+        },
+        "photo": {
+          "default": 1,
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Photo",
+          "type": "integer"
+        },
+        "other_photo": {
+          "default": 1,
+          "maximum": 2,
+          "minimum": 1,
+          "title": "Other Photo",
+          "type": "integer"
         }
       },
       "required": [
