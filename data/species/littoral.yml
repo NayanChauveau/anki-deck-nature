@@ -334,7 +334,7 @@ species:
     level: 1
     region: europe
     group: littoral
-    status: draft
+    status: reviewed
     note:
       fr: "Oursin rond et un peu aplati, d'environ 8 cm piquants compris.\nPiquants lisses et épais d'environ 3 cm, violets, bruns ou vert olive.\nSe couvre souvent de coquilles, de cailloux ou de bouts d'algues ; vit dans des creux qu'il use dans la roche."
       en: "Round, slightly flattened urchin about 8 cm across including the spines.\nSmooth, thick spines about 3 cm long, purple, brown or olive green.\nOften covers itself with shells, pebbles or bits of seaweed; lives in hollows it wears into the rock."
@@ -453,7 +453,7 @@ species:
     level: 1
     region: europe
     group: littoral
-    status: draft
+    status: reviewed
     note:
       fr: "Grande méduse de 10 à 30 cm, à l'ombrelle beige clair marquée de seize bandes brunes en V qui rayonnent comme une boussole.\nBord découpé en 32 petits lobes brun foncé, d'où pendent 24 longs tentacules fins et transparents.\nSous l'ombrelle, quatre bras épais et très festonnés."
       en: "Large jellyfish 10–30 cm across, with a pale beige bell marked with sixteen brown V-shaped bands radiating like a compass.\nEdge divided into 32 small dark brown lobes, from which hang 24 long, thin, transparent tentacles.\nUnder the bell, four thick, frilly arms."
@@ -485,7 +485,7 @@ species:
     level: 1
     region: europe
     group: littoral
-    status: draft
+    status: reviewed
     note:
       fr: "Très grande méduse, de 50 cm à parfois 2 m, à l'ombrelle épaisse, jaune pâle, orange brun ou rouge brique, plus foncée chez les vieux individus.\nSous l'ombrelle, huit touffes de centaines de tentacules fins, comme une chevelure, qui peuvent mesurer plusieurs mètres.\nBord de l'ombrelle découpé en huit lobes doubles."
       en: "Very large jellyfish, 50 cm to sometimes 2 m across, with a thick bell, pale yellow, orange-brown or brick red, darker in old ones.\nUnder the bell, eight clumps of hundreds of fine tentacles, like a mane of hair, which can be several metres long.\nEdge of the bell divided into eight double lobes."
@@ -517,7 +517,7 @@ species:
     level: 1
     region: europe
     group: littoral
-    status: draft
+    status: reviewed
     note:
       fr: "Méduse en cloche de 10 à 17 cm, rose, mauve ou rougeâtre, couverte de petites verrues mauves.\nQuatre longs bras festonnés sous l'ombrelle et huit longs tentacules fins.\nSouvent nombreuse l'été sur les côtes de Méditerranée."
       en: "Bell-shaped jellyfish 10–17 cm across, pink, mauve or reddish, covered in small mauve warts.\nFour long, frilly arms under the bell and eight long, thin tentacles.\nOften abundant in summer along Mediterranean coasts."
@@ -550,7 +550,7 @@ species:
     level: 1
     region: europe
     group: littoral
-    status: draft
+    status: reviewed
     note:
       fr: "Flotteur gonflé de gaz, comme un sac plastique ou un ballon, de 10 à 20 cm, translucide à reflets bleus, mauves et roses, qui flotte couché à la surface.\nUne crête sur le flotteur lui sert de voile.\nSous le flotteur, de longs tentacules bleus, rétractables, qui peuvent mesurer plusieurs dizaines de mètres."
       en: "Gas-filled float, like a plastic bag or a balloon, 10–20 cm long, translucent with blue, mauve and pink tints, lying flat on the surface.\nA crest on top of the float acts as a sail.\nUnder the float, long blue retractable tentacles that can be tens of metres long."

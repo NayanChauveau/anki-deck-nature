@@ -23,6 +23,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.9.0 | + insectes (26 espèces + 8 sosies), 5 toxicités validées par toi — release bloquée (OFB disparu), publiés avec la v0.11.0 | 919 |
 | v0.10.0 | + poissons d'eau douce (20 espèces + 3 sosies) — release bloquée (MycoDB refuse la CI), publiés avec la v0.11.0 | 1005 |
 | v0.11.0 | + fougères et mousses (20 espèces + 1 sosie), 3 toxicités validées par toi — **publiée par la CI** avec insectes et poissons | 1096 |
+| v0.12.0 | + vie du littoral (26 espèces + 6 sosies, 11 paires), 5 toxicités validées par toi (méduses, oursin) | 1216 |
 
 (Le tableau est complété au fil de la nuit.)
 
