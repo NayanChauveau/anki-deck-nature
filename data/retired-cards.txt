@@ -9,3 +9,7 @@ family::sp-000189
 recognize::sp-000189
 habitat::sp-000189
 pair::sp-000189--sp-000209
+identify::sp-000283
+family::sp-000283
+recognize::sp-000283
+habitat::sp-000283
