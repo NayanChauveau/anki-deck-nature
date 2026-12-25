@@ -28,7 +28,7 @@ species:
         - { title: "Canal & River Trust : Perch", url: "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/perch" }
     confusions:
       - with: sp-000248
-        other_photo: 2
+        photo: 2
         criterion:
           fr: "Perche : nageoires du ventre et anale orange à rouges ; une seule grosse tache noire à l'arrière de la première dorsale ; corps haut aux bandes sombres très nettes.\nSandre : nageoires du ventre et anale blanchâtres ; première dorsale semée de rangées de petits points noirs ; corps long et fin ; longues dents en crocs à l'avant des mâchoires."
           en: "Perch: belly and anal fins orange to red; a single large black blotch at the rear of the first dorsal fin; deep body with very sharp dark bars.\nZander: belly and anal fins whitish; first dorsal fin dotted with rows of small black spots; long, slim body; long fang-like teeth at the front of the jaws."
@@ -39,8 +39,8 @@ species:
       - with: sp-000267
         photo: 2
         criterion:
-          fr: "Perche : deux nageoires dorsales bien séparées, la première avec une tache noire à l'arrière ; flancs barrés de bandes sombres ; nageoires du ventre orange à rouges.\nGrémille : une seule dorsale d'un seul tenant, épineuse devant et molle derrière ; corps brun-jaune moucheté de petites taches, sans bandes ; tête courte aux gros yeux."
-          en: "Perch: two clearly separate dorsal fins, the first with a black blotch at the rear; flanks crossed by dark bars; belly fins orange to red.\nRuffe: a single, continuous dorsal fin, spiny in front and soft behind; yellowish-brown body speckled with small spots, no bars; short head with large eyes."
+          fr: "Perche : flancs barrés de larges bandes sombres ; nageoires du ventre orange à rouges ; deux nageoires dorsales séparées, la première avec une tache noire à l'arrière.\nGrémille : corps brun-jaune moucheté de petites taches, sans bandes ; tête courte aux gros yeux ; une seule dorsale d'un seul tenant, épineuse devant et molle derrière."
+          en: "Perch: flanks crossed by broad dark bars; belly fins orange to red; two separate dorsal fins, the first with a black blotch at the rear.\nRuffe: yellowish-brown body speckled with small spots, no bars; short head with large eyes; a single, continuous dorsal fin, spiny in front and soft behind."
         sources:
           - { title: "Canal & River Trust : Ruffe", url: "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/ruffe" }
           - { title: "FishBase : Gymnocephalus cernua, Ruffe", url: "https://www.fishbase.se/summary/Gymnocephalus-cernua.html" }
@@ -48,7 +48,8 @@ species:
 
   - id: sp-000248
     inat_taxon: 48156 # Sander lucioperca
-    photos: [{observation: 183517357, photo: 320182172}, {observation: 376144814, photo: 687714419}] # deux jeunes dans l'eau peu profonde au bord d'un quai (Prague), puis un adulte sous l'eau avec ses deux dorsales (Zoetermeer) ; presque toutes les autres photos libres montrent des poissons pêchés
+    introduced_in: [nl] # introduit aux Pays-Bas : FishBase (https://www.fishbase.se/country/360) ; DORIS : indigène seulement à l'est de l'Elbe
+    photos: [{observation: 376144814, photo: 687714419}, {observation: 183517357, photo: 320182172}] # un adulte sous l'eau avec ses deux dorsales et la première tachetée (Zoetermeer), puis deux jeunes dans l'eau peu profonde au bord d'un quai (Prague) ; presque toutes les autres photos libres montrent des poissons pêchés
     names: { fr: "Sandre", en: "Zander" }
     level: 1
     region: europe
@@ -72,7 +73,6 @@ species:
 
   - id: sp-000249
     inat_taxon: 55387 # Esox lucius
-    native_in: [it] # iNaturalist le marque introduit en Italie ; indigène dans le nord (bassin du Pô) selon FishBase (https://www.fishbase.se/country/258)
     photos: [{observation: 394363763, photo: 722969781}, {observation: 86468799, photo: 142449749}] # en entier dans les herbiers, dorsale reculée (Ardennes), puis la tête et le museau en bec de canard (Silkeborg) ; la photo de Borek est écartée pour sa signature
     names: { fr: "Brochet", en: "Northern pike" }
     level: 1
@@ -85,10 +85,11 @@ species:
     habitat:
       milieus: [fresh-water, wetland]
       text:
-        fr: "Lacs clairs riches en plantes, étangs, bras morts et rivières calmes ; il attend à l'affût dans la végétation et fond sur les poissons, les grenouilles ou les jeunes oiseaux d'eau. Il entre aussi en eau saumâtre dans la Baltique. Naturellement absent de la péninsule Ibérique, où il a été introduit."
-        en: "Clear lakes rich in plants, ponds, backwaters and quiet rivers; it lies in wait among the weeds and strikes at fish, frogs or young waterbirds. It also enters brackish water in the Baltic. Naturally absent from the Iberian Peninsula, where it has been introduced."
+        fr: "Lacs clairs riches en plantes, étangs, bras morts et rivières calmes ; il attend à l'affût dans la végétation et fond sur les poissons, les grenouilles ou les jeunes oiseaux d'eau. Il entre aussi en eau saumâtre dans la Baltique. Naturellement absent de la péninsule Ibérique, où il a été introduit ; en Italie, le brochet indigène est une espèce sœur, le brochet italien."
+        en: "Clear lakes rich in plants, ponds, backwaters and quiet rivers; it lies in wait among the weeds and strikes at fish, frogs or young waterbirds. It also enters brackish water in the Baltic. Naturally absent from the Iberian Peninsula, where it has been introduced; in Italy, the native pike is a sister species, the Italian pike."
       sources:
         - { title: "FishBase : Esox lucius, Northern pike", url: "https://www.fishbase.se/summary/Esox-lucius.html" }
+        - { title: "FishBase : Esox cisalpinus, brochet italien", url: "https://www.fishbase.se/summary/Esox-cisalpinus.html" }
         - { title: "DORIS (FFESSM) : Brochet", url: "https://doris.ffessm.fr/Especes/Esox-lucius-Brochet-366" }
         - { title: "Canal & River Trust : Pike", url: "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/pike" }
 
@@ -96,7 +97,7 @@ species:
 
   - id: sp-000250
     inat_taxon: 53911 # Cyprinus carpio
-    native_in: [at, cz, hu, sk, ua] # carpe sauvage indigène dans le bassin du Danube et de la mer Noire : FishBase la donne indigène dans ces pays (https://www.fishbase.se/country/1450), introduite partout ailleurs
+    native_in: [at, cz, hu, sk, ua, ro] # carpe sauvage indigène dans les fleuves de la mer Noire (FishBase, https://www.fishbase.se/summary/Cyprinus-carpio.html) : indigène dans ces pays selon la liste FishBase (https://www.fishbase.se/country/1450), et en Roumanie (delta du Danube), que cette liste donne introduite à tort au regard de son propre texte
     photos: [{observation: 376683813, photo: 688748425}, {observation: 282692149, photo: 507892063}] # de profil sous l'eau, couverte de grandes écailles (Sarthe), puis la tête vue d'en haut dans un étang (Hildesheim)
     names: { fr: "Carpe commune", en: "Common carp" }
     level: 1
@@ -118,6 +119,7 @@ species:
 
   - id: sp-000251
     inat_taxon: 69989 # Rutilus rutilus
+    introduced_in: [ie] # introduit en Irlande : FishBase (https://www.fishbase.se/country/272)
     photos: [{observation: 298197294, photo: 537104075}, {observation: 386816100, photo: 708092124}] # de profil sous l'eau, œil rouge et dorsale au-dessus des ventrales (Wissey, Norfolk), puis un petit banc (Little Ouse)
     names: { fr: "Gardon", en: "Roach" }
     level: 1
@@ -169,7 +171,7 @@ species:
 
   - id: sp-000253
     inat_taxon: 92984 # Abramis brama
-    photos: [{observation: 60942119, photo: 97476309}, {observation: 44877160, photo: 71143594}] # de profil sous l'eau avec sa longue anale (lac des Ilettes, Haute-Savoie), puis le corps très haut dans l'eau peu profonde (Ortenau) ; la plupart des photos libres montrent des poissons morts ou pêchés
+    photos: [{observation: 361180283, photo: 659131240}, {observation: 60942119, photo: 97476309}] # adulte au corps haut et bossu à la surface (Gliwice), puis de profil sous l'eau avec sa longue anale (lac des Ilettes, Haute-Savoie) ; la plupart des photos libres montrent des poissons morts ou pêchés
     names: { fr: "Brème commune", en: "Common bream" }
     level: 1
     region: europe
@@ -190,7 +192,7 @@ species:
 
   - id: sp-000254
     inat_taxon: 93611 # Alburnus alburnus
-    photos: [{observation: 294864445, photo: 530776700}, {observation: 184120320, photo: 321340049}] # de profil sous l'eau, bouche relevée (delta de la Volga), puis dans une rivière (Oujhorod)
+    photos: [{observation: 15445825, photo: 23168657}, {observation: 386723518, photo: 708086781}] # de profil sous l'eau, bouche relevée et gros œil (Hérault), puis de profil en pleine eau avec sa longue anale (Little Ouse) ; la photo d'Astrakhan, prise dans un bac, est écartée
     names: { fr: "Ablette", en: "Bleak" }
     level: 1
     region: europe
@@ -198,7 +200,7 @@ species:
     status: reviewed
     note:
       fr: "Petit poisson fin et très argenté (souvent 12 à 15 cm), aux écailles brillantes.\nBouche tournée vers le haut, la mâchoire inférieure dépassant ; gros yeux pour une petite tête.\nNageoire anale longue ; queue fourchue ; vit en bancs juste sous la surface."
-      en: "Small, slim, very silvery fish (often 12 to 15 cm) with shiny scales.\nUpturned mouth with a protruding lower jaw; large eyes for a small head.\nLong anal fin; forked tail; lives in shoals just below the surface."
+      en: "Small, slim, very silvery fish (often 12 to 15 cm) with shiny scales.\nMouth turned upwards, the lower jaw jutting out; large eyes for a small head.\nLong anal fin; forked tail; lives in shoals just below the surface."
     habitat:
       milieus: [fresh-water]
       text:
@@ -232,8 +234,8 @@ species:
     confusions:
       - with: sp-000269
         criterion:
-          fr: "Chevesne : bord de la nageoire anale bombé vers l'extérieur, orange à rouge ; écailles bordées de noir en filet ; grosse tête et bouche très large.\nVandoise : bord de l'anale creusé vers l'intérieur, nageoires ternes ; corps plus fin et plus petit (rarement plus de 30 cm) ; petite tête et petite bouche."
-          en: "Chub: anal fin with an outward-curving (convex) edge, orange to red; black-edged scales forming a net; big head and very wide mouth.\nDace: anal fin with an inward-curving (concave) edge, dull fins; slimmer, smaller body (rarely over 30 cm); small head and small mouth."
+          fr: "Chevesne : nageoires anale et ventrales orange à rouges, l'anale au bord bombé ; écailles bordées de noir en filet ; grosse tête et bouche très large.\nVandoise : nageoires ternes, l'anale au bord creusé ; corps plus fin et plus petit (rarement plus de 30 cm) ; petite tête et petite bouche."
+          en: "Chub: anal and pelvic fins orange to red, the anal fin with an outward-curving edge; black-edged scales forming a net; big head and very wide mouth.\nDace: dull fins, the anal fin with an inward-curving edge; slimmer, smaller body (rarely over 30 cm); small head and small mouth."
         sources:
           - { title: "FishBase : Squalius cephalus, Chub", url: "https://www.fishbase.se/summary/Squalius-cephalus.html" }
           - { title: "FishBase : Leuciscus leuciscus, Common dace", url: "https://www.fishbase.se/summary/Leuciscus-leuciscus.html" }
@@ -242,6 +244,7 @@ species:
 
   - id: sp-000256
     inat_taxon: 114177 # Tinca tinca
+    introduced_in: [it] # introduite en Italie : FishBase (https://www.fishbase.se/country/269) ; FishBase la donne indigène en Espagne, donc pas de correction pour es
     photos: [{observation: 394201934, photo: 722647116}, {observation: 292686076, photo: 526728465}] # sous une roche, œil rouge-orange (Brabant wallon), puis en pleine eau avec ses nageoires arrondies (Brabant-Septentrional)
     names: { fr: "Tanche", en: "Tench" }
     level: 1
@@ -254,8 +257,8 @@ species:
     habitat:
       milieus: [fresh-water, wetland]
       text:
-        fr: "Étangs, lacs et bras morts chauds et peu profonds, encombrés de plantes, à fond vaseux ; elle supporte une eau pauvre en oxygène et passe souvent l'hiver enfouie dans la vase. Indigène dans presque toute l'Europe ; introduite en Irlande, en Italie et dans la péninsule Ibérique."
-        en: "Warm, shallow, weedy ponds, lakes and backwaters with a muddy bottom; it copes with water low in oxygen and often spends the winter buried in the mud. Native to most of Europe; introduced in Ireland, Italy and the Iberian Peninsula."
+        fr: "Étangs, lacs et bras morts chauds et peu profonds, encombrés de plantes, à fond vaseux ; elle supporte une eau pauvre en oxygène et passe souvent l'hiver enfouie dans la vase. Indigène dans presque toute l'Europe ; introduite en Irlande et en Italie."
+        en: "Warm, shallow, weedy ponds, lakes and backwaters with a muddy bottom; it copes with water low in oxygen and often spends the winter buried in the mud. Native to most of Europe; introduced in Ireland and Italy."
       sources:
         - { title: "FishBase : Tinca tinca, Tench", url: "https://www.fishbase.se/summary/Tinca-tinca.html" }
         - { title: "DORIS (FFESSM) : Tanche", url: "https://doris.ffessm.fr/Especes/Tinca-tinca-Tanche-249" }
@@ -305,8 +308,8 @@ species:
     habitat:
       milieus: [fresh-water]
       text:
-        fr: "Rivières claires, assez chaudes et rapides à fond de graviers et de galets, au point qu'on parle de « zone à barbeau » ; le jour, les groupes se cachent sous les arbres penchés ou les ponts, et chassent à l'aube et au crépuscule. Indigène des Pyrénées au Dniepr et dans l'est de l'Angleterre ; introduit ailleurs en Angleterre et en Italie."
-        en: "Clear, fairly warm, fast rivers with a gravel and pebble bottom, so typical that anglers call it the \"barbel zone\"; by day, groups hide under overhanging trees or bridges and feed at dawn and dusk. Native from the Pyrenees to the Dnieper and in eastern England; introduced elsewhere in England and in Italy."
+        fr: "Rivières claires et rapides à fond de graviers et de galets, si typiques qu'on appelle ce tronçon de rivière la « zone à barbeau » ; le jour, les groupes se cachent sous les arbres penchés ou les ponts, et se nourrissent à l'aube et au crépuscule. Indigène des Pyrénées au Dniepr et dans l'est de l'Angleterre ; introduit ailleurs en Angleterre et en Italie."
+        en: "Clear, fast rivers with a gravel and pebble bottom, so typical that this stretch of river is called the \"barbel zone\"; by day, groups hide under overhanging trees or bridges and feed at dawn and dusk. Native from the Pyrenees to the Dnieper and in eastern England; introduced elsewhere in England and in Italy."
       sources:
         - { title: "FishBase : Barbus barbus, Barbel", url: "https://www.fishbase.se/summary/Barbus-barbus.html" }
         - { title: "DORIS (FFESSM) : Barbeau commun", url: "https://doris.ffessm.fr/Especes/Barbeau-commun3" }
@@ -361,7 +364,6 @@ species:
 
   - id: sp-000261
     inat_taxon: 47518 # Salmo trutta
-    native_in: [it] # iNaturalist la marque introduite en Italie ; indigène selon FishBase (https://www.fishbase.se/country/238)
     photos: [{observation: 375920484, photo: 687277706}, {observation: 247957569, photo: 442954987}] # dans l'eau claire, points noirs et rouges (Teruel), puis de profil sous l'eau, queue sans taches (Norfolk)
     names: { fr: "Truite commune", en: "Brown trout" }
     level: 1
@@ -438,6 +440,7 @@ species:
 
   - id: sp-000264
     inat_taxon: 112581 # Silurus glanis
+    introduced_in: [be] # introduit en Belgique : DORIS (https://doris.ffessm.fr/Especes/Silurus-glanis-Silure-glane-364)
     photos: [{observation: 305248160, photo: 550351060}, {observation: 394372080, photo: 722985616}] # sous l'eau près d'un tronc, barbillons déployés (Brabant-Septentrional), puis la tête marbrée dans les herbes (Ardennes)
     names: { fr: "Silure glane", en: "Wels catfish" }
     level: 1
@@ -450,8 +453,8 @@ species:
     habitat:
       milieus: [fresh-water]
       text:
-        fr: "Grandes et moyennes rivières de plaine, bras morts, lacs riches en plantes et retenues profondes ; chasseur de nuit près du fond, il mange poissons et autres animaux aquatiques. Indigène de l'Elbe et du Danube jusqu'à la Caspienne ; introduit en France, en Espagne, en Italie, aux Pays-Bas et au Royaume-Uni, où il grandit vite."
-        en: "Large and medium lowland rivers, backwaters, weedy lakes and deep reservoirs; a night hunter near the bottom that eats fish and other water animals. Native from the Elbe and the Danube to the Caspian; introduced in France, Spain, Italy, the Netherlands and the UK, where it grows fast."
+        fr: "Grandes et moyennes rivières de plaine, bras morts, lacs riches en plantes et retenues profondes ; chasseur de nuit près du fond, il mange poissons et autres animaux aquatiques. Indigène de l'Elbe et du Danube jusqu'à la Caspienne ; introduit en France, en Belgique, en Espagne, en Italie, aux Pays-Bas et au Royaume-Uni, où il grandit vite."
+        en: "Large and medium lowland rivers, backwaters, weedy lakes and deep reservoirs; a night hunter near the bottom that eats fish and other water animals. Native from the Elbe and the Danube to the Caspian; introduced in France, Belgium, Spain, Italy, the Netherlands and the UK, where it grows fast."
       sources:
         - { title: "FishBase : Silurus glanis, Wels catfish", url: "https://www.fishbase.se/summary/Silurus-glanis.html" }
         - { title: "DORIS (FFESSM) : Silure glane", url: "https://doris.ffessm.fr/Especes/Silurus-glanis-Silure-glane-364" }
@@ -478,7 +481,6 @@ species:
       sources:
         - { title: "FishBase : Lepomis gibbosus, Pumpkinseed", url: "https://www.fishbase.se/summary/Lepomis-gibbosus.html" }
         - { title: "DORIS (FFESSM) : Perche soleil", url: "https://doris.ffessm.fr/Especes/Lepomis-gibbosus-Perche-soleil-287" }
-        - { title: "Wikipedia (en) : Pumpkinseed", url: "https://en.wikipedia.org/wiki/Pumpkinseed" }
         - { title: "FishBase : pays où vit Lepomis gibbosus (introduite)", url: "https://www.fishbase.se/country/3372" }
 
   # --- Épinoche ---------------------------------------------------------------------------------
