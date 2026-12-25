@@ -24,7 +24,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.10.0 | + poissons d'eau douce (20 espèces + 3 sosies) — release bloquée (MycoDB refuse la CI), publiés avec la v0.11.0 | 1005 |
 | v0.11.0 | + fougères et mousses (20 espèces + 1 sosie), 3 toxicités validées par toi — **publiée par la CI** avec insectes et poissons | 1096 |
 | v0.12.0 | + vie du littoral (26 espèces + 6 sosies, 11 paires), 5 toxicités validées par toi (méduses, oursin) — **publiée par la CI** | 1216 |
-| v0.13.0 | + poissons de mer (26 espèces + 5 sosies, 13 paires), 5 toxicités validées par toi (vives, pastenague, rascasses) — **fin des 12 catégories du Niveau 1** | 1338 |
+| v0.13.0 | + poissons de mer (26 espèces + 5 sosies, 13 paires), 5 toxicités validées par toi (vives, pastenague, rascasses) — **publiée par la CI**, fin des 12 catégories du Niveau 1 | 1338 |
 
 (Le tableau est complété au fil de la nuit.)
 
@@ -33,24 +33,11 @@ sources), contrôle de release réel sans problème bloquant.
 
 ## Ce qui t'attend
 
-1. **Valider les toxicités** (seul toi peux le faire). Dans un terminal :
-   ```bash
-   cd ~/Documents/projets-perso/anki-deck-nature
-   make review
-   open build/review/toxicity.html
-   ```
-   La page donne, pour chaque espèce, la commande exacte avec son empreinte
-   (`uv run nature approve-toxicity sp-XXXXXX --hash <12 caractères> --by Nayan`).
-   Après validation, passe la fiche en `status: reviewed`, puis `make check` et `make build`.
-   Les rapports de contenu (`.superpowers/content/*-report.md`) listent, pour chaque espèce, ce
-   qu'il faut vérifier (gravité choisie, sources plus faibles).
-2. **Publier sur engrami.app** : créer le deck `nature` dans ton compte, copier le jeton
-   (`enk_…`, affiché une seule fois), puis soit créer le dépôt GitHub et y mettre le secret
-   `ENGRAMI_TOKEN` (la CI publie sur un tag `v*`), soit publier en local :
-   ```bash
-   export ENGRAMI_TOKEN=enk_...
-   ENGRAMI_VERSION="$(date -u +%Y-%m-%dT%H:%M:%SZ)+$(git rev-parse --short HEAD)" make build
-   uv run engrami publish dist/engrami --hub https://engrami.app
-   ```
-3. **Relire le journal des décisions** : [decisions.md](decisions.md).
-4. **Fusionner `niveau-1` dans `main`** quand le contenu te convient.
+1. **Mettre à jour Anki** : Outils › Engrami › Vérifier, puis Appliquer (v0.13.0, 1338 cartes).
+2. **Tester le deck en vrai** quelques jours et noter ce qui gêne (cartes, photos, paires).
+3. **Fusionner `niveau-1` dans `main`** quand le contenu te convient.
+4. **Relire le journal des décisions** si tu veux : [decisions.md](decisions.md).
+
+Petits restes, sans urgence : remettre les sources de l'OFB quand le site reviendra ; photo de la
+paire carotte sauvage (montrer tige et bractées) ; taxonomie du lapin ; ménage des branches de
+travail. Outils pour le Niveau 2 : exclure un taxon dans `propose`, limiter le débit par site.
