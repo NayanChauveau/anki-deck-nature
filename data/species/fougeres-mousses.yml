@@ -13,7 +13,7 @@ species:
     level: 1
     region: europe
     group: fougeres-mousses
-    status: draft
+    status: reviewed
     note:
       fr: "Grandes frondes de 0,3 à 2 m, chacune sur sa longue tige, qui sortent du sol une à une d'un rhizome rampant et forment de vastes peuplements.\nLimbe triangulaire, découpé deux à trois fois, souvent tenu presque à l'horizontale.\nSous les lobes, le bord s'enroule et cache les spores."
       en: "Large fronds 0.3–2 m tall, each on its own long stalk, rising one by one from a creeping rhizome and forming extensive stands.\nTriangular blade, divided two or three times, often held almost horizontal.\nUnder the lobes, the edge curls over and hides the spores."
@@ -54,7 +54,7 @@ species:
     level: 1
     region: europe
     group: fougeres-mousses
-    status: draft
+    status: reviewed
     note:
       fr: "Frondes de 30 à 120 cm disposées en couronne, comme un volant de badminton, autour d'une souche courte.\nLimbe découpé une fois en 20 à 35 paires de segments, eux-mêmes profondément lobés, à lobes arrondis au bout.\nPétiole court, couvert d'écailles brun clair ; sous la fronde, amas de spores ronds, couverts d'une membrane en forme de rein."
       en: "Fronds 30–120 cm long set in a ring, like a shuttlecock, around a short rootstock.\nBlade divided once into 20–35 pairs of segments, themselves deeply lobed, with lobes rounded at the tip.\nShort stalk covered in pale brown scales; under the frond, round spore clusters covered by a kidney-shaped flap."
@@ -302,7 +302,7 @@ species:
     level: 1
     region: europe
     group: fougeres-mousses
-    status: draft
+    status: reviewed
     note:
       fr: "Au printemps, des tiges fertiles brun clair, sans feuilles vertes, de 5 à 20 cm, terminées par un épi de spores ; elles fanent vite.\nEnsuite, des tiges stériles vertes, à verticilles réguliers de rameaux fins et anguleux, qui leur donnent l'allure d'un petit sapin.\nTiges creuses et articulées, avec à chaque nœud une gaine dentée."
       en: "In spring, pale brown fertile stems 5–20 cm tall, with no green leaves, topped by a spore cone; they soon wither.\nThen green sterile stems with regular whorls of thin, angled branches that make them look like a little fir tree.\nHollow, jointed stems with a toothed sheath at each node."
