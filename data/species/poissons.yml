@@ -244,7 +244,6 @@ species:
 
   - id: sp-000256
     inat_taxon: 114177 # Tinca tinca
-    introduced_in: [it] # introduite en Italie : FishBase (https://www.fishbase.se/country/269) ; FishBase la donne indigène en Espagne, donc pas de correction pour es
     photos: [{observation: 394201934, photo: 722647116}, {observation: 292686076, photo: 526728465}] # sous une roche, œil rouge-orange (Brabant wallon), puis en pleine eau avec ses nageoires arrondies (Brabant-Septentrional)
     names: { fr: "Tanche", en: "Tench" }
     level: 1
@@ -257,8 +256,8 @@ species:
     habitat:
       milieus: [fresh-water, wetland]
       text:
-        fr: "Étangs, lacs et bras morts chauds et peu profonds, encombrés de plantes, à fond vaseux ; elle supporte une eau pauvre en oxygène et passe souvent l'hiver enfouie dans la vase. Indigène dans presque toute l'Europe ; introduite en Irlande et en Italie."
-        en: "Warm, shallow, weedy ponds, lakes and backwaters with a muddy bottom; it copes with water low in oxygen and often spends the winter buried in the mud. Native to most of Europe; introduced in Ireland and Italy."
+        fr: "Étangs, lacs et bras morts chauds et peu profonds, encombrés de plantes, à fond vaseux ; elle supporte une eau pauvre en oxygène et passe souvent l'hiver enfouie dans la vase. Indigène dans presque toute l'Europe ; introduite en Irlande."
+        en: "Warm, shallow, weedy ponds, lakes and backwaters with a muddy bottom; it copes with water low in oxygen and often spends the winter buried in the mud. Native to most of Europe; introduced in Ireland."
       sources:
         - { title: "FishBase : Tinca tinca, Tench", url: "https://www.fishbase.se/summary/Tinca-tinca.html" }
         - { title: "DORIS (FFESSM) : Tanche", url: "https://doris.ffessm.fr/Especes/Tinca-tinca-Tanche-249" }

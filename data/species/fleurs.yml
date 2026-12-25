@@ -169,6 +169,7 @@ species:
     group: fleurs
     status: reviewed
     names: { fr: "Tussilage", en: "Coltsfoot" }
+    photos: [449237, {observation: 8572451, photo: 11452555}] # garde la 2e photo d'avant : la nouvelle photo par défaut ne montrait que des boutons fermés
     note:
       fr: "Fleurit à la fin de l'hiver, avant l'apparition des feuilles.\nTiges couvertes d'écailles brunâtres, chacune portant une seule tête jaune d'or.\nPlus tard, grandes feuilles presque rondes en forme de cœur, feutrées de blanc dessous."
       en: "Flowers in late winter, before the leaves appear.\nStems clad in brownish scales, each bearing a single golden-yellow flower head.\nLater, large, almost round, heart-shaped leaves, white and felted underneath."
