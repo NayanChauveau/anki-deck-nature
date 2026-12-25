@@ -106,7 +106,7 @@ species:
     level: 1
     region: europe
     group: insectes
-    status: draft
+    status: reviewed
     note:
       fr: "Coléoptère noir bleuté (jusqu'à 3 cm), qui marche lentement au sol au printemps, dans l'herbe ou sur les chemins.\nÉlytres très courts, qui laissent à nu un gros abdomen mou et gonflé ; il ne vole pas.\nAntennes en chapelet de perles, coudées au milieu chez le mâle."
       en: "Blue-black beetle (up to 3 cm) that walks slowly on the ground in spring, in grass or on paths.\nVery short wing cases that leave a large, soft, swollen abdomen bare; it cannot fly.\nBead-like antennae, kinked in the middle in the male."
@@ -224,7 +224,7 @@ species:
     level: 1
     region: europe
     group: insectes
-    status: draft
+    status: reviewed
     note:
       fr: "Abeille brun-doré d'environ 1,2 cm, peu velue, à l'abdomen rayé de bandes brunes et orangées plus ou moins nettes.\nAntennes coudées, yeux sur les côtés de la tête ; quatre ailes.\nRevient sans cesse sur les fleurs, les pattes arrière souvent chargées de pelotes de pollen."
       en: "Golden-brown bee about 1.2 cm long, not very hairy, with an abdomen banded brown and orange, more or less clearly.\nElbowed antennae, eyes on the sides of the head; four wings.\nVisits flower after flower, its hind legs often loaded with balls of pollen."
@@ -342,7 +342,7 @@ species:
     level: 1
     region: europe
     group: insectes
-    status: draft
+    status: reviewed
     note:
       fr: "Très grande guêpe (ouvrière jusqu'à 3 cm, reine 3,5 cm).\nTête et thorax roux et brun sombre ; abdomen jaune, rayé et pointé de noir vers l'avant.\nPattes brunes ; peut chasser aussi la nuit."
       en: "Very large wasp (worker up to 3 cm, queen 3.5 cm).\nReddish and dark brown head and thorax; yellow abdomen, banded and spotted with black towards the front.\nBrown legs; can also hunt at night."
@@ -390,7 +390,7 @@ species:
     level: 1
     region: europe
     group: insectes
-    status: draft
+    status: reviewed
     note:
       fr: "Frelon presque noir, un peu plus petit que le frelon européen (ouvrière jusqu'à 2,5 cm).\nAbdomen sombre avec un seul large anneau orangé vers l'arrière ; face orange.\nBout des pattes jaune, d'où son autre nom de frelon à pattes jaunes."
       en: "Almost black hornet, a little smaller than the European hornet (worker up to 2.5 cm).\nDark abdomen with a single broad orange band near the rear; orange face.\nYellow leg tips, hence its other name, yellow-legged hornet."
@@ -423,7 +423,7 @@ species:
     level: 1
     region: europe
     group: insectes
-    status: draft
+    status: reviewed
     note:
       fr: "Guêpe jaune vif et noire d'environ 1,5 cm, à la taille fine et aux antennes noires.\nAbdomen jaune barré de bandes noires, souvent avec des points noirs détachés.\nFace jaune marquée d'un à trois petits points noirs : c'est ce qui la sépare de la guêpe commune (Vespula vulgaris), presque identique, dont la face porte un trait noir en forme d'ancre."
       en: "Bright yellow and black wasp about 1.5 cm long, with a narrow waist and black antennae.\nYellow abdomen with black bands, often with separate black dots.\nYellow face marked with one to three small black dots: this is what separates it from the almost identical common wasp (Vespula vulgaris), whose face bears an anchor-shaped black mark."

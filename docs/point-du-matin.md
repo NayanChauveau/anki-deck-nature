@@ -20,6 +20,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.6.1 | + reptiles et amphibiens (23 espèces + 6 sosies), 5 toxicités validées par toi — **publiée par la CI** | 559 |
 | v0.7.0 | + papillons (25 espèces + 6 sosies), processionnaire validée par toi — **publiée par la CI** | 671 |
 | v0.8.0 | + champignons (25 espèces + 10 sosies), 12 toxicités validées par toi — **publiée par la CI** | 798 |
+| v0.9.0 | + insectes (26 espèces + 8 sosies), 5 toxicités validées par toi | 919 |
 
 (Le tableau est complété au fil de la nuit.)
 
