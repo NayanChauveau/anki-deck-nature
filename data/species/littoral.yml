@@ -30,8 +30,8 @@ species:
     confusions:
       - with: sp-000293
         criterion:
-          fr: "Patelle commune : cône au sommet presque central, seule sur le rocher, collée par un large pied ; coquille vide sans cloison à l'intérieur.\nCrépidule : coquille ovale au sommet rejeté sur un côté, le plus souvent en piles d'individus collés les uns sur les autres ; dessous, une cloison blanche couvre la moitié de l'ouverture."
-          en: "Common limpet: cone with its tip near the centre, alone on the rock, held by a broad foot; the empty shell has no shelf inside.\nSlipper limpet: oval shell with its tip set off to one end, usually in stacks of animals stuck one on top of another; underneath, a white shelf covers half the opening."
+          fr: "Patelle commune : cône au sommet presque central, posé directement sur le rocher, jamais empilé ; coquille vide sans cloison à l'intérieur.\nCrépidule : coquille ovale au sommet rejeté à une extrémité, le plus souvent en piles d'individus collés les uns sur les autres ; dessous, une cloison blanche couvre la moitié de l'ouverture."
+          en: "Common limpet: cone with its tip near the centre, sitting directly on the rock, never stacked; the empty shell has no shelf inside.\nSlipper limpet: oval shell with its tip set off to one end, usually in stacks of animals stuck one on top of another; underneath, a white shelf covers half the opening."
         sources:
           - { title: "DORIS (FFESSM) : Patella vulgata, patelle commune", url: "https://doris.ffessm.fr/Especes/Patella-vulgata-Patelle-commune-1191" }
           - { title: "DORIS (FFESSM) : Crepidula fornicata, crépidule", url: "https://doris.ffessm.fr/Especes/Crepidula-fornicata-Crepidule-1376" }
@@ -106,6 +106,7 @@ species:
     inat_taxon: 81606 # Littorina littorea
     photos: [{observation: 408594248, photo: 751109064}, {observation: 5030143, photo: 6157984}] # bigorneau noir sur la roche (Cockburnspath), puis ouverture sans encoche (Hossegor)
     names: { fr: "Bigorneau", en: "Common periwinkle" }
+    countries: { include: [es] } # sous le seuil du calcul ; DORIS : de la Norvège au nord-ouest de l'Espagne
     level: 1
     region: europe
     group: littoral
@@ -173,7 +174,7 @@ species:
 
   - id: sp-000299
     inat_taxon: 52523 # Carcinus maenas
-    photos: [{observation: 99353744, photo: 165602398}, {observation: 28608066, photo: 44607730}] # crabe vert sous l'eau (Schleswig-Holstein), puis dans une flaque (East Sussex) ; mues, cadavres et crabes en main écartés
+    photos: [{observation: 28608066, photo: 44607730}, {observation: 99353744, photo: 165602398}] # crabe vert entier dans une flaque (East Sussex), puis sous l'eau (Schleswig-Holstein) ; mues, cadavres et crabes en main écartés
     names: { fr: "Crabe vert", en: "Shore crab" }
     level: 1
     region: europe
@@ -192,8 +193,9 @@ species:
 
   - id: sp-000300
     inat_taxon: 120553 # Cancer pagurus
-    photos: [{observation: 152388534, photo: 263060726}, {observation: 164381501, photo: 284414719}] # tourteau vivant sur les rochers (Jersey), puis dans une flaque, bord festonné et pinces noires (Filey) ; mues, carapaces vides et caisses de pêche écartées
+    photos: [{observation: 164381501, photo: 284414719}, {observation: 152388534, photo: 263060726}] # tourteau dans une flaque, bord festonné et pinces noires (Filey), puis vivant sur les rochers (Jersey, petit logo du photographe) ; mues, carapaces vides et caisses de pêche écartées
     names: { fr: "Tourteau", en: "Brown crab" }
+    countries: { include: [es] } # sous le seuil du calcul ; DORIS : très commun sur toute la façade atlantique
     level: 1
     region: europe
     group: littoral
@@ -230,8 +232,9 @@ species:
 
   - id: sp-000302
     inat_taxon: 152975 # Pagurus bernhardus
-    photos: [{observation: 164842609, photo: 285264344}, {observation: 163950688, photo: 283629343}] # bernard-l'ermite sur le gravier, puis dans une flaque, pince droite plus grosse (tous deux à Trégastel)
+    photos: [{observation: 164842609, photo: 285264344}, {observation: 372265134, photo: 680237849}] # bernard-l'ermite sur le gravier (Trégastel), puis sous l'eau, une grosse pince tuberculeuse bien visible (Loch Fyne)
     names: { fr: "Bernard-l'ermite commun", en: "Common hermit crab" }
+    countries: { include: [pt, es, be, de] } # sous le seuil du calcul ; DORIS : mer du Nord, Manche, Atlantique nord, de la Norvège au sud du Portugal
     level: 1
     region: europe
     group: littoral
@@ -250,8 +253,8 @@ species:
       - with: sp-000319
         photo: 2
         criterion:
-          fr: "Bernard-l'ermite commun : pince droite nettement plus grosse que la gauche ; pinces jaune-vert mouchetées de rouge.\nPagure des rochers : petit ; deux pinces presque de même taille, terminées par un ongle noir ; surtout en Méditerranée et sur l'Atlantique au sud de la Bretagne."
-          en: "Common hermit crab: right claw clearly larger than the left; yellow-green claws flecked with red.\nRock hermit crab: small; two claws of almost the same size, tipped with black nails; mostly in the Mediterranean and on the Atlantic south of Brittany."
+          fr: "Bernard-l'ermite commun : pince droite nettement plus grosse que la gauche, couverte de gros tubercules ; de la Norvège au Portugal, jamais en Méditerranée.\nPagure des rochers : petit ; deux pinces presque de même taille, terminées par un ongle noir ; antennes orange vif ; de la Bretagne au Maroc et dans toute la Méditerranée."
+          en: "Common hermit crab: right claw clearly larger than the left, covered in coarse bumps; Norway to Portugal, never in the Mediterranean.\nRock hermit crab: small; two claws of almost the same size, tipped with black nails; bright orange antennae; Brittany to Morocco and throughout the Mediterranean."
         sources:
           - { title: "DORIS (FFESSM) : Pagurus bernhardus, bernard-l'ermite commun", url: "https://doris.ffessm.fr/Especes/Pagurus-bernhardus-Bernard-l-ermite-commun-117" }
           - { title: "DORIS (FFESSM) : Clibanarius erythropus, pagure des rochers", url: "https://doris.ffessm.fr/Especes/Clibanarius-erythropus-Pagure-des-rochers-748" }
@@ -327,13 +330,14 @@ species:
     inat_taxon: 48032 # Paracentrotus lividus
     photos: [{observation: 281600294, photo: 505858992}, {observation: 268602567, photo: 482821982}] # oursin violet sous l'eau (Corse), puis oursins dans leurs creux de roche (Doolin) ; tests vides écartés
     names: { fr: "Oursin violet", en: "Purple sea urchin" }
+    countries: { include: [gb] } # sous le seuil du calcul ; DORIS : jusqu'en Cornouailles britannique et en Irlande au nord
     level: 1
     region: europe
     group: littoral
     status: draft
     note:
-      fr: "Oursin rond et un peu aplati, d'environ 8 cm piquants compris.\nPiquants lisses et épais d'environ 3 cm, violets, bruns ou vert olive, à la base annelée.\nSe couvre souvent de coquilles, de cailloux ou de bouts d'algues ; vit dans des creux qu'il use dans la roche."
-      en: "Round, slightly flattened urchin about 8 cm across including the spines.\nSmooth, thick spines about 3 cm long, purple, brown or olive green, ringed at the base.\nOften covers itself with shells, pebbles or bits of seaweed; lives in hollows it wears into the rock."
+      fr: "Oursin rond et un peu aplati, d'environ 8 cm piquants compris.\nPiquants lisses et épais d'environ 3 cm, violets, bruns ou vert olive.\nSe couvre souvent de coquilles, de cailloux ou de bouts d'algues ; vit dans des creux qu'il use dans la roche."
+      en: "Round, slightly flattened urchin about 8 cm across including the spines.\nSmooth, thick spines about 3 cm long, purple, brown or olive green.\nOften covers itself with shells, pebbles or bits of seaweed; lives in hollows it wears into the rock."
     habitat:
       milieus: [coast]
       text:
@@ -348,17 +352,17 @@ species:
       targets: [humans]
       severity: irritant
       text:
-        fr: "Les piquants entrent dans la peau, le plus souvent du pied ou de la main, et s'y cassent : la blessure fait mal, et des morceaux laissés sous la peau entretiennent douleur et inflammation. Porter des chaussures pour marcher dans l'eau et sur les rochers. Retirer tout de suite les piquants visibles avec une pince à épiler ; des compresses imbibées de vinaigre aident à dissoudre les petits fragments peu profonds. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pour calmer la douleur. Consulter un médecin si des piquants sont entrés profondément, car il faut parfois les retirer par une petite opération, ou si la douleur persiste."
-        en: "The spines go into the skin, usually of the foot or hand, and break off: the wound hurts, and pieces left under the skin keep up pain and inflammation. Wear shoes when walking in the water and on rocks. Take out visible spines at once with tweezers; cloths soaked in vinegar help dissolve small, shallow fragments. Then soak the area in very hot water, as hot as can be tolerated, to ease the pain. See a doctor if spines have gone in deep, since they sometimes have to be removed by a small operation, or if the pain does not go away."
+        fr: "Les piquants entrent dans la peau, le plus souvent du pied ou de la main, et s'y cassent : la blessure fait mal, et des morceaux laissés sous la peau entretiennent douleur et inflammation. Porter des chaussures pour marcher dans l'eau et sur les rochers. Retirer tout de suite les piquants visibles avec une pince à épiler ; des compresses imbibées de vinaigre aident à dissoudre les petits fragments peu profonds. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pour calmer la douleur. Consulter un médecin si des piquants sont entrés profondément, car il faut parfois les retirer par une petite opération, ou si la douleur persiste ou si la plaie ne guérit pas."
+        en: "The spines go into the skin, usually of the foot or hand, and break off: the wound hurts, and pieces left under the skin keep up pain and inflammation. Wear shoes when walking in the water and on rocks. Take out visible spines at once with tweezers; cloths soaked in vinegar help dissolve small, shallow fragments. Then soak the area in very hot water, as hot as can be tolerated, to ease the pain. See a doctor if spines have gone in deep, since they sometimes have to be removed by a small operation, or if the pain does not go away or the wound does not heal."
       sources:
-        - { title: "Manuel MSD (grand public) : Piqûres d'oursins", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d%E2%80%99oursins" }
+        - { title: "Manuel MSD (grand public) : Piqûres d'oursins", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d-oursins" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
         - { title: "DORIS (FFESSM) : Paracentrotus lividus, oursin violet", url: "https://doris.ffessm.fr/Especes/Paracentrotus-lividus-Oursin-violet-1437" }
     confusions:
       - with: sp-000320
         criterion:
-          fr: "Oursin violet : piquants violets, bruns ou verts, annelés à la base ; souvent couvert de coquilles, cailloux ou algues.\nOursin noir : toujours noir ou brun chocolat, piquants plus serrés et plus longs ; jamais rien sur le dos."
-          en: "Purple sea urchin: purple, brown or green spines, ringed at the base; often covered in shells, pebbles or seaweed.\nBlack sea urchin: always black or chocolate brown, with denser, longer spines; never carries anything on its back."
+          fr: "Oursin violet : piquants violets, bruns ou verts ; souvent couvert de coquilles, cailloux ou algues.\nOursin noir : toujours noir ou brun chocolat, piquants plus serrés et plus longs ; jamais rien sur le dos."
+          en: "Purple sea urchin: purple, brown or green spines; often covered in shells, pebbles or seaweed.\nBlack sea urchin: always black or chocolate brown, with denser, longer spines; never carries anything on its back."
         sources:
           - { title: "DORIS (FFESSM) : Paracentrotus lividus, oursin violet", url: "https://doris.ffessm.fr/Especes/Paracentrotus-lividus-Oursin-violet-1437" }
           - { title: "DORIS (FFESSM) : Arbacia lixula, oursin noir", url: "https://doris.ffessm.fr/Especes/Arbacia-lixula-Oursin-noir-1025" }
@@ -407,8 +411,8 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Rochers et fonds durs bien éclairés et calmes, flaques et ports abrités, parfois sur les algues ou les herbiers, surtout près de la surface et jusqu'à 25 m. Ses tentacules piquent : ne pas les toucher puis se frotter les yeux. Méditerranée, Atlantique et Manche, des Canaries à l'Écosse."
-        en: "Well-lit, calm rocks and hard bottoms, rock pools and sheltered harbours, sometimes on seaweed or seagrass, mostly near the surface and down to 25 m. Its tentacles sting: do not touch them and then rub your eyes. Mediterranean, Atlantic and Channel, from the Canaries to Scotland."
+        fr: "Rochers et fonds durs bien éclairés et calmes, flaques et ports abrités, parfois sur les algues ou les herbiers, surtout près de la surface et jusqu'à 25 m. Ses tentacules piquent : ne pas les toucher, et ne jamais se frotter les yeux après un contact. Méditerranée, Atlantique et Manche, des Canaries à l'Écosse."
+        en: "Well-lit, calm rocks and hard bottoms, rock pools and sheltered harbours, sometimes on seaweed or seagrass, mostly near the surface and down to 25 m. Its tentacles sting: do not touch them, and never rub your eyes after contact. Mediterranean, Atlantic and Channel, from the Canaries to Scotland."
       sources:
         - { title: "DORIS (FFESSM) : Anemonia viridis, anémone de mer verte", url: "https://doris.ffessm.fr/Especes/Anemonia-viridis-Anemone-de-mer-verte-111" }
 
@@ -427,8 +431,8 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "La méduse la plus commune des côtes britanniques. Elle vit en pleine eau, souvent en bancs très denses certaines années et absente d'autres, et s'échoue sur les plages ; elle entre dans les estuaires et les ports. Sa piqûre est en général faible."
-        en: "The commonest jellyfish around British coasts. It lives in open water, often in very dense swarms in some years and absent in others, and washes up on beaches; it enters estuaries and harbours. Its sting is usually weak."
+        fr: "Une des méduses les plus communes des côtes d'Europe du Nord (la plus commune au Royaume-Uni). Elle vit en pleine eau, souvent en bancs très denses certaines années et absente d'autres, et s'échoue sur les plages ; elle entre dans les estuaires et les ports. Elle pique peu, mais il vaut mieux ne pas la toucher, même échouée."
+        en: "One of the commonest jellyfish of northern European coasts (the commonest in Britain). It lives in open water, often in very dense swarms in some years and absent in others, and washes up on beaches; it enters estuaries and harbours. It stings only mildly, but it is best not to touch it, even when stranded."
       sources:
         - { title: "MarLIN (Marine Biological Association) : Moon jellyfish (Aurelia aurita)", url: "https://www.marlin.ac.uk/species/detail/2089" }
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
@@ -467,8 +471,8 @@ species:
       targets: [humans]
       severity: irritant
       text:
-        fr: "Ne pas la toucher, même échouée : ses cellules urticantes restent actives plusieurs jours. La piqûre brûle, souvent pendant plusieurs heures ; de petites cloques et des marques violacées peuvent rester quelques semaines. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
-        en: "Do not touch it, even when stranded: its stinging cells stay active for several days. The sting burns, often for several hours; small blisters and purplish marks can last a few weeks. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+        fr: "Ne pas la toucher, même échouée : ses cellules urticantes restent actives plusieurs jours. La piqûre brûle, souvent pendant plusieurs heures ; de petites cloques et des marques violacées peuvent rester quelques semaines. Sortir de l'eau sans frotter. Sans toucher les tentacules à mains nues (gants si possible), les retirer sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Une fois tous les tentacules retirés, tremper la zone au moins 30 minutes dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace. Prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Do not touch it, even when stranded: its stinging cells stay active for several days. The sting burns, often for several hours; small blisters and purplish marks can last a few weeks. Get out of the water without rubbing. Without touching the tentacles with bare hands (gloves if possible), remove them without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Once all the tentacles are off, soak the area for at least 30 minutes in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice. Take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
       sources:
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
@@ -499,8 +503,8 @@ species:
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne pas la toucher, même échouée. La piqûre brûle, souvent longtemps, et peut s'accompagner de crampes musculaires et de troubles du rythme du cœur ou de la respiration ; des accidents mortels ont été recensés, même si près des côtes françaises elle pique en général moins fort. Les grandes méduses de fin d'été et d'automne piquent le plus. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
-        en: "Do not touch it, even when stranded. The sting burns, often for a long time, and can bring muscle cramps and disturbed heart rhythm or breathing; deaths have been recorded, although near French coasts it usually stings less. The large jellyfish of late summer and autumn sting the most. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+        fr: "Ne pas la toucher, même échouée. La piqûre brûle, souvent longtemps, et peut s'accompagner de crampes musculaires et de troubles du rythme du cœur ou de la respiration ; de très rares accidents mortels ont été rapportés, même si près des côtes françaises elle pique en général moins fort. Les grandes méduses de fin d'été et d'automne piquent le plus. Sortir de l'eau sans frotter. Sans toucher les tentacules à mains nues (gants si possible), les retirer sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Une fois tous les tentacules retirés, tremper la zone au moins 30 minutes dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace. Prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Do not touch it, even when stranded. The sting burns, often for a long time, and can bring muscle cramps and disturbed heart rhythm or breathing; very rare deaths have been reported, although near French coasts it usually stings less. The large jellyfish of late summer and autumn sting the most. Get out of the water without rubbing. Without touching the tentacles with bare hands (gloves if possible), remove them without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Once all the tentacles are off, soak the area for at least 30 minutes in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice. Take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
       sources:
         - { title: "DORIS (FFESSM) : Cyanea capillata, cyanée capillaire", url: "https://doris.ffessm.fr/Especes/Cyanea-capillata-Cyanee-capillaire-1578" }
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
@@ -532,8 +536,8 @@ species:
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ses tentacules sont très urticants. La piqûre brûle et démange, souvent pendant des heures, et peut être très douloureuse chez certaines personnes ; de petites cloques et des marques violacées peuvent rester quelques semaines. Après une première piqûre, une nouvelle peut provoquer une forte réaction allergique. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
-        en: "Its tentacles sting strongly. The sting burns and itches, often for hours, and can be very painful for some people; small blisters and purplish marks can last a few weeks. After a first sting, another one can trigger a strong allergic reaction. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+        fr: "Ses tentacules sont très urticants. La piqûre brûle et démange, souvent pendant des heures, et peut être très douloureuse chez certaines personnes ; de petites cloques et des marques violacées peuvent rester quelques semaines. Après une première piqûre, une nouvelle peut provoquer une forte réaction allergique : utiliser le stylo d'adrénaline s'il a été prescrit. Sortir de l'eau sans frotter. Sans toucher les tentacules à mains nues (gants si possible), les retirer sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Une fois tous les tentacules retirés, tremper la zone au moins 30 minutes dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace. Prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Its tentacles sting strongly. The sting burns and itches, often for hours, and can be very painful for some people; small blisters and purplish marks can last a few weeks. After a first sting, another one can trigger a strong allergic reaction: use an adrenaline pen if one has been prescribed. Get out of the water without rubbing. Without touching the tentacles with bare hands (gloves if possible), remove them without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Once all the tentacles are off, soak the area for at least 30 minutes in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice. Take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
       sources:
         - { title: "DORIS (FFESSM) : Pelagia noctiluca, pélagie", url: "https://doris.ffessm.fr/Especes/Pelagia-noctiluca-Pelagie-87" }
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
@@ -553,8 +557,8 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Animal de pleine mer des eaux tropicales et subtropicales, poussé par le vent. Ce n'est pas une méduse mais une colonie d'individus spécialisés. Depuis quelques années, il s'échoue régulièrement sur les côtes d'Aquitaine et de Charente-Maritime ; il reste rare en Bretagne et en Normandie."
-        en: "An open-sea animal of tropical and subtropical waters, pushed along by the wind. It is not a jellyfish but a colony of specialised individuals. In recent years it has regularly washed up on the coasts of south-west France; it remains rare in Brittany and Normandy."
+        fr: "Animal de pleine mer des eaux tropicales et subtropicales, poussé par le vent. Ce n'est pas une méduse mais une colonie d'individus spécialisés. Fréquente aux Açores et aux Canaries. Depuis quelques années, il s'échoue régulièrement sur les côtes d'Aquitaine et de Charente-Maritime ; il reste rare en Bretagne et en Normandie."
+        en: "An open-sea animal of tropical and subtropical waters, pushed along by the wind. It is not a jellyfish but a colony of specialised individuals. Frequent around the Azores and the Canaries. In recent years it has regularly washed up on the coasts of south-west France; it remains rare in Brittany and Normandy."
       sources:
         - { title: "DORIS (FFESSM) : Physalia physalis, galère portugaise", url: "https://doris.ffessm.fr/Especes/Physalia-physalis-Galere-portugaise-461" }
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
@@ -565,8 +569,8 @@ species:
       targets: [humans]
       severity: very-toxic
       text:
-        fr: "Ne jamais la toucher, même échouée, ni s'approcher des morceaux de tentacules dans l'eau. La piqûre est extrêmement douloureuse, comme une brûlure ou une décharge électrique ; dans environ 10 % des cas apparaissent des troubles plus graves (malaise, vomissements, cœur qui s'emballe, gêne respiratoire) qui peuvent demander une hospitalisation, et des décès ont été signalés. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, si possible avec des gants, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce, au vinaigre ni à l'ammoniaque. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise, des vomissements ou des convulsions, même plusieurs heures après la piqûre. Consulter un médecin si la douleur dure plus de 30 minutes."
-        en: "Never touch it, even when stranded, and keep away from pieces of tentacle in the water. The sting is extremely painful, like a burn or an electric shock; in about 10% of cases more serious symptoms follow (feeling faint, vomiting, racing heart, difficulty breathing) that can need hospital care, and deaths have been reported. Get out of the water without rubbing. Remove the tentacles without crushing them, with gloves if possible, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water, vinegar or ammonia. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes. Call 112 for difficulty breathing, chest pain, fainting, vomiting or fits, even several hours after the sting. See a doctor if the pain lasts more than 30 minutes."
+        fr: "Ne jamais la toucher, même échouée, ni s'approcher des morceaux de tentacules dans l'eau. La piqûre est extrêmement douloureuse, comme une brûlure ou une décharge électrique ; dans environ 10 % des cas apparaissent des troubles plus graves (malaise, vomissements, cœur qui s'emballe, gêne respiratoire) qui peuvent demander une hospitalisation, et des décès ont été signalés. Sortir de l'eau sans frotter. Sans toucher les tentacules à mains nues (gants si possible), les retirer sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce, au vinaigre ni à l'ammoniaque. Une fois tous les tentacules retirés, tremper la zone au moins 30 minutes dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace. Prendre un antidouleur. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise, des vomissements ou des convulsions, même plusieurs heures après la piqûre. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux."
+        en: "Never touch it, even when stranded, and keep away from pieces of tentacle in the water. The sting is extremely painful, like a burn or an electric shock; in about 10% of cases more serious symptoms follow (feeling faint, vomiting, racing heart, difficulty breathing) that can need hospital care, and deaths have been reported. Get out of the water without rubbing. Without touching the tentacles with bare hands (gloves if possible), remove them without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water, vinegar or ammonia. Once all the tentacles are off, soak the area for at least 30 minutes in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting, vomiting or fits, even several hours after the sting. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes."
       sources:
         - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
@@ -588,6 +592,7 @@ species:
     inat_taxon: 48216 # Fucus vesiculosus
     photos: [{observation: 98364384, photo: 163748752}, {observation: 200001858, photo: 352782045}] # flotteurs par paires de part et d'autre de la nervure (Anglesey), puis ceinture de fucus sur les rochers (Tromsø)
     names: { fr: "Fucus vésiculeux", en: "Bladder wrack" }
+    countries: { include: [es] } # sous le seuil du calcul ; DORIS : de la Norvège aux côtes du Portugal
     level: 1
     region: europe
     group: littoral

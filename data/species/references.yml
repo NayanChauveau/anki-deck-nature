@@ -285,7 +285,7 @@ species:
 
   - id: sp-000319
     inat_taxon: 210291 # Clibanarius erythropus, sosie du bernard-l'ermite commun (sp-000302)
-    photos: [{observation: 100432472, photo: 167620813}] # deux petites pinces de même taille, antennes orange (Vinkuran, Croatie)
+    photos: [{observation: 252546753, photo: 452109837}] # sur les rochers mouillés, deux pinces presque égales à bout sombre, antennes orange vif (Cascais, Portugal)
     names: { fr: "Pagure des rochers", en: "Rock hermit crab" }
     role: reference
 
