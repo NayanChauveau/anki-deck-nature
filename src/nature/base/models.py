@@ -115,6 +115,8 @@ class Species(Strict):
     names: dict[str, str] | None = None
     # countries where the species is never shown as introduced, whatever iNaturalist's flags say
     native_in: list[CountryCode] | None = None
+    # countries where the species is always shown as introduced, whatever iNaturalist's flags say
+    introduced_in: list[CountryCode] | None = None
     # countries removed from / added to the computed common countries (see docs/classement.md)
     countries: CountryOverrides | None = None
 

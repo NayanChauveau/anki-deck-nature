@@ -468,6 +468,22 @@
           "default": null,
           "title": "Native In"
         },
+        "introduced_in": {
+          "anyOf": [
+            {
+              "items": {
+                "pattern": "^[a-z]{2}$",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Introduced In"
+        },
         "countries": {
           "anyOf": [
             {

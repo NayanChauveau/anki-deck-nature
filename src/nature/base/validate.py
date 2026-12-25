@@ -85,16 +85,22 @@ def _role(base: Base, s: Species) -> list[Issue]:
 
 
 def _native_in(base: Base, s: Species) -> list[Issue]:
-    """`native_in` names countries of the species' region (any region for a reference)."""
-    if not s.native_in:
-        return []
+    """`native_in` / `introduced_in` name countries of the species' region (any region for a
+    reference), and never the same country."""
     regions = [r for r in base.regions if s.role == "reference" or r.id == s.region]
     known = {c.code for r in regions for c in r.countries}
-    return [
-        Issue(f"{s.id}.native_in", f"pays inconnu dans la région : {code}")
-        for code in s.native_in
+    issues = [
+        Issue(f"{s.id}.{field}", f"pays inconnu dans la région : {code}")
+        for field, codes in (("native_in", s.native_in), ("introduced_in", s.introduced_in))
+        for code in codes or ()
         if code not in known
     ]
+    both = sorted(set(s.native_in or ()) & set(s.introduced_in or ()))
+    if both:
+        issues.append(
+            Issue(f"{s.id}.introduced_in", f"pays aussi dans native_in : {', '.join(both)}")
+        )
+    return issues
 
 
 def _country_overrides(base: Base, s: Species) -> list[Issue]:
@@ -235,6 +241,12 @@ def _drift(s: Species, taxon: Taxon) -> list[Issue]:
         return [stale]
     if any(
         taxon.countries[code].introduced for code in s.native_in or () if code in taxon.countries
+    ):
+        return [stale]
+    if any(
+        not taxon.countries[code].introduced
+        for code in s.introduced_in or ()
+        if code in taxon.countries
     ):
         return [stale]
     if s.countries and not _countries_match(s.countries, taxon):

@@ -73,7 +73,9 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    d'habitat et de toxicité.
    Pays : `native_in: [fr, be]` (facultatif) force l'espèce à ne jamais être marquée
    introduite dans ces pays, quoi que disent les drapeaux d'iNaturalist (décision éditoriale ;
-   les codes doivent exister dans la région de la fiche).
+   les codes doivent exister dans la région de la fiche). `introduced_in: [nl]` fait
+   l'inverse : l'espèce est toujours marquée introduite dans ces pays (un même pays ne peut
+   être dans les deux listes).
    `countries: {exclude: [fr], include: [be]}` (facultatif, deux listes facultatives) corrige
    la liste calculée des pays courants : `exclude` retire, `include` ajoute (présence à 0
    observation, introduite seulement si iNaturalist le dit et que `native_in` ne s'y oppose pas).

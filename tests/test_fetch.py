@@ -642,3 +642,20 @@ def test_recountry_applies_native_in_to_introduced_flags():
     assert countries["fr"].introduced is False and countries["fr"].observations > 0
     assert countries["be"].introduced is True  # not listed in native_in: untouched
     assert recountry(one_species_base(native_in=["fr"]), updated) == updated
+
+
+def test_introduced_in_forces_the_introduced_flag_for_those_countries_only():
+    counts = {(97391, False): {1: 500}, (6753, False): {1: 100}, (7008, False): {1: 100}}
+    stub = StubTransport({1: raw_taxon()}, counts)
+    cat = fetch_catalog(one_species_base(introduced_in=["fr"]), stub, TODAY)
+    countries = cat.taxa[ROBUR].countries
+    assert countries["fr"].introduced is True and countries["be"].introduced is False
+
+
+def test_recountry_applies_introduced_in():
+    stub = StubTransport({1: raw_taxon()}, {(97391, False): {1: 500}, (6753, False): {1: 100}})
+    catalog = fetch_catalog(one_species_base(), stub, TODAY)
+    assert catalog.taxa[ROBUR].countries["fr"].introduced is False
+    updated = recountry(one_species_base(introduced_in=["fr"]), catalog)
+    assert updated.taxa[ROBUR].countries["fr"].introduced is True
+    assert recountry(one_species_base(introduced_in=["fr"]), updated) == updated

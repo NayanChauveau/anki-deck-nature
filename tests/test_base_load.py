@@ -187,6 +187,7 @@ def test_photos_accept_plain_ids_and_pinned_observation_photos():
     ("extra", "field"),
     [
         ("    native_in: [fr, no]\n", "native_in"),
+        ("    introduced_in: [fr, no]\n", "introduced_in"),
         ("    countries:\n      exclude: [no]\n", "countries.exclude"),
         ("    countries:\n      include: [fr, no]\n", "countries.include"),
     ],

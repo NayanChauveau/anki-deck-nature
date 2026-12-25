@@ -384,6 +384,22 @@ def test_catalog_marking_a_native_country_as_introduced_is_stale():
     assert validate(make_base(species=[robur()]), catalog) == []
 
 
+def test_introduced_in_must_name_countries_of_the_region_and_not_native_ones():
+    base = _france_base(introduced_in=["zz"])
+    assert validate(base) == [Issue("sp-000001.introduced_in", "pays inconnu dans la région : zz")]
+    base = _france_base(native_in=["fr"], introduced_in=["fr"])
+    assert validate(base) == [Issue("sp-000001.introduced_in", "pays aussi dans native_in : fr")]
+    assert validate(_france_base(introduced_in=["fr"])) == []
+
+
+def test_catalog_marking_an_introduced_country_as_native_is_stale():
+    taxon = _taxon(1).model_copy(
+        update={"countries": {"fr": Presence(observations=50, introduced=False)}}
+    )
+    catalog = _catalog(**{"sp-000001": taxon})
+    assert validate(_france_base(introduced_in=["fr"]), catalog) == [Issue("sp-000001", STALE)]
+
+
 def test_family_without_names_says_what_to_add_once_per_family():
     nameless = _taxon(1).model_copy(update={"family_names": {"en": "family"}})
     species = [robur(status="reviewed"), robur(status="reviewed", id="sp-000002", inat_taxon=2)]

@@ -49,7 +49,7 @@ def _check_country_codes(raw_species, label: str) -> None:
         if not isinstance(entry, dict):
             continue
         countries = entry.get("countries")
-        lists = {"native_in": entry.get("native_in")}
+        lists = {"native_in": entry.get("native_in"), "introduced_in": entry.get("introduced_in")}
         if isinstance(countries, dict):
             lists |= {f"countries.{k}": countries.get(k) for k in ("exclude", "include")}
         for field, codes in lists.items():

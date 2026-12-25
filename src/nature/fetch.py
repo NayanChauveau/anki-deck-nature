@@ -234,6 +234,7 @@ def observations(
     europe: dict[str, int] = {}
     countries: dict[str, dict[str, Presence]] = {s.id: {} for s in base.species}
     native = {s.id: set(s.native_in or ()) for s in base.species}
+    alien = {s.id: set(s.introduced_in or ()) for s in base.species}
     overrides = {s.id: s.countries for s in base.species if s.countries}
     for region in base.regions:
         members = [sp for sp, rs in regions_of.items() if region in rs]
@@ -251,7 +252,8 @@ def observations(
                 for sp in members
                 if _is_present(country.code, common[taxon_of[sp]], overrides.get(sp))
             ]
-            for sp, presence in _presence(inat, country, present, taxon_of, common, native).items():
+            found = _presence(inat, country, present, taxon_of, common, native, alien)
+            for sp, presence in found.items():
                 countries[sp][country.code] = presence
     return europe, countries
 
@@ -268,6 +270,7 @@ def _presence(
     taxon_of: dict[str, int],
     common: dict[int, dict[str, int]],
     native: dict[str, set[str]],
+    alien: dict[str, set[str]],
 ) -> dict[str, Presence]:
     if not present:
         return {}
@@ -279,9 +282,9 @@ def _presence(
         # « introduite » : plus de la moitié des observations du pays le sont, sauf si la fiche
         # déclare l'espèce indigène (`native_in`) : l'éditorial l'emporte sur les drapeaux d'iNat.
         flagged = introduced.get(taxon_of[sp], 0) * 2 > total
-        found[sp] = Presence(
-            observations=total, introduced=flagged and country.code not in native[sp]
-        )
+        # `introduced_in` force l'inverse : introduite dans ce pays, quels que soient les drapeaux.
+        is_alien = country.code in alien[sp] or (flagged and country.code not in native[sp])
+        found[sp] = Presence(observations=total, introduced=is_alien)
     return found
 
 
@@ -291,13 +294,13 @@ def recountry(base: Base, catalog: Catalog) -> Catalog:
     Le catalogue ne garde que les pays retenus : un pays exclu disparaît, un pays inclus absent
     entre avec Presence(0, False) (un `fetch` complet lira ses vrais drapeaux). Retirer une
     exclusion d'une fiche exige un `make fetch` : la donnée du pays n'est plus stockée.
-    `native_in` passe à faux le drapeau « introduite » ;
+    `native_in` passe à faux le drapeau « introduite », `introduced_in` le passe à vrai ;
     en retirer un exige aussi un `make fetch`."""
     order = {c.code: i for r in base.regions for i, c in enumerate(r.countries)}
     taxa = dict(catalog.taxa)
     for s in base.species:
         taxon = taxa.get(s.id)
-        if taxon is None or not (s.countries or s.native_in):
+        if taxon is None or not (s.countries or s.native_in or s.introduced_in):
             continue
         wanted = s.countries.apply(taxon.countries) if s.countries else set(taxon.countries)
         countries = {c: p for c, p in taxon.countries.items() if c in wanted}
@@ -306,6 +309,9 @@ def recountry(base: Base, catalog: Catalog) -> Catalog:
         for code in s.native_in or ():  # l'éditorial l'emporte sur les drapeaux d'iNat
             if code in countries and countries[code].introduced:
                 countries[code] = countries[code].model_copy(update={"introduced": False})
+        for code in s.introduced_in or ():
+            if code in countries and not countries[code].introduced:
+                countries[code] = countries[code].model_copy(update={"introduced": True})
         countries = dict(sorted(countries.items(), key=lambda kv: order.get(kv[0], len(order))))
         taxa[s.id] = taxon.model_copy(update={"countries": countries})
     return catalog.model_copy(update={"taxa": taxa})
