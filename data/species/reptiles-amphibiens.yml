@@ -151,7 +151,7 @@ species:
         fr: "Mares, étangs et bras morts bien ensoleillés, riches en plantes aquatiques ; le reste de l'année dans les buissons, les haies, les roselières, les prairies humides et les forêts claires proches de l'eau."
         en: "Sunny ponds, pools and oxbow lakes rich in water plants; the rest of the year in bushes, hedgerows, reedbeds, wet meadows and open woodland near water."
       sources:
-        - { title: "OFB (Office français de la biodiversité) : Rainette verte", url: "https://ofb.gouv.fr/especes/rainette-verte-hyla-arborea" }
+        - { title: "Wikipedia : European tree frog", url: "https://en.wikipedia.org/wiki/European_tree_frog" }
 
   - id: sp-000122
     inat_taxon: 27726 # Salamandra salamandra

@@ -44,7 +44,6 @@ species:
         en: "Can live almost anywhere, but prefers the edges of broadleaf, conifer or mixed woodland; also comes out into fields and heathland, and right up to the edges of towns and gardens."
       sources:
         - { title: "The Mammal Society : Roe deer", url: "https://www.mammal.org.uk/british-mammals/roe-deer" }
-        - { title: "OFB (Office français de la biodiversité) : Chevreuil", url: "https://ofb.gouv.fr/especes/chevreuil-capreolus-capreolus" }
     confusions:
       - with: sp-000095
         criterion:
@@ -145,7 +144,6 @@ species:
         fr: "Très adaptable : grands massifs forestiers comme milieux ouverts ou semi-ouverts, landes et alpages ; dans les Highlands d'Écosse, la plupart vivent toute l'année à découvert sur les landes."
         en: "Very adaptable: large forests as well as open or semi-open country, heathland and mountain pastures; in the Scottish Highlands most live in open hill country all year round."
       sources:
-        - { title: "OFB (Office français de la biodiversité) : Cerf élaphe", url: "https://ofb.gouv.fr/especes/cerf-elaphe-cervus-elaphus" }
         - { title: "The Mammal Society : Red deer", url: "https://www.mammal.org.uk/british-mammals/red-deer" }
     confusions:
       - with: sp-000103
@@ -211,7 +209,6 @@ species:
         fr: "Surtout forestier, mais très adaptable : forêts de feuillus et de conifères, souvent près des cultures, bocage, prairies humides, marais et zones humides côtières, jusqu'en montagne."
         en: "Mainly a forest animal, but very adaptable: broadleaf and conifer forest, often near farmland, hedged farmland, wet meadows, marshes and coastal wetlands, up into the mountains."
       sources:
-        - { title: "OFB (Office français de la biodiversité) : Sanglier", url: "https://ofb.gouv.fr/especes/sanglier-sus-scrofa" }
         - { title: "The Mammal Society : Wild boar", url: "https://www.mammal.org.uk/british-mammals/wild-boar" }
 
   - id: sp-000099
@@ -473,7 +470,7 @@ species:
           en: "Chamois: slimmer; pale face with a dark band; short hooked horns, alike in males and females.\nIbex: stockier, head without a band; males carry huge, thick horns curving back in an arc, ridged on the front; females short, thin horns with no hook."
         sources:
           - { title: "Animal Diversity Web (University of Michigan) : Rupicapra rupicapra", url: "https://animaldiversity.org/accounts/Rupicapra_rupicapra/" }
-          - { title: "OFB (Office français de la biodiversité) : Bouquetin des Alpes", url: "https://ofb.gouv.fr/especes/bouquetin-des-alpes-capra-ibex-ibex" }
+          - { title: "Animal Diversity Web (University of Michigan) : Capra ibex", url: "https://animaldiversity.org/accounts/Capra_ibex/" }
 
   - id: sp-000110
     inat_taxon: 522193 # Alces alces
@@ -512,7 +509,6 @@ species:
         fr: "Falaises, pentes rocheuses escarpées, pelouses et landes de haute montagne, surtout au-dessus de 1 500 m ; change de secteur selon les saisons et gagne les plus hauts sommets en été."
         en: "Cliffs, steep rocky slopes, grassland and heath in the high mountains, mostly above 1,500 m; moves between seasonal ranges and climbs to the highest peaks in summer."
       sources:
-        - { title: "OFB (Office français de la biodiversité) : Bouquetin des Alpes", url: "https://ofb.gouv.fr/especes/bouquetin-des-alpes-capra-ibex-ibex" }
         - { title: "Animal Diversity Web (University of Michigan) : Capra ibex", url: "https://animaldiversity.org/accounts/Capra_ibex/" }
 
   - id: sp-000112
