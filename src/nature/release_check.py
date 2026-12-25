@@ -82,6 +82,9 @@ def _source_status(transport: Transport, url: str) -> int:
     status = transport.head(url)
     if status in HEAD_REFUSED:
         status = transport.get_status(url)
+    if status == 404:
+        # 404 intermittent de certains CDN (environnement.public.lu) : on redemande une fois.
+        status = transport.get_status(url)
     return status
 
 

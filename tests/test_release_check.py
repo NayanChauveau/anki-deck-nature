@@ -510,3 +510,17 @@ def test_confusion_sources_are_checked_once_with_the_others():
     urls = _source_urls(base.model_copy(update={"species": [first, twin]}))
     assert list(urls).count("https://conf.example/a") == 1
     assert urls["https://conf.example/a"] == first.id
+
+
+def test_intermittent_404_is_retried_once():
+    class Flaky(StubTransport):
+        def __init__(self):
+            super().__init__()
+            self.answers = [404, 200]
+
+        def get_status(self, url):
+            return self.answers.pop(0) if url == OK_URL and self.answers else 200
+
+    stub = Flaky()
+    stub.statuses[OK_URL] = 404
+    assert run(stub).problems == ()
