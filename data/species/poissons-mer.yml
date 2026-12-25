@@ -1,0 +1,705 @@
+species:
+  # Poissons de mer : ceux qu'on croise au masque et tuba, dans les flaques à marée basse, le long
+  # des digues et des plages, ou en plongée près du bord ; raies et requins compris. Le taxon
+  # iNaturalist de départ mêle eau douce et mer : le tri « mer » est éditorial (les poissons d'eau
+  # douce forment le groupe `poissons`). Photos choisies une à une : poissons vivants dans l'eau,
+  # jamais pêchés, tenus en main, morts, en bac, en aquarium ou au marché ; une capsule d'œuf vide
+  # n'est montrée qu'en 2e photo, quand c'est ce qu'on trouve sur la plage. Le deck ne parle jamais
+  # de pêche ni de consommation.
+
+  # --- Requins et raies -------------------------------------------------------------------------
+
+  - id: sp-000324
+    inat_taxon: 112372 # Scyliorhinus canicula
+    photos: [{observation: 352273209, photo: 642955381}, {observation: 153161544, photo: 264501030}] # petite roussette posée sur le fond, petites taches serrées (Rathlin, Irlande du Nord), puis capsule d'œuf vide sur le sable (La Teste-de-Buch)
+    names: { fr: "Petite roussette", en: "Small-spotted catshark" }
+    countries: { include: ["no", it] } # sous le seuil du calcul ; DORIS : de la Norvège au Sénégal, et en Méditerranée
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Petit requin d'environ 80 cm au plus, au museau court et arrondi.\nDos beige clair à roux semé de taches brunes à noirâtres, petites et très nombreuses ; ventre clair.\nDeux nageoires dorsales reportées loin vers l'arrière du corps, la première en arrière des nageoires du ventre."
+      en: "Small shark up to about 80 cm long, with a short, rounded snout.\nPale beige to reddish back dotted with brown to blackish spots, small and very numerous; pale belly.\nTwo dorsal fins set far back on the body, the first behind the belly fins."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable, de gravier ou de vase, de 20 à 400 m. Active la nuit, elle passe la journée à dormir posée sur le fond. Sur les plages, on trouve surtout ses œufs vides : des capsules rectangulaires de 5 à 6 cm, blondes à brunes, à longues vrilles aux quatre coins. De la Norvège au Sénégal, autour des îles Britanniques et en Méditerranée."
+        en: "Sand, gravel or mud bottoms, from 20 to 400 m. Active at night, it spends the day asleep on the bottom. On beaches, what you mostly find are its empty eggs: rectangular cases 5–6 cm long, pale to brown, with long curly tendrils at the four corners. From Norway to Senegal, around the British Isles and in the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Scyliorhinus canicula, petite roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-canicula-Petite-roussette-531" }
+        - { title: "DORIS (FFESSM) : Scyliorhinus stellaris, grande roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-stellaris-Grande-roussette-518" }
+    confusions:
+      - with: sp-000350
+        criterion:
+          fr: "Petite roussette : taches petites et très nombreuses ; 1 m au plus ; sur les fonds de sable, de gravier ou de vase.\nGrande roussette : grosses taches rondes et noires, moins nombreuses ; plus massive, environ 1 m et jusqu'à 2 m ; cachée le jour sous les rochers."
+          en: "Small-spotted catshark: small, very numerous spots; 1 m at most; on sand, gravel or mud bottoms.\nNursehound: large round black spots, fewer of them; bulkier, about 1 m long and up to 2 m; hides under rocks by day."
+        sources:
+          - { title: "DORIS (FFESSM) : Scyliorhinus canicula, petite roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-canicula-Petite-roussette-531" }
+          - { title: "DORIS (FFESSM) : Scyliorhinus stellaris, grande roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-stellaris-Grande-roussette-518" }
+
+  - id: sp-000325
+    inat_taxon: 48397 # Raja clavata
+    photos: [{observation: 329733878, photo: 597761299}, {observation: 146565107, photo: 252006298}] # raie bouclée posée sur le fond, taches sombres et claires, queue annelée (Highland, Écosse), puis capsule d'œuf vide sur le sable
+    names: { fr: "Raie bouclée", en: "Thornback ray" }
+    countries: { include: ["no", is, es] } # sous le seuil du calcul ; DORIS : du Congo à la Norvège et à l'Islande
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Raie en losange au museau court et pointu, jusqu'à 1,20 m de long.\nDos gris à brun clair, marqué de taches sombres et de grandes taches jaunâtres, avec quelques grosses épines crochues : les « boucles ».\nQueue longue et fine, hérissée d'épines et barrée d'anneaux sombres et clairs."
+      en: "Diamond-shaped ray with a short, pointed snout, up to 1.2 m long.\nGrey to light brown back, marked with dark spots and large yellowish blotches, with a few big hooked thorns: the “bucklers”.\nLong, thin tail, studded with thorns and banded with dark and pale rings."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable, de gravier ou de vase, souvent près des côtes et à faible profondeur, jusqu'à 300 m en Atlantique ; le jour, elle reste souvent à demi enfouie. Ses œufs vides, des capsules noires d'environ 5 cm à une pointe à chaque coin, s'échouent souvent sur les plages. De la Norvège et de l'Islande au Congo, mer du Nord, Méditerranée et mer Noire. Quasi menacée selon l'UICN."
+        en: "Sand, gravel or mud bottoms, often close to the coast and in shallow water, down to 300 m in the Atlantic; by day it often lies half buried. Its empty eggs, black cases about 5 cm long with a point at each corner, often wash up on beaches. From Norway and Iceland to the Congo, the North Sea, the Mediterranean and the Black Sea. Near threatened according to the IUCN."
+      sources:
+        - { title: "DORIS (FFESSM) : Raja clavata, raie bouclée", url: "https://doris.ffessm.fr/Especes/Raja-clavata-Raie-bouclee-2658" }
+    confusions:
+      - with: sp-000326
+        criterion:
+          fr: "Raie bouclée : dos tacheté de sombre et de clair, avec de grosses épines crochues ; queue barrée d'anneaux, épineuse, sans grand aiguillon.\nPastenague commune : dos lisse et uni, sans taches ni épines ; queue en long fouet, armée d'un aiguillon venimeux."
+          en: "Thornback ray: back spotted dark and pale, with big hooked thorns; ringed, thorny tail with no large barb.\nCommon stingray: smooth, plain back with no spots or thorns; long whip-like tail armed with a venomous barb."
+        sources:
+          - { title: "DORIS (FFESSM) : Dasyatis pastinaca, pastenague commune", url: "https://doris.ffessm.fr/Especes/Dasyatis-pastinaca-Pastenague-commune-745" }
+          - { title: "DORIS (FFESSM) : Raja clavata, raie bouclée", url: "https://doris.ffessm.fr/Especes/Raja-clavata-Raie-bouclee-2658" }
+
+  - id: sp-000326
+    inat_taxon: 47276 # Dasyatis pastinaca
+    photos: [{observation: 393208665, photo: 720680505}, {observation: 82676274, photo: 135714934}] # pastenague posée sur le sable, disque, yeux et queue en fouet (Thessalie), puis de profil sur le fond, longue queue (Faial, Açores)
+    names: { fr: "Pastenague commune", en: "Common stingray" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: draft
+    note:
+      fr: "Raie en losange, aussi large que longue, au dos lisse gris bleuté à roussâtre, sans épines.\nQueue en fouet, plus longue que le corps, armée d'un aiguillon dentelé vers son premier tiers.\nNi nageoire sur le dos, ni nageoire au bout de la queue."
+      en: "Diamond-shaped ray, as wide as it is long, with a smooth bluish-grey to reddish back and no thorns.\nWhip-like tail, longer than the body, armed with a serrated barb about a third of the way along.\nNo fin on the back and no fin at the tip of the tail."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable ou de sable vaseux, le plus souvent entre 5 et 60 m, aussi dans les estuaires, de préférence en eau calme et abritée ; elle s'enfouit souvent dans le sable. Elle n'est pas agressive, mais pique si on marche dessus ou si on la dérange. Tout autour de la Méditerranée et sur l'Atlantique Est, de la mer du Nord au golfe de Guinée."
+        en: "Sand or muddy sand bottoms, mostly between 5 and 60 m, also in estuaries, preferably in calm, sheltered water; it often buries itself in the sand. It is not aggressive, but stings if stepped on or disturbed. All around the Mediterranean and along the eastern Atlantic, from the North Sea to the Gulf of Guinea."
+      sources:
+        - { title: "DORIS (FFESSM) : Dasyatis pastinaca, pastenague commune", url: "https://doris.ffessm.fr/Especes/Dasyatis-pastinaca-Pastenague-commune-745" }
+    toxicity:
+      parts:
+        fr: "L'aiguillon de la queue, dentelé comme un harpon et relié à des glandes à venin."
+        en: "The tail barb, serrated like a harpoon and linked to venom glands."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne jamais la toucher ni marcher dessus. La piqûre fait une plaie profonde et déchirée qui saigne ; la douleur est immédiate et augmente vite, avec un gonflement, parfois un malaise, des nausées, des crampes ou une gêne pour respirer. Sortir de l'eau. Si la plaie saigne beaucoup, appuyer fort directement dessus. Rincer à l'eau de mer. Ne retirer un morceau d'aiguillon que s'il est en surface, jamais s'il est planté dans le cou, la poitrine ou le ventre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace ; ne pas fermer la plaie. Prendre un antidouleur. Toujours consulter un médecin ou aller aux urgences : la plaie doit être examinée et les morceaux d'aiguillon retirés, et elle cicatrise lentement, avec un risque d'infection. Appeler le 112 (le 15 en France) devant un saignement important, une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions, ou si l'aiguillon a touché le cou, la poitrine ou le ventre."
+        en: "Never touch it or step on it. The sting makes a deep, ragged wound that bleeds; the pain is immediate and builds quickly, with swelling, sometimes fainting, nausea, cramps or difficulty breathing. Get out of the water. If the wound bleeds heavily, press hard directly on it. Rinse with seawater. Only remove a piece of barb if it is at the surface, never if it is stuck in the neck, chest or abdomen. Then soak the area in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice; do not close the wound. Take a painkiller. Always see a doctor or go to A&E: the wound must be examined and pieces of barb removed, and it heals slowly, with a risk of infection. Call 112 for heavy bleeding, difficulty breathing, chest pain, fainting or fits, or if the barb went into the neck, chest or abdomen."
+      sources:
+        - { title: "Manuel MSD (grand public) : Piqûres de raies", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-de-raies" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
+        - { title: "DORIS (FFESSM) : Dasyatis pastinaca, pastenague commune", url: "https://doris.ffessm.fr/Especes/Dasyatis-pastinaca-Pastenague-commune-745" }
+
+  # --- Poissons venimeux des fonds ----------------------------------------------------------------
+
+  - id: sp-000327
+    inat_taxon: 118652 # Trachinus draco
+    photos: [{observation: 237719717, photo: 423105984}, {observation: 373364332, photo: 682329233}] # grande vive posée sur le sable, rayures obliques et dorsale noire (Grèce), puis à demi enfouie, la tête dressée (port de Sant Miquel, Baléares)
+    names: { fr: "Grande vive", en: "Greater weever" }
+    countries: { include: ["no"] } # sous le seuil du calcul ; DORIS : Atlantique du sud de la Norvège au Maroc
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: draft
+    note:
+      fr: "Corps allongé de 20 à 40 cm, beige brunâtre, aux flancs rayés de fines lignes obliques bleues et jaunes.\nYeux rapprochés sur le dessus de la tête et bouche tournée vers le haut ; une épine pointe vers l'arrière sur l'opercule.\nPremière nageoire dorsale courte, triangulaire et noire, à épines venimeuses."
+      en: "Elongated body 20–40 cm long, brownish beige, with fine oblique blue and yellow stripes on the flanks.\nEyes close together on top of the head and an upturned mouth; a spine points backwards on the gill cover.\nFirst dorsal fin short, triangular and black, with venomous spines."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable ou de vase près des côtes, peu profonds en été ; elle s'y enfouit en ne laissant dépasser que les yeux et les épines de la dorsale, si bien qu'on peut poser le pied ou la main dessus sans la voir. L'hiver, elle descend plus profond, jusqu'à 300 m environ. Méditerranée, mer Noire, mer du Nord et Atlantique, du sud de la Norvège au Maroc."
+        en: "Sand or mud bottoms near the coast, in shallow water in summer; it buries itself with only its eyes and dorsal spines showing, so you can put a foot or hand on it without seeing it. In winter it moves deeper, down to about 300 m. Mediterranean, Black Sea, North Sea and Atlantic, from southern Norway to Morocco."
+      sources:
+        - { title: "DORIS (FFESSM) : Trachinus draco, grande vive", url: "https://doris.ffessm.fr/Especes/Trachinus-draco-Grande-vive-637" }
+    toxicity:
+      parts:
+        fr: "Les épines de la première nageoire dorsale, qui restent venimeuses même sur un poisson mort."
+        en: "The spines of the first dorsal fin, which stay venomous even on a dead fish."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne pas marcher pieds nus dans l'eau ni sur le sable mouillé là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est détruit par la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
+        en: "Do not walk barefoot in the water or on wet sand where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is destroyed by heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
+      sources:
+        - { title: "Centre Antipoisons (Belgique) : Les vives", url: "https://www.centreantipoisons.be/tox-infos/les-vives/" }
+        - { title: "ARS Pays de la Loire : Que faire en cas de piqûre de vive ?", url: "https://www.pays-de-la-loire.ars.sante.fr/index.php/media/40663/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DORIS (FFESSM) : Trachinus draco, grande vive", url: "https://doris.ffessm.fr/Especes/Trachinus-draco-Grande-vive-637" }
+    confusions:
+      - with: sp-000328
+        criterion:
+          fr: "Grande vive : 20 à 40 cm ; flancs rayés de fines lignes obliques bleues et jaunes.\nPetite vive : 15 cm au plus ; flancs sans rayures, mouchetés de petits points noirs ; première dorsale entièrement noire."
+          en: "Greater weever: 20–40 cm; flanks striped with fine oblique blue and yellow lines.\nLesser weever: 15 cm at most; flanks without stripes, speckled with small black dots; first dorsal fin entirely black."
+        sources:
+          - { title: "DORIS (FFESSM) : Echiichthys vipera, petite vive", url: "https://doris.ffessm.fr/Especes/Echiichthys-vipera-Petite-vive-822" }
+          - { title: "DORIS (FFESSM) : Trachinus draco, grande vive", url: "https://doris.ffessm.fr/Especes/Trachinus-draco-Grande-vive-637" }
+
+  - id: sp-000328
+    inat_taxon: 118649 # Echiichthys vipera
+    photos: [{observation: 382405280, photo: 699805557}, {observation: 420028476, photo: 774188385}] # petite vive dans une flaque, dorsale noire et dos moucheté (Cockburnspath, Écosse), puis enfouie dans le sable, seul l'œil dépasse (Baléares)
+    names: { fr: "Petite vive", en: "Lesser weever" }
+    countries: { include: [be, nl, de, dk, "no", ie] } # sous le seuil du calcul, alors que c'est la vive des plages ; DORIS : Atlantique de la Norvège au Maroc, Manche et mer du Nord ; Centre Antipoisons belge : fonds sablonneux « le long de nos côtes »
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: draft
+    note:
+      fr: "Petit poisson de 15 cm au plus, au dos brun-jaune moucheté de nombreux petits points noirs, sans rayures sur les flancs.\nGrande bouche tournée vers le haut et yeux rapprochés sur le dessus de la tête.\nPremière nageoire dorsale entièrement noire, à épines venimeuses."
+      en: "Small fish 15 cm long at most, with a yellowish-brown back speckled with many small black dots and no stripes on the flanks.\nLarge upturned mouth and eyes close together on top of the head.\nFirst dorsal fin entirely black, with venomous spines."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable ou de gravier fin, des zones découvertes à marée basse jusqu'à plus de 150 m ; elle entre dans les estuaires. Enfouie dans le sable, elle ne laisse voir que ses yeux : on peut poser le pied dessus sans la voir. Surtout sur l'Atlantique, de la Norvège au Maroc, en Manche et en mer du Nord ; plus rare en Méditerranée, presque absente à l'est."
+        en: "Sand or fine gravel bottoms, from areas uncovered at low tide down to more than 150 m; it enters estuaries. Buried in the sand, it shows only its eyes: you can step on it without seeing it. Mainly in the Atlantic, from Norway to Morocco, in the Channel and the North Sea; rarer in the Mediterranean, almost absent from its eastern part."
+      sources:
+        - { title: "DORIS (FFESSM) : Echiichthys vipera, petite vive", url: "https://doris.ffessm.fr/Especes/Echiichthys-vipera-Petite-vive-822" }
+    toxicity:
+      parts:
+        fr: "Les épines de la première nageoire dorsale, qui restent venimeuses même sur un poisson mort."
+        en: "The spines of the first dorsal fin, which stay venomous even on a dead fish."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne pas marcher pieds nus dans l'eau peu profonde ni sur le sable mouillé à marée basse là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est détruit par la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
+        en: "Do not walk barefoot in shallow water or on wet sand at low tide where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is destroyed by heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
+      sources:
+        - { title: "Centre Antipoisons (Belgique) : Les vives", url: "https://www.centreantipoisons.be/tox-infos/les-vives/" }
+        - { title: "ARS Pays de la Loire : Que faire en cas de piqûre de vive ?", url: "https://www.pays-de-la-loire.ars.sante.fr/index.php/media/40663/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DORIS (FFESSM) : Echiichthys vipera, petite vive", url: "https://doris.ffessm.fr/Especes/Echiichthys-vipera-Petite-vive-822" }
+
+  - id: sp-000329
+    inat_taxon: 118631 # Scorpaena porcus
+    photos: [{observation: 206843476, photo: 365802854}, {observation: 219195258, photo: 387951543}] # rascasse brune posée sur les algues, tête épineuse et lambeaux (anse de Magaud), puis camouflée entre les pierres, dorsale dressée (Villefranche-sur-Mer)
+    names: { fr: "Rascasse brune", en: "Black scorpionfish" }
+    countries: { include: [gb] } # sous le seuil du calcul ; DORIS : Atlantique Est des îles Britanniques au Maroc
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: draft
+    note:
+      fr: "Tête massive hérissée de crêtes et d'épines, bouche très largement fendue ; corps trapu de 20 à 30 cm couvert de petits lambeaux de peau.\nAu-dessus de chaque œil, un grand lambeau de peau à peu près aussi long que l'œil.\nCouleur le plus souvent brune et marbrée, qui la confond avec la roche ; nageoire de la queue arrondie, barrée de trois bandes sombres."
+      en: "Massive head bristling with ridges and spines, very wide mouth; stocky body 20–30 cm long covered in small flaps of skin.\nAbove each eye, a large flap of skin about as long as the eye.\nUsually mottled brown, blending in with the rock; rounded tail fin crossed by three dark bands."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux riches en algues, herbiers et lagunes, en général de 5 à 20 m, parfois dès 2 m. Immobile sur le fond et si bien camouflée qu'on la voit à peine, elle ne s'enfuit pas quand on approche : elle dresse seulement sa nageoire dorsale épineuse. Méditerranée, mer Noire et Atlantique Est, des îles Britanniques au Maroc, aux Açores et aux Canaries."
+        en: "Rocky bottoms rich in seaweed, seagrass beds and lagoons, usually 5–20 m deep, sometimes from 2 m. Still on the bottom and so well camouflaged that it is hard to see, it does not flee when approached: it just raises its spiny dorsal fin. Mediterranean, Black Sea and eastern Atlantic, from the British Isles to Morocco, the Azores and the Canaries."
+      sources:
+        - { title: "DORIS (FFESSM) : Scorpaena porcus, rascasse brune", url: "https://doris.ffessm.fr/Especes/Scorpaena-porcus-Rascasse-brune-741" }
+    toxicity:
+      parts:
+        fr: "Les épines de la tête, des opercules et des nageoires (dorsale, nageoires de la poitrine et du ventre, anale), creuses et pleines de venin."
+        en: "The spines of the head, gill covers and fins (dorsal, chest and belly fins, anal fin), which are hollow and filled with venom."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne pas la toucher, et regarder avant de poser la main sur un rocher : elle reste immobile et presque invisible. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; le plus souvent sans suite grave, elle peut parfois donner nausées, vomissements, malaise ou gêne pour respirer. Sortir de l'eau et rincer à l'eau de mer. Le venin est détruit par la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon. Prendre un antidouleur. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
+        en: "Do not touch it, and look before putting a hand on a rock: it stays still and almost invisible. The sting is very painful, with swelling that can spread up the whole limb; usually without serious after-effects, it can sometimes cause nausea, vomiting, faintness or difficulty breathing. Get out of the water and rinse with seawater. The venom is destroyed by heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
+      sources:
+        - { title: "MedlinePlus (NIH) : Scorpion fish sting", url: "https://medlineplus.gov/ency/article/002849.htm" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
+        - { title: "DORIS (FFESSM) : Scorpaena porcus, rascasse brune", url: "https://doris.ffessm.fr/Especes/Scorpaena-porcus-Rascasse-brune-741" }
+
+  - id: sp-000330
+    inat_taxon: 123459 # Pterois miles
+    photos: [{observation: 93053020, photo: 154165413}, {observation: 259424430, photo: 465692535}] # rascasse volante de profil, bandes et nageoires en éventail (Grèce), puis de face, épines dressées (îles Ioniennes)
+    names: { fr: "Rascasse volante", en: "Common lionfish" }
+    countries: { include: [it] } # DORIS : signalée en Sicile en 2016
+    introduced_in: [it] # espèce venue de la mer Rouge par le canal de Suez (DORIS)
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: draft
+    note:
+      fr: "Corps rayé de bandes verticales blanches et rouge-brun, jusqu'à 38 cm environ.\nNageoires de la poitrine en grands éventails, et longues épines dorsales séparées, dressées comme une crinière.\nUn appendice dressé au-dessus de chaque œil et des lambeaux de peau autour de la bouche."
+      en: "Body striped with vertical white and reddish-brown bands, up to about 38 cm long.\nChest fins spread like large fans, and long separate dorsal spines raised like a mane.\nAn upright tentacle above each eye and flaps of skin around the mouth."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Venue de la mer Rouge par le canal de Suez, elle s'installe dans l'est de la Méditerranée : vue à Chypre en 2014, en Grèce et en Crète en 2015, en Sicile en 2016, et elle continue de s'étendre. Le jour, elle se tient sous les surplombs, dans les endroits sombres et les épaves ; elle chasse la nuit. Peu farouche, elle se laisse approcher : il ne faut pas la toucher."
+        en: "Having come from the Red Sea through the Suez Canal, it is settling in the eastern Mediterranean: seen in Cyprus in 2014, in Greece and Crete in 2015, in Sicily in 2016, and it keeps spreading. By day it stays under overhangs, in dark places and wrecks; it hunts at night. Not shy, it lets people come close: do not touch it."
+      sources:
+        - { title: "DORIS (FFESSM) : Pterois volitans/miles, rascasse volante", url: "https://doris.ffessm.fr/Especes/Pterois-volitans-miles-Rascasse-volante-du-Pacifique-de-l-ocean-Indien-835" }
+    toxicity:
+      parts:
+        fr: "Les épines de la nageoire dorsale, de l'anale et des nageoires du ventre, chacune reliée à des glandes à venin."
+        en: "The spines of the dorsal fin, the anal fin and the belly fins, each linked to venom glands."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne jamais la toucher, même si elle se laisse approcher. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; nausées, malaise ou gêne pour respirer sont possibles, et de très rares décès ont été rapportés. Sortir de l'eau et rincer à l'eau de mer. Le venin est détruit par la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon. Prendre un antidouleur. Appeler le 112 devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
+        en: "Never touch it, even if it lets you come close. The sting is very painful, with swelling that can spread up the whole limb; nausea, faintness or difficulty breathing are possible, and very rare deaths have been reported. Get out of the water and rinse with seawater. The venom is destroyed by heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
+      sources:
+        - { title: "MedlinePlus (NIH) : Scorpion fish sting", url: "https://medlineplus.gov/ency/article/002849.htm" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
+        - { title: "DORIS (FFESSM) : Pterois volitans/miles, rascasse volante", url: "https://doris.ffessm.fr/Especes/Pterois-volitans-miles-Rascasse-volante-du-Pacifique-de-l-ocean-Indien-835" }
+
+  # --- Murène et congre ---------------------------------------------------------------------------
+
+  - id: sp-000331
+    inat_taxon: 118590 # Muraena helena
+    photos: [{observation: 253549906, photo: 454013709}, {observation: 255096947, photo: 457076526}] # murène qui sort la tête d'un trou, corps marbré (Grèce), puis de face, narines en tubes
+    names: { fr: "Murène commune", en: "Mediterranean moray" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Long corps de serpent, jusqu'à 1,50 m, sans écailles, brun foncé marbré de taches jaunes et blanches.\nPas de nageoires sur les côtés de la tête ; une seule nageoire continue fait le tour de l'arrière du corps.\nGrande gueule armée de longues dents pointues ; narines en petits tubes bien visibles au bout du museau."
+      en: "Long snake-like body, up to 1.5 m, with no scales, dark brown mottled with yellow and white spots.\nNo fins on the sides of the head; a single continuous fin runs round the rear of the body.\nLarge mouth armed with long, pointed teeth; nostrils in small tubes, clearly visible at the tip of the snout."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Côtes rocheuses creusées de trous et de failles, de la surface à une centaine de mètres ; on ne voit le plus souvent que sa tête qui dépasse d'une cavité. Elle n'est pas agressive mais mord pour se défendre, et la morsure s'infecte facilement : ne jamais passer la main dans un trou sans regarder. Toute la Méditerranée et l'Atlantique Est, des îles Britanniques au Sénégal."
+        en: "Rocky coasts full of holes and crevices, from the surface down to about 100 m; usually only its head is seen, sticking out of a hole. It is not aggressive but bites in self-defence, and the bite easily becomes infected: never put a hand into a hole without looking. The whole Mediterranean and the eastern Atlantic, from the British Isles to Senegal."
+      sources:
+        - { title: "DORIS (FFESSM) : Muraena helena, murène commune", url: "https://doris.ffessm.fr/Especes/Muraena-helena-Murene-commune-740" }
+    confusions:
+      - with: sp-000332
+        other_photo: 2
+        criterion:
+          fr: "Murène commune : brun foncé marbré de jaune et de blanc ; pas de nageoires sur les côtés de la tête ; narines en petits tubes.\nCongre : gris à noirâtre et uni ; deux nageoires bien visibles sur les côtés, derrière la tête ; grosses lèvres, mâchoire du haut plus longue que celle du bas."
+          en: "Mediterranean moray: dark brown mottled with yellow and white; no fins on the sides of the head; nostrils in small tubes.\nEuropean conger: plain grey to blackish; two clearly visible fins on the sides, behind the head; thick lips, upper jaw longer than the lower one."
+        sources:
+          - { title: "DORIS (FFESSM) : Muraena helena, murène commune", url: "https://doris.ffessm.fr/Especes/Muraena-helena-Murene-commune-740" }
+          - { title: "DORIS (FFESSM) : Conger conger, congre", url: "https://doris.ffessm.fr/Especes/Conger-conger-Congre-610" }
+
+  - id: sp-000332
+    inat_taxon: 118589 # Conger conger
+    photos: [{observation: 309220924, photo: 557972853}, {observation: 131766180, photo: 224280140}] # congre qui sort la tête d'une faille, lèvres épaisses (plongée), puis sous un surplomb, la nageoire de la poitrine visible
+    names: { fr: "Congre", en: "European conger" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Long corps de serpent, gris à noirâtre et uni, au ventre clair, sans écailles.\nTête aplatie sur le dessus, grosses lèvres épaisses, mâchoire du haut un peu plus longue que celle du bas.\nDeux nageoires bien visibles sur les côtés, derrière la tête ; la nageoire du dos, bordée de noir, commence à leur hauteur."
+      en: "Long snake-like body, plain grey to blackish with a pale belly and no scales.\nHead flattened on top, thick lips, upper jaw slightly longer than the lower one.\nTwo clearly visible fins on the sides, behind the head; the dorsal fin, edged with black, starts level with them."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers, failles et épaves, dont il ne sort souvent que la tête le jour ; curieux, il quitte parfois son abri pour venir voir le plongeur. Il chasse la nuit. Les jeunes passent parfois la marée basse cachés sous les pierres, dans les flaques. De la mer du Nord au Maroc et aux Canaries, et en Méditerranée."
+        en: "Rocks, crevices and wrecks, from which often only its head sticks out by day; curious, it sometimes leaves its shelter to look at divers. It hunts at night. Young ones sometimes spend low tide hidden under stones in rock pools. From the North Sea to Morocco and the Canaries, and in the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Conger conger, congre", url: "https://doris.ffessm.fr/Especes/Conger-conger-Congre-610" }
+
+  # --- Sars et saupe ------------------------------------------------------------------------------
+
+  - id: sp-000333
+    inat_taxon: 118667 # Diplodus vulgaris
+    photos: [{observation: 253507564, photo: 453930880}, {observation: 254017992, photo: 454910152}] # sar à tête noire de profil au-dessus du sable, deux bandes noires (Grèce), puis au-dessus des rochers
+    names: { fr: "Sar à tête noire", en: "Common two-banded seabream" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson ovale et aplati de 15 à 30 cm, argenté, parcouru d'une quinzaine de fines rayures jaunes en long.\nDeux larges bandes noires : l'une derrière la tête, jusqu'au milieu du flanc, l'autre sur la base de la queue.\nNageoires du ventre noires ; petite bouche au bout d'une tête plutôt pointue."
+      en: "Oval, flattened fish 15–30 cm long, silvery, with about fifteen fine lengthwise yellow stripes.\nTwo broad black bands: one behind the head, down to mid-flank, the other on the base of the tail.\nBlack belly fins; small mouth at the end of a rather pointed head."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux jusqu'à une vingtaine de mètres, en bancs parfois très nombreux, souvent mêlés à des sars communs ou des saupes ; les jeunes abondent dans les herbiers peu profonds, dans les ports et le long des digues. Méditerranée, mer Noire et Atlantique, du golfe de Gascogne aux Canaries et au Cap-Vert."
+        en: "Rocky bottoms down to about 20 m, in schools that are sometimes very large, often mixed with white seabream or salema; the young are abundant in shallow seagrass beds, harbours and along breakwaters. Mediterranean, Black Sea and Atlantic, from the Bay of Biscay to the Canaries and Cape Verde."
+      sources:
+        - { title: "DORIS (FFESSM) : Diplodus vulgaris, sar à tête noire", url: "https://doris.ffessm.fr/Especes/Diplodus-vulgaris-Sar-a-tete-noire-161" }
+    confusions:
+      - with: sp-000334
+        criterion:
+          fr: "Sar à tête noire : deux larges bandes noires, une derrière la tête et une sur la base de la queue.\nSar commun : pas de bande derrière la tête ; une seule tache noire en selle sur la base de la queue, qui n'atteint pas le bord du bas ; bord de l'opercule souvent noir."
+          en: "Common two-banded seabream: two broad black bands, one behind the head and one on the base of the tail.\nWhite seabream: no band behind the head; a single black saddle on the base of the tail that does not reach the lower edge; edge of the gill cover often black."
+        sources:
+          - { title: "DORIS (FFESSM) : Diplodus vulgaris, sar à tête noire", url: "https://doris.ffessm.fr/Especes/Diplodus-vulgaris-Sar-a-tete-noire-161" }
+          - { title: "DORIS (FFESSM) : Diplodus sargus, sar commun de Méditerranée", url: "https://doris.ffessm.fr/Especes/Diplodus-sargus-Sar-commun-de-Mediterranee-463" }
+
+  - id: sp-000334
+    inat_taxon: 118669 # Diplodus sargus
+    photos: [{observation: 251459750, photo: 449940566}, {observation: 73228833, photo: 119531503}] # sar commun, selle noire sur la queue et bord noir de l'opercule (îles Ioniennes), puis adulte argenté de profil
+    names: { fr: "Sar commun", en: "White seabream" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson ovale de 15 à 30 cm, gris argenté au dos beige grisâtre ; les jeunes portent de fines bandes verticales sombres.\nUne tache noire en forme de selle sur la base de la queue, qui n'atteint pas le bord du bas.\nBord de l'opercule souvent noir ; nageoires du ventre sombres, au bord avant blanc."
+      en: "Oval fish 15–30 cm long, silvery grey with a greyish-beige back; young ones have thin dark vertical bars.\nA black saddle-shaped spot on the base of the tail that does not reach the lower edge.\nEdge of the gill cover often black; dark belly fins with a white front edge."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Près du fond, sur les herbiers de posidonie et les petits fonds rocheux ; il aime les digues de ports, les épis rocheux et les récifs artificiels, où il trouve les moules dont il se nourrit. Les jeunes passent l'été dans les lagunes. Très commun et peu farouche dans les réserves marines. Méditerranée et mer Noire ; sur l'Atlantique vit une espèce sœur très proche."
+        en: "Close to the bottom, over Posidonia seagrass beds and shallow rocky bottoms; it likes harbour walls, rocky groynes and artificial reefs, where it finds the mussels it feeds on. The young spend the summer in lagoons. Very common and not shy in marine reserves. Mediterranean and Black Sea; a very similar sister species lives in the Atlantic."
+      sources:
+        - { title: "DORIS (FFESSM) : Diplodus sargus, sar commun de Méditerranée", url: "https://doris.ffessm.fr/Especes/Diplodus-sargus-Sar-commun-de-Mediterranee-463" }
+
+  - id: sp-000335
+    inat_taxon: 118663 # Sarpa salpa
+    photos: [{observation: 105164651, photo: 176388633}, {observation: 103017055, photo: 172324709}] # saupe seule de profil, lignes jaunes (Méditerranée), puis banc au-dessus des rochers
+    names: { fr: "Saupe", en: "Salema" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson allongé de 30 cm en moyenne, gris argenté traversé de 10 à 12 lignes jaune vif en long, de la tête à la queue.\nŒil doré, petite bouche ; petite tache noire à la base des nageoires de la poitrine.\nPresque toujours en bancs, qui broutent les algues et les posidonies."
+      en: "Elongated fish about 30 cm long on average, silvery grey crossed by 10 to 12 bright yellow lengthwise lines, from head to tail.\nGolden eye, small mouth; small black spot at the base of the chest fins.\nAlmost always in schools that graze seaweed and seagrass."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Bancs au-dessus des fonds rocheux ou sableux couverts d'algues ou de posidonies, de la surface à 20 m, souvent tout près des plages et des enrochements des jetées. C'est le principal poisson herbivore de Méditerranée. Méditerranée et Atlantique Est, du golfe de Gascogne aux Canaries et au Cap-Vert."
+        en: "Schools over rocky or sandy bottoms covered in seaweed or Posidonia, from the surface to 20 m, often right next to beaches and the rocks of jetties. It is the main plant-eating fish of the Mediterranean. Mediterranean and eastern Atlantic, from the Bay of Biscay to the Canaries and Cape Verde."
+      sources:
+        - { title: "DORIS (FFESSM) : Sarpa salpa, saupe", url: "https://doris.ffessm.fr/Especes/Sarpa-salpa-Saupe-431" }
+
+  # --- Labres -------------------------------------------------------------------------------------
+
+  - id: sp-000336
+    inat_taxon: 50968 # Coris julis
+    photos: [{observation: 206307897, photo: 364881584}, {observation: 134286082, photo: 228870774}] # mâle, bande orange en zigzag et tache noire, puis femelle à bande blanche
+    names: { fr: "Girelle commune", en: "Mediterranean rainbow wrasse" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson fin et allongé de 25 cm au plus, souvent en groupe près du fond.\nMâle : dos vert ou bleu, bande orange en zigzag le long du flanc et tache noire allongée juste derrière la tête.\nFemelle et jeune : dos brun, une bande blanche le long du flanc, ventre jaune rosé."
+      en: "Slim, elongated fish 25 cm long at most, often in groups near the bottom.\nMale: green or blue back, a zigzag orange band along the flank and an elongated black spot just behind the head.\nFemale and young: brown back, a white band along the flank, pinkish-yellow belly."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Près des fonds rocheux et des herbiers, souvent en grand nombre, de quelques mètres l'été jusqu'à 100 m l'hiver ; elle s'enfouit dans le sable la nuit et quand l'eau est trop froide. Très commune en Méditerranée ; sur l'Atlantique, des Canaries à la Norvège, mais rare au nord du golfe de Gascogne."
+        en: "Near rocky bottoms and seagrass beds, often in large numbers, from a few metres in summer down to 100 m in winter; it buries itself in the sand at night and when the water is too cold. Very common in the Mediterranean; in the Atlantic, from the Canaries to Norway, but rare north of the Bay of Biscay."
+      sources:
+        - { title: "DORIS (FFESSM) : Coris julis, girelle commune", url: "https://doris.ffessm.fr/Especes/Coris-julis-Girelle-commune-651" }
+    confusions:
+      - with: sp-000337
+        criterion:
+          fr: "Girelle commune : mâle au dos vert ou bleu, avec une bande orange en zigzag le long du flanc et une tache noire allongée juste derrière la tête.\nGirelle-paon : tête réticulée de lignes bleu ciel et queue en lyre ; femelle barrée de bandes verticales bleu ciel, mâle à double bande verticale rouge et bleue derrière la tête."
+          en: "Mediterranean rainbow wrasse: male with a green or blue back, a zigzag orange band along the flank and an elongated black spot just behind the head.\nOrnate wrasse: head netted with sky-blue lines and a lyre-shaped tail; female crossed by vertical sky-blue bars, male with a double vertical red and blue band behind the head."
+        sources:
+          - { title: "DORIS (FFESSM) : Coris julis, girelle commune", url: "https://doris.ffessm.fr/Especes/Coris-julis-Girelle-commune-651" }
+          - { title: "DORIS (FFESSM) : Thalassoma pavo, girelle-paon", url: "https://doris.ffessm.fr/Especes/Thalassoma-pavo-Girelle-paon-744" }
+
+  - id: sp-000337
+    inat_taxon: 50972 # Thalassoma pavo
+    photos: [{observation: 30948744, photo: 48385988}, {observation: 75516419, photo: 123560008}] # femelle orangée barrée de bandes bleues, tête réticulée, puis mâle vert à double bande derrière la tête
+    names: { fr: "Girelle-paon", en: "Ornate wrasse" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson allongé de 10 à 20 cm, à la tête réticulée de lignes bleu ciel et à la queue en forme de lyre.\nFemelle et jeune mâle : dos jaune-orangé à vert, barré de 4 à 6 bandes verticales bleu ciel.\nMâle adulte : corps vert et double bande verticale rouge et bleue juste derrière la tête."
+      en: "Elongated fish 10–20 cm long, with a head netted with sky-blue lines and a lyre-shaped tail.\nFemale and young male: yellow-orange to green back, crossed by 4 to 6 vertical sky-blue bars.\nAdult male: green body and a double vertical red and blue band just behind the head."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Eaux côtières chaudes, surtout de 0 à 30 m, sur les fonds rocheux, les tombants et les herbiers de posidonie ; elle nage par à-coups avec ses seules nageoires de la poitrine et s'enfouit dans le sable la nuit. D'abord surtout dans le sud et l'est de la Méditerranée, elle progresse vers le nord depuis 15 à 20 ans ; sur l'Atlantique, du Portugal au Gabon, Açores, Madère et Canaries."
+        en: "Warm coastal water, mostly 0–30 m deep, over rocky bottoms, drop-offs and Posidonia seagrass beds; it swims in jerks using only its chest fins and buries itself in the sand at night. Once found mainly in the south and east of the Mediterranean, it has been spreading north for 15 to 20 years; in the Atlantic, from Portugal to Gabon, the Azores, Madeira and the Canaries."
+      sources:
+        - { title: "DORIS (FFESSM) : Thalassoma pavo, girelle-paon", url: "https://doris.ffessm.fr/Especes/Thalassoma-pavo-Girelle-paon-744" }
+    confusions:
+      - with: sp-000338
+        other_photo: 2
+        criterion:
+          fr: "Girelle-paon : corps fin et élancé, sans tache à la base des nageoires de la poitrine ; tête réticulée de lignes bleu ciel et queue en lyre.\nCrénilabre paon : corps beaucoup plus trapu et massif ; tache sombre à la base des nageoires de la poitrine."
+          en: "Ornate wrasse: slim, slender body with no spot at the base of the chest fins; head netted with sky-blue lines and a lyre-shaped tail.\nPeacock wrasse: much stockier, heavier body; dark spot at the base of the chest fins."
+        sources:
+          - { title: "DORIS (FFESSM) : Thalassoma pavo, girelle-paon", url: "https://doris.ffessm.fr/Especes/Thalassoma-pavo-Girelle-paon-744" }
+          - { title: "DORIS (FFESSM) : Symphodus tinca, crénilabre paon", url: "https://doris.ffessm.fr/Especes/Symphodus-tinca-Crenilabre-paon-604" }
+
+  - id: sp-000338
+    inat_taxon: 52554 # Symphodus tinca
+    photos: [{observation: 189114174, photo: 331194294}, {observation: 171836334, photo: 298219674}] # mâle vert-jaune à lignes ponctuées de rouge et de bleu, puis individu trapu avec la tache sombre à la base de la nageoire de la poitrine
+    names: { fr: "Crénilabre paon", en: "Peacock wrasse" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Labre massif aux lèvres charnues : jusqu'à 40 cm pour les mâles, 25 cm pour les femelles.\nUne tache sombre à la base des nageoires de la poitrine, et une bande sombre en V qui relie les yeux en passant sur le front.\nMâle vert-jaune à bandes ponctuées de rouge et de bleu ; femelle gris-brun à trois bandes brun foncé en long."
+      en: "Heavy-bodied wrasse with fleshy lips: up to 40 cm for males, 25 cm for females.\nA dark spot at the base of the chest fins, and a dark V-shaped band joining the eyes across the forehead.\nMale yellowish-green with bands dotted with red and blue; female greyish-brown with three dark brown lengthwise bands."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux riches en algues et herbiers de posidonie, jusqu'à 20-25 m ; peu farouche, il se couche souvent sur le fond parmi les algues. C'est le labre le plus commun de Méditerranée ; on le trouve aussi sur l'Atlantique de part et d'autre de Gibraltar, jusqu'au Pays basque au nord."
+        en: "Rocky bottoms rich in seaweed and Posidonia seagrass beds, down to 20–25 m; not shy, it often lies on the bottom among the seaweed. It is the most common wrasse in the Mediterranean; it is also found in the Atlantic on both sides of Gibraltar, north to the Basque Country."
+      sources:
+        - { title: "DORIS (FFESSM) : Symphodus tinca, crénilabre paon", url: "https://doris.ffessm.fr/Especes/Symphodus-tinca-Crenilabre-paon-604" }
+
+
+  - id: sp-000339
+    inat_taxon: 103911 # Labrus bergylta
+    photos: [{observation: 135841745, photo: 231750633}, {observation: 4519959, photo: 5471830}] # vieille verte semée de points blancs, lèvres épaisses (plongée), puis vieille brune marbrée entre les algues
+    names: { fr: "Vieille commune", en: "Ballan wrasse" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Le plus grand labre de nos côtes atlantiques, 35 à 40 cm en moyenne, au corps massif couvert de grandes écailles.\nGrosses lèvres épaisses ; une seule longue nageoire dorsale, épineuse devant.\nCouleur très variable : brun marbré de beige, rouge orangé semé de taches blanches, ou vert émeraude chez les jeunes."
+      en: "The largest wrasse on Atlantic coasts, 35–40 cm long on average, with a heavy body covered in large scales.\nBig, thick lips; a single long dorsal fin, spiny at the front.\nVery variable colour: brown mottled with beige, orange-red dotted with white spots, or emerald green in young fish."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Côtes rocheuses, parois, failles et champs de laminaires, de la zone des marées à plus de 30 m ; curieuse, elle s'approche volontiers des plongeurs. Du nord de la Norvège au Maroc, Açores, Madère et Canaries ; très abondante autour des îles Britanniques et sur les côtes françaises de la mer du Nord, de la Manche et du golfe de Gascogne, rare en Méditerranée."
+        en: "Rocky coasts, walls, crevices and kelp forests, from the tidal zone down to more than 30 m; curious, it readily comes close to divers. From northern Norway to Morocco, the Azores, Madeira and the Canaries; very abundant around the British Isles and on the French coasts of the North Sea, the Channel and the Bay of Biscay, rare in the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Labrus bergylta, vieille commune", url: "https://doris.ffessm.fr/Especes/Labrus-bergylta-Grande-vieille-872" }
+    confusions:
+      - with: sp-000351
+        criterion:
+          fr: "Vieille commune : grande, 35 à 40 cm, aux grosses lèvres ; ni tache sombre derrière l'œil, ni tache sur la base de la queue.\nCrénilabre mélops : 25 cm au plus ; une tache sombre en forme de haricot derrière l'œil et une tache sombre au milieu de la base de la queue."
+          en: "Ballan wrasse: large, 35–40 cm, with thick lips; no dark spot behind the eye and no spot on the base of the tail.\nCorkwing wrasse: 25 cm at most; a dark bean-shaped spot behind the eye and a dark spot in the middle of the base of the tail."
+        sources:
+          - { title: "DORIS (FFESSM) : Labrus bergylta, vieille commune", url: "https://doris.ffessm.fr/Especes/Labrus-bergylta-Grande-vieille-872" }
+          - { title: "DORIS (FFESSM) : Symphodus melops, crénilabre mélops", url: "https://doris.ffessm.fr/Especes/Symphodus-melops-Crenilabre-commun-167" }
+
+  # --- Serran, mérou, castagnole ------------------------------------------------------------------
+
+  - id: sp-000340
+    inat_taxon: 118674 # Serranus scriba
+    photos: [{observation: 107001159, photo: 179875840}, {observation: 251459413, photo: 449939800}] # serran écriture de profil, bandes et tache bleue du ventre, puis de trois quarts, dessins de la tête
+    names: { fr: "Serran écriture", en: "Painted comber" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson de 30 cm au plus, aux flancs jaune rougeâtre barrés de 5 à 7 bandes verticales sombres.\nTête brun roux couverte de dessins bleus et rouges qui évoquent une écriture.\nUne tache bleue sur le ventre ; queue et base de la queue jaunes."
+      en: "Fish up to 30 cm long, with reddish-yellow flanks crossed by 5 to 7 dark vertical bars.\nReddish-brown head covered in blue and red markings that look like handwriting.\nA blue patch on the belly; tail and base of the tail yellow."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux et herbiers de 0 à 30 m, très commun dès les premiers mètres ; solitaire, il défend son territoire et vient voir le plongeur, en restant immobile pour le fixer. Méditerranée, où il est très commun, et mer Noire ; sur l'Atlantique vit une espèce très ressemblante."
+        en: "Rocky bottoms and seagrass beds from 0 to 30 m, very common in the first few metres; solitary, it defends its territory and comes to look at divers, holding still to stare at them. Mediterranean, where it is very common, and Black Sea; a very similar species lives in the Atlantic."
+      sources:
+        - { title: "DORIS (FFESSM) : Serranus scriba, serran écriture", url: "https://doris.ffessm.fr/Especes/Serranus-scriba-Serran-ecriture-144" }
+
+  - id: sp-000341
+    inat_taxon: 100119 # Epinephelus marginatus
+    photos: [{observation: 82684867, photo: 135730263}, {observation: 307822122, photo: 555245209}] # mérou entier, taches claires en nuages et bordure blanche de la queue, puis tête massive de face
+    names: { fr: "Mérou brun", en: "Dusky grouper" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Grand poisson massif, couramment de 40 à 80 cm, jusqu'à 1,40 m, à grosse tête, très large bouche et mâchoire du bas en avant.\nCorps brunâtre marqué de taches claires irrégulières en nuages, qui rayonnent aussi autour de l'œil.\nNageoires plus sombres que le corps ; queue large et arrondie, bordée de blanc."
+      en: "Large, heavy fish, commonly 40–80 cm long, up to 1.4 m, with a big head, a very wide mouth and a protruding lower jaw.\nBrownish body marked with irregular pale cloud-like blotches, which also radiate around the eye.\nFins darker than the body; broad, rounded tail edged with white."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux accidentés, riches en cavités et en grottes, de 5 à au moins 100 m ; les jeunes restent cachés dans les éboulis peu profonds. Sédentaire, prudent mais curieux, on l'observe surtout dans les aires marines protégées (Port-Cros, Lavezzi, Scandola…). Méditerranée et Atlantique Est, de la Bretagne sud à l'Afrique du Sud, très rare au nord du golfe de Gascogne."
+        en: "Rugged rocky bottoms full of holes and caves, from 5 to at least 100 m; the young stay hidden in shallow boulder fields. Sedentary, cautious but curious, it is mostly seen in marine protected areas (Port-Cros, Lavezzi, Scandola…). Mediterranean and eastern Atlantic, from southern Brittany to South Africa, very rare north of the Bay of Biscay."
+      sources:
+        - { title: "DORIS (FFESSM) : Epinephelus marginatus, mérou brun", url: "https://doris.ffessm.fr/Especes/Epinephelus-marginatus-Merou-brun-474" }
+
+  - id: sp-000342
+    inat_taxon: 118682 # Chromis chromis
+    photos: [{observation: 259513938, photo: 465865566}, {observation: 259421659, photo: 465686933}] # castagnole adulte, queue en queue d'hirondelle, puis banc de jeunes bleu électrique
+    names: { fr: "Castagnole", en: "Damselfish" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Petit poisson de 10 à 12 cm qui paraît tout noir de loin ; de près, gris foncé, avec de grosses écailles claires au centre et sombres au bord.\nQueue profondément fourchue, en queue d'hirondelle, noire aux pointes et transparente au milieu.\nLes tout jeunes sont bleu électrique."
+      en: "Small fish 10–12 cm long that looks all black from a distance; close up, dark grey, with large scales pale in the centre and dark at the edge.\nDeeply forked swallow-like tail, black at the tips and clear in the middle.\nVery young fish are electric blue."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "En bancs en pleine eau, près de la surface, le long des côtes rocheuses et au-dessus des herbiers de posidonie, de 0 à 50 m ; l'hiver, les bancs s'éloignent du bord et descendent plus profond. Seul représentant de sa famille (les poissons-demoiselles) en Méditerranée. Méditerranée et Atlantique Est, du Portugal au golfe de Guinée, Açores, Madère et Canaries."
+        en: "In schools in open water near the surface, along rocky coasts and over Posidonia seagrass beds, from 0 to 50 m; in winter the schools move offshore and deeper. The only member of its family (the damselfishes) in the Mediterranean. Mediterranean and eastern Atlantic, from Portugal to the Gulf of Guinea, the Azores, Madeira and the Canaries."
+      sources:
+        - { title: "DORIS (FFESSM) : Chromis chromis, castagnole", url: "https://doris.ffessm.fr/Especes/Chromis-chromis-Castagnole-739" }
+
+  # --- Blennies et gobie --------------------------------------------------------------------------
+
+  - id: sp-000343
+    inat_taxon: 118685 # Parablennius gattorugine
+    photos: [{observation: 321882958, photo: 582186534}, {observation: 254418500, photo: 455703787}] # blennie gattorugine entre les algues, tentacules au-dessus des yeux et bandes sombres, puis tête de près
+    names: { fr: "Blennie gattorugine", en: "Tompot blenny" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "La plus grande des blennies, de 12 à 30 cm, sans écailles, brune à 6 à 8 larges bandes verticales plus sombres et marbrures jaune orangé.\nDes tentacules ramifiés en bouquet au-dessus des yeux, plus grands chez le mâle ; front bombé et yeux saillants.\nUne seule nageoire dorsale, qui couvre tout le dos."
+      en: "The largest blenny, 12–30 cm long, with no scales, brown with 6 to 8 broad darker vertical bands and orange-yellow marbling.\nBranched, tufted tentacles above the eyes, larger in males; domed forehead and bulging eyes.\nA single dorsal fin that runs along the whole back."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux couverts d'algues, dans les trous et les crevasses, de 3 à 30 m environ ; elle défend son abri avec vigueur, même contre bien plus gros qu'elle. De l'Écosse au Maroc, en Manche, en Méditerranée, où elle est très commune, et en mer Noire."
+        en: "Seaweed-covered rocky bottoms, in holes and crevices, from about 3 to 30 m; it defends its shelter fiercely, even against much bigger animals. From Scotland to Morocco, in the Channel, in the Mediterranean, where it is very common, and in the Black Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Parablennius gattorugine, blennie gattorugine", url: "https://doris.ffessm.fr/Especes/Parablennius-gattorugine-Cabot-653" }
+    confusions:
+      - with: sp-000344
+        criterion:
+          fr: "Blennie gattorugine : tentacules ramifiés au-dessus des yeux ; grande, jusqu'à 30 cm ; larges bandes verticales sombres.\nMordocet : aucun appendice sur le dessus de la tête, au profil arrondi ; 18 cm au plus ; surtout dans les flaques à marée basse."
+          en: "Tompot blenny: branched tentacles above the eyes; large, up to 30 cm; broad dark vertical bands.\nShanny: no appendage on top of the head, which has a rounded profile; 18 cm at most; mostly in rock pools at low tide."
+        sources:
+          - { title: "DORIS (FFESSM) : Parablennius gattorugine, blennie gattorugine", url: "https://doris.ffessm.fr/Especes/Parablennius-gattorugine-Cabot-653" }
+          - { title: "DORIS (FFESSM) : Lipophrys pholis, mordocet", url: "https://doris.ffessm.fr/Especes/Lipophrys-pholis-Mordocet-2695" }
+
+  - id: sp-000344
+    inat_taxon: 210294 # Lipophrys pholis
+    photos: [{observation: 414089903, photo: 762239181}, {observation: 162559740, photo: 281090486}] # mordocet sous l'eau, tête ronde sans tentacule (Gwynedd, pays de Galles), puis de profil dans une flaque, dorsale unique (Trégastel)
+    names: { fr: "Mordocet", en: "Shanny" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Blennie allongée de 16 cm en moyenne, au profil de tête arrondi, beige, gris-brun ou verdâtre, mouchetée et vaguement barrée.\nAucun appendice sur le dessus de la tête ; lèvres charnues et mâchoire du haut toujours claire.\nUne seule nageoire dorsale, qui s'abaisse en décroché entre la partie épineuse de devant et la partie molle."
+      en: "Elongated blenny about 16 cm long, with a rounded head profile, beige, greyish-brown or greenish, speckled and faintly barred.\nNo appendage on top of the head; fleshy lips and an upper jaw that is always pale.\nA single dorsal fin, with a notch between the spiny front part and the soft rear part."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "La blennie des côtes rocheuses et caillouteuses à marée basse : abondante dans la zone des marées, dans les flaques, sous les algues et dans les fissures fraîches et humides. Prise au piège dans une flaque, elle peut avaler de l'air pour respirer. Atlantique, du Maroc à la Norvège, Açores et Madère, et Méditerranée près de Gibraltar."
+        en: "The blenny of rocky and stony shores at low tide: abundant in the tidal zone, in rock pools, under seaweed and in cool, damp crevices. Trapped in a pool, it can gulp air to breathe. Atlantic, from Morocco to Norway, the Azores and Madeira, and the Mediterranean near Gibraltar."
+      sources:
+        - { title: "DORIS (FFESSM) : Lipophrys pholis, mordocet", url: "https://doris.ffessm.fr/Especes/Lipophrys-pholis-Mordocet-2695" }
+    confusions:
+      - with: sp-000345
+        photo: 2
+        criterion:
+          fr: "Mordocet : une seule nageoire dorsale, avec un décroché ; nageoires du ventre réduites à de petits rayons sous la gorge ; peau sans écailles, gluante.\nGobie paganel : deux nageoires dorsales bien séparées, la première bordée en haut de jaune-orangé ; nageoires du ventre soudées en ventouse."
+          en: "Shanny: a single dorsal fin, with a notch; belly fins reduced to small rays under the throat; slimy skin with no scales.\nRock goby: two clearly separate dorsal fins, the first edged with orange-yellow at the top; belly fins fused into a sucker."
+        sources:
+          - { title: "DORIS (FFESSM) : Lipophrys pholis, mordocet", url: "https://doris.ffessm.fr/Especes/Lipophrys-pholis-Mordocet-2695" }
+          - { title: "DORIS (FFESSM) : Gobius paganellus, gobie paganel", url: "https://doris.ffessm.fr/Especes/Gobius-paganellus-Gobie-paganel-1181" }
+
+  - id: sp-000345
+    inat_taxon: 118706 # Gobius paganellus
+    photos: [{observation: 408580706, photo: 751081277}, {observation: 354679831, photo: 646982955}] # gobie paganel de profil, deux dorsales séparées (Valence), puis dans une flaque entre les pierres (Port Eynon, pays de Galles)
+    names: { fr: "Gobie paganel", en: "Rock goby" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Petit poisson trapu de 12 cm au plus, à grosse tête et gros yeux saillants, brun clair à brun très foncé, marbré ou moucheté.\nDeux nageoires dorsales bien séparées, la première bordée en haut d'une bande jaune à orangée.\nNageoires du ventre soudées en une ventouse sous la gorge."
+      en: "Small, stocky fish 12 cm long at most, with a big head and large bulging eyes, light to very dark brown, marbled or speckled.\nTwo clearly separate dorsal fins, the first edged at the top with a yellow to orange band.\nBelly fins fused into a sucker under the throat."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Eaux peu profondes, jusqu'à 10 m : sous les pierres, dans les touffes d'algues, et très souvent dans les flaques de bord de plage et les rochers de la zone des marées ; aussi dans les ports, et même un temps en eau saumâtre. Méditerranée, mer Noire, Manche et Atlantique, de l'Écosse et de l'Irlande au Sénégal, Açores et Canaries."
+        en: "Shallow water down to 10 m: under stones, in clumps of seaweed, and very often in beach rock pools and among tidal rocks; also in harbours, and for a time even in brackish water. Mediterranean, Black Sea, Channel and Atlantic, from Scotland and Ireland to Senegal, the Azores and the Canaries."
+      sources:
+        - { title: "DORIS (FFESSM) : Gobius paganellus, gobie paganel", url: "https://doris.ffessm.fr/Especes/Gobius-paganellus-Gobie-paganel-1181" }
+
+  # --- Rouget, bar, flet, hippocampe --------------------------------------------------------------
+
+  - id: sp-000346
+    inat_taxon: 118619 # Mullus surmuletus
+    photos: [{observation: 173392755, photo: 301116222}, {observation: 259796050, photo: 466435200}] # rouget de profil, barbillons et dorsale rayée (Méditerranée), puis en train de fouiller le sable
+    names: { fr: "Rouget de roche", en: "Striped red mullet" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Corps allongé de 15 à 25 cm près des côtes, beige rosé avec une ligne plus foncée le long du flanc le jour, rouge marbré la nuit.\nDeux longs barbillons sous le menton, avec lesquels il fouille le sable.\nPremière nageoire dorsale rayée de bandes brunes et jaunes ; queue jaune, bien échancrée."
+      en: "Elongated body 15–25 cm long near the coast, pinkish beige with a darker line along the flank by day, mottled red at night.\nTwo long barbels under the chin, which it uses to dig in the sand.\nFirst dorsal fin striped with brown and yellow bands; yellow, deeply forked tail."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Malgré son nom, surtout sur les fonds de sable et de gravier et dans les herbiers, au voisinage des rochers ; on le repère de loin au nuage de sable qu'il soulève en fouillant le fond. De l'ouest de la Norvège au sud du Maroc, Canaries, Méditerranée et mer Noire."
+        en: "Despite its French name (rock mullet), mostly over sand, gravel and seagrass beds near rocks; it can be spotted from afar by the cloud of sand it stirs up as it digs. From western Norway to southern Morocco, the Canaries, the Mediterranean and the Black Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Mullus surmuletus, rouget de roche", url: "https://doris.ffessm.fr/Especes/Mullus-surmuletus-Rouget-barbet-de-roche-500" }
+
+  - id: sp-000347
+    inat_taxon: 99269 # Dicentrarchus labrax
+    photos: [{observation: 226416168, photo: 401549396}, {observation: 37993218, photo: 60316617}] # bar adulte de profil, tête au profil droit (Grèce), puis vu d'en haut dans l'eau claire, deux dorsales (Communauté valencienne)
+    names: { fr: "Bar commun", en: "European seabass" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson allongé et fuselé, gris sur le dos et argenté sur les flancs, de 70 à 80 cm adulte, 1,10 m au plus.\nDeux nageoires dorsales bien séparées, presque de même taille, la première épineuse.\nTête au profil droit et bouche bien fendue ; une tache noire plus ou moins visible en haut de l'opercule."
+      en: "Elongated, streamlined fish, grey on the back and silvery on the flanks, 70–80 cm long as an adult, 1.1 m at most.\nTwo clearly separate dorsal fins of almost the same size, the first spiny.\nStraight head profile and a wide mouth; a more or less visible black spot at the top of the gill cover."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Au-dessus des fonds sableux ou rocheux de la frange côtière, de la surface, où il chasse dans les vagues, jusqu'à 30 m environ ; il entre dans les ports, les eaux saumâtres et le bas des fleuves côtiers. Jeune, il vit en bancs ; adulte, plutôt seul. Méditerranée et Atlantique, de la Norvège au Maroc, Manche et mer du Nord."
+        en: "Over sandy or rocky bottoms along the coast, from the surface, where it hunts in the waves, down to about 30 m; it enters harbours, brackish water and the lower reaches of coastal rivers. Young fish live in schools; adults are more solitary. Mediterranean and Atlantic, from Norway to Morocco, the Channel and the North Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Dicentrarchus labrax, bar commun", url: "https://doris.ffessm.fr/Especes/Dicentrarchus-labrax-Bar-commun-loup-407" }
+    confusions:
+      - with: sp-000352
+        criterion:
+          fr: "Bar commun : tête au profil droit, museau pointu et grande bouche ; nageoire de la poitrine attachée sous la pointe de l'opercule.\nMulet lippu : tête large et aplatie sur le dessus, petite bouche à lèvre du haut épaisse ; nageoire de la poitrine attachée haut, au-dessus de la pointe de l'opercule ; première dorsale courte, à 4 épines."
+          en: "European seabass: straight head profile, pointed snout and large mouth; chest fin attached below the point of the gill cover.\nThick-lipped grey mullet: broad head, flat on top, small mouth with a thick upper lip; chest fin attached high, above the point of the gill cover; short first dorsal fin with 4 spines."
+        sources:
+          - { title: "DORIS (FFESSM) : Dicentrarchus labrax, bar commun", url: "https://doris.ffessm.fr/Especes/Dicentrarchus-labrax-Bar-commun-loup-407" }
+          - { title: "DORIS (FFESSM) : Chelon labrosus, mulet lippu", url: "https://doris.ffessm.fr/Especes/Chelon-labrosus-Mulet-lippu-1435" }
+
+  - id: sp-000348
+    inat_taxon: 109631 # Platichthys flesus
+    photos: [{observation: 339051960, photo: 616693649}, {observation: 28553247, photo: 44516761}] # flet marbré dans une flaque entre les rochers (France), puis sur le fond de la Baltique (fjord de Kiel)
+    names: { fr: "Flet", en: "European flounder" }
+    countries: { include: [ee, fi, lt, lv] } # sous le seuil du calcul ; DORIS : commun en mer Baltique
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Poisson plat en losange, couché sur le fond, les deux yeux du même côté de la tête (le droit, deux fois sur trois).\nFace du dessus vert olive à brun, marbrée de vert foncé, avec quelques petites taches orangées ternes : un aspect « sale ».\nUne rangée de petits tubercules rugueux à l'avant de la ligne latérale et à la base des nageoires du dos et du ventre."
+      en: "Diamond-shaped flatfish lying on the bottom, with both eyes on the same side of the head (the right side two times out of three).\nUpper side olive green to brown, marbled with dark green, with a few small, dull orange spots: a “dirty” look.\nA row of small rough bumps along the front of the lateral line and at the base of the dorsal and anal fins."
+    habitat:
+      milieus: [coast, fresh-water]
+      text:
+        fr: "Estuaires et lagunes, où il passe la plus grande partie de l'année, et fonds de sable ou de roche jusqu'à 100 m en mer ; l'été, il remonte les fleuves jusqu'à plusieurs centaines de kilomètres de la mer, puis redescend l'hiver pour pondre en mer. Commun sur les côtes de l'Europe de l'Ouest, de la mer Blanche au Maroc, en mer Baltique et autour des îles Britanniques ; aussi en Méditerranée et en mer Noire."
+        en: "Estuaries and lagoons, where it spends most of the year, and sand or rock bottoms down to 100 m at sea; in summer it swims up rivers as far as several hundred kilometres from the sea, then goes back down in winter to spawn at sea. Common on the coasts of western Europe, from the White Sea to Morocco, in the Baltic Sea and around the British Isles; also in the Mediterranean and the Black Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Platichthys flesus, flet", url: "https://doris.ffessm.fr/Especes/Platichthys-flesus-Flet-801" }
+    confusions:
+      - with: sp-000353
+        criterion:
+          fr: "Flet : quelques petites taches orangées ternes sur un fond marbré ; tubercules rugueux le long de la ligne latérale et à la base des nageoires.\nPlie : nombreuses grosses taches orange vif bien rondes ; pas de tubercules sur le corps, mais une rangée de 4 à 7 bosses osseuses derrière les yeux."
+          en: "European flounder: a few small, dull orange spots on a marbled background; rough bumps along the lateral line and at the base of the fins.\nEuropean plaice: many large, round, bright orange spots; no bumps on the body, but a row of 4 to 7 bony knobs behind the eyes."
+        sources:
+          - { title: "DORIS (FFESSM) : Platichthys flesus, flet", url: "https://doris.ffessm.fr/Especes/Platichthys-flesus-Flet-801" }
+          - { title: "DORIS (FFESSM) : Pleuronectes platessa, plie", url: "https://doris.ffessm.fr/Especes/Pleuronectes-platessa-Plie-134" }
+
+  - id: sp-000349
+    inat_taxon: 102821 # Hippocampus guttulatus
+    photos: [{observation: 253865200, photo: 454639271}, {observation: 396954623, photo: 727999458}] # hippocampe moucheté accroché, points blancs et filaments (plongée), puis de profil dans les algues, long museau
+    names: { fr: "Hippocampe moucheté", en: "Long-snouted seahorse" }
+    level: 1
+    region: europe
+    group: poissons-mer
+    status: reviewed
+    note:
+      fr: "Hippocampe de 12 à 16 cm, la tête à angle droit avec le corps et la queue enroulée pour s'accrocher.\nMuseau en long tube ; corps souvent moucheté de petits points blancs.\nNombreux filaments de peau sur la tête et la crête du dos, comme une crinière."
+      en: "Seahorse 12–16 cm long, with the head at right angles to the body and a tail that curls to grip.\nSnout a long tube; body often speckled with small white dots.\nMany skin filaments on the head and the ridge of the back, like a mane."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Près des herbiers de zostères ou de posidonies et des fonds rocheux mêlés de sédiment, accroché aux algues par la queue ; en Méditerranée, aussi plus profond, vers 30 à 40 m. On peut le voir au masque et tuba dans 2 m d'eau, dans les herbiers. Espèce qui se raréfie. Manche, Atlantique et Méditerranée."
+        en: "Near eelgrass or Posidonia seagrass beds and rocky bottoms mixed with sediment, gripping seaweed with its tail; in the Mediterranean also deeper, around 30–40 m. It can be seen with mask and snorkel in 2 m of water, in seagrass beds. A species in decline. Channel, Atlantic and Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Hippocampus guttulatus, hippocampe moucheté", url: "https://doris.ffessm.fr/Especes/Hippocampus-guttulatus-Hippocampe-mouchete-302" }
+    confusions:
+      - with: sp-000354
+        criterion:
+          fr: "Hippocampe moucheté : museau long, 3,5 à 4 fois plus long que haut ; corps moucheté de points blancs ; nombreux filaments de peau.\nHippocampe à museau court : museau court, 2 à 2,5 fois plus long que haut ; pas de points blancs sur le corps ; filaments rares ou absents, sauf en Méditerranée."
+          en: "Long-snouted seahorse: long snout, 3.5 to 4 times as long as it is deep; body speckled with white dots; many skin filaments.\nShort-snouted seahorse: short snout, 2 to 2.5 times as long as it is deep; no white dots on the body; filaments rare or absent, except in the Mediterranean."
+        sources:
+          - { title: "DORIS (FFESSM) : Hippocampus guttulatus, hippocampe moucheté", url: "https://doris.ffessm.fr/Especes/Hippocampus-guttulatus-Hippocampe-mouchete-302" }
+          - { title: "DORIS (FFESSM) : Hippocampus hippocampus, hippocampe à museau court", url: "https://doris.ffessm.fr/Especes/Hippocampus-hippocampus-Hippocampe-a-museau-court-299" }

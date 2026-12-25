@@ -312,3 +312,35 @@ species:
     photos: [{observation: 90636695, photo: 149810756}] # lanières à bord en dents de scie (Anglesey)
     names: { fr: "Fucus denté", en: "Serrated wrack" }
     role: reference
+
+  # --- Poissons de mer --------------------------------------------------------------------------
+
+  - id: sp-000350
+    inat_taxon: 112381 # Scyliorhinus stellaris, sosie de la petite roussette (sp-000324)
+    photos: [{observation: 131775625, photo: 224300307}] # grande roussette sous un surplomb, grosses taches rondes et noires (Croatie)
+    names: { fr: "Grande roussette", en: "Nursehound" }
+    role: reference
+
+  - id: sp-000351
+    inat_taxon: 113533 # Symphodus melops, sosie de la vieille commune (sp-000339)
+    photos: [{observation: 379695203, photo: 694568615}] # crénilabre mélops dans une flaque, tache sombre sur la base de la queue (Cockburnspath, Écosse)
+    names: { fr: "Crénilabre mélops", en: "Corkwing wrasse" }
+    role: reference
+
+  - id: sp-000352
+    inat_taxon: 97345 # Chelon labrosus, sosie du bar commun (sp-000347)
+    photos: [{observation: 135258083, photo: 230666050}] # mulet lippu de profil, tête aplatie et nageoire de la poitrine haut placée (Grèce)
+    names: { fr: "Mulet lippu", en: "Thick-lipped grey mullet" }
+    role: reference
+
+  - id: sp-000353
+    inat_taxon: 47523 # Pleuronectes platessa, sosie du flet (sp-000348)
+    photos: [{observation: 395283978, photo: 724771428}] # plie sur le fond, grosses taches orange vif et bosses derrière les yeux (loch Long, Écosse)
+    names: { fr: "Plie", en: "European plaice" }
+    role: reference
+
+  - id: sp-000354
+    inat_taxon: 84969 # Hippocampus hippocampus, sosie de l'hippocampe moucheté (sp-000349)
+    photos: [{observation: 281360903, photo: 505389572}] # hippocampe à museau court sur le sable, museau court (Languedoc-Roussillon)
+    names: { fr: "Hippocampe à museau court", en: "Short-snouted seahorse" }
+    role: reference
