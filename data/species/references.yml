@@ -323,7 +323,7 @@ species:
 
   - id: sp-000351
     inat_taxon: 113533 # Symphodus melops, sosie de la vieille commune (sp-000339)
-    photos: [{observation: 379695203, photo: 694568615}] # crénilabre mélops dans une flaque, tache sombre sur la base de la queue (Cockburnspath, Écosse)
+    photos: [{observation: 379695203, photo: 694568615}] # deux crénilabres mélops dans une flaque, un mâle aux lignes bleu-vert sur la tête et une femelle à la tache sombre sur la base de la queue (Cockburnspath, Écosse)
     names: { fr: "Crénilabre mélops", en: "Corkwing wrasse" }
     role: reference
 

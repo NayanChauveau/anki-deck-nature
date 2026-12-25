@@ -32,8 +32,8 @@ species:
     confusions:
       - with: sp-000350
         criterion:
-          fr: "Petite roussette : taches petites et très nombreuses ; 1 m au plus ; sur les fonds de sable, de gravier ou de vase.\nGrande roussette : grosses taches rondes et noires, moins nombreuses ; plus massive, environ 1 m et jusqu'à 2 m ; cachée le jour sous les rochers."
-          en: "Small-spotted catshark: small, very numerous spots; 1 m at most; on sand, gravel or mud bottoms.\nNursehound: large round black spots, fewer of them; bulkier, about 1 m long and up to 2 m; hides under rocks by day."
+          fr: "Petite roussette : taches petites et très nombreuses ; 80 cm environ ; sur les fonds de sable, de gravier ou de vase.\nGrande roussette : grosses taches rondes et noires, moins nombreuses ; plus massive, jusqu'à 1,50 m ; cachée le jour sous les rochers."
+          en: "Small-spotted catshark: small, very numerous spots; about 80 cm; on sand, gravel or mud bottoms.\nNursehound: large round black spots, fewer of them; bulkier, up to 1.5 m; hides under rocks by day."
         sources:
           - { title: "DORIS (FFESSM) : Scyliorhinus canicula, petite roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-canicula-Petite-roussette-531" }
           - { title: "DORIS (FFESSM) : Scyliorhinus stellaris, grande roussette", url: "https://doris.ffessm.fr/Especes/Scyliorhinus-stellaris-Grande-roussette-518" }
@@ -60,8 +60,8 @@ species:
     confusions:
       - with: sp-000326
         criterion:
-          fr: "Raie bouclée : dos tacheté de sombre et de clair, avec de grosses épines crochues ; queue barrée d'anneaux, épineuse, sans grand aiguillon.\nPastenague commune : dos lisse et uni, sans taches ni épines ; queue en long fouet, armée d'un aiguillon venimeux."
-          en: "Thornback ray: back spotted dark and pale, with big hooked thorns; ringed, thorny tail with no large barb.\nCommon stingray: smooth, plain back with no spots or thorns; long whip-like tail armed with a venomous barb."
+          fr: "Raie bouclée : dos tacheté de sombre et de clair, avec de grosses épines crochues ; queue barrée d'anneaux, épineuse, sans grand aiguillon.\nPastenague commune : dos lisse, sans épines ni taches sombres ; queue en long fouet, armée d'un aiguillon venimeux."
+          en: "Thornback ray: back spotted dark and pale, with big hooked thorns; ringed, thorny tail with no large barb.\nCommon stingray: smooth back with no thorns or dark spots; long whip-like tail armed with a venomous barb."
         sources:
           - { title: "DORIS (FFESSM) : Dasyatis pastinaca, pastenague commune", url: "https://doris.ffessm.fr/Especes/Dasyatis-pastinaca-Pastenague-commune-745" }
           - { title: "DORIS (FFESSM) : Raja clavata, raie bouclée", url: "https://doris.ffessm.fr/Especes/Raja-clavata-Raie-bouclee-2658" }
@@ -91,9 +91,10 @@ species:
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne jamais la toucher ni marcher dessus. La piqûre fait une plaie profonde et déchirée qui saigne ; la douleur est immédiate et augmente vite, avec un gonflement, parfois un malaise, des nausées, des crampes ou une gêne pour respirer. Sortir de l'eau. Si la plaie saigne beaucoup, appuyer fort directement dessus. Rincer à l'eau de mer. Ne retirer un morceau d'aiguillon que s'il est en surface, jamais s'il est planté dans le cou, la poitrine ou le ventre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), ou y poser des serviettes chaudes ; pas de glace ; ne pas fermer la plaie. Prendre un antidouleur. Toujours consulter un médecin ou aller aux urgences : la plaie doit être examinée et les morceaux d'aiguillon retirés, et elle cicatrise lentement, avec un risque d'infection. Appeler le 112 (le 15 en France) devant un saignement important, une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions, ou si l'aiguillon a touché le cou, la poitrine ou le ventre."
-        en: "Never touch it or step on it. The sting makes a deep, ragged wound that bleeds; the pain is immediate and builds quickly, with swelling, sometimes fainting, nausea, cramps or difficulty breathing. Get out of the water. If the wound bleeds heavily, press hard directly on it. Rinse with seawater. Only remove a piece of barb if it is at the surface, never if it is stuck in the neck, chest or abdomen. Then soak the area in very hot water, as hot as can be tolerated without scalding (test it first on unstung skin), or apply hot towels; no ice; do not close the wound. Take a painkiller. Always see a doctor or go to A&E: the wound must be examined and pieces of barb removed, and it heals slowly, with a risk of infection. Call 112 for heavy bleeding, difficulty breathing, chest pain, fainting or fits, or if the barb went into the neck, chest or abdomen."
+        fr: "Ne jamais la toucher ni marcher dessus : dans l'eau peu profonde, avancer en frappant ou en traînant les pieds sur le fond pour qu'elle s'éloigne. La piqûre fait une plaie profonde et déchirée qui saigne ; la douleur est immédiate et augmente vite, avec un gonflement, parfois un malaise, des nausées, des crampes ou une gêne pour respirer. Sortir de l'eau. Si la plaie saigne beaucoup, appuyer fort directement dessus. Rincer à l'eau de mer. Ne retirer un morceau d'aiguillon que s'il est en surface, jamais s'il est planté dans le cou, la poitrine ou le ventre. Tremper ensuite la zone dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace ; ne pas fermer la plaie. Garder le membre surélevé. Vérifier la vaccination contre le tétanos. Prendre un antidouleur. Toujours consulter un médecin ou aller aux urgences : la plaie doit être examinée et les morceaux d'aiguillon retirés, et elle cicatrise lentement, avec un risque d'infection. Appeler le 112 (le 15 en France) devant un saignement important, une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions, ou si l'aiguillon a touché le cou, la poitrine ou le ventre."
+        en: "Never touch it or step on it: in shallow water, scuff or stamp your feet on the bottom so that it moves away. The sting makes a deep, ragged wound that bleeds; the pain is immediate and builds quickly, with swelling, sometimes fainting, nausea, cramps or difficulty breathing. Get out of the water. If the wound bleeds heavily, press hard directly on it. Rinse with seawater. Only remove a piece of barb if it is at the surface, never if it is stuck in the neck, chest or abdomen. Then soak the area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice; do not close the wound. Keep the limb raised. Check that tetanus vaccination is up to date. Take a painkiller. Always see a doctor or go to A&E: the wound must be examined and pieces of barb removed, and it heals slowly, with a risk of infection. Call 112 for heavy bleeding, difficulty breathing, chest pain, fainting or fits, or if the barb went into the neck, chest or abdomen."
       sources:
+        - { title: "NHS : Tetanus", url: "https://www.nhs.uk/conditions/tetanus/" }
         - { title: "Manuel MSD (grand public) : Piqûres de raies", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-de-raies" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
         - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
@@ -120,6 +121,9 @@ species:
         en: "Sand or mud bottoms near the coast, in shallow water in summer; it buries itself with only its eyes and dorsal spines showing, so you can put a foot or hand on it without seeing it. In winter it moves deeper, down to about 300 m. Mediterranean, Black Sea, North Sea and Atlantic, from southern Norway to Morocco."
       sources:
         - { title: "DORIS (FFESSM) : Trachinus draco, grande vive", url: "https://doris.ffessm.fr/Especes/Trachinus-draco-Grande-vive-637" }
+    # Glace : l'ARS Pays de la Loire et le CAP de Marseille proposent un « choc thermique » (2 min de chaleur, 2 min de glace) ;
+    # le NHS dit « no ice », le Centre Antipoisons belge, MedlinePlus et DAN donnent la chaleur seule. On garde la chaleur seule
+    # (au plus 45 °C, vérifiée sur une peau saine, au moins 30 min) : choix confirmé après la relecture du 25/12.
     toxicity:
       parts:
         fr: "Les épines de la première nageoire dorsale, qui restent venimeuses même sur un poisson mort."
@@ -127,8 +131,8 @@ species:
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne pas marcher pieds nus dans l'eau ni sur le sable mouillé là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est détruit par la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
-        en: "Do not walk barefoot in the water or on wet sand where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is destroyed by heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
+        fr: "Ne pas marcher pieds nus dans l'eau ni sur le sable mouillé là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est sensible à la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
+        en: "Do not walk barefoot in the water or on wet sand where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is sensitive to heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
       sources:
         - { title: "Centre Antipoisons (Belgique) : Les vives", url: "https://www.centreantipoisons.be/tox-infos/les-vives/" }
         - { title: "ARS Pays de la Loire : Que faire en cas de piqûre de vive ?", url: "https://www.pays-de-la-loire.ars.sante.fr/index.php/media/40663/download" }
@@ -137,8 +141,8 @@ species:
     confusions:
       - with: sp-000328
         criterion:
-          fr: "Grande vive : 20 à 40 cm ; flancs rayés de fines lignes obliques bleues et jaunes.\nPetite vive : 15 cm au plus ; flancs sans rayures, mouchetés de petits points noirs ; première dorsale entièrement noire."
-          en: "Greater weever: 20–40 cm; flanks striped with fine oblique blue and yellow lines.\nLesser weever: 15 cm at most; flanks without stripes, speckled with small black dots; first dorsal fin entirely black."
+          fr: "Grande vive : 20 à 40 cm ; flancs rayés de fines lignes obliques bleues et jaunes.\nPetite vive : 15 cm au plus ; flancs sans rayures, mouchetés de petits points noirs (les deux vives ont la première dorsale noire)."
+          en: "Greater weever: 20–40 cm; flanks striped with fine oblique blue and yellow lines.\nLesser weever: 15 cm at most; flanks without stripes, speckled with small black dots (both weevers have a black first dorsal fin)."
         sources:
           - { title: "DORIS (FFESSM) : Echiichthys vipera, petite vive", url: "https://doris.ffessm.fr/Especes/Echiichthys-vipera-Petite-vive-822" }
           - { title: "DORIS (FFESSM) : Trachinus draco, grande vive", url: "https://doris.ffessm.fr/Especes/Trachinus-draco-Grande-vive-637" }
@@ -162,6 +166,9 @@ species:
         en: "Sand or fine gravel bottoms, from areas uncovered at low tide down to more than 150 m; it enters estuaries. Buried in the sand, it shows only its eyes: you can step on it without seeing it. Mainly in the Atlantic, from Norway to Morocco, in the Channel and the North Sea; rarer in the Mediterranean, almost absent from its eastern part."
       sources:
         - { title: "DORIS (FFESSM) : Echiichthys vipera, petite vive", url: "https://doris.ffessm.fr/Especes/Echiichthys-vipera-Petite-vive-822" }
+    # Glace : l'ARS Pays de la Loire et le CAP de Marseille proposent un « choc thermique » (2 min de chaleur, 2 min de glace) ;
+    # le NHS dit « no ice », le Centre Antipoisons belge, MedlinePlus et DAN donnent la chaleur seule. On garde la chaleur seule
+    # (au plus 45 °C, vérifiée sur une peau saine, au moins 30 min) : choix confirmé après la relecture du 25/12.
     toxicity:
       parts:
         fr: "Les épines de la première nageoire dorsale, qui restent venimeuses même sur un poisson mort."
@@ -169,8 +176,8 @@ species:
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne pas marcher pieds nus dans l'eau peu profonde ni sur le sable mouillé à marée basse là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est détruit par la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
-        en: "Do not walk barefoot in shallow water or on wet sand at low tide where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is destroyed by heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
+        fr: "Ne pas marcher pieds nus dans l'eau peu profonde ni sur le sable mouillé à marée basse là où elle vit, et ne jamais la prendre à mains nues, même morte. La piqûre donne une douleur immédiate et très intense qui gagne tout le membre, avec un gonflement ; parfois sueurs, nausées, vomissements, angoisse ou malaise, jusqu'à la perte de connaissance, avec un risque de noyade si cela arrive dans l'eau. Sortir de l'eau, ou se faire aider, puis s'asseoir ou s'allonger sans s'appuyer sur le membre piqué. Le venin est sensible à la chaleur : plonger au plus vite la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), pendant au moins 30 minutes, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis désinfecter la plaie et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France), ou prévenir le poste de secours de la plage, devant un malaise, une gêne pour respirer, une douleur dans la poitrine, un gonflement important ou des convulsions. Consulter un médecin si la douleur dure plus de deux heures ou si la plaie s'infecte."
+        en: "Do not walk barefoot in shallow water or on wet sand at low tide where it lives, and never pick it up with bare hands, even dead. The sting causes immediate, very intense pain that spreads up the whole limb, with swelling; sometimes sweating, nausea, vomiting, anxiety or faintness, even loss of consciousness, with a risk of drowning if it happens in the water. Get out of the water, or get help to do so, then sit or lie down without putting weight on the stung limb. The venom is sensitive to heat: as soon as possible, put the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for at least 30 minutes, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then disinfect the wound and check that tetanus vaccination is up to date. Take a painkiller. Call 112, or alert the beach lifeguard post, for fainting, difficulty breathing, chest pain, severe swelling or fits. See a doctor if the pain lasts more than two hours or if the wound becomes infected."
       sources:
         - { title: "Centre Antipoisons (Belgique) : Les vives", url: "https://www.centreantipoisons.be/tox-infos/les-vives/" }
         - { title: "ARS Pays de la Loire : Que faire en cas de piqûre de vive ?", url: "https://www.pays-de-la-loire.ars.sante.fr/index.php/media/40663/download" }
@@ -181,7 +188,6 @@ species:
     inat_taxon: 118631 # Scorpaena porcus
     photos: [{observation: 206843476, photo: 365802854}, {observation: 219195258, photo: 387951543}] # rascasse brune posée sur les algues, tête épineuse et lambeaux (anse de Magaud), puis camouflée entre les pierres, dorsale dressée (Villefranche-sur-Mer)
     names: { fr: "Rascasse brune", en: "Black scorpionfish" }
-    countries: { include: [gb] } # sous le seuil du calcul ; DORIS : Atlantique Est des îles Britanniques au Maroc
     level: 1
     region: europe
     group: poissons-mer
@@ -198,14 +204,15 @@ species:
         - { title: "DORIS (FFESSM) : Scorpaena porcus, rascasse brune", url: "https://doris.ffessm.fr/Especes/Scorpaena-porcus-Rascasse-brune-741" }
     toxicity:
       parts:
-        fr: "Les épines de la tête, des opercules et des nageoires (dorsale, nageoires de la poitrine et du ventre, anale), creuses et pleines de venin."
-        en: "The spines of the head, gill covers and fins (dorsal, chest and belly fins, anal fin), which are hollow and filled with venom."
+        fr: "Les épines des nageoires (dorsale, anale et nageoires du ventre), creuses et reliées à du venin ; les épines de la tête piquent aussi."
+        en: "The fin spines (dorsal, anal and belly fins), which are hollow and carry venom; the head spines can also prick."
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne pas la toucher, et regarder avant de poser la main sur un rocher : elle reste immobile et presque invisible. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; le plus souvent sans suite grave, elle peut parfois donner nausées, vomissements, malaise ou gêne pour respirer. Sortir de l'eau et rincer à l'eau de mer. Le venin est détruit par la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon. Prendre un antidouleur. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
-        en: "Do not touch it, and look before putting a hand on a rock: it stays still and almost invisible. The sting is very painful, with swelling that can spread up the whole limb; usually without serious after-effects, it can sometimes cause nausea, vomiting, faintness or difficulty breathing. Get out of the water and rinse with seawater. The venom is destroyed by heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
+        fr: "Ne pas la toucher, et regarder avant de poser la main sur un rocher : elle reste immobile et presque invisible. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; le plus souvent sans suite grave, elle peut parfois donner nausées, vomissements, malaise ou gêne pour respirer. Sortir de l'eau et rincer à l'eau de mer. Le venin est sensible à la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
+        en: "Do not touch it, and look before putting a hand on a rock: it stays still and almost invisible. The sting is very painful, with swelling that can spread up the whole limb; usually without serious after-effects, it can sometimes cause nausea, vomiting, faintness or difficulty breathing. Get out of the water and rinse with seawater. The venom is sensitive to heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water and check that tetanus vaccination is up to date. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
       sources:
+        - { title: "NHS : Tetanus", url: "https://www.nhs.uk/conditions/tetanus/" }
         - { title: "MedlinePlus (NIH) : Scorpion fish sting", url: "https://medlineplus.gov/ency/article/002849.htm" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
         - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
@@ -215,32 +222,34 @@ species:
     inat_taxon: 123459 # Pterois miles
     photos: [{observation: 93053020, photo: 154165413}, {observation: 259424430, photo: 465692535}] # rascasse volante de profil, bandes et nageoires en éventail (Grèce), puis de face, épines dressées (îles Ioniennes)
     names: { fr: "Rascasse volante", en: "Common lionfish" }
-    countries: { include: [it] } # DORIS : signalée en Sicile en 2016
-    introduced_in: [it] # espèce venue de la mer Rouge par le canal de Suez (DORIS)
+    countries: { include: [it, al, me] } # sous le seuil du calcul pour une espèce dangereuse qui s'étend : DORIS (Sicile, 2016) ; Albanie et Monténégro : observations research grade d'iNaturalist (10 et 3)
+    introduced_in: [it, al, me] # espèce venue de la mer Rouge par le canal de Suez (DORIS)
     level: 1
     region: europe
     group: poissons-mer
     status: draft
     note:
-      fr: "Corps rayé de bandes verticales blanches et rouge-brun, jusqu'à 38 cm environ.\nNageoires de la poitrine en grands éventails, et longues épines dorsales séparées, dressées comme une crinière.\nUn appendice dressé au-dessus de chaque œil et des lambeaux de peau autour de la bouche."
-      en: "Body striped with vertical white and reddish-brown bands, up to about 38 cm long.\nChest fins spread like large fans, and long separate dorsal spines raised like a mane.\nAn upright tentacle above each eye and flaps of skin around the mouth."
+      fr: "Corps rayé de bandes verticales blanches et rouge-brun, jusqu'à 40 cm environ.\nNageoires de la poitrine en grands éventails, et longues épines dorsales séparées, dressées comme une crinière.\nUn appendice dressé au-dessus de chaque œil et des lambeaux de peau autour de la bouche."
+      en: "Body striped with vertical white and reddish-brown bands, up to about 40 cm long.\nChest fins spread like large fans, and long separate dorsal spines raised like a mane.\nAn upright tentacle above each eye and flaps of skin around the mouth."
     habitat:
       milieus: [coast]
       text:
-        fr: "Venue de la mer Rouge par le canal de Suez, elle s'installe dans l'est de la Méditerranée : vue à Chypre en 2014, en Grèce et en Crète en 2015, en Sicile en 2016, et elle continue de s'étendre. Le jour, elle se tient sous les surplombs, dans les endroits sombres et les épaves ; elle chasse la nuit. Peu farouche, elle se laisse approcher : il ne faut pas la toucher."
-        en: "Having come from the Red Sea through the Suez Canal, it is settling in the eastern Mediterranean: seen in Cyprus in 2014, in Greece and Crete in 2015, in Sicily in 2016, and it keeps spreading. By day it stays under overhangs, in dark places and wrecks; it hunts at night. Not shy, it lets people come close: do not touch it."
+        fr: "Venue de la mer Rouge par le canal de Suez, elle s'installe dans l'est de la Méditerranée : vue à Chypre en 2014, en Grèce et en Crète en 2015, en Sicile en 2016, et jusque dans l'Adriatique (Croatie) ; elle continue de s'étendre. Le jour, elle se tient sous les surplombs, dans les endroits sombres et les épaves ; elle chasse la nuit. Peu farouche, elle se laisse approcher : il ne faut pas la toucher."
+        en: "Having come from the Red Sea through the Suez Canal, it is settling in the eastern Mediterranean: seen in Cyprus in 2014, in Greece and Crete in 2015, in Sicily in 2016, and into the Adriatic (Croatia); it keeps spreading. By day it stays under overhangs, in dark places and wrecks; it hunts at night. Not shy, it lets people come close: do not touch it."
       sources:
         - { title: "DORIS (FFESSM) : Pterois volitans/miles, rascasse volante", url: "https://doris.ffessm.fr/Especes/Pterois-volitans-miles-Rascasse-volante-du-Pacifique-de-l-ocean-Indien-835" }
+        - { title: "FishBase : Pterois miles, devil firefish", url: "https://www.fishbase.se/summary/Pterois-miles.html" }
     toxicity:
       parts:
-        fr: "Les épines de la nageoire dorsale, de l'anale et des nageoires du ventre, chacune reliée à des glandes à venin."
-        en: "The spines of the dorsal fin, the anal fin and the belly fins, each linked to venom glands."
+        fr: "Les épines de la nageoire dorsale, de l'anale et des nageoires du ventre, chacune reliée à des glandes à venin ; elles restent venimeuses même sur un poisson mort."
+        en: "The spines of the dorsal fin, the anal fin and the belly fins, each linked to venom glands; they stay venomous even on a dead fish."
       targets: [humans]
       severity: toxic
       text:
-        fr: "Ne jamais la toucher, même si elle se laisse approcher. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; nausées, malaise ou gêne pour respirer sont possibles, et de très rares décès ont été rapportés. Sortir de l'eau et rincer à l'eau de mer. Le venin est détruit par la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon. Prendre un antidouleur. Appeler le 112 devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
-        en: "Never touch it, even if it lets you come close. The sting is very painful, with swelling that can spread up the whole limb; nausea, faintness or difficulty breathing are possible, and very rare deaths have been reported. Get out of the water and rinse with seawater. The venom is destroyed by heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
+        fr: "Ne jamais la toucher, même si elle se laisse approcher, ni même morte. La piqûre est très douloureuse, avec un gonflement qui peut gagner tout le membre ; nausées, malaise ou gêne pour respirer sont possibles, mais les formes graves sont rares. Sortir de l'eau et rincer à l'eau de mer. Le venin est sensible à la chaleur : tremper la zone piquée dans de l'eau chaude, au plus 45 °C, aussi chaude que supportable sans se brûler (la vérifier d'abord sur une peau saine), de 30 à 90 minutes en la gardant chaude, ou y poser des serviettes chaudes ; pas de glace. Retirer les morceaux d'épine visibles avec une pince à épiler, puis laver la plaie à l'eau et au savon et vérifier la vaccination contre le tétanos. Prendre un antidouleur. Appeler le 112 devant une gêne pour respirer, une douleur dans la poitrine, un malaise ou des convulsions. Consulter un médecin si la douleur ne passe pas ou si la plaie s'infecte."
+        en: "Never touch it, even if it lets you come close, and not even dead. The sting is very painful, with swelling that can spread up the whole limb; nausea, faintness or difficulty breathing are possible, but severe cases are rare. Get out of the water and rinse with seawater. The venom is sensitive to heat: soak the stung area in hot water, no hotter than 45 °C, as hot as can be tolerated without scalding (test it first on unstung skin), for 30 to 90 minutes, keeping it hot, or apply hot towels; no ice. Remove any visible pieces of spine with tweezers, then wash the wound with soap and water and check that tetanus vaccination is up to date. Take a painkiller. Call 112 for difficulty breathing, chest pain, fainting or fits. See a doctor if the pain does not go away or if the wound becomes infected."
       sources:
+        - { title: "NHS : Tetanus", url: "https://www.nhs.uk/conditions/tetanus/" }
         - { title: "MedlinePlus (NIH) : Scorpion fish sting", url: "https://medlineplus.gov/ency/article/002849.htm" }
         - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
         - { title: "DAN (Divers Alert Network) : Marine envenomations, vertebrates", url: "https://dan.org/alert-diver/article/marine-envenomations-vertebrates/" }
@@ -357,8 +366,8 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Bancs au-dessus des fonds rocheux ou sableux couverts d'algues ou de posidonies, de la surface à 20 m, souvent tout près des plages et des enrochements des jetées. C'est le principal poisson herbivore de Méditerranée. Méditerranée et Atlantique Est, du golfe de Gascogne aux Canaries et au Cap-Vert."
-        en: "Schools over rocky or sandy bottoms covered in seaweed or Posidonia, from the surface to 20 m, often right next to beaches and the rocks of jetties. It is the main plant-eating fish of the Mediterranean. Mediterranean and eastern Atlantic, from the Bay of Biscay to the Canaries and Cape Verde."
+        fr: "Bancs au-dessus des fonds rocheux ou sableux couverts d'algues ou de posidonies, de la surface à 20 m, souvent tout près des plages et des enrochements des jetées. Aucun autre poisson de Méditerranée ne broute autant d'algues et de posidonies. Méditerranée et Atlantique Est, du golfe de Gascogne aux Canaries et au Cap-Vert."
+        en: "Schools over rocky or sandy bottoms covered in seaweed or Posidonia, from the surface to 20 m, often right next to beaches and the rocks of jetties. No other Mediterranean fish grazes as much seaweed and seagrass. Mediterranean and eastern Atlantic, from the Bay of Biscay to the Canaries and Cape Verde."
       sources:
         - { title: "DORIS (FFESSM) : Sarpa salpa, saupe", url: "https://doris.ffessm.fr/Especes/Sarpa-salpa-Saupe-431" }
 
@@ -373,8 +382,8 @@ species:
     group: poissons-mer
     status: reviewed
     note:
-      fr: "Poisson fin et allongé de 25 cm au plus, souvent en groupe près du fond.\nMâle : dos vert ou bleu, bande orange en zigzag le long du flanc et tache noire allongée juste derrière la tête.\nFemelle et jeune : dos brun, une bande blanche le long du flanc, ventre jaune rosé."
-      en: "Slim, elongated fish 25 cm long at most, often in groups near the bottom.\nMale: green or blue back, a zigzag orange band along the flank and an elongated black spot just behind the head.\nFemale and young: brown back, a white band along the flank, pinkish-yellow belly."
+      fr: "Poisson fin et allongé de 25 cm au plus, souvent en groupe près du fond.\nMâle : dos vert ou bleu, bande orange en zigzag le long du flanc et tache noire allongée sur le flanc, derrière la nageoire de la poitrine.\nFemelle et jeune : dos brun, une bande blanche le long du flanc, ventre jaune rosé."
+      en: "Slim, elongated fish 25 cm long at most, often in groups near the bottom.\nMale: green or blue back, a zigzag orange band along the flank and an elongated black spot on the flank, behind the chest fin.\nFemale and young: brown back, a white band along the flank, pinkish-yellow belly."
     habitat:
       milieus: [coast]
       text:
@@ -385,8 +394,8 @@ species:
     confusions:
       - with: sp-000337
         criterion:
-          fr: "Girelle commune : mâle au dos vert ou bleu, avec une bande orange en zigzag le long du flanc et une tache noire allongée juste derrière la tête.\nGirelle-paon : tête réticulée de lignes bleu ciel et queue en lyre ; femelle barrée de bandes verticales bleu ciel, mâle à double bande verticale rouge et bleue derrière la tête."
-          en: "Mediterranean rainbow wrasse: male with a green or blue back, a zigzag orange band along the flank and an elongated black spot just behind the head.\nOrnate wrasse: head netted with sky-blue lines and a lyre-shaped tail; female crossed by vertical sky-blue bars, male with a double vertical red and blue band behind the head."
+          fr: "Girelle commune : mâle au dos vert ou bleu, avec une bande orange en zigzag le long du flanc et une tache noire allongée sur le flanc, derrière la nageoire de la poitrine.\nGirelle-paon : tête réticulée de lignes bleu ciel et queue en lyre ; femelle barrée de bandes verticales bleu ciel, mâle à double bande verticale rouge et bleue derrière la tête."
+          en: "Mediterranean rainbow wrasse: male with a green or blue back, a zigzag orange band along the flank and an elongated black spot on the flank, behind the chest fin.\nOrnate wrasse: head netted with sky-blue lines and a lyre-shaped tail; female crossed by vertical sky-blue bars, male with a double vertical red and blue band behind the head."
         sources:
           - { title: "DORIS (FFESSM) : Coris julis, girelle commune", url: "https://doris.ffessm.fr/Especes/Coris-julis-Girelle-commune-651" }
           - { title: "DORIS (FFESSM) : Thalassoma pavo, girelle-paon", url: "https://doris.ffessm.fr/Especes/Thalassoma-pavo-Girelle-paon-744" }
@@ -405,13 +414,12 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Eaux côtières chaudes, surtout de 0 à 30 m, sur les fonds rocheux, les tombants et les herbiers de posidonie ; elle nage par à-coups avec ses seules nageoires de la poitrine et s'enfouit dans le sable la nuit. D'abord surtout dans le sud et l'est de la Méditerranée, elle progresse vers le nord depuis 15 à 20 ans ; sur l'Atlantique, du Portugal au Gabon, Açores, Madère et Canaries."
-        en: "Warm coastal water, mostly 0–30 m deep, over rocky bottoms, drop-offs and Posidonia seagrass beds; it swims in jerks using only its chest fins and buries itself in the sand at night. Once found mainly in the south and east of the Mediterranean, it has been spreading north for 15 to 20 years; in the Atlantic, from Portugal to Gabon, the Azores, Madeira and the Canaries."
+        fr: "Eaux côtières chaudes, surtout de 0 à 30 m, sur les fonds rocheux, les tombants et les herbiers de posidonie ; elle nage par à-coups avec ses seules nageoires de la poitrine et s'enfouit dans le sable la nuit. D'abord surtout dans le sud et l'est de la Méditerranée, elle s'étend vers le nord depuis les années 2000 ; sur l'Atlantique, du Portugal au Gabon, Açores, Madère et Canaries."
+        en: "Warm coastal water, mostly 0–30 m deep, over rocky bottoms, drop-offs and Posidonia seagrass beds; it swims in jerks using only its chest fins and buries itself in the sand at night. Once found mainly in the south and east of the Mediterranean, it has been spreading north since the 2000s; in the Atlantic, from Portugal to Gabon, the Azores, Madeira and the Canaries."
       sources:
         - { title: "DORIS (FFESSM) : Thalassoma pavo, girelle-paon", url: "https://doris.ffessm.fr/Especes/Thalassoma-pavo-Girelle-paon-744" }
     confusions:
       - with: sp-000338
-        other_photo: 2
         criterion:
           fr: "Girelle-paon : corps fin et élancé, sans tache à la base des nageoires de la poitrine ; tête réticulée de lignes bleu ciel et queue en lyre.\nCrénilabre paon : corps beaucoup plus trapu et massif ; tache sombre à la base des nageoires de la poitrine."
           en: "Ornate wrasse: slim, slender body with no spot at the base of the chest fins; head netted with sky-blue lines and a lyre-shaped tail.\nPeacock wrasse: much stockier, heavier body; dark spot at the base of the chest fins."
@@ -421,7 +429,7 @@ species:
 
   - id: sp-000338
     inat_taxon: 52554 # Symphodus tinca
-    photos: [{observation: 189114174, photo: 331194294}, {observation: 171836334, photo: 298219674}] # mâle vert-jaune à lignes ponctuées de rouge et de bleu, puis individu trapu avec la tache sombre à la base de la nageoire de la poitrine
+    photos: [{observation: 171836334, photo: 298219674}, {observation: 189114174, photo: 331194294}] # individu trapu avec la tache sombre à la base de la nageoire de la poitrine (Senj), puis mâle vert-jaune à lignes ponctuées de rouge et de bleu
     names: { fr: "Crénilabre paon", en: "Peacock wrasse" }
     level: 1
     region: europe
@@ -433,8 +441,8 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Fonds rocheux riches en algues et herbiers de posidonie, jusqu'à 20-25 m ; peu farouche, il se couche souvent sur le fond parmi les algues. C'est le labre le plus commun de Méditerranée ; on le trouve aussi sur l'Atlantique de part et d'autre de Gibraltar, jusqu'au Pays basque au nord."
-        en: "Rocky bottoms rich in seaweed and Posidonia seagrass beds, down to 20–25 m; not shy, it often lies on the bottom among the seaweed. It is the most common wrasse in the Mediterranean; it is also found in the Atlantic on both sides of Gibraltar, north to the Basque Country."
+        fr: "Fonds rocheux riches en algues et herbiers de posidonie, jusqu'à 20-25 m ; peu farouche, il se couche souvent sur le fond parmi les algues. C'est le labre le plus commun de Méditerranée ; il déborde aussi sur l'Atlantique autour du détroit de Gibraltar, au nord jusqu'au Pays basque."
+        en: "Rocky bottoms rich in seaweed and Posidonia seagrass beds, down to 20–25 m; not shy, it often lies on the bottom among the seaweed. It is the most common wrasse in the Mediterranean; it also spills over into the Atlantic around the Strait of Gibraltar, north to the Basque Country."
       sources:
         - { title: "DORIS (FFESSM) : Symphodus tinca, crénilabre paon", url: "https://doris.ffessm.fr/Especes/Symphodus-tinca-Crenilabre-paon-604" }
 
@@ -453,15 +461,15 @@ species:
     habitat:
       milieus: [coast]
       text:
-        fr: "Côtes rocheuses, parois, failles et champs de laminaires, de la zone des marées à plus de 30 m ; curieuse, elle s'approche volontiers des plongeurs. Du nord de la Norvège au Maroc, Açores, Madère et Canaries ; très abondante autour des îles Britanniques et sur les côtes françaises de la mer du Nord, de la Manche et du golfe de Gascogne, rare en Méditerranée."
-        en: "Rocky coasts, walls, crevices and kelp forests, from the tidal zone down to more than 30 m; curious, it readily comes close to divers. From northern Norway to Morocco, the Azores, Madeira and the Canaries; very abundant around the British Isles and on the French coasts of the North Sea, the Channel and the Bay of Biscay, rare in the Mediterranean."
+        fr: "Côtes rocheuses, parois, failles et champs de laminaires, de la zone des marées à plus de 30 m ; curieuse, elle s'approche volontiers des plongeurs. Du nord de la Norvège au Maroc, Açores, Madère et Canaries ; c'est autour des îles Britanniques et le long des côtes françaises, de la mer du Nord au golfe de Gascogne, qu'on la voit le plus ; elle est rare en Méditerranée."
+        en: "Rocky coasts, walls, crevices and kelp forests, from the tidal zone down to more than 30 m; curious, it readily comes close to divers. From northern Norway to Morocco, the Azores, Madeira and the Canaries; it is seen most around the British Isles and along the French coasts, from the North Sea to the Bay of Biscay; it is rare in the Mediterranean."
       sources:
         - { title: "DORIS (FFESSM) : Labrus bergylta, vieille commune", url: "https://doris.ffessm.fr/Especes/Labrus-bergylta-Grande-vieille-872" }
     confusions:
       - with: sp-000351
         criterion:
-          fr: "Vieille commune : grande, 35 à 40 cm, aux grosses lèvres ; ni tache sombre derrière l'œil, ni tache sur la base de la queue.\nCrénilabre mélops : 25 cm au plus ; une tache sombre en forme de haricot derrière l'œil et une tache sombre au milieu de la base de la queue."
-          en: "Ballan wrasse: large, 35–40 cm, with thick lips; no dark spot behind the eye and no spot on the base of the tail.\nCorkwing wrasse: 25 cm at most; a dark bean-shaped spot behind the eye and a dark spot in the middle of the base of the tail."
+          fr: "Vieille commune : grande, 35 à 40 cm, aux grosses lèvres ; ni tache sombre derrière l'œil, ni tache sur la base de la queue.\nCrénilabre mélops : une tache sombre au milieu de la base de la queue, et une tache en forme de haricot derrière l'œil ; 25 cm au plus."
+          en: "Ballan wrasse: large, 35–40 cm, with thick lips; no dark spot behind the eye and no spot on the base of the tail.\nCorkwing wrasse: a dark spot in the middle of the base of the tail, and a bean-shaped spot behind the eye; 25 cm at most."
         sources:
           - { title: "DORIS (FFESSM) : Labrus bergylta, vieille commune", url: "https://doris.ffessm.fr/Especes/Labrus-bergylta-Grande-vieille-872" }
           - { title: "DORIS (FFESSM) : Symphodus melops, crénilabre mélops", url: "https://doris.ffessm.fr/Especes/Symphodus-melops-Crenilabre-commun-167" }
@@ -574,7 +582,6 @@ species:
         - { title: "DORIS (FFESSM) : Lipophrys pholis, mordocet", url: "https://doris.ffessm.fr/Especes/Lipophrys-pholis-Mordocet-2695" }
     confusions:
       - with: sp-000345
-        photo: 2
         criterion:
           fr: "Mordocet : une seule nageoire dorsale, avec un décroché ; nageoires du ventre réduites à de petits rayons sous la gorge ; peau sans écailles, gluante.\nGobie paganel : deux nageoires dorsales bien séparées, la première bordée en haut de jaune-orangé ; nageoires du ventre soudées en ventouse."
           en: "Shanny: a single dorsal fin, with a notch; belly fins reduced to small rays under the throat; slimy skin with no scales.\nRock goby: two clearly separate dorsal fins, the first edged with orange-yellow at the top; belly fins fused into a sucker."
@@ -659,7 +666,7 @@ species:
     group: poissons-mer
     status: reviewed
     note:
-      fr: "Poisson plat en losange, couché sur le fond, les deux yeux du même côté de la tête (le droit, deux fois sur trois).\nFace du dessus vert olive à brun, marbrée de vert foncé, avec quelques petites taches orangées ternes : un aspect « sale ».\nUne rangée de petits tubercules rugueux à l'avant de la ligne latérale et à la base des nageoires du dos et du ventre."
+      fr: "Poisson plat en losange, couché sur le fond, les deux yeux du même côté de la tête (le droit, deux fois sur trois).\nFace du dessus vert olive à brun, marbrée de vert foncé, avec quelques petites taches orangées ternes : un aspect « sale ».\nUne rangée de petits tubercules rugueux à l'avant de la ligne latérale et à la base des nageoires du dos et de la nageoire anale."
       en: "Diamond-shaped flatfish lying on the bottom, with both eyes on the same side of the head (the right side two times out of three).\nUpper side olive green to brown, marbled with dark green, with a few small, dull orange spots: a “dirty” look.\nA row of small rough bumps along the front of the lateral line and at the base of the dorsal and anal fins."
     habitat:
       milieus: [coast, fresh-water]
@@ -679,7 +686,7 @@ species:
 
   - id: sp-000349
     inat_taxon: 102821 # Hippocampus guttulatus
-    photos: [{observation: 253865200, photo: 454639271}, {observation: 396954623, photo: 727999458}] # hippocampe moucheté accroché, points blancs et filaments (plongée), puis de profil dans les algues, long museau
+    photos: [{observation: 253865200, photo: 454639271}, {observation: 131766195, photo: 224280959}] # hippocampe moucheté accroché, points blancs et filaments (Grèce), puis hippocampe jaune de profil, long museau, points blancs et filaments (Croatie)
     names: { fr: "Hippocampe moucheté", en: "Long-snouted seahorse" }
     level: 1
     region: europe
@@ -698,8 +705,8 @@ species:
     confusions:
       - with: sp-000354
         criterion:
-          fr: "Hippocampe moucheté : museau long, 3,5 à 4 fois plus long que haut ; corps moucheté de points blancs ; nombreux filaments de peau.\nHippocampe à museau court : museau court, 2 à 2,5 fois plus long que haut ; pas de points blancs sur le corps ; filaments rares ou absents, sauf en Méditerranée."
-          en: "Long-snouted seahorse: long snout, 3.5 to 4 times as long as it is deep; body speckled with white dots; many skin filaments.\nShort-snouted seahorse: short snout, 2 to 2.5 times as long as it is deep; no white dots on the body; filaments rare or absent, except in the Mediterranean."
+          fr: "Hippocampe moucheté : museau long, 3,5 à 4 fois plus long que haut ; corps moucheté de points blancs ; nombreux filaments de peau.\nHippocampe à museau court : museau court, 2 à 2,5 fois plus long que haut ; en général sans points blancs sur le corps ; filaments possibles, pas un critère sûr."
+          en: "Long-snouted seahorse: long snout, 3.5 to 4 times as long as it is deep; body speckled with white dots; many skin filaments.\nShort-snouted seahorse: short snout, 2 to 2.5 times as long as it is deep; usually no white dots on the body; filaments possible, not a reliable cue."
         sources:
           - { title: "DORIS (FFESSM) : Hippocampus guttulatus, hippocampe moucheté", url: "https://doris.ffessm.fr/Especes/Hippocampus-guttulatus-Hippocampe-mouchete-302" }
           - { title: "DORIS (FFESSM) : Hippocampus hippocampus, hippocampe à museau court", url: "https://doris.ffessm.fr/Especes/Hippocampus-hippocampus-Hippocampe-a-museau-court-299" }
