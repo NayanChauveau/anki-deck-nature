@@ -289,10 +289,12 @@ def test_head_refused_falls_back_to_get(refused):
     assert kinds(run(stub)) == ["source-offline"]
 
 
-def test_unreachable_source_is_offline():
+def test_unreachable_source_is_a_warning():
     stub = StubTransport()
     stub.statuses[OK_URL] = 0
-    assert kinds(run(stub)) == ["source-offline"]
+    report = run(stub)
+    assert kinds(report) == ["source-unreachable"]
+    assert not any(p.kind not in WARNING for p in report.problems)
 
 
 def test_markdown_lists_blocking_first_then_warnings_then_counters(tmp_path):

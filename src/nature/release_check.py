@@ -35,6 +35,8 @@ BLOCKING = frozenset(
 # taxref-unreachable : l'API TAXREF ne répond pas (elle refuse par exemple les machines de la CI
 # GitHub) ; seul le nom français n'est pas recontrôlé, il reste celui du catalogue.
 # source-forbidden : le site refuse les robots (403) ; la page peut exister, à vérifier à la main.
+# source-unreachable : le site ne répond pas du tout (DNS, délai, connexion coupée), souvent parce
+# qu'il refuse les machines de la CI ; une page qui répond 404 ou 5xx reste bloquante.
 WARNING = frozenset(
     {
         "countries-changed",
@@ -42,6 +44,7 @@ WARNING = frozenset(
         "taxref-missing",
         "taxref-unreachable",
         "source-forbidden",
+        "source-unreachable",
     }
 )
 # Certains sites gèrent mal HEAD (Naturalis : 404 à HEAD, 200 à GET) : on confirme par un GET.
@@ -248,6 +251,8 @@ def release_check(
             sources_checked += 1
             if status == 403:
                 problems.append(Problem(species_id, "source-forbidden", f"{url} → 403"))
+            elif status == 0:
+                problems.append(Problem(species_id, "source-unreachable", f"{url} → 0"))
             elif not 200 <= status < 400:
                 problems.append(Problem(species_id, "source-offline", f"{url} → {status}"))
         if number % SOURCES_PER_LINE == 0 or number == len(urls):
