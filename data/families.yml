@@ -1,6 +1,7 @@
 # Noms vernaculaires des familles (latin -> fr / en). Éditorial : prioritaire sur les noms
 # d'iNaturalist du catalogue, qui sont absents ou maladroits pour certaines familles.
 Accipitridae: {fr: Accipitridés, en: hawks and eagles}
+Acheilognathidae: {fr: Acheilognathidés, en: bitterlings}
 Acrididae: {fr: Acrididés, en: grasshoppers}
 Aeshnidae: {fr: Aeshnidés, en: hawkers and emperors}
 Agaricaceae: {fr: Agaricacées, en: mushroom family}
@@ -8,6 +9,7 @@ Amanitaceae: {fr: Amanitacées, en: amanita family}
 Amaryllidaceae: {fr: Amaryllidacées, en: amaryllis family}
 Anatidae: {fr: Anatidés, en: "ducks, geese and swans"}
 Anguidae: {fr: Anguidés, en: slow worms and glass lizards}
+Anguillidae: {fr: Anguillidés, en: freshwater eels}
 Apiaceae: {fr: Apiacées, en: carrot family}
 Apidae: {fr: Apidés, en: "honey bees, bumblebees and allies"}
 Apodidae: {fr: Apodidés, en: swifts}
@@ -25,6 +27,7 @@ Canidae: {fr: Canidés, en: dogs and foxes}
 Caryophyllaceae: {fr: Caryophyllacées, en: pink family}
 Castoridae: {fr: Castoridés, en: beavers}
 Celastraceae: {fr: Célastracées, en: staff-vine family}
+Centrarchidae: {fr: Centrarchidés, en: sunfishes and black basses}
 Cervidae: {fr: Cervidés, en: deer}
 Ciconiidae: {fr: Ciconiidés, en: storks}
 Clitocybaceae: {fr: Clitocybacées, en: funnel family}
@@ -39,18 +42,22 @@ Cortinariaceae: {fr: Cortinariacées, en: webcap family}
 Corvidae: {fr: Corvidés, en: crows}
 Cricetidae: {fr: Cricétidés, en: "voles, hamsters and muskrats"}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
+Cyprinidae: {fr: Cyprinidés, en: carps and barbels}
 Discinaceae: {fr: Discinacées, en: false morel family}
 Echimyidae: {fr: Échimyidés, en: spiny rats and coypu}
 Emydidae: {fr: Émydidés, en: pond turtles}
 Erebidae: {fr: Érébidés, en: "tiger moths, tussocks and allies"}
 Ericaceae: {fr: Éricacées, en: heath family}
 Erinaceidae: {fr: Érinacéidés, en: hedgehogs}
+Esocidae: {fr: Ésocidés, en: pikes}
 Fabaceae: {fr: Fabacées, en: pea family}
 Fagaceae: {fr: Fagacées, en: beech family}
 Falconidae: {fr: Falconidés, en: falcons}
 Fomitopsidaceae: {fr: Fomitopsidacées, en: brown-rot polypore family}
 Fringillidae: {fr: Fringillidés, en: finches}
+Gasterosteidae: {fr: Gastérostéidés, en: sticklebacks}
 Gekkonidae: {fr: Gekkonidés, en: typical geckos}
+Gobionidae: {fr: Gobionidés, en: gudgeons}
 Hirundinidae: {fr: Hirundinidés, en: swallows and martins}
 Hydnaceae: {fr: Hydnacées, en: chanterelle and hedgehog family}
 Hydnangiaceae: {fr: Hydnangiacées, en: deceiver family}
@@ -60,6 +67,7 @@ Lacertidae: {fr: Lacertidés, en: wall lizards and relatives}
 Lamiaceae: {fr: Lamiacées, en: mint family}
 Laridae: {fr: Laridés, en: gulls and terns}
 Leporidae: {fr: Léporidés, en: hares and rabbits}
+Leuciscidae: {fr: Leuciscidés, en: "roach, bream, chub and allies"}
 Libellulidae: {fr: Libellulidés, en: "chasers, skimmers and darters"}
 Lucanidae: {fr: Lucanidés, en: stag beetles}
 Lycaenidae: {fr: Lycénidés, en: "blues, coppers and hairstreaks"}
@@ -72,6 +80,7 @@ Motacillidae: {fr: Motacillidés, en: wagtails and pipits}
 Muridae: {fr: Muridés, en: mice and rats}
 Muscicapidae: {fr: Muscicapidés, en: Old World flycatchers}
 Mustelidae: {fr: Mustélidés, en: "weasels, martens, badgers and otters"}
+Nemacheilidae: {fr: Némacheilidés, en: stone loaches}
 Notodontidae: {fr: Notodontidés, en: prominents and processionaries}
 Nymphalidae: {fr: Nymphalidés, en: brush-footed butterflies}
 Oleaceae: {fr: Oléacées, en: olive family}
@@ -82,6 +91,7 @@ Paridae: {fr: Paridés, en: tits}
 Passeridae: {fr: Passéridés, en: Old World sparrows}
 Paxillaceae: {fr: Paxillacées, en: roll-rim family}
 Pentatomidae: {fr: Pentatomidés, en: shieldbugs}
+Percidae: {fr: Percidés, en: perches}
 Phallaceae: {fr: Phallacées, en: stinkhorn family}
 Phocidae: {fr: Phocidés, en: true seals}
 Phyllodactylidae: {fr: Phyllodactylidés, en: leaf-toed geckos}
@@ -99,10 +109,12 @@ Ranunculaceae: {fr: Renonculacées, en: buttercup family}
 Rhopalidae: {fr: Rhopalidés, en: scentless plant bugs}
 Rosaceae: {fr: Rosacées, en: rose family}
 Salamandridae: {fr: Salamandridés, en: salamanders and newts}
+Salmonidae: {fr: Salmonidés, en: "salmon, trout and grayling"}
 Sapindaceae: {fr: Sapindacées, en: soapberry family}
 Scarabaeidae: {fr: Scarabéidés, en: scarab beetles and chafers}
 Sciuridae: {fr: Sciuridés, en: "squirrels and marmots"}
 Sclerodermataceae: {fr: Sclérodermatacées, en: earthball family}
+Siluridae: {fr: Siluridés, en: sheatfishes}
 Sphingidae: {fr: Sphingidés, en: hawk-moths}
 Stereaceae: {fr: Stéréacées, en: crust fungus family}
 Strophariaceae: {fr: Strophariacées, en: roundhead family}
@@ -113,6 +125,7 @@ Talpidae: {fr: Talpidés, en: moles}
 Taxaceae: {fr: Taxacées, en: yew family}
 Testudinidae: {fr: Testudinidés, en: tortoises}
 Tettigoniidae: {fr: Tettigoniidés, en: bush-crickets}
+Tincidae: {fr: Tincidés, en: tench}
 Turdidae: {fr: Turdidés, en: thrushes}
 Upupidae: {fr: Upupidés, en: hoopoes}
 Urticaceae: {fr: Urticacées, en: nettle family}

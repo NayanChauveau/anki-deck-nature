@@ -252,3 +252,21 @@ species:
     photos: [{observation: 305750334, photo: 551312969}, {observation: 240736872, photo: 428944962}] # mâle de dessus, abdomen large et base des ailes orangée, puis de profil (Bulgarie)
     names: { fr: "Crocothémis écarlate", en: "Scarlet darter" }
     role: reference
+
+  - id: sp-000267
+    inat_taxon: 101887 # Gymnocephalus cernua, sosie de la perche commune (sp-000247)
+    photos: [{observation: 292476830, photo: 526331229}] # sous l'eau, dorsale épineuse d'un seul tenant et gros yeux (Katwijk)
+    names: { fr: "Grémille", en: "Ruffe" }
+    role: reference
+
+  - id: sp-000268
+    inat_taxon: 47516 # Oncorhynchus mykiss, sosie de la truite commune (sp-000261)
+    photos: [{observation: 363099446, photo: 662766260}] # dans l'eau claire, bande rose et queue tachetée (Strassen, Autriche)
+    names: { fr: "Truite arc-en-ciel", en: "Rainbow trout" }
+    role: reference
+
+  - id: sp-000269
+    inat_taxon: 104526 # Leuciscus leuciscus, sosie du chevesne (sp-000255)
+    photos: [{observation: 312067011, photo: 563390725}] # de profil sous l'eau, corps fin et petite tête (Waveney, Suffolk)
+    names: { fr: "Vandoise", en: "Dace" }
+    role: reference
