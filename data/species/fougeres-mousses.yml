@@ -54,7 +54,7 @@ species:
     level: 1
     region: europe
     group: fougeres-mousses
-    status: reviewed
+    status: draft
     note:
       fr: "Frondes de 30 à 120 cm disposées en couronne, comme un volant de badminton, autour d'une souche courte.\nLimbe découpé une fois en 20 à 35 paires de segments, eux-mêmes profondément lobés, à lobes arrondis au bout.\nPétiole court, couvert d'écailles brun clair ; sous la fronde, amas de spores ronds, couverts d'une membrane en forme de rein."
       en: "Fronds 30–120 cm long set in a ring, like a shuttlecock, around a short rootstock.\nBlade divided once into 20–35 pairs of segments, themselves deeply lobed, with lobes rounded at the tip.\nShort stalk covered in pale brown scales; under the frond, round spore clusters covered by a kidney-shaped flap."
@@ -65,6 +65,19 @@ species:
         en: "Cool, half-shaded woods (beech, ravine maple and fir woods), tall-herb vegetation and pastures, from the lowlands up to the subalpine belt."
       sources:
         - { title: "Info Flora : Dryopteris filix-mas (L.) Schott", url: "https://www.infoflora.ch/fr/flore/dryopteris-filix-mas.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout le rhizome (la souche souterraine), les pétioles et les jeunes pousses."
+        en: "The whole plant, above all the rhizome (the underground rootstock), the leaf stalks and the young shoots."
+      targets: [humans, livestock]
+      severity: very-toxic
+      text:
+        fr: "La fougère mâle contient des dérivés du phloroglucinol (filicine), concentrés dans le rhizome. Avalés, ils donnent nausées, vomissements, douleurs au ventre, diarrhée et malaises, puis, dans les cas graves, troubles de la vue pouvant aller jusqu'à la cécité, faiblesse du cœur et convulsions ; la mort peut survenir par paralysie respiratoire. Les intoxications connues viennent surtout d'un ancien usage médical, abandonné à cause de ce danger. Des moutons et des bovins en sont morts. En cas d'ingestion, appeler un centre antipoison ; pour un animal, un vétérinaire."
+        en: "Male fern contains phloroglucinol derivatives (filicin), concentrated in the rhizome. Swallowed, they cause nausea, vomiting, stomach pain, diarrhoea and fainting, then, in severe cases, sight problems that can lead to blindness, heart weakness and convulsions; death can follow from respiratory paralysis. Known poisonings come mostly from a former medical use, abandoned because of this danger. Sheep and cattle have died from it. If any is swallowed, call a poison control centre; for an animal, a vet."
+      sources:
+        - { title: "Wikipedia (de) : Gewöhnlicher Wurmfarn, section Giftigkeit", url: "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Wurmfarn" }
+        - { title: "Giftpflanzen.com : Gemeiner Wurmfarn (Dryopteris filix-mas)", url: "https://www.giftpflanzen.com/dryopteris_filix-mas.html" }
+        - { title: "Wikipedia : Dryopteris filix-mas (Toxicity)", url: "https://en.wikipedia.org/wiki/Dryopteris_filix-mas" }
     confusions:
       - with: sp-000272
         photo: 2
@@ -152,7 +165,7 @@ species:
 
   - id: sp-000275
     inat_taxon: 84954 # Asplenium ruta-muraria
-    photos: [{observation: 316565610, photo: 571961094}, {observation: 371568599, photo: 679056934}] # touffe vert sombre dans une fente de rocher calcaire (Alvados), puis une touffe sur un mur (Nîmes)
+    photos: [{observation: 258238827, photo: 463303997}, {observation: 371568599, photo: 679056934}] # touffe vert foncé dans la fente d'un mur de granite (Plymouth), puis une touffe sur un mur (Nîmes)
     names: { fr: "Rue des murailles", en: "Wall-rue" }
     level: 1
     region: europe
@@ -200,7 +213,7 @@ species:
 
   - id: sp-000277
     inat_taxon: 127079 # Polypodium vulgare
-    photos: [{observation: 39275587, photo: 62291353}, {observation: 141482060, photo: 242393319}] # frondes sur un sol forestier (Kamptal), puis le revers d'une fronde entière, amas de spores en deux rangées (Liverpool)
+    photos: [{observation: 39275587, photo: 62291353}, {observation: 40172233, photo: 63811644}] # frondes sur un sol forestier (Kamptal), puis le revers d'une fronde en place, amas de spores en deux rangées (Neuchâtel)
     names: { fr: "Polypode commun", en: "Common polypody" }
     # France, Royaume-Uni et Espagne ajoutés : iNaturalist y compte 582, 966 et 295 observations
     # (qualité recherche, déc. 2026), mais la règle de la part relative les écarte, car les parts très
