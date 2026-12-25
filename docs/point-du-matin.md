@@ -24,6 +24,7 @@ Branche `main` = socle (v0.1.0) ; branche `niveau-1` = contenu, avec un tag par 
 | v0.10.0 | + poissons d'eau douce (20 espèces + 3 sosies) — release bloquée (MycoDB refuse la CI), publiés avec la v0.11.0 | 1005 |
 | v0.11.0 | + fougères et mousses (20 espèces + 1 sosie), 3 toxicités validées par toi — **publiée par la CI** avec insectes et poissons | 1096 |
 | v0.12.0 | + vie du littoral (26 espèces + 6 sosies, 11 paires), 5 toxicités validées par toi (méduses, oursin) — **publiée par la CI** | 1216 |
+| v0.13.0 | + poissons de mer (26 espèces + 5 sosies, 13 paires), 5 toxicités validées par toi (vives, pastenague, rascasses) — **fin des 12 catégories du Niveau 1** | 1338 |
 
 (Le tableau est complété au fil de la nuit.)
 

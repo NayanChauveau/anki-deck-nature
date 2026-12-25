@@ -73,7 +73,7 @@ species:
     level: 1
     region: europe
     group: poissons-mer
-    status: draft
+    status: reviewed
     note:
       fr: "Raie en losange, aussi large que longue, au dos lisse gris bleuté à roussâtre, sans épines.\nQueue en fouet, plus longue que le corps, armée d'un aiguillon dentelé vers son premier tiers.\nNi nageoire sur le dos, ni nageoire au bout de la queue."
       en: "Diamond-shaped ray, as wide as it is long, with a smooth bluish-grey to reddish back and no thorns.\nWhip-like tail, longer than the body, armed with a serrated barb about a third of the way along.\nNo fin on the back and no fin at the tip of the tail."
@@ -110,7 +110,7 @@ species:
     level: 1
     region: europe
     group: poissons-mer
-    status: draft
+    status: reviewed
     note:
       fr: "Corps allongé de 20 à 40 cm, beige brunâtre, aux flancs rayés de fines lignes obliques bleues et jaunes.\nYeux rapprochés sur le dessus de la tête et bouche tournée vers le haut ; une épine pointe vers l'arrière sur l'opercule.\nPremière nageoire dorsale courte, triangulaire et noire, à épines venimeuses."
       en: "Elongated body 20–40 cm long, brownish beige, with fine oblique blue and yellow stripes on the flanks.\nEyes close together on top of the head and an upturned mouth; a spine points backwards on the gill cover.\nFirst dorsal fin short, triangular and black, with venomous spines."
@@ -155,7 +155,7 @@ species:
     level: 1
     region: europe
     group: poissons-mer
-    status: draft
+    status: reviewed
     note:
       fr: "Petit poisson de 15 cm au plus, au dos brun-jaune moucheté de nombreux petits points noirs, sans rayures sur les flancs.\nGrande bouche tournée vers le haut et yeux rapprochés sur le dessus de la tête.\nPremière nageoire dorsale entièrement noire, à épines venimeuses."
       en: "Small fish 15 cm long at most, with a yellowish-brown back speckled with many small black dots and no stripes on the flanks.\nLarge upturned mouth and eyes close together on top of the head.\nFirst dorsal fin entirely black, with venomous spines."
@@ -191,7 +191,7 @@ species:
     level: 1
     region: europe
     group: poissons-mer
-    status: draft
+    status: reviewed
     note:
       fr: "Tête massive hérissée de crêtes et d'épines, bouche très largement fendue ; corps trapu de 20 à 30 cm couvert de petits lambeaux de peau.\nAu-dessus de chaque œil, un grand lambeau de peau à peu près aussi long que l'œil.\nCouleur le plus souvent brune et marbrée, qui la confond avec la roche ; nageoire de la queue arrondie, barrée de trois bandes sombres."
       en: "Massive head bristling with ridges and spines, very wide mouth; stocky body 20–30 cm long covered in small flaps of skin.\nAbove each eye, a large flap of skin about as long as the eye.\nUsually mottled brown, blending in with the rock; rounded tail fin crossed by three dark bands."
@@ -227,7 +227,7 @@ species:
     level: 1
     region: europe
     group: poissons-mer
-    status: draft
+    status: reviewed
     note:
       fr: "Corps rayé de bandes verticales blanches et rouge-brun, jusqu'à 40 cm environ.\nNageoires de la poitrine en grands éventails, et longues épines dorsales séparées, dressées comme une crinière.\nUn appendice dressé au-dessus de chaque œil et des lambeaux de peau autour de la bouche."
       en: "Body striped with vertical white and reddish-brown bands, up to about 40 cm long.\nChest fins spread like large fans, and long separate dorsal spines raised like a mane.\nAn upright tentacle above each eye and flaps of skin around the mouth."
