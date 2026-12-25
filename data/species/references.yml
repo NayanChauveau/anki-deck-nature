@@ -276,3 +276,39 @@ species:
     photos: [{observation: 38663465, photo: 61481601}] # thalle aux corbeilles en croissant (Berlin)
     names: { fr: "Lunulaire", en: "Crescent-cup liverwort" }
     role: reference
+
+  - id: sp-000318
+    inat_taxon: 53462 # Ostrea edulis, sosie de l'huître creuse (sp-000295)
+    photos: [{observation: 302662647, photo: 545467635}] # coquille presque ronde sur le sable (Vagos)
+    names: { fr: "Huître plate", en: "Native oyster" }
+    role: reference
+
+  - id: sp-000319
+    inat_taxon: 210291 # Clibanarius erythropus, sosie du bernard-l'ermite commun (sp-000302)
+    photos: [{observation: 100432472, photo: 167620813}] # deux petites pinces de même taille, antennes orange (Vinkuran, Croatie)
+    names: { fr: "Pagure des rochers", en: "Rock hermit crab" }
+    role: reference
+
+  - id: sp-000320
+    inat_taxon: 143139 # Arbacia lixula, sosie de l'oursin violet (sp-000306)
+    photos: [{observation: 245420737, photo: 437939772}] # oursin noir sous l'eau (Monténégro)
+    names: { fr: "Oursin noir", en: "Black sea urchin" }
+    role: reference
+
+  - id: sp-000321
+    inat_taxon: 129493 # Actinia fragacea, sosie de la tomate de mer (sp-000307)
+    photos: [{observation: 186371678, photo: 325688265}] # colonne rouge mouchetée de jaune-vert (Jersey)
+    names: { fr: "Anémone fraise", en: "Strawberry anemone" }
+    role: reference
+
+  - id: sp-000322
+    inat_taxon: 59698 # Velella velella, sosie de la galère portugaise (sp-000313)
+    photos: [{observation: 372620185, photo: 680915843}] # vélelle échouée, voile triangulaire (Andalousie)
+    names: { fr: "Vélelle", en: "By-the-wind sailor" }
+    role: reference
+
+  - id: sp-000323
+    inat_taxon: 57772 # Fucus serratus, sosie du fucus vésiculeux (sp-000314)
+    photos: [{observation: 90636695, photo: 149810756}] # lanières à bord en dents de scie (Anglesey)
+    names: { fr: "Fucus denté", en: "Serrated wrack" }
+    role: reference

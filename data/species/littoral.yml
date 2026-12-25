@@ -1,0 +1,677 @@
+species:
+  # Vie du littoral : ce qu'on croise à pied sur l'estran, dans les flaques et sur la laisse de mer
+  # (mollusques, crustacés, échinodermes, anémones et méduses, algues). Les taxons iNaturalist de
+  # départ mélangent escargots et cloportes terrestres et mollusques d'eau douce : seules les
+  # espèces marines sont gardées. Les poissons de mer forment le groupe `poissons-mer`.
+  # Photos choisies une à une : animaux en place ou dans l'eau, jamais tenus en main, dans un seau,
+  # au marché ou en aquarium. Une coquille ou un os vide n'est montré qu'en 2e photo, quand c'est
+  # aussi ce qu'on trouve sur la plage. Le deck ne parle jamais de cueillette ni de consommation.
+
+  # --- Mollusques -------------------------------------------------------------------------------
+
+  - id: sp-000292
+    inat_taxon: 154706 # Patella vulgata
+    photos: [{observation: 182800569, photo: 318774519}, {observation: 98130688, photo: 163248732}] # trois patelles sur un rocher, puis une patelle seule sur la roche (Anglesey) ; les patelles tenues entre les doigts sont écartées
+    names: { fr: "Patelle commune", en: "Common limpet" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Coquille en cône bas, grise à jaunâtre, jusqu'à 6 cm de diamètre, à côtes peu saillantes, souvent couverte d'algues ou de balanes.\nCollée au rocher comme une ventouse : à marée basse, elle reste immobile et se décroche très difficilement.\nDans la coquille vide, une empreinte terne en fer à cheval et des bandes brunes près du bord."
+      en: "Low cone-shaped shell, grey to yellowish, up to 6 cm across, with low ribs, often covered in seaweed or barnacles.\nClamped to the rock like a suction cup: at low tide it stays still and is very hard to pull off.\nInside the empty shell, a dull horseshoe-shaped scar and brown bands near the rim."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers de l'estran, battus ou abrités, du haut de la zone des marées jusqu'à quelques mètres de fond ; elle supporte de longues heures hors de l'eau, même au soleil. À marée haute, elle broute les algues autour de son emplacement puis y revient, toujours dans le même sens. Côtes de l'Atlantique, de la Manche et de la mer du Nord ; en Méditerranée vivent d'autres patelles, comme la patelle bleue."
+        en: "Rocks on the shore, exposed or sheltered, from the top of the tidal zone down to a few metres; it can stay out of the water for hours, even in full sun. At high tide it grazes algae around its home spot, then returns to it, always facing the same way. Atlantic, Channel and North Sea coasts; in the Mediterranean other limpets live, such as the Mediterranean limpet."
+      sources:
+        - { title: "DORIS (FFESSM) : Patella vulgata, patelle commune", url: "https://doris.ffessm.fr/Especes/Patella-vulgata-Patelle-commune-1191" }
+    confusions:
+      - with: sp-000293
+        criterion:
+          fr: "Patelle commune : cône au sommet presque central, seule sur le rocher, collée par un large pied ; coquille vide sans cloison à l'intérieur.\nCrépidule : coquille ovale au sommet rejeté sur un côté, le plus souvent en piles d'individus collés les uns sur les autres ; dessous, une cloison blanche couvre la moitié de l'ouverture."
+          en: "Common limpet: cone with its tip near the centre, alone on the rock, held by a broad foot; the empty shell has no shelf inside.\nSlipper limpet: oval shell with its tip set off to one end, usually in stacks of animals stuck one on top of another; underneath, a white shelf covers half the opening."
+        sources:
+          - { title: "DORIS (FFESSM) : Patella vulgata, patelle commune", url: "https://doris.ffessm.fr/Especes/Patella-vulgata-Patelle-commune-1191" }
+          - { title: "DORIS (FFESSM) : Crepidula fornicata, crépidule", url: "https://doris.ffessm.fr/Especes/Crepidula-fornicata-Crepidule-1376" }
+
+  - id: sp-000293
+    inat_taxon: 125343 # Crepidula fornicata
+    photos: [{observation: 398389119, photo: 730814838}, {observation: 30808662, photo: 48155503}] # deux crépidules empilées sur la plage (Villers-sur-Mer), puis coquilles vides montrant la cloison blanche (Littlehampton) ; aucune pile photographiée hors de la main n'était disponible
+    names: { fr: "Crépidule", en: "Slipper limpet" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Coquille ovale et bombée, jusqu'à 5 cm de long, blanc jaunâtre marbrée de rose-brun, au sommet rejeté vers l'arrière.\nVit en piles d'une dizaine d'individus collés les uns sur les autres, les plus grands en bas.\nDessous, une cloison blanche couvre la moitié de l'ouverture, comme une pantoufle ; le reste de l'intérieur est pourpre."
+      en: "Oval, domed shell up to 5 cm long, yellowish white mottled with pinkish brown, with its tip set towards the back.\nLives in stacks of about ten animals stuck one on top of another, the largest at the bottom.\nUnderneath, a white shelf covers half the opening, like a slipper; the rest of the inside is purple."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Eaux peu profondes et abritées, jusqu'à une vingtaine de mètres, toujours fixée sur un support dur : rocher, ou autre coquillage posé sur le sable ou la vase. Ses piles et ses coquilles vides abondent sur les plages de la Manche. Venue de la côte est de l'Amérique du Nord avec le commerce des huîtres, à partir de 1872, elle est devenue envahissante et concurrence les coquillages filtreurs du pays."
+        en: "Shallow, sheltered water down to about 20 m, always attached to something hard: a rock, or another shell lying on sand or mud. Its stacks and empty shells are abundant on Channel beaches. It came from the east coast of North America with the oyster trade, from 1872 onwards, has become invasive and competes with native filter-feeding shellfish."
+      sources:
+        - { title: "DORIS (FFESSM) : Crepidula fornicata, crépidule", url: "https://doris.ffessm.fr/Especes/Crepidula-fornicata-Crepidule-1376" }
+
+  - id: sp-000294
+    inat_taxon: 117650 # Mytilus edulis
+    photos: [{observation: 379815544, photo: 694796421}, {observation: 407241706, photo: 748341052}] # grappe de moules entre les balanes (Dawlish Warren), puis moules dans une fissure de rocher (Falmouth)
+    names: { fr: "Moule commune", en: "Common mussel" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Bivalve allongé, de 1 à 10 cm, noir bleuté ou brun, pointu à un bout et élargi à l'autre, aux fines stries de croissance.\nAccroché au rocher et à ses voisines par des filaments bruns, le byssus, en bancs serrés sur les rochers, les quais et les pieux.\nIntérieur de la coquille blanc nacré, bordé de bleu foncé."
+      en: "Elongated bivalve 1–10 cm long, bluish black or brown, pointed at one end and wider at the other, with fine growth lines.\nAttached to the rock and to its neighbours by brown threads, the byssus, in dense beds on rocks, quays and posts.\nInside of the shell pearly white, edged with dark blue."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Zone des marées et eaux peu profondes, jusqu'à 10 m environ, sur tout support ferme : rochers, pierres, pilotis, coques de bateau, jusque dans les estuaires et les ports. Elle forme des bancs, les moulières, épais parfois de 30 cm. En Méditerranée, la moule de Méditerranée, très proche, est plus fréquente."
+        en: "Tidal zone and shallow water down to about 10 m, on any firm surface: rocks, stones, piles, boat hulls, even in estuaries and harbours. It forms beds, sometimes 30 cm thick. In the Mediterranean, the very similar Mediterranean mussel is more common."
+      sources:
+        - { title: "DORIS (FFESSM) : Mytilus edulis, moule commune", url: "https://doris.ffessm.fr/Especes/Mytilus-edulis-Moule-commune-581" }
+
+  - id: sp-000295
+    inat_taxon: 605992 # Magallana gigas
+    photos: [{observation: 195065282, photo: 343066143}, {observation: 265418791, photo: 476742910}] # récif d'huîtres sur les rochers (Jersey), puis une huître soudée à la roche, bord ondulé (Plymouth)
+    names: { fr: "Huître creuse", en: "Pacific oyster" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Coquille épaisse en ovale étroit et irrégulier, jusqu'à 30 cm, grise, mauve ou verdâtre.\nDessus couvert de grosses lames de croissance coupantes ; bord souvent marqué de 6 ou 7 profondes ondulations.\nSoudée au rocher par sa valve creuse, souvent en groupes qui forment de véritables récifs."
+      en: "Thick shell in a narrow, irregular oval, up to 30 cm long, grey, mauve or greenish.\nTop covered in coarse, sharp growth frills; the edge often has 6 or 7 deep waves.\nCemented to the rock by its deep valve, often in groups that form real reefs."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Côtes abritées, surtout dans la zone des marées, de la surface jusqu'à 80 m, sur roche, poteaux ou quais ; elle supporte bien l'eau peu salée des estuaires. Originaire du Pacifique nord-ouest, elle a été importée pour l'élevage, s'est dispersée et vit maintenant à l'état sauvage de la Scandinavie à la Méditerranée."
+        en: "Sheltered coasts, mainly in the tidal zone, from the surface down to 80 m, on rock, posts or quays; it copes well with the brackish water of estuaries. Native to the north-west Pacific, it was imported for farming, spread, and now lives in the wild from Scandinavia to the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Magallana gigas, huître creuse", url: "https://doris.ffessm.fr/Especes/Magallana-gigas-Huitre-creuse-1917" }
+    confusions:
+      - with: sp-000318
+        photo: 2
+        criterion:
+          fr: "Huître creuse : coquille en ovale étroit et allongé, aux grosses lames coupantes, bord souvent ondulé ; valve inférieure très creuse.\nHuître plate : coquille presque ronde, aux lamelles fines et feuilletées ; valve inférieure peu creuse, valve supérieure plate."
+          en: "Pacific oyster: narrow, elongated oval shell with coarse sharp frills and an often wavy edge; lower valve very deep.\nNative oyster: almost round shell with thin, flaky layers; lower valve shallow, upper valve flat."
+        sources:
+          - { title: "DORIS (FFESSM) : Magallana gigas, huître creuse", url: "https://doris.ffessm.fr/Especes/Magallana-gigas-Huitre-creuse-1917" }
+          - { title: "DORIS (FFESSM) : Ostrea edulis, huître plate", url: "https://doris.ffessm.fr/Especes/Ostrea-edulis-Huitre-plate-706" }
+
+  - id: sp-000296
+    inat_taxon: 81606 # Littorina littorea
+    photos: [{observation: 408594248, photo: 751109064}, {observation: 5030143, photo: 6157984}] # bigorneau noir sur la roche (Cockburnspath), puis ouverture sans encoche (Hossegor)
+    names: { fr: "Bigorneau", en: "Common periwinkle" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Coquille spiralée de 2,5 à 3 cm, noire à gris foncé, parfois brune, ornée de fines lignes spirales sombres et claires, à sommet pointu.\nOuverture ovale, sombre à l'intérieur, sans encoche à la base ; columelle blanche et lisse.\nVit en grand nombre sur les rochers, sous les pierres et les algues brunes de l'estran."
+      en: "Spiral shell 2.5–3 cm tall, black to dark grey, sometimes brown, with fine dark and pale spiral lines and a pointed tip.\nOval opening, dark inside, with no notch at its base; white, smooth inner lip.\nLives in large numbers on rocks, under stones and among the brown seaweeds of the shore."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rivages rocheux calmes à assez battus : crevasses, mares, dessous des pierres et des fucus ; les plus gros vivent sur le sable, la vase et les herbiers. Il supporte l'eau peu salée des estuaires. Atlantique nord-est, de la Norvège au nord-ouest de l'Espagne, Manche, mer du Nord et ouest de la Baltique."
+        en: "Calm to fairly exposed rocky shores: crevices, pools, the undersides of stones and wracks; the largest live on sand, mud and seagrass beds. It tolerates the brackish water of estuaries. North-east Atlantic from Norway to north-west Spain, the Channel, the North Sea and the western Baltic."
+      sources:
+        - { title: "DORIS (FFESSM) : Littorina littorea, bigorneau", url: "https://doris.ffessm.fr/Especes/Littorina-littorea-Bigorneau-1655" }
+    confusions:
+      - with: sp-000297
+        photo: 2
+        other_photo: 2
+        criterion:
+          fr: "Bigorneau : ouverture ovale sans encoche à la base ; coquille noire à gris foncé, fines lignes spirales.\nPourpre petite pierre : un court canal forme une encoche au bas de l'ouverture ; coquille épaisse, blanche, jaune, grise ou brune, souvent à bandes, lisse ou côtelée."
+          en: "Common periwinkle: oval opening with no notch at its base; black to dark grey shell with fine spiral lines.\nDog whelk: a short canal makes a notch at the bottom of the opening; thick shell, white, yellow, grey or brown, often banded, smooth or ridged."
+        sources:
+          - { title: "DORIS (FFESSM) : Littorina littorea, bigorneau", url: "https://doris.ffessm.fr/Especes/Littorina-littorea-Bigorneau-1655" }
+          - { title: "DORIS (FFESSM) : Nucella lapillus, pourpre petite pierre", url: "https://doris.ffessm.fr/Especes/Nucella-lapillus-Pourpre-petite-pierre-1359" }
+
+  - id: sp-000297
+    inat_taxon: 203761 # Nucella lapillus
+    photos: [{observation: 287689521, photo: 517293531}, {observation: 252190455, photo: 451401331}] # coquille à bandes sur un rocher à balanes (Folkestone), puis l'ouverture et son encoche (Filey)
+    names: { fr: "Pourpre petite pierre", en: "Dog whelk" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Coquille épaisse et spiralée d'environ 4 cm, dont le dernier tour fait les trois quarts de la longueur.\nUn court canal profond forme une encoche au bas de l'ouverture ovale.\nCouleur très variable, du blanc au jaune, gris ou brun, souvent à larges bandes ; forme lisse ou côtelée."
+      en: "Thick spiral shell about 4 cm long, the last whorl making up three quarters of its length.\nA short, deep canal makes a notch at the bottom of the oval opening.\nColour very variable, from white to yellow, grey or brown, often with broad bands; smooth or ridged."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Très commun sur les rochers de la zone des marées, jusqu'à 40 m de fond, de l'Arctique à Gibraltar, en Manche et en mer du Nord. Prédateur, il perce un trou bien rond dans la coquille des moules, des balanes et des patelles ; ce qu'il mange change la couleur de sa coquille."
+        en: "Very common on rocks in the tidal zone, down to 40 m, from the Arctic to Gibraltar, in the Channel and the North Sea. A predator, it bores a neat round hole in the shells of mussels, barnacles and limpets; what it eats changes the colour of its shell."
+      sources:
+        - { title: "DORIS (FFESSM) : Nucella lapillus, pourpre petite pierre", url: "https://doris.ffessm.fr/Especes/Nucella-lapillus-Pourpre-petite-pierre-1359" }
+
+  - id: sp-000298
+    inat_taxon: 151429 # Sepia officinalis
+    photos: [{observation: 30927192, photo: 48352484}, {observation: 105656758, photo: 177325565}] # seiche vivante sur le fond (Grèce), puis os de seiche sur la plage (Peniche) ; seiches en bac ou en main écartées
+    names: { fr: "Seiche commune", en: "Common cuttlefish" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Corps large et aplati de 15 à 30 cm, marbré de brun et de blanc, aux couleurs changeantes, bordé tout autour d'une nageoire qui ondule.\nGros yeux à la pupille en forme de W ; 8 bras courts autour de la bouche.\nSur la plage, on trouve surtout son os : une coquille interne blanche, ovale et légère, rejetée dans la laisse de mer."
+      en: "Broad, flattened body 15–30 cm long, mottled brown and white, changing colour, edged all round by a rippling fin.\nLarge eyes with a W-shaped pupil; 8 short arms around the mouth.\nOn the beach you mostly find its bone: a light, white, oval inner shell washed up on the strandline."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds de sable ou de graviers, herbiers et forêts d'algues, de la surface jusqu'à 200 m ; elle s'enfouit souvent à moitié dans le sédiment. On la voit au masque et tuba ou dans une flaque à marée basse. Atlantique, de la mer du Nord à l'Afrique du Sud, et Méditerranée."
+        en: "Sand or gravel bottoms, seagrass beds and seaweed forests, from the surface down to 200 m; it often half-buries itself in the sediment. It can be seen when snorkelling or in a pool at low tide. Atlantic, from the North Sea to South Africa, and the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Sepia officinalis, seiche", url: "https://doris.ffessm.fr/Especes/Sepia-officinalis-Seiche-230" }
+
+  # --- Crustacés --------------------------------------------------------------------------------
+
+  - id: sp-000299
+    inat_taxon: 52523 # Carcinus maenas
+    photos: [{observation: 99353744, photo: 165602398}, {observation: 28608066, photo: 44607730}] # crabe vert sous l'eau (Schleswig-Holstein), puis dans une flaque (East Sussex) ; mues, cadavres et crabes en main écartés
+    names: { fr: "Crabe vert", en: "Shore crab" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Carapace plus large que longue, jusqu'à 8 cm, en général verte avec des dessins plus sombres, parfois rouge, orangée ou grise.\nDe chaque côté, cinq dents pointues sur le bord avant de la carapace ; trois dents arrondies entre les yeux.\nPattes longues et fines ; dessous jaune ou orange clair."
+      en: "Shell wider than long, up to 8 cm across, usually green with darker markings, sometimes red, orange or grey.\nOn each side, five sharp teeth along the front edge of the shell; three rounded teeth between the eyes.\nLong, slender legs; underside yellow or pale orange."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Le crabe le plus répandu du nord de l'Europe : plages de sable, côtes rocheuses, estuaires et vasières, sous les algues et dans les trous de rocher, surtout dans la zone des marées. Il supporte l'eau peu salée et vit quelques jours hors de l'eau. Indigène de l'Atlantique est ; en Méditerranée, c'est un crabe très proche, Carcinus aestuarii."
+        en: "The most widespread crab in northern Europe: sandy beaches, rocky shores, estuaries and mudflats, under seaweed and in rock holes, mostly in the tidal zone. It tolerates brackish water and survives some days out of water. Native to the eastern Atlantic; in the Mediterranean it is replaced by a very similar crab, Carcinus aestuarii."
+      sources:
+        - { title: "DORIS (FFESSM) : Carcinus maenas, crabe vert", url: "https://doris.ffessm.fr/Especes/Carcinus-maenas-Crabe-vert-719" }
+
+  - id: sp-000300
+    inat_taxon: 120553 # Cancer pagurus
+    photos: [{observation: 152388534, photo: 263060726}, {observation: 164381501, photo: 284414719}] # tourteau vivant sur les rochers (Jersey), puis dans une flaque, bord festonné et pinces noires (Filey) ; mues, carapaces vides et caisses de pêche écartées
+    names: { fr: "Tourteau", en: "Brown crab" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Grand crabe à carapace lisse, deux fois plus large que longue, jusqu'à près de 30 cm, brun orangé à brun rouge.\nBord avant de la carapace festonné d'une dizaine de lobes arrondis, comme le bord d'une tourte.\nDeux grosses pinces aux doigts noirs."
+      en: "Large crab with a smooth shell twice as wide as long, up to almost 30 cm across, orange-brown to red-brown.\nFront edge of the shell scalloped into about ten rounded lobes, like a pie crust.\nTwo big claws with black tips."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Failles et cavités des fonds rocheux et caillouteux, de la surface jusqu'à une centaine de mètres ; les jeunes se cachent sous les pierres et dans les failles de l'estran. Très commun sur toute la façade atlantique jusqu'au nord, en Manche et en mer du Nord ; absent de Méditerranée."
+        en: "Crevices and holes in rocky and stony bottoms, from the surface down to about 100 m; young ones hide under stones and in crevices on the shore. Very common along the whole Atlantic coast up to the north, in the Channel and the North Sea; absent from the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Cancer pagurus, tourteau", url: "https://doris.ffessm.fr/Especes/Cancer-pagurus-Tourteau-116" }
+
+  - id: sp-000301
+    inat_taxon: 59283 # Pachygrapsus marmoratus
+    photos: [{observation: 296658511, photo: 534189818}, {observation: 145295790, photo: 249560973}] # crabe marbré sur un rocher (Pyrénées-Atlantiques), puis aux Baléares
+    names: { fr: "Crabe marbré", en: "Marbled rock crab" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Petit crabe à carapace carrée, jusqu'à 4 cm de large, au front large et droit.\nAdulte brun ou noir, souvent marbré de jaune, surtout sur les pattes ; jeune plutôt rougeâtre.\nSouvent hors de l'eau, sur les rochers juste au-dessus de la surface."
+      en: "Small crab with a square shell up to 4 cm wide and a broad, straight front edge.\nAdult brown or black, often marbled with yellow, especially on the legs; young ones rather reddish.\nOften out of the water, on rocks just above the surface."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers de la zone des marées et du ressac, estuaires et lagunes ; il passe de longues heures hors de l'eau tant que ses branchies restent humides. Méditerranée, mer Noire et Atlantique oriental, des Canaries à la Bretagne."
+        en: "Rocks in the tidal and splash zone, estuaries and lagoons; it spends hours out of the water as long as its gills stay wet. Mediterranean, Black Sea and eastern Atlantic, from the Canaries to Brittany."
+      sources:
+        - { title: "DORIS (FFESSM) : Pachygrapsus marmoratus, crabe marbré", url: "https://doris.ffessm.fr/Especes/Pachygrapsus-marmoratus-Crabe-marbre-164" }
+
+  - id: sp-000302
+    inat_taxon: 152975 # Pagurus bernhardus
+    photos: [{observation: 164842609, photo: 285264344}, {observation: 163950688, photo: 283629343}] # bernard-l'ermite sur le gravier, puis dans une flaque, pince droite plus grosse (tous deux à Trégastel)
+    names: { fr: "Bernard-l'ermite commun", en: "Common hermit crab" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Crustacé de 3 à 8 cm qui loge son abdomen mou dans une coquille vide de gastéropode, qu'il change en grandissant.\nCorps orange rouge taché de gris ou de vert ; pinces jaune-vert mouchetées de rouge, couvertes de gros tubercules pointus.\nPince droite nettement plus grosse que la gauche."
+      en: "Crustacean 3–8 cm long that keeps its soft abdomen in an empty sea-snail shell, which it changes as it grows.\nOrange-red body spotted with grey or green; yellow-green claws flecked with red, covered in coarse, pointed bumps.\nRight claw clearly larger than the left."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Tous les fonds, sable, vase, roche, cailloux et herbiers, des flaques de l'estran jusqu'à 450 m. Le plus grand et le plus commun des bernard-l'ermite du nord-ouest de l'Europe, de la Norvège au sud du Portugal ; les mentions en Méditerranée sont des erreurs d'identification."
+        en: "Every kind of bottom, sand, mud, rock, pebbles and seagrass, from rock pools down to 450 m. The largest and commonest hermit crab of north-west Europe, from Norway to southern Portugal; records from the Mediterranean are misidentifications."
+      sources:
+        - { title: "DORIS (FFESSM) : Pagurus bernhardus, bernard-l'ermite commun", url: "https://doris.ffessm.fr/Especes/Pagurus-bernhardus-Bernard-l-ermite-commun-117" }
+    confusions:
+      - with: sp-000319
+        photo: 2
+        criterion:
+          fr: "Bernard-l'ermite commun : pince droite nettement plus grosse que la gauche ; pinces jaune-vert mouchetées de rouge.\nPagure des rochers : petit ; deux pinces presque de même taille, terminées par un ongle noir ; surtout en Méditerranée et sur l'Atlantique au sud de la Bretagne."
+          en: "Common hermit crab: right claw clearly larger than the left; yellow-green claws flecked with red.\nRock hermit crab: small; two claws of almost the same size, tipped with black nails; mostly in the Mediterranean and on the Atlantic south of Brittany."
+        sources:
+          - { title: "DORIS (FFESSM) : Pagurus bernhardus, bernard-l'ermite commun", url: "https://doris.ffessm.fr/Especes/Pagurus-bernhardus-Bernard-l-ermite-commun-117" }
+          - { title: "DORIS (FFESSM) : Clibanarius erythropus, pagure des rochers", url: "https://doris.ffessm.fr/Especes/Clibanarius-erythropus-Pagure-des-rochers-748" }
+
+  # --- Échinodermes -----------------------------------------------------------------------------
+
+  - id: sp-000303
+    inat_taxon: 120138 # Asterias rubens
+    photos: [{observation: 151512394, photo: 261432691}, {observation: 75909324, photo: 124200020}] # étoile orange dans une flaque (Ayrshire), puis sur des moules (Schleswig-Holstein)
+    names: { fr: "Étoile de mer commune", en: "Common starfish" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Étoile à 5 bras aux bouts émoussés, d'une douzaine de centimètres sur l'estran, plus grande en eau profonde.\nSouvent orange, parfois brun jaunâtre, mauve ou violette.\nSur chaque bras, une ligne continue de petites épines blanches au milieu, et d'autres sur les côtés."
+      en: "Starfish with 5 blunt-tipped arms, about 12 cm across on the shore, larger in deep water.\nOften orange, sometimes yellowish brown, mauve or purple.\nOn each arm, a continuous line of small white spines along the middle, and more along the sides."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Bancs de moules, rochers et fonds de sédiment, de la zone des marées jusqu'à 650 m ; elle supporte l'eau peu salée. Elle se nourrit surtout de coquillages, moules et huîtres. Atlantique nord-est, Manche, mer du Nord et Baltique ; absente de Méditerranée."
+        en: "Mussel beds, rocks and sediment bottoms, from the tidal zone down to 650 m; it tolerates brackish water. It feeds mainly on shellfish, mussels and oysters. North-east Atlantic, the Channel, the North Sea and the Baltic; absent from the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Asterias rubens, étoile de mer commune", url: "https://doris.ffessm.fr/Especes/Asterias-rubens-Etoile-de-mer-commune-132" }
+    confusions:
+      - with: sp-000304
+        criterion:
+          fr: "Étoile de mer commune : une seule ligne de petites épines blanches au milieu de chaque bras ; souvent orange.\nÉtoile de mer glaciaire : trois lignes régulières de gros piquants coniques sur chaque bras, chacun entouré d'un bourrelet charnu ; souvent brun-vert foncé près des côtes."
+          en: "Common starfish: a single line of small white spines along the middle of each arm; often orange.\nSpiny starfish: three regular lines of large conical spines on each arm, each one ringed by a fleshy cushion; often dark olive-brown near the shore."
+        sources:
+          - { title: "DORIS (FFESSM) : Asterias rubens, étoile de mer commune", url: "https://doris.ffessm.fr/Especes/Asterias-rubens-Etoile-de-mer-commune-132" }
+          - { title: "DORIS (FFESSM) : Marthasterias glacialis, étoile de mer glaciaire", url: "https://doris.ffessm.fr/Especes/Marthasterias-glacialis-Etoile-de-mer-glaciaire-336" }
+
+  - id: sp-000304
+    inat_taxon: 1017167 # Marthasterias glacialis
+    photos: [{observation: 199298328, photo: 351447959}, {observation: 135841732, photo: 231750400}] # étoile glaciaire et ses trois rangs de piquants (Biscaye), puis gros plan des piquants (Trévignon)
+    names: { fr: "Étoile de mer glaciaire", en: "Spiny starfish" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Grande étoile à 5 bras rigides et arrondis qui s'effilent, couramment de 30 à 40 cm.\nSur chaque bras, trois lignes régulières de gros piquants coniques, chacun entouré d'un bourrelet charnu.\nPrès des côtes, souvent brun foncé, gris ou vert olive ; plus profond, rose, rouge ou blanchâtre."
+      en: "Large starfish with 5 stiff, rounded, tapering arms, usually 30–40 cm across.\nOn each arm, three regular lines of large conical spines, each ringed by a fleshy cushion.\nNear the shore, often dark brown, grey or olive green; deeper down, pink, red or whitish."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux, fissures et dessous des pierres, parfois sable grossier, des premiers mètres jusqu'à plus de 200 m ; on la voit dans les grandes flaques et au masque et tuba. De la Norvège à l'Afrique du Sud et dans toute la Méditerranée ; absente ou très rare en Manche et en mer du Nord."
+        en: "Rocky bottoms, crevices and the undersides of stones, sometimes coarse sand, from the first few metres down to over 200 m; it can be seen in large rock pools and when snorkelling. From Norway to South Africa and throughout the Mediterranean; absent or very rare in the Channel and the North Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Marthasterias glacialis, étoile de mer glaciaire", url: "https://doris.ffessm.fr/Especes/Marthasterias-glacialis-Etoile-de-mer-glaciaire-336" }
+
+  - id: sp-000305
+    inat_taxon: 210121 # Asterina gibbosa
+    photos: [{observation: 354678040, photo: 646981000}, {observation: 390783813, photo: 715978145}] # astérine sur un rocher (Gower), puis une orangée (détroit de Menai)
+    names: { fr: "Astérine bossue", en: "Cushion star" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Petite étoile de mer de 7 cm au plus, presque pentagonale : cinq bras très courts.\nDisque central bombé, bras plats ; dessus rugueux, couvert de piquants très courts.\nCouleur variable : jaune pâle, verdâtre, gris, ocre, beige ou brun."
+      en: "Small starfish no more than 7 cm across, almost pentagonal: five very short arms.\nDomed centre, flat arms; rough upper side covered in very short spines.\nColour variable: pale yellow, greenish, grey, ochre, beige or brown."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Sous les pierres et dans les failles de l'estran, aussi dans les herbiers et les prairies d'algues ; elle fuit la lumière et se raréfie en profondeur. Elle supporte l'eau peu salée des lagunes. Des îles Britanniques aux Açores et en Méditerranée."
+        en: "Under stones and in crevices on the shore, also in seagrass beds and seaweed meadows; it avoids light and becomes scarcer with depth. It tolerates the brackish water of lagoons. From the British Isles to the Azores and the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Asterina gibbosa, astérie bossue", url: "https://doris.ffessm.fr/Especes/Asterina-gibbosa-Asterie-bossue-496" }
+
+  - id: sp-000306
+    inat_taxon: 48032 # Paracentrotus lividus
+    photos: [{observation: 281600294, photo: 505858992}, {observation: 268602567, photo: 482821982}] # oursin violet sous l'eau (Corse), puis oursins dans leurs creux de roche (Doolin) ; tests vides écartés
+    names: { fr: "Oursin violet", en: "Purple sea urchin" }
+    level: 1
+    region: europe
+    group: littoral
+    status: draft
+    note:
+      fr: "Oursin rond et un peu aplati, d'environ 8 cm piquants compris.\nPiquants lisses et épais d'environ 3 cm, violets, bruns ou vert olive, à la base annelée.\nSe couvre souvent de coquilles, de cailloux ou de bouts d'algues ; vit dans des creux qu'il use dans la roche."
+      en: "Round, slightly flattened urchin about 8 cm across including the spines.\nSmooth, thick spines about 3 cm long, purple, brown or olive green, ringed at the base.\nOften covers itself with shells, pebbles or bits of seaweed; lives in hollows it wears into the rock."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds rocheux et herbiers, parfois sable, surtout jusqu'à 30 m ; on le voit dans les flaques et au bord des rochers en eau peu profonde. Très courant en Méditerranée, un peu moins en Atlantique et en Manche, jusqu'en Cornouailles et en Irlande au nord."
+        en: "Rocky bottoms and seagrass beds, sometimes sand, mostly down to 30 m; it can be seen in rock pools and along rocks in shallow water. Very common in the Mediterranean, somewhat less in the Atlantic and the Channel, north to Cornwall and Ireland."
+      sources:
+        - { title: "DORIS (FFESSM) : Paracentrotus lividus, oursin violet", url: "https://doris.ffessm.fr/Especes/Paracentrotus-lividus-Oursin-violet-1437" }
+    toxicity:
+      parts:
+        fr: "Les piquants, pointus et cassants, qui s'enfoncent dans la peau quand on marche ou s'appuie dessus."
+        en: "The sharp, brittle spines, which go into the skin when someone steps or leans on the urchin."
+      targets: [humans]
+      severity: irritant
+      text:
+        fr: "Les piquants entrent dans la peau, le plus souvent du pied ou de la main, et s'y cassent : la blessure fait mal, et des morceaux laissés sous la peau entretiennent douleur et inflammation. Porter des chaussures pour marcher dans l'eau et sur les rochers. Retirer tout de suite les piquants visibles avec une pince à épiler ; des compresses imbibées de vinaigre aident à dissoudre les petits fragments peu profonds. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pour calmer la douleur. Consulter un médecin si des piquants sont entrés profondément, car il faut parfois les retirer par une petite opération, ou si la douleur persiste."
+        en: "The spines go into the skin, usually of the foot or hand, and break off: the wound hurts, and pieces left under the skin keep up pain and inflammation. Wear shoes when walking in the water and on rocks. Take out visible spines at once with tweezers; cloths soaked in vinegar help dissolve small, shallow fragments. Then soak the area in very hot water, as hot as can be tolerated, to ease the pain. See a doctor if spines have gone in deep, since they sometimes have to be removed by a small operation, or if the pain does not go away."
+      sources:
+        - { title: "Manuel MSD (grand public) : Piqûres d'oursins", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-d%E2%80%99oursins" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DORIS (FFESSM) : Paracentrotus lividus, oursin violet", url: "https://doris.ffessm.fr/Especes/Paracentrotus-lividus-Oursin-violet-1437" }
+    confusions:
+      - with: sp-000320
+        criterion:
+          fr: "Oursin violet : piquants violets, bruns ou verts, annelés à la base ; souvent couvert de coquilles, cailloux ou algues.\nOursin noir : toujours noir ou brun chocolat, piquants plus serrés et plus longs ; jamais rien sur le dos."
+          en: "Purple sea urchin: purple, brown or green spines, ringed at the base; often covered in shells, pebbles or seaweed.\nBlack sea urchin: always black or chocolate brown, with denser, longer spines; never carries anything on its back."
+        sources:
+          - { title: "DORIS (FFESSM) : Paracentrotus lividus, oursin violet", url: "https://doris.ffessm.fr/Especes/Paracentrotus-lividus-Oursin-violet-1437" }
+          - { title: "DORIS (FFESSM) : Arbacia lixula, oursin noir", url: "https://doris.ffessm.fr/Especes/Arbacia-lixula-Oursin-noir-1025" }
+
+  # --- Anémones et méduses ----------------------------------------------------------------------
+
+  - id: sp-000307
+    inat_taxon: 130085 # Actinia equina
+    photos: [{observation: 252173532, photo: 451366476}, {observation: 371389049, photo: 678548626}] # tomate de mer ouverte parmi les moules (Quiberon), puis fermée en boule (pays de Galles)
+    names: { fr: "Tomate de mer", en: "Beadlet anemone" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Anémone lisse et molle de 5 à 7 cm, rouge, brune, orange ou verte, d'une seule couleur.\nÀ marée basse, tentacules rentrés, elle forme une boule brillante comme une tomate.\nDans l'eau, environ 200 tentacules courts ; sous leur couronne, un anneau de petites boules urticantes."
+      en: "Smooth, soft anemone 5–7 cm across, red, brown, orange or green, all one colour.\nAt low tide, with its tentacles pulled in, it forms a shiny blob like a tomato.\nUnderwater, about 200 short tentacles; below their crown, a ring of small stinging beads."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "L'anémone la plus commune de l'estran rocheux : fixée aux rochers, sous les pierres et dans les failles, de la zone des marées jusqu'à quelques mètres ; on la voit en boule sur les rochers ou ouverte dans les flaques. Elle supporte de grands écarts de température et de salinité. Atlantique nord-est, de la Norvège au golfe de Gascogne ; en Méditerranée vit une espèce sœur."
+        en: "The commonest anemone on rocky shores: attached to rocks, under stones and in crevices, from the tidal zone down to a few metres; it is seen as a blob on rocks or open in pools. It tolerates big swings in temperature and salinity. North-east Atlantic, from Norway to the Bay of Biscay; a sister species lives in the Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Actinia equina, tomate de mer de l'Atlantique", url: "https://doris.ffessm.fr/Especes/Actinia-equina-Tomate-de-mer-de-l-Atlantique-127" }
+    confusions:
+      - with: sp-000321
+        photo: 2
+        criterion:
+          fr: "Tomate de mer : colonne d'une seule couleur, sans taches ; vit aussi en haut de l'estran.\nAnémone fraise : colonne rouge mouchetée de nombreuses petites taches jaune-vert, comme une fraise ; plus grande, toujours en bas de l'estran."
+          en: "Beadlet anemone: column all one colour, with no spots; also lives high on the shore.\nStrawberry anemone: red column flecked with many small yellow-green spots, like a strawberry; larger, always low on the shore."
+        sources:
+          - { title: "DORIS (FFESSM) : Actinia equina, tomate de mer de l'Atlantique", url: "https://doris.ffessm.fr/Especes/Actinia-equina-Tomate-de-mer-de-l-Atlantique-127" }
+          - { title: "DORIS (FFESSM) : Actinia fragacea, anémone fraise", url: "https://doris.ffessm.fr/Especes/Actinia-fragacea-Anemone-fraise-912" }
+
+  - id: sp-000308
+    inat_taxon: 118895 # Anemonia viridis
+    photos: [{observation: 326477105, photo: 591288973}, {observation: 319167882, photo: 576915058}] # anémone verte aux pointes violettes (Baléares), puis gros plan des tentacules (Ver-sur-Mer)
+    names: { fr: "Anémone verte", en: "Snakelocks anemone" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Couronne de longs tentacules fins et souples, jusqu'à 15 cm, vert clair à pointe violette, qui ne se rétractent pas.\nColonne lisse, brun rougeâtre ou verdâtre, souvent cachée par les tentacules.\nÀ l'ombre, elle est plus pâle, sans pointes violettes."
+      en: "Crown of long, thin, supple tentacles up to 15 cm, pale green with purple tips, which do not pull in.\nSmooth column, reddish brown or greenish, often hidden by the tentacles.\nIn the shade it is paler, without the purple tips."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers et fonds durs bien éclairés et calmes, flaques et ports abrités, parfois sur les algues ou les herbiers, surtout près de la surface et jusqu'à 25 m. Ses tentacules piquent : ne pas les toucher puis se frotter les yeux. Méditerranée, Atlantique et Manche, des Canaries à l'Écosse."
+        en: "Well-lit, calm rocks and hard bottoms, rock pools and sheltered harbours, sometimes on seaweed or seagrass, mostly near the surface and down to 25 m. Its tentacles sting: do not touch them and then rub your eyes. Mediterranean, Atlantic and Channel, from the Canaries to Scotland."
+      sources:
+        - { title: "DORIS (FFESSM) : Anemonia viridis, anémone de mer verte", url: "https://doris.ffessm.fr/Especes/Anemonia-viridis-Anemone-de-mer-verte-111" }
+
+  - id: sp-000309
+    inat_taxon: 48328 # Aurelia aurita
+    photos: [{observation: 170433858, photo: 295606014}, {observation: 67196672, photo: 108506356}] # aurélie dans l'eau, quatre anneaux (Pembrokeshire), puis échouée sur les galets (Islande) ; méduse en seau écartée
+    names: { fr: "Aurélie", en: "Moon jellyfish" }
+    countries: { include: [fr] } # aurélie des côtes atlantiques et de la Manche (ARS Normandie, Bretagne, Pays de la Loire) ; sous le seuil du calcul pour la France
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Méduse en soucoupe plate et transparente, de 25 cm environ, parfois 40 cm.\nAu centre, quatre anneaux violets, bleus ou rosés en fer à cheval, comme un trèfle à quatre feuilles.\nBord frangé de nombreux tentacules très courts ; aucune marque brune sur l'ombrelle."
+      en: "Flat, transparent, saucer-shaped jellyfish about 25 cm across, sometimes 40 cm.\nIn the centre, four purple, blue or pinkish horseshoe-shaped rings, like a four-leaf clover.\nEdge fringed with many very short tentacles; no brown markings on the bell."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "La méduse la plus commune des côtes britanniques. Elle vit en pleine eau, souvent en bancs très denses certaines années et absente d'autres, et s'échoue sur les plages ; elle entre dans les estuaires et les ports. Sa piqûre est en général faible."
+        en: "The commonest jellyfish around British coasts. It lives in open water, often in very dense swarms in some years and absent in others, and washes up on beaches; it enters estuaries and harbours. Its sting is usually weak."
+      sources:
+        - { title: "MarLIN (Marine Biological Association) : Moon jellyfish (Aurelia aurita)", url: "https://www.marlin.ac.uk/species/detail/2089" }
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+    confusions:
+      - with: sp-000310
+        other_photo: 2
+        criterion:
+          fr: "Aurélie : ombrelle transparente sans marques brunes, quatre anneaux violets au centre ; tentacules très courts en frange.\nMéduse rayonnée : seize bandes brunes en V qui rayonnent sur l'ombrelle, bord à lobes brun foncé ; longs tentacules fins."
+          en: "Moon jellyfish: transparent bell with no brown markings, four purple rings in the centre; very short fringe of tentacles.\nCompass jellyfish: sixteen brown V-shaped bands radiating across the bell, edge with dark brown lobes; long, thin tentacles."
+        sources:
+          - { title: "MarLIN (Marine Biological Association) : Moon jellyfish (Aurelia aurita)", url: "https://www.marlin.ac.uk/species/detail/2089" }
+          - { title: "DORIS (FFESSM) : Chrysaora hysoscella, méduse rayonnée", url: "https://doris.ffessm.fr/Especes/Chrysaora-hysoscella-Meduse-rayonnee-121" }
+
+  - id: sp-000310
+    inat_taxon: 360314 # Chrysaora hysoscella
+    photos: [{observation: 153576967, photo: 265269723}, {observation: 258396318, photo: 463591858}] # méduse rayonnée dans l'eau (Eubée), puis échouée, bandes en V bien visibles (Galway)
+    names: { fr: "Méduse rayonnée", en: "Compass jellyfish" }
+    level: 1
+    region: europe
+    group: littoral
+    status: draft
+    note:
+      fr: "Grande méduse de 10 à 30 cm, à l'ombrelle beige clair marquée de seize bandes brunes en V qui rayonnent comme une boussole.\nBord découpé en 32 petits lobes brun foncé, d'où pendent 24 longs tentacules fins et transparents.\nSous l'ombrelle, quatre bras épais et très festonnés."
+      en: "Large jellyfish 10–30 cm across, with a pale beige bell marked with sixteen brown V-shaped bands radiating like a compass.\nEdge divided into 32 small dark brown lobes, from which hang 24 long, thin, transparent tentacles.\nUnder the bell, four thick, frilly arms."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Pleine eau, près des côtes surtout au printemps et en été, avec d'autres méduses ; elle s'échoue sur les plages. Méditerranée, Atlantique, Manche, mer du Nord et Baltique."
+        en: "Open water, near the coast mainly in spring and summer, with other jellyfish; it washes up on beaches. Mediterranean, Atlantic, Channel, North Sea and Baltic."
+      sources:
+        - { title: "DORIS (FFESSM) : Chrysaora hysoscella, méduse rayonnée", url: "https://doris.ffessm.fr/Especes/Chrysaora-hysoscella-Meduse-rayonnee-121" }
+    toxicity:
+      parts:
+        fr: "Les longs tentacules, jusqu'à 2 m, et les bras sous l'ombrelle, y compris sur une méduse échouée."
+        en: "The long tentacles, up to 2 m, and the arms under the bell, including on a stranded jellyfish."
+      targets: [humans]
+      severity: irritant
+      text:
+        fr: "Ne pas la toucher, même échouée : ses cellules urticantes restent actives plusieurs jours. La piqûre brûle, souvent pendant plusieurs heures ; de petites cloques et des marques violacées peuvent rester quelques semaines. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Do not touch it, even when stranded: its stinging cells stay active for several days. The sting burns, often for several hours; small blisters and purplish marks can last a few weeks. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+      sources:
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "DORIS (FFESSM) : Chrysaora hysoscella, méduse rayonnée", url: "https://doris.ffessm.fr/Especes/Chrysaora-hysoscella-Meduse-rayonnee-121" }
+
+  - id: sp-000311
+    inat_taxon: 69838 # Cyanea capillata
+    photos: [{observation: 228419200, photo: 405338855}, {observation: 232086614, photo: 412280046}] # cyanée et sa chevelure de tentacules (Lysekil), puis échouée (Rosslare)
+    names: { fr: "Cyanée capillaire", en: "Lion's mane jellyfish" }
+    level: 1
+    region: europe
+    group: littoral
+    status: draft
+    note:
+      fr: "Très grande méduse, de 50 cm à parfois 2 m, à l'ombrelle épaisse, jaune pâle, orange brun ou rouge brique, plus foncée chez les vieux individus.\nSous l'ombrelle, huit touffes de centaines de tentacules fins, comme une chevelure, qui peuvent mesurer plusieurs mètres.\nBord de l'ombrelle découpé en huit lobes doubles."
+      en: "Very large jellyfish, 50 cm to sometimes 2 m across, with a thick bell, pale yellow, orange-brown or brick red, darker in old ones.\nUnder the bell, eight clumps of hundreds of fine tentacles, like a mane of hair, which can be several metres long.\nEdge of the bell divided into eight double lobes."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Méduse des eaux froides, du large, qui dérive juste sous la surface ; le vent et les courants la poussent vers les côtes, où elle s'échoue. Mer du Nord, ouest de la Baltique et Atlantique nord ; en Manche et plus au sud, elle est rare."
+        en: "A cold-water jellyfish of the open sea, drifting just below the surface; wind and currents push it towards the coast, where it washes up. North Sea, western Baltic and North Atlantic; in the Channel and further south it is rare."
+      sources:
+        - { title: "DORIS (FFESSM) : Cyanea capillata, cyanée capillaire", url: "https://doris.ffessm.fr/Especes/Cyanea-capillata-Cyanee-capillaire-1578" }
+    toxicity:
+      parts:
+        fr: "Les centaines de tentacules, longs de plusieurs mètres, qui piquent encore plusieurs heures sur une méduse échouée."
+        en: "The hundreds of tentacles, several metres long, which still sting for hours on a stranded jellyfish."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ne pas la toucher, même échouée. La piqûre brûle, souvent longtemps, et peut s'accompagner de crampes musculaires et de troubles du rythme du cœur ou de la respiration ; des accidents mortels ont été recensés, même si près des côtes françaises elle pique en général moins fort. Les grandes méduses de fin d'été et d'automne piquent le plus. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Do not touch it, even when stranded. The sting burns, often for a long time, and can bring muscle cramps and disturbed heart rhythm or breathing; deaths have been recorded, although near French coasts it usually stings less. The large jellyfish of late summer and autumn sting the most. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+      sources:
+        - { title: "DORIS (FFESSM) : Cyanea capillata, cyanée capillaire", url: "https://doris.ffessm.fr/Especes/Cyanea-capillata-Cyanee-capillaire-1578" }
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+
+  - id: sp-000312
+    inat_taxon: 256089 # Pelagia noctiluca
+    photos: [{observation: 254811163, photo: 456500386}, {observation: 187033189, photo: 326992039}] # pélagie et ses verrues (îles Ioniennes), puis près des rochers (Gérone)
+    names: { fr: "Pélagie", en: "Mauve stinger" }
+    level: 1
+    region: europe
+    group: littoral
+    status: draft
+    note:
+      fr: "Méduse en cloche de 10 à 17 cm, rose, mauve ou rougeâtre, couverte de petites verrues mauves.\nQuatre longs bras festonnés sous l'ombrelle et huit longs tentacules fins.\nSouvent nombreuse l'été sur les côtes de Méditerranée."
+      en: "Bell-shaped jellyfish 10–17 cm across, pink, mauve or reddish, covered in small mauve warts.\nFour long, frilly arms under the bell and eight long, thin tentacles.\nOften abundant in summer along Mediterranean coasts."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Méduse du large des mers tempérées et chaudes, toujours près de la surface ; le vent et les courants l'amènent souvent près des côtes. C'est la méduse type de la Méditerranée, abondante certains étés ; plus rare sur l'Atlantique."
+        en: "An open-sea jellyfish of temperate and warm seas, always near the surface; wind and currents often bring it close to the coast. It is the typical Mediterranean jellyfish, abundant in some summers; rarer on the Atlantic."
+      sources:
+        - { title: "DORIS (FFESSM) : Pelagia noctiluca, pélagie", url: "https://doris.ffessm.fr/Especes/Pelagia-noctiluca-Pelagie-87" }
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+    toxicity:
+      parts:
+        fr: "Les huit tentacules et les verrues mauves de l'ombrelle et des bras : toute la méduse est urticante, même échouée."
+        en: "The eight tentacles and the mauve warts on the bell and arms: the whole jellyfish stings, even when stranded."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Ses tentacules sont très urticants. La piqûre brûle et démange, souvent pendant des heures, et peut être très douloureuse chez certaines personnes ; de petites cloques et des marques violacées peuvent rester quelques semaines. Après une première piqûre, une nouvelle peut provoquer une forte réaction allergique. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce ni au vinaigre. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes, et prendre un antidouleur. Consulter un médecin si la douleur dure plus de 30 minutes ou si la piqûre touche la bouche, la gorge ou les yeux. Gêne pour respirer, douleur dans la poitrine, malaise, vomissements ou convulsions : appeler le 112 (le 15 en France)."
+        en: "Its tentacles sting strongly. The sting burns and itches, often for hours, and can be very painful for some people; small blisters and purplish marks can last a few weeks. After a first sting, another one can trigger a strong allergic reaction. Get out of the water without rubbing. Remove the tentacles without crushing them, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water or vinegar. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes, and take a painkiller. See a doctor if the pain lasts more than 30 minutes or if the sting is on the mouth, throat or eyes. For difficulty breathing, chest pain, fainting, vomiting or fits, call 112."
+      sources:
+        - { title: "DORIS (FFESSM) : Pelagia noctiluca, pélagie", url: "https://doris.ffessm.fr/Especes/Pelagia-noctiluca-Pelagie-87" }
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+
+  - id: sp-000313
+    inat_taxon: 117302 # Physalia physalis
+    photos: [{observation: 300527913, photo: 541494896}, {observation: 184403324, photo: 321882587}] # galère portugaise qui flotte, crête et tentacules (Pico, Açores), puis échouée sur une plage (France)
+    names: { fr: "Galère portugaise", en: "Portuguese man o' war" }
+    level: 1
+    region: europe
+    group: littoral
+    status: draft
+    note:
+      fr: "Flotteur gonflé de gaz, comme un sac plastique ou un ballon, de 10 à 20 cm, translucide à reflets bleus, mauves et roses, qui flotte couché à la surface.\nUne crête sur le flotteur lui sert de voile.\nSous le flotteur, de longs tentacules bleus, rétractables, qui peuvent mesurer plusieurs dizaines de mètres."
+      en: "Gas-filled float, like a plastic bag or a balloon, 10–20 cm long, translucent with blue, mauve and pink tints, lying flat on the surface.\nA crest on top of the float acts as a sail.\nUnder the float, long blue retractable tentacles that can be tens of metres long."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Animal de pleine mer des eaux tropicales et subtropicales, poussé par le vent. Ce n'est pas une méduse mais une colonie d'individus spécialisés. Depuis quelques années, il s'échoue régulièrement sur les côtes d'Aquitaine et de Charente-Maritime ; il reste rare en Bretagne et en Normandie."
+        en: "An open-sea animal of tropical and subtropical waters, pushed along by the wind. It is not a jellyfish but a colony of specialised individuals. In recent years it has regularly washed up on the coasts of south-west France; it remains rare in Brittany and Normandy."
+      sources:
+        - { title: "DORIS (FFESSM) : Physalia physalis, galère portugaise", url: "https://doris.ffessm.fr/Especes/Physalia-physalis-Galere-portugaise-461" }
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+    toxicity:
+      parts:
+        fr: "Les tentacules, très urticants, qui se cassent et dérivent loin du flotteur, et piquent encore plusieurs jours sur un animal échoué et à moitié sec."
+        en: "The tentacles, which sting severely, break off and drift far from the float, and still sting for several days on a stranded, half-dried animal."
+      targets: [humans]
+      severity: very-toxic
+      text:
+        fr: "Ne jamais la toucher, même échouée, ni s'approcher des morceaux de tentacules dans l'eau. La piqûre est extrêmement douloureuse, comme une brûlure ou une décharge électrique ; dans environ 10 % des cas apparaissent des troubles plus graves (malaise, vomissements, cœur qui s'emballe, gêne respiratoire) qui peuvent demander une hospitalisation, et des décès ont été signalés. Sortir de l'eau sans frotter. Retirer les tentacules sans les écraser, si possible avec des gants, en raclant avec un carton rigide ou le dos d'une carte (de la mousse à raser ou du sable sec aident) ; rincer à l'eau de mer, jamais à l'eau douce, au vinaigre ni à l'ammoniaque. Tremper ensuite la zone dans de l'eau très chaude, aussi chaude que supportable, pendant 30 minutes. Appeler le 112 (le 15 en France) devant une gêne pour respirer, une douleur dans la poitrine, un malaise, des vomissements ou des convulsions, même plusieurs heures après la piqûre. Consulter un médecin si la douleur dure plus de 30 minutes."
+        en: "Never touch it, even when stranded, and keep away from pieces of tentacle in the water. The sting is extremely painful, like a burn or an electric shock; in about 10% of cases more serious symptoms follow (feeling faint, vomiting, racing heart, difficulty breathing) that can need hospital care, and deaths have been reported. Get out of the water without rubbing. Remove the tentacles without crushing them, with gloves if possible, scraping them off with stiff card or the back of a bank card (shaving foam or dry sand helps); rinse with seawater, never fresh water, vinegar or ammonia. Then soak the area in very hot water, as hot as can be tolerated, for 30 minutes. Call 112 for difficulty breathing, chest pain, fainting, vomiting or fits, even several hours after the sting. See a doctor if the pain lasts more than 30 minutes."
+      sources:
+        - { title: "ARS Normandie : Méduses et physalies, consignes sanitaires", url: "https://www.normandie.ars.sante.fr/media/104464/download" }
+        - { title: "NHS : Jellyfish and other sea creature stings", url: "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/" }
+        - { title: "Manuel MSD (grand public) : Piqûres de méduses", url: "https://www.msdmanuals.com/fr/accueil/l%C3%A9sions-et-intoxications/morsures-et-piq%C3%BBres/piq%C3%BBres-de-m%C3%A9duses" }
+        - { title: "DORIS (FFESSM) : Physalia physalis, galère portugaise", url: "https://doris.ffessm.fr/Especes/Physalia-physalis-Galere-portugaise-461" }
+    confusions:
+      - with: sp-000322
+        photo: 2
+        criterion:
+          fr: "Galère portugaise : flotteur gonflé comme un ballon, de 10 à 20 cm, surmonté d'une crête molle ; longs tentacules bleus, très dangereux.\nVélelle : petit radeau plat et ovale de 6 cm au plus, bleu, à anneaux concentriques, surmonté d'une voile rigide et transparente en triangle ; pas de longs tentacules."
+          en: "Portuguese man o' war: float inflated like a balloon, 10–20 cm long, topped by a soft crest; long blue tentacles, very dangerous.\nBy-the-wind sailor: small flat oval raft no more than 6 cm long, blue, with concentric rings, topped by a stiff, transparent triangular sail; no long tentacles."
+        sources:
+          - { title: "DORIS (FFESSM) : Velella velella, vélelle", url: "https://doris.ffessm.fr/Especes/Velella-velella-Velelle-228" }
+          - { title: "DORIS (FFESSM) : Physalia physalis, galère portugaise", url: "https://doris.ffessm.fr/Especes/Physalia-physalis-Galere-portugaise-461" }
+
+  # --- Algues -----------------------------------------------------------------------------------
+
+  - id: sp-000314
+    inat_taxon: 48216 # Fucus vesiculosus
+    photos: [{observation: 98364384, photo: 163748752}, {observation: 200001858, photo: 352782045}] # flotteurs par paires de part et d'autre de la nervure (Anglesey), puis ceinture de fucus sur les rochers (Tromsø)
+    names: { fr: "Fucus vésiculeux", en: "Bladder wrack" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Algue brune coriace, de 15 cm à 1 m, aux lanières plates qui se divisent en deux, avec une nervure saillante au milieu.\nDe part et d'autre de la nervure, des flotteurs ronds et lisses de la taille d'un petit pois, le plus souvent par paires.\nBord des lanières lisse et ondulé, jamais denté ; au bout, des renflements fourchus à la saison de reproduction."
+      en: "Tough brown seaweed 15 cm to 1 m long, with flat straps that fork in two, with a raised midrib.\nOn either side of the midrib, round, smooth, pea-sized air bladders, usually in pairs.\nStrap edges smooth and wavy, never toothed; swollen forked tips in the breeding season."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Pierres et rochers au milieu de l'estran, entre la ceinture du fucus spiralé, plus haut, et celle du fucus denté, plus bas ; il forme des ceintures denses sur les côtes abritées et a peu ou pas de flotteurs sur les côtes battues. Il supporte l'eau peu salée des estuaires. De la Norvège au Portugal, Manche et mer du Nord."
+        en: "Stones and rocks in the middle of the shore, between the band of spiral wrack above and serrated wrack below; it forms dense bands on sheltered coasts and has few or no bladders on exposed ones. It tolerates the brackish water of estuaries. From Norway to Portugal, the Channel and the North Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Fucus vesiculosus, fucus vésiculeux", url: "https://doris.ffessm.fr/Especes/Fucus-vesiculosus-Fucus-vesiculeux-2049" }
+    confusions:
+      - with: sp-000315
+        criterion:
+          fr: "Fucus vésiculeux : nervure au milieu des lanières ; petits flotteurs ronds, souvent par paires de part et d'autre de la nervure.\nAscophylle noueuse : lanières sans nervure, plus épaisses ; un seul gros flotteur ovale à la fois, à intervalles réguliers le long de la lanière."
+          en: "Bladder wrack: midrib down the middle of the straps; small round bladders, often in pairs either side of the midrib.\nKnotted wrack: thicker straps with no midrib; one large oval bladder at a time, at regular intervals along the strap."
+        sources:
+          - { title: "DORIS (FFESSM) : Fucus vesiculosus, fucus vésiculeux", url: "https://doris.ffessm.fr/Especes/Fucus-vesiculosus-Fucus-vesiculeux-2049" }
+          - { title: "DORIS (FFESSM) : Ascophyllum nodosum, ascophylle", url: "https://doris.ffessm.fr/Especes/Ascophyllum-nodosum-Ascophylle-2299" }
+      - with: sp-000323
+        criterion:
+          fr: "Fucus vésiculeux : bord des lanières lisse ; flotteurs ronds par paires.\nFucus denté : bord des lanières en dents de scie ; pas de flotteurs."
+          en: "Bladder wrack: smooth strap edges; round bladders in pairs.\nSerrated wrack: saw-toothed strap edges; no bladders."
+        sources:
+          - { title: "DORIS (FFESSM) : Fucus vesiculosus, fucus vésiculeux", url: "https://doris.ffessm.fr/Especes/Fucus-vesiculosus-Fucus-vesiculeux-2049" }
+          - { title: "DORIS (FFESSM) : Fucus serratus, fucus denté", url: "https://doris.ffessm.fr/Especes/Fucus-serratus-Fucus-dente-2015" }
+
+  - id: sp-000315
+    inat_taxon: 68770 # Ascophyllum nodosum
+    photos: [{observation: 308440785, photo: 556467356}, {observation: 59993690, photo: 95897947}] # gros flotteurs isolés le long des lanières (Newport), puis nappe d'ascophylle sur l'estran (Anglesey)
+    names: { fr: "Ascophylle noueuse", en: "Knotted wrack" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Longues lanières de 1 à 2 m, vert olive à brun-vert, lisses, plates et coriaces, sans nervure au milieu.\nUn gros flotteur ovale à la fois, à intervalles réguliers le long des lanières.\nPetites excroissances courtes sur les côtés ; vue d'ensemble, l'algue ressemble à une chevelure."
+      en: "Long straps 1–2 m long, olive to brownish green, smooth, flat and leathery, with no midrib.\nOne large oval bladder at a time, at regular intervals along the straps.\nShort side outgrowths; seen as a whole, the plant looks like a head of hair."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers du milieu de l'estran, jusqu'à 15 m ; sur les côtes abritées, elle couvre de grandes surfaces et se mêle souvent au fucus vésiculeux. Chaque flotteur correspond à environ une année de croissance. Atlantique nord, de l'Arctique à la péninsule Ibérique, Manche et mer du Nord."
+        en: "Rocks in the middle of the shore, down to 15 m; on sheltered coasts it covers large areas, often mixed with bladder wrack. Each bladder stands for roughly one year of growth. North Atlantic, from the Arctic to the Iberian Peninsula, the Channel and the North Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Ascophyllum nodosum, ascophylle", url: "https://doris.ffessm.fr/Especes/Ascophyllum-nodosum-Ascophylle-2299" }
+
+  - id: sp-000316
+    inat_taxon: 182945 # Laminaria digitata
+    photos: [{observation: 179353584, photo: 312229651}, {observation: 202793774, photo: 357850051}] # pied et lame digitée sur un rocher (Kirkcudbright), puis ceinture de laminaires découverte à marée basse (Clare)
+    names: { fr: "Laminaire digitée", en: "Oarweed" }
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Grande algue brune de 1 à 3 m, vert olive à brun foncé.\nPied lisse, cylindrique et souple, de 3 à 4 cm d'épaisseur, presque jamais couvert d'autres algues.\nLame large découpée en nombreuses lanières, comme des doigts, aussi longue que le pied ; fixée par des crampons ramifiés."
+      en: "Large brown seaweed 1–3 m tall, olive to dark brown.\nSmooth, cylindrical, flexible stalk 3–4 cm thick, almost never covered in other seaweeds.\nBroad blade split into many straps, like fingers, as long as the stalk; anchored by branched holdfasts."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Rochers juste sous le niveau des plus basses mers, où elle forme une ceinture ; elle n'est découverte qu'aux grandes marées, et les tempêtes la rejettent sur les plages. Atlantique nord-est, du Spitzberg au sud de la Bretagne, Manche et mer du Nord."
+        en: "Rocks just below the lowest tide level, where it forms a band; it is uncovered only at spring tides, and storms throw it up on beaches. North-east Atlantic, from Svalbard to southern Brittany, the Channel and the North Sea."
+      sources:
+        - { title: "DORIS (FFESSM) : Laminaria digitata, laminaire digitée", url: "https://doris.ffessm.fr/Especes/Laminaria-digitata-Laminaire-digitee-369" }
+
+  - id: sp-000317
+    inat_taxon: 130177 # Sargassum muticum
+    photos: [{observation: 126833418, photo: 215248090}, {observation: 94903027, photo: 157486317}] # touffes dans une flaque (Irlande), puis gros plan des petits flotteurs pédonculés (Grevelingen)
+    names: { fr: "Sargasse japonaise", en: "Wireweed" }
+    introduced_in: [de, dk, je, "no", se] # venue du Japon (DORIS) : introduite partout en Europe, iNaturalist ne le marque pas dans ces pays
+    level: 1
+    region: europe
+    group: littoral
+    status: reviewed
+    note:
+      fr: "Grande algue brune, souple, de 1 à plusieurs mètres, jaune verdâtre à brun rougeâtre, en forme de pyramide : rameaux plus longs en bas qu'en haut.\nAxes ronds très ramifiés, couverts de petits flotteurs ronds de 2 à 6 mm portés par un court pied.\nPetites « feuilles » allongées à nervure sur les jeunes rameaux."
+      en: "Large, supple brown seaweed one to several metres long, greenish yellow to reddish brown, pyramid-shaped: longer branches at the bottom than at the top.\nRound, much-branched stems covered in small round bladders 2–6 mm across, each on a short stalk.\nSmall elongated \"leaves\" with a midrib on young branches."
+    habitat:
+      milieus: [coast]
+      text:
+        fr: "Fonds sableux ou caillouteux abrités, flaques et bas de l'estran, jusqu'à 20 m. Venue du Japon avec des huîtres importées, elle est arrivée en Angleterre en 1973 et en France en 1975 ; envahissante, elle résiste au dessèchement et prend la place d'algues du pays. De la Norvège à l'Espagne et en Méditerranée nord-occidentale."
+        en: "Sheltered sandy or stony bottoms, rock pools and the lower shore, down to 20 m. It came from Japan with imported oysters, reaching England in 1973 and France in 1975; invasive, it withstands drying out and takes the place of native seaweeds. From Norway to Spain and in the north-western Mediterranean."
+      sources:
+        - { title: "DORIS (FFESSM) : Sargassum muticum, sargasse japonaise", url: "https://doris.ffessm.fr/Especes/Sargassum-muticum-Sargasse-japonaise-2013" }
