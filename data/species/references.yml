@@ -270,3 +270,9 @@ species:
     photos: [{observation: 312067011, photo: 563390725}] # de profil sous l'eau, corps fin et petite tête (Waveney, Suffolk)
     names: { fr: "Vandoise", en: "Dace" }
     role: reference
+
+  - id: sp-000291
+    inat_taxon: 55703 # Lunularia cruciata, sosie de Marchantia polymorpha (sp-000290)
+    photos: [{observation: 38663465, photo: 61481601}] # thalle aux corbeilles en croissant (Berlin)
+    names: { fr: "Lunulaire", en: "Crescent-cup liverwort" }
+    role: reference

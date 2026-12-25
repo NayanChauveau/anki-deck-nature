@@ -29,9 +29,10 @@ groups:
   - id: poissons
     name: { fr: "Poissons d'eau douce", en: "Freshwater fish" }
     inat_taxa: [47178]
+  # Fougères et prêles (121943), mousses (311249) et hépatiques (64615, ajoutées pour la marchantie).
   - id: fougeres-mousses
     name: { fr: "Fougères et mousses", en: "Ferns and mosses" }
-    inat_taxa: [121943, 311249]
+    inat_taxa: [121943, 311249, 64615]
   # Littoral : mollusques, crustacés, échinodermes, cnidaires et algues ; le tri « bord de mer » est éditorial.
   - id: littoral
     name: { fr: "Vie du littoral", en: "Seashore life" }

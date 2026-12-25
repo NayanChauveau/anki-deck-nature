@@ -1,0 +1,527 @@
+species:
+  # Fougères, prêles, mousses et hépatiques. Taxons iNaturalist de départ : fougères et prêles
+  # (Polypodiopsida), mousses (Bryophyta) et hépatiques (Marchantiophyta). Seules les espèces
+  # reconnaissables sur une photo sont gardées : beaucoup de mousses ne se nomment qu'à la loupe.
+  # Photos choisies une à une : plantes en place, jamais en main, en herbier ni au microscope.
+
+  # --- Grandes fougères -------------------------------------------------------------------------
+
+  - id: sp-000270
+    inat_taxon: 52681 # Pteridium aquilinum
+    photos: [{observation: 253384919, photo: 453686061}, {observation: 299438094, photo: 539460243}] # frondes triangulaires isolées sur un talus (Derbyshire), puis un peuplement en lisière (Leiria)
+    names: { fr: "Fougère aigle", en: "Bracken" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: draft
+    note:
+      fr: "Grandes frondes de 0,3 à 2 m, chacune sur sa longue tige, qui sortent du sol une à une d'un rhizome rampant et forment de vastes peuplements.\nLimbe triangulaire, découpé deux à trois fois, souvent tenu presque à l'horizontale.\nSous les lobes, le bord s'enroule et cache les spores."
+      en: "Large fronds 0.3–2 m tall, each on its own long stalk, rising one by one from a creeping rhizome and forming extensive stands.\nTriangular blade, divided two or three times, often held almost horizontal.\nUnder the lobes, the edge curls over and hides the spores."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, hedges-edges, scrub]
+      text:
+        fr: "Bois clairs, lisières, clairières et landes sur sol acide et pauvre, de la plaine à l'étage subalpin. Ses rhizomes résistent au feu et au labour, et lui permettent d'envahir les pâturages."
+        en: "Open woodland, woodland edges, clearings and heaths on poor, acid soil, from the lowlands up to the subalpine belt. Its rhizomes survive fire and ploughing and let it invade pastures."
+      sources:
+        - { title: "Info Flora : Pteridium aquilinum (L.) Kuhn", url: "https://www.infoflora.ch/fr/flore/pteridium-aquilinum.html" }
+        - { title: "Malík et al. (2023), Health and environmental hazards of the toxic Pteridium aquilinum (bracken fern), Plants", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10780724/" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, verte ou sèche dans le foin ; le rhizome est la partie la plus riche en thiaminase."
+        en: "The whole plant, green or dried in hay; the rhizome holds the most thiaminase."
+      targets: [livestock, horses, humans]
+      severity: toxic
+      text:
+        fr: "La fougère aigle contient du ptaquiloside, une substance cancérogène, et une enzyme qui détruit la vitamine B1 (thiaminase). Les bovins qui en mangent pendant des semaines font des hémorragies et ont du sang dans les urines ; les moutons peuvent devenir aveugles. Chez le cheval, souvent par du foin contaminé, elle provoque une carence en vitamine B1 : amaigrissement, pertes d'équilibre, tremblements. Le ptaquiloside passe dans le lait des vaches qui en broutent et dans l'eau ; le CIRC classe la fougère aigle comme cancérogène possible pour l'humain. Ne jamais la consommer. En cas d'ingestion, appeler un centre antipoison ; pour un animal, un vétérinaire."
+        en: "Bracken contains ptaquiloside, a carcinogen, and an enzyme that destroys vitamin B1 (thiaminase). Cattle that eat it for weeks suffer bleeding and pass blood in their urine; sheep can go blind. In horses, often through contaminated hay, it causes vitamin B1 deficiency: weight loss, loss of balance, trembling. Ptaquiloside passes into the milk of cows that graze it and into water; IARC classes bracken as possibly carcinogenic to humans. Never eat it. If any is swallowed, call a poison control centre; for an animal, a vet."
+      sources:
+        - { title: "MSD Veterinary Manual : Bracken fern and other fern poisoning in animals", url: "https://www.msdvetmanual.com/toxicology/bracken-fern-and-other-fern-poisoning/bracken-fern-and-other-fern-poisoning-in-animals" }
+        - { title: "Cornell University, Department of Animal Science : Thiaminase (Plants Poisonous to Livestock)", url: "https://poisonousplants.ansci.cornell.edu/toxicagents/thiaminase.html" }
+        - { title: "Malík et al. (2023), Health and environmental hazards of the toxic Pteridium aquilinum (bracken fern), Plants", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10780724/" }
+    confusions:
+      - with: sp-000271
+        criterion:
+          fr: "Fougère aigle : frondes isolées, chacune sur sa longue tige, qui sortent du sol une à une ; limbe triangulaire, découpé deux à trois fois.\nFougère mâle : frondes groupées en couronne, comme un volant de badminton, autour d'une souche ; limbe allongé, rétréci vers la base, découpé une fois en segments lobés."
+          en: "Bracken: separate fronds, each on its own long stalk, rising from the ground one by one; triangular blade, divided two or three times.\nMale fern: fronds grouped in a ring, like a shuttlecock, around a short rootstock; long blade, narrowing towards the base, divided once into lobed segments."
+        sources:
+          - { title: "Info Flora : Pteridium aquilinum (L.) Kuhn", url: "https://www.infoflora.ch/fr/flore/pteridium-aquilinum.html" }
+          - { title: "Info Flora : Dryopteris filix-mas (L.) Schott", url: "https://www.infoflora.ch/fr/flore/dryopteris-filix-mas.html" }
+
+  - id: sp-000271
+    inat_taxon: 76721 # Dryopteris filix-mas
+    photos: [{observation: 31180996, photo: 48775652}, {observation: 174278201, photo: 302746695}] # touffe en volant de badminton (Prague), puis le dessous d'une fronde avec ses amas de spores en rein (North Yorkshire)
+    names: { fr: "Fougère mâle", en: "Male fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: draft
+    note:
+      fr: "Frondes de 30 à 120 cm disposées en couronne, comme un volant de badminton, autour d'une souche courte.\nLimbe découpé une fois en 20 à 35 paires de segments, eux-mêmes profondément lobés, à lobes arrondis au bout.\nPétiole court, couvert d'écailles brun clair ; sous la fronde, amas de spores ronds, couverts d'une membrane en forme de rein."
+      en: "Fronds 30–120 cm long set in a ring, like a shuttlecock, around a short rootstock.\nBlade divided once into 20–35 pairs of segments, themselves deeply lobed, with lobes rounded at the tip.\nShort stalk covered in pale brown scales; under the frond, round spore clusters covered by a kidney-shaped flap."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, hedges-edges]
+      text:
+        fr: "Forêts fraîches et mi-ombragées (hêtraies, érablaies de ravin, sapinières), mégaphorbiaies et pâturages, de la plaine jusqu'à l'étage subalpin."
+        en: "Cool, half-shaded woods (beech, ravine maple and fir woods), tall-herb vegetation and pastures, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Dryopteris filix-mas (L.) Schott", url: "https://www.infoflora.ch/fr/flore/dryopteris-filix-mas.html" }
+    toxicity:
+      parts:
+        fr: "Le rhizome (la souche souterraine)."
+        en: "The rhizome (the underground rootstock)."
+      targets: [humans]
+      severity: toxic
+      text:
+        fr: "Le rhizome contient des dérivés du phloroglucinol (filicine). Ancien remède contre le ténia, il a été abandonné à cause de sa toxicité : nausées, vomissements, vertiges, somnolence, convulsions et, à forte dose, troubles de la vue pouvant aller jusqu'à la cécité, atteinte du cœur, du foie et des reins, et risque de mort par paralysie respiratoire. En cas d'ingestion, appeler un centre antipoison."
+        en: "The rhizome contains phloroglucinol derivatives (filicin). A former remedy for tapeworm, it was dropped because of its toxicity: nausea, vomiting, dizziness, drowsiness, convulsions and, at high doses, sight problems that can lead to blindness, damage to the heart, liver and kidneys, and a risk of death from respiratory paralysis. If any is swallowed, call a poison control centre."
+      sources:
+        - { title: "Altmeyers Enzyklopädie : Rhizoma filicis (worm fern rhizome)", url: "https://www.altmeyers.org/en/naturopathy/rhizoma-filicis-144344" }
+        - { title: "Wikipédia : Fougère mâle", url: "https://fr.wikipedia.org/wiki/Foug%C3%A8re_m%C3%A2le" }
+    confusions:
+      - with: sp-000272
+        photo: 2
+        other_photo: 2
+        criterion:
+          fr: "Fougère mâle : fronde découpée une fois, en segments seulement lobés, à lobes arrondis ; amas de spores ronds, en forme de rein.\nFougère femelle : fronde découpée deux à trois fois, en petits segments étroits, pointus et dentés, d'aspect fin et dentelé ; amas de spores allongés ou en fer à cheval."
+          en: "Male fern: frond divided once, into segments that are only lobed, with rounded lobes; round, kidney-shaped spore clusters.\nLady fern: frond divided two or three times, into small, narrow, pointed and toothed segments, looking fine and lacy; spore clusters elongated or horseshoe-shaped."
+        sources:
+          - { title: "Info Flora : Dryopteris filix-mas (L.) Schott", url: "https://www.infoflora.ch/fr/flore/dryopteris-filix-mas.html" }
+          - { title: "Info Flora : Athyrium filix-femina (L.) Roth", url: "https://www.infoflora.ch/fr/flore/athyrium-filix-femina.html" }
+
+  - id: sp-000272
+    inat_taxon: 52669 # Athyrium filix-femina
+    photos: [{observation: 389956438, photo: 714360309}, {observation: 178575005, photo: 310761290}] # touffe de frondes dentelées (Helsinki), puis segments pointus et dentés en gros plan (Transcarpatie)
+    names: { fr: "Fougère femelle", en: "Lady fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Touffe de frondes vert clair et souples, de 30 à 120 cm, d'aspect fin et dentelé.\nLimbe découpé deux à trois fois : petits segments étroits, pointus et dentés, qui ne se chevauchent pas.\nSous la fronde, amas de spores allongés ou en fer à cheval, bordés d'une membrane frangée."
+      en: "Tuft of soft, pale green fronds 30–120 cm long, looking fine and lacy.\nBlade divided two or three times: small, narrow, pointed and toothed segments that do not overlap.\nUnder the frond, elongated or horseshoe-shaped spore clusters edged by a fringed flap."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, mountain]
+      text:
+        fr: "Forêts fraîches (hêtraies, hêtraies-sapinières, pessières), mégaphorbiaies et pâturages de montagne, de la plaine jusqu'à l'étage subalpin."
+        en: "Cool woods (beech, beech-fir and spruce woods), tall-herb vegetation and mountain pastures, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Athyrium filix-femina (L.) Roth", url: "https://www.infoflora.ch/fr/flore/athyrium-filix-femina.html" }
+
+  - id: sp-000273
+    inat_taxon: 129105 # Asplenium scolopendrium
+    photos: [{observation: 78215722, photo: 127975384}, {observation: 316989212, photo: 572756875}] # rosette de frondes entières vue de dessus, puis frondes avec les lignes de spores
+    names: { fr: "Scolopendre", en: "Hart's-tongue fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Frondes entières, en longue langue vert vif et luisante de 15 à 60 cm, en cœur à la base : la seule fougère courante à feuille non découpée.\nBord presque lisse ; pétiole court.\nSous la fronde, des lignes de spores brunes, parallèles et obliques, comme une arête de poisson."
+      en: "Undivided fronds, long glossy bright green tongues 15–60 cm long, heart-shaped at the base: the only common fern with an uncut leaf.\nEdge almost smooth; short stalk.\nUnder the frond, parallel, slanting lines of brown spores, like a fishbone."
+    habitat:
+      milieus: [broadleaf-forest, mountain]
+      text:
+        fr: "Rochers calcaires ombragés, gorges, pentes fraîches et humides et forêts de ravin, de la plaine à l'étage subalpin."
+        en: "Shaded limestone rocks, gorges, cool damp slopes and ravine woods, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Asplenium scolopendrium L. (Scolopendre)", url: "https://www.infoflora.ch/fr/flore/phyllitis-scolopendrium.html" }
+
+  # --- Petites fougères des murs et des rochers -------------------------------------------------
+
+  - id: sp-000274
+    inat_taxon: 75609 # Asplenium trichomanes
+    photos: [{observation: 365853755, photo: 679592309}, {observation: 64350858, photo: 103443384}] # touffe sur un rocher (Hameln), puis segments ronds sur l'axe noir en gros plan
+    names: { fr: "Capillaire des murailles", en: "Maidenhair spleenwort" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Petites touffes de frondes étroites, de 5 à 20 cm, plaquées contre la pierre.\nAxe fin, brun rouge à noir et luisant jusqu'au bout.\n15 à 40 paires de petits segments ronds à ovales, rangés comme les barreaux d'une échelle ; ils tombent avec l'âge et laissent l'axe nu."
+      en: "Small tufts of narrow fronds 5–20 cm long, pressed against the stone.\nThin, reddish-brown to black axis, shiny right to the tip.\n15–40 pairs of small round to oval segments, set like the rungs of a ladder; they fall with age and leave the axis bare."
+    habitat:
+      milieus: [towns-gardens, mountain]
+      text:
+        fr: "Fissures des rochers et des vieux murs, même ensoleillés, de la plaine jusqu'à l'étage subalpin."
+        en: "Cracks in rocks and old walls, even sunny ones, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Asplenium trichomanes L.", url: "https://www.infoflora.ch/fr/flore/asplenium-trichomanes.html" }
+    confusions:
+      - with: sp-000275
+        criterion:
+          fr: "Capillaire des murailles : fronde découpée une seule fois, en petits segments ronds rangés en échelle le long d'un axe noir et luisant.\nRue des murailles : fronde découpée deux à trois fois, en segments en losange ou en éventail ; pétiole vert, brun seulement à la base."
+          en: "Maidenhair spleenwort: frond divided only once, into small round segments set like a ladder along a shiny black axis.\nWall-rue: frond divided two or three times, into diamond- or fan-shaped segments; green stalk, brown only at the base."
+        sources:
+          - { title: "Info Flora : Asplenium trichomanes L.", url: "https://www.infoflora.ch/fr/flore/asplenium-trichomanes.html" }
+          - { title: "Info Flora : Asplenium ruta-muraria L.", url: "https://www.infoflora.ch/fr/flore/asplenium-ruta-muraria.html" }
+      - with: sp-000280
+        criterion:
+          fr: "Capillaire des murailles : petits segments ronds attachés directement de part et d'autre d'un seul axe, en échelle ; frondes raides, plaquées contre la pierre.\nCapillaire de Montpellier : fronde ramifiée deux à trois fois, en segments en éventail portés chacun par un pédicelle noir fin comme un cheveu ; frondes souples et retombantes.\nToutes deux doivent leur nom de « capillaire » à leurs pétioles noirs et fins."
+          en: "Maidenhair spleenwort: small round segments attached directly on either side of a single axis, like a ladder; stiff fronds pressed against the stone.\nMaidenhair fern: frond branched two or three times, into fan-shaped segments each on a black stalk as thin as a hair; soft, drooping fronds.\nBoth owe the name \"maidenhair\" to their thin black stalks."
+        sources:
+          - { title: "Info Flora : Asplenium trichomanes L.", url: "https://www.infoflora.ch/fr/flore/asplenium-trichomanes.html" }
+          - { title: "Info Flora : Adiantum capillus-veneris L.", url: "https://www.infoflora.ch/fr/flore/adiantum-capillus-veneris.html" }
+
+  - id: sp-000275
+    inat_taxon: 84954 # Asplenium ruta-muraria
+    photos: [{observation: 371568599, photo: 679056934}, {observation: 371568599, photo: 679057036}] # touffe sur un mur (Nîmes), puis les segments en éventail de plus près
+    names: { fr: "Rue des murailles", en: "Wall-rue" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Petites touffes de 5 à 15 cm dans les joints des murs et les fentes des rochers.\nFrondes vert foncé, coriaces, découpées deux à trois fois en petits segments en losange ou en éventail, dentés au bout.\nPétiole vert, aussi long que le limbe ou plus, brun foncé seulement à la base."
+      en: "Small tufts 5–15 cm tall in wall joints and rock crevices.\nDark green, leathery fronds divided two or three times into small diamond- or fan-shaped segments, toothed at the tip.\nGreen stalk, as long as the blade or longer, dark brown only at the base."
+    habitat:
+      milieus: [towns-gardens, mountain]
+      text:
+        fr: "Murs et rochers calcaires, souvent en plein soleil, des basses altitudes jusqu'à l'étage alpin."
+        en: "Limestone walls and rocks, often in full sun, from low altitudes up to the alpine belt."
+      sources:
+        - { title: "Info Flora : Asplenium ruta-muraria L.", url: "https://www.infoflora.ch/fr/flore/asplenium-ruta-muraria.html" }
+
+  - id: sp-000276
+    inat_taxon: 82591 # Asplenium ceterach
+    photos: [{observation: 191386585, photo: 335736701}, {observation: 331710988, photo: 601815416}] # rosette sur un rocher, dessus vert gris (Ioannina), puis le dessous couvert d'écailles rousses (Portugal)
+    names: { fr: "Cétérach", en: "Rustyback" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Petites touffes de frondes épaisses de 5 à 20 cm, découpées en lobes arrondis, jusqu'à l'axe ou presque.\nDessus vert gris et lisse ; dessous entièrement couvert d'écailles brun roux, qui cachent les spores.\nPétiole court et très écailleux."
+      en: "Small tufts of thick fronds 5–20 cm long, cut into rounded lobes, down to the axis or nearly.\nUpper side grey-green and smooth; underside entirely covered in rusty brown scales that hide the spores.\nShort, very scaly stalk."
+    habitat:
+      milieus: [towns-gardens]
+      text:
+        fr: "Murs et rochers secs et chauds, des basses altitudes jusqu'à l'étage montagnard."
+        en: "Dry, warm walls and rocks, from low altitudes up to the montane belt."
+      sources:
+        - { title: "Info Flora : Asplenium ceterach L. (Cétérach)", url: "https://www.infoflora.ch/fr/flore/asplenium-ceterach.html" }
+    confusions:
+      - with: sp-000277
+        photo: 2
+        other_photo: 2
+        criterion:
+          fr: "Cétérach : petites frondes épaisses de 5 à 20 cm, à lobes arrondis ; dessous entièrement couvert d'écailles brun roux.\nPolypode : frondes plus grandes (10 à 40 cm), à segments allongés ; dessous vert, sans écailles, avec de gros amas de spores ronds, jaunes à orange, en deux rangées."
+          en: "Rustyback: small, thick fronds 5–20 cm long, with rounded lobes; underside entirely covered in rusty brown scales.\nCommon polypody: larger fronds (10–40 cm), with long segments; green underside without scales, with big round yellow to orange spore clusters in two rows."
+        sources:
+          - { title: "Info Flora : Asplenium ceterach L. (Cétérach)", url: "https://www.infoflora.ch/fr/flore/asplenium-ceterach.html" }
+          - { title: "Info Flora : Polypodium vulgare L.", url: "https://www.infoflora.ch/fr/flore/polypodium-vulgare.html" }
+
+  - id: sp-000277
+    inat_taxon: 127079 # Polypodium vulgare
+    photos: [{observation: 39275587, photo: 62291353}, {observation: 88584962, photo: 146163237}] # frondes sur un sol forestier (Kamptal), puis amas de spores orange au revers
+    names: { fr: "Polypode commun", en: "Common polypody" }
+    # France ajoutée : « fougère commune en France » (Wikipédia, Polypode commun) ; iNaturalist n'y
+    # compte que peu d'observations au rang espèce, les polypodes étant souvent laissés au genre.
+    countries: { include: [fr] }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Frondes persistantes de 10 à 40 cm, étroites, découpées une seule fois en segments allongés à bords presque lisses, soudés à la base.\nSous la fronde, gros amas de spores ronds, jaunes puis orange brun, en deux rangées, sans membrane.\nForme des tapis sur les rochers, les troncs moussus et les vieux murs."
+      en: "Evergreen fronds 10–40 cm long, narrow, divided only once into long segments with almost smooth edges, joined at the base.\nUnder the frond, big round spore clusters, yellow then orange-brown, in two rows, with no flap.\nForms mats on rocks, mossy trunks and old walls."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, towns-gardens]
+      text:
+        fr: "Forêts, rochers, troncs et souches, vieux murs, sur support acide (il évite le calcaire), de la plaine à l'étage subalpin. Deux polypodes voisins, l'intermédiaire et celui du pays de Galles, ne s'en distinguent qu'à la loupe."
+        en: "Woods, rocks, trunks and stumps, old walls, on acid ground (it avoids limestone), from the lowlands up to the subalpine belt. Two close relatives, intermediate and southern polypody, can only be told from it with a hand lens."
+      sources:
+        - { title: "Info Flora : Polypodium vulgare L.", url: "https://www.infoflora.ch/fr/flore/polypodium-vulgare.html" }
+        - { title: "Wikipédia : Polypode commun", url: "https://fr.wikipedia.org/wiki/Polypode_commun" }
+
+  - id: sp-000278
+    inat_taxon: 774894 # Struthiopteris spicant (Blechnum spicant)
+    photos: [{observation: 371350632, photo: 678476189}, {observation: 320201705, photo: 578901024}] # rosette de frondes stériles et frondes fertiles brunes au centre (Portugal), puis une fronde stérile en peigne
+    names: { fr: "Blechnum en épi", en: "Hard fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Deux sortes de frondes : les stériles, vert foncé, luisantes et coriaces, étalées en rosette ; au centre, les fertiles, raides et dressées, plus pâles, aux segments très étroits.\nFrondes étroites de 20 à 60 cm, découpées une seule fois en segments serrés, comme les dents d'un peigne."
+      en: "Two kinds of fronds: sterile ones, dark green, glossy and leathery, spread in a rosette; in the centre, fertile ones, stiff and upright, paler, with very narrow segments.\nNarrow fronds 20–60 cm long, divided only once into close-set segments, like the teeth of a comb."
+    habitat:
+      milieus: [conifer-forest, broadleaf-forest, mountain]
+      text:
+        fr: "Forêts fraîches et humides sur sol très acide, notamment les sapinières et les pessières de montagne."
+        en: "Cool, damp woods on very acid soil, notably mountain fir and spruce woods."
+      sources:
+        - { title: "Info Flora : Blechnum spicant (L.) Roth", url: "https://www.infoflora.ch/fr/flore/blechnum-spicant.html" }
+
+  - id: sp-000279
+    inat_taxon: 82303 # Osmunda regalis
+    photos: [{observation: 367014357, photo: 670210480}, {observation: 318735861, photo: 576088687}] # frondes à sommet fertile brun roux (Dublin), puis segments oblongs d'une fronde stérile
+    names: { fr: "Osmonde royale", en: "Royal fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Très grande fougère en touffe, de 60 cm à 2 m, sans écailles.\nFrondes découpées deux fois en segments oblongs, à bout arrondi, entiers ou finement dentés.\nAu sommet des frondes fertiles, une grande grappe brun roux de sporanges, comme une fleur séchée."
+      en: "Very large tufted fern, 60 cm to 2 m tall, with no scales.\nFronds divided twice into oblong segments with blunt tips, smooth-edged or finely toothed.\nAt the top of fertile fronds, a large rusty brown cluster of spore cases, like a dried flower."
+    habitat:
+      milieus: [wetland, broadleaf-forest]
+      text:
+        fr: "Fourrés ombragés, aulnaies marécageuses et sols humides plutôt acides, aussi au bord des rivières et des eaux calmes."
+        en: "Shady thickets, swampy alder woods and damp, rather acid ground, also along rivers and still waters."
+      sources:
+        - { title: "Info Flora : Osmunda regalis L.", url: "https://www.infoflora.ch/fr/flore/osmunda-regalis.html" }
+
+  - id: sp-000280
+    inat_taxon: 63916 # Adiantum capillus-veneris
+    photos: [{observation: 323358062, photo: 585082751}, {observation: 408990525, photo: 751902917}] # touffe retombante sur un mur humide, puis une touffe dans un trou de mur (Coimbra)
+    names: { fr: "Capillaire de Montpellier", en: "Maidenhair fern" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Frondes fines et souples, découpées deux à trois fois, qui retombent en touffes.\nPetits segments en éventail, à base en coin et bord incisé, portés par des pédicelles noirs fins comme des cheveux.\nPétiole noir brunâtre, luisant, souvent plus long que le limbe."
+      en: "Thin, soft fronds divided two or three times, hanging in tufts.\nSmall fan-shaped segments with a wedge-shaped base and cut edge, on black stalks as thin as hairs.\nShiny blackish-brown stalk, often longer than the blade."
+    habitat:
+      milieus: [fresh-water, mountain]
+      text:
+        fr: "Rochers calcaires suintants, tufs, cascades et sources, à l'abri et dans les régions chaudes ; en Europe, surtout dans le sud et l'ouest."
+        en: "Dripping limestone rocks, tufa, waterfalls and springs, in sheltered spots and warm regions; in Europe, mostly in the south and west."
+      sources:
+        - { title: "Info Flora : Adiantum capillus-veneris L.", url: "https://www.infoflora.ch/fr/flore/adiantum-capillus-veneris.html" }
+        - { title: "Wikipedia : Adiantum capillus-veneris", url: "https://en.wikipedia.org/wiki/Adiantum_capillus-veneris" }
+
+  # --- Prêles -----------------------------------------------------------------------------------
+
+  - id: sp-000281
+    inat_taxon: 52724 # Equisetum arvense
+    photos: [{observation: 75202463, photo: 122976561}, {observation: 75202463, photo: 122976684}] # tige stérile verte à rameaux en verticilles, puis tige fertile brune à épi (Brent)
+    names: { fr: "Prêle des champs", en: "Field horsetail" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: draft
+    note:
+      fr: "Au printemps, des tiges fertiles brun clair, sans feuilles vertes, de 5 à 20 cm, terminées par un épi de spores ; elles fanent vite.\nEnsuite, des tiges stériles vertes, à verticilles réguliers de rameaux fins et anguleux, qui leur donnent l'allure d'un petit sapin.\nTiges creuses et articulées, avec à chaque nœud une gaine dentée."
+      en: "In spring, pale brown fertile stems 5–20 cm tall, with no green leaves, topped by a spore cone; they soon wither.\nThen green sterile stems with regular whorls of thin, angled branches that make them look like a little fir tree.\nHollow, jointed stems with a toothed sheath at each node."
+    habitat:
+      milieus: [towns-gardens, wetland]
+      text:
+        fr: "Chemins, voies ferrées, alluvions et terrains humides piétinés, au soleil, de la plaine jusqu'à l'étage subalpin."
+        en: "Paths, railway lines, river gravels and damp trampled ground, in the sun, from the lowlands up to the subalpine belt."
+      sources:
+        - { title: "Info Flora : Equisetum arvense L.", url: "https://www.infoflora.ch/fr/flore/equisetum-arvense.html" }
+    toxicity:
+      parts:
+        fr: "Toute la plante, surtout séchée dans le foin."
+        en: "The whole plant, above all dried in hay."
+      targets: [horses]
+      severity: toxic
+      text:
+        fr: "La prêle contient une enzyme (thiaminase) qui détruit la vitamine B1. Un cheval nourri d'un foin qui contient beaucoup de prêle (20 % ou plus) montre des signes de carence en vitamine B1 au bout de deux à cinq semaines : amaigrissement, faiblesse, pertes d'équilibre. Si un cheval en a mangé, appeler un vétérinaire."
+        en: "Horsetail contains an enzyme (thiaminase) that destroys vitamin B1. A horse fed hay containing a lot of horsetail (20% or more) shows signs of vitamin B1 deficiency within two to five weeks: weight loss, weakness, loss of balance. If a horse has eaten some, call a vet."
+      sources:
+        - { title: "Cornell University, Department of Animal Science : Thiaminase (Plants Poisonous to Livestock)", url: "https://poisonousplants.ansci.cornell.edu/toxicagents/thiaminase.html" }
+    confusions:
+      - with: sp-000282
+        other_photo: 2
+        criterion:
+          fr: "Prêle des champs : tiges stériles vertes et minces, de 5 à 50 cm.\nGrande prêle : tiges stériles blanc ivoire, épaisses, de plus de 1 m, avec de très nombreux rameaux par verticille ; gaines à 20 à 30 dents."
+          en: "Field horsetail: slender green sterile stems, 5–50 cm tall.\nGreat horsetail: thick, ivory-white sterile stems over 1 m tall, with very many branches in each whorl; sheaths with 20–30 teeth."
+        sources:
+          - { title: "Info Flora : Equisetum arvense L.", url: "https://www.infoflora.ch/fr/flore/equisetum-arvense.html" }
+          - { title: "Info Flora : Equisetum telmateia Ehrh.", url: "https://www.infoflora.ch/fr/flore/equisetum-telmateia.html" }
+
+  - id: sp-000282
+    inat_taxon: 57030 # Equisetum telmateia
+    photos: [{observation: 243591017, photo: 434380423}, {observation: 186992992, photo: 326911251}] # grande tige stérile au bord d'un pré (Essex), puis la tige pâle et ses verticilles serrés en gros plan (Pologne)
+    names: { fr: "Grande prêle", en: "Great horsetail" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "La plus grande prêle d'Europe : tiges stériles de plus de 1 m, blanc ivoire, épaisses et creuses.\nÀ chaque nœud, un verticille de très nombreux rameaux longs et fins, vert clair, et une gaine à 20 à 30 dents fines.\nAu printemps, des tiges fertiles blanchâtres sans rameaux, portant un épi de 4 à 8 cm."
+      en: "Europe's largest horsetail: sterile stems over 1 m tall, ivory-white, thick and hollow.\nAt each node, a whorl of very many long, thin, pale green branches, and a sheath with 20–30 fine teeth.\nIn spring, whitish unbranched fertile stems bearing a cone 4–8 cm long."
+    habitat:
+      milieus: [wetland, broadleaf-forest]
+      text:
+        fr: "Forêts humides, frênaies sur sol détrempé, talus et pentes argileuses suintantes, plus rarement marais."
+        en: "Damp woods, ash woods on waterlogged soil, seeping clay banks and slopes, more rarely marshes."
+      sources:
+        - { title: "Info Flora : Equisetum telmateia Ehrh.", url: "https://www.infoflora.ch/fr/flore/equisetum-telmateia.html" }
+
+  # --- Mousses ----------------------------------------------------------------------------------
+
+  - id: sp-000283
+    inat_taxon: 68290 # Polytrichum formosum
+    photos: [{observation: 317441041, photo: 573612799}, {observation: 212958349, photo: 376331622}] # tapis de pousses en étoile vues de dessus (Cheshire), puis tiges et capsules sur de longues soies
+    names: { fr: "Polytric élégant", en: "Bank haircap" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Tiges dressées de 4 à 12 cm, en touffes, qui dessinent de petites étoiles vues d'en haut.\nFeuilles étroites et raides de 5 à 10 mm, dentées, disposées en spirale autour de la tige.\nCapsules au bout d'une longue soie de 3 à 6 cm, d'abord couvertes d'une coiffe velue."
+      en: "Upright stems 4–12 cm tall, in tufts, that look like little stars from above.\nNarrow, stiff, toothed leaves 5–10 mm long, set in a spiral around the stem.\nCapsules on a long stalk 3–6 cm tall, at first covered by a hairy cap."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest]
+      text:
+        fr: "Sols pauvres et acides et humus des forêts fraîches et ombragées ; aussi landes, pentes rocheuses et prairies acides."
+        en: "Poor, acid soils and humus in cool, shady woods; also heaths, rocky slopes and acid grassland."
+      sources:
+        - { title: "NatureSpot : Bank Haircap Moss, Polytrichum formosum", url: "https://www.naturespot.org/species/bank-haircap-moss" }
+        - { title: "Wikipedia : Polytrichastrum formosum", url: "https://en.wikipedia.org/wiki/Polytrichastrum_formosum" }
+
+  - id: sp-000284
+    inat_taxon: 56117 # Grimmia pulvinata
+    photos: [{observation: 40078211, photo: 63652455}, {observation: 39616517, photo: 62868975}] # coussinets gris sur un muret (Burgenland), puis un coussinet aux capsules sur soies arquées (Basse-Autriche)
+    names: { fr: "Grimmie en coussinet", en: "Grey-cushioned grimmia" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Coussinets ronds, gris argenté et duveteux, de 1 à 2 cm de haut, sur le dessus des murs.\nChaque feuille se termine par un long poil blanc presque aussi long qu'elle : c'est lui qui donne au coussinet sec sa couleur grise.\nCapsules ovales sur des soies arquées qui retombent vers le coussinet."
+      en: "Round, silvery grey, downy cushions 1–2 cm tall, on top of walls.\nEach leaf ends in a long white hair almost as long as the leaf itself: this is what makes the dry cushion look grey.\nOval capsules on arched stalks that bend back towards the cushion."
+    habitat:
+      milieus: [towns-gardens]
+      text:
+        fr: "Dessus des murs, joints de mortier, pierres tombales, toits et béton, surtout en plaine et sur pierre calcaire ; elle supporte la pollution des villes."
+        en: "Wall tops, mortar, gravestones, roofs and concrete, mostly in the lowlands and on lime-rich stone; it tolerates town pollution."
+      sources:
+        - { title: "NatureSpot : Grey-cushioned Grimmia, Grimmia pulvinata", url: "https://www.naturespot.org/species/grey-cushioned-grimmia" }
+    confusions:
+      - with: sp-000285
+        criterion:
+          fr: "Grimmie en coussinet : coussinet bien rond, gris argenté et duveteux ; capsules ovales sur des soies arquées qui retombent vers le coussinet.\nTortule des murs : petites touffes vertes, plus plates ; capsules étroites et dressées, sur de longues soies pourpres, bien au-dessus des feuilles."
+          en: "Grey-cushioned grimmia: neat round cushion, silvery grey and downy; oval capsules on arched stalks that bend back towards the cushion.\nWall screw-moss: small, flatter green tufts; narrow upright capsules on long purple stalks, well above the leaves."
+        sources:
+          - { title: "NatureSpot : Grey-cushioned Grimmia, Grimmia pulvinata", url: "https://www.naturespot.org/species/grey-cushioned-grimmia" }
+          - { title: "NatureSpot : Wall Screw-moss, Tortula muralis", url: "https://www.naturespot.org/species/wall-screw-moss" }
+
+  - id: sp-000285
+    inat_taxon: 123498 # Tortula muralis
+    photos: [{observation: 70333802, photo: 114280694}, {observation: 36912961, photo: 58429077}] # touffe aux capsules dressées sur un muret (Berlin), puis touffe aux poils blancs sur un poteau (Hanovre)
+    names: { fr: "Tortule des murs", en: "Wall screw-moss" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Petites touffes vertes de moins de 1 cm de haut, sur les murs et le béton.\nFeuilles en languette terminées par un poil blanc lisse, qui donne aux touffes sèches un reflet gris.\nCapsules étroites et dressées, sur des soies pourpres de 1 à 2 cm, du printemps à l'automne."
+      en: "Small green tufts less than 1 cm tall, on walls and concrete.\nTongue-shaped leaves ending in a smooth white hair, which gives dry tufts a greyish sheen.\nNarrow upright capsules on purple stalks 1–2 cm long, from spring to autumn."
+    habitat:
+      milieus: [towns-gardens]
+      text:
+        fr: "Murs maçonnés et briques, béton, tuiles et autres constructions, aussi rochers calcaires ; rare sur les arbres."
+        en: "Mortared walls and brick, concrete, roof tiles and other buildings, also limestone rocks; rare on trees."
+      sources:
+        - { title: "NatureSpot : Wall Screw-moss, Tortula muralis", url: "https://www.naturespot.org/species/wall-screw-moss" }
+
+  - id: sp-000286
+    inat_taxon: 208078 # Plagiomnium undulatum
+    photos: [{observation: 124092369, photo: 210298129}, {observation: 173090593, photo: 300554903}] # touffe de tiges en petit arbre au sol forestier, puis une pousse aux feuilles ondulées en gros plan
+    names: { fr: "Mnie ondulée", en: "Hart's-tongue thyme-moss" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Tiges vertes jusqu'à 15 cm, ramifiées au sommet comme un petit arbre ou un palmier.\nFeuilles en languette de 2 à 5 mm, nettement ondulées, à bord finement denté.\nForme des tapis vert vif au sol, dans les bois et les prairies fraîches."
+      en: "Green stems up to 15 cm tall, branched at the top like a tiny tree or palm.\nTongue-shaped leaves 2–5 mm long, clearly wavy, with finely toothed edges.\nForms bright green carpets on the ground in woods and cool grassland."
+    habitat:
+      milieus: [broadleaf-forest, grassland]
+      text:
+        fr: "Sols neutres ou calcaires des bois, des prairies et des talus rocheux, parfois des suintements."
+        en: "Neutral or lime-rich soils in woods, grassland and rocky banks, sometimes in seepages."
+      sources:
+        - { title: "NatureSpot : Hart's-tongue Thyme-moss, Plagiomnium undulatum", url: "https://www.naturespot.org/species/harts-tongue-thyme-moss" }
+
+  - id: sp-000287
+    inat_taxon: 127055 # Thuidium tamariscinum
+    photos: [{observation: 199693903, photo: 352205864}, {observation: 203767183, photo: 360066272}] # tapis de rameaux en petite fronde (Pologne), puis un rameau découpé trois fois en gros plan
+    names: { fr: "Thuidie à feuilles de tamaris", en: "Common tamarisk-moss" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Tapis vert jaune vif, de 5 à 25 cm de large.\nRameaux découpés trois fois, comme une minuscule fronde de fougère."
+      en: "Bright yellow-green mats 5–25 cm across.\nShoots branched three times over, like a tiny fern frond."
+    habitat:
+      milieus: [broadleaf-forest, hedges-edges, grassland]
+      text:
+        fr: "Bois, talus des haies et prairies humides."
+        en: "Woods, hedge banks and damp grassland."
+      sources:
+        - { title: "NatureSpot : Common Tamarisk-moss, Thuidium tamariscinum", url: "https://www.naturespot.org/species/common-tamarisk-moss" }
+
+  - id: sp-000288
+    inat_taxon: 1138381 # Hylocomiadelphus triquetrus (Rhytidiadelphus triquetrus)
+    photos: [{observation: 339738909, photo: 618095498}, {observation: 177161199, photo: 308081992}] # pousses hirsutes sur tiges rouges (Derbyshire), puis un tapis de pousses
+    names: { fr: "Ébouriffe triangulaire", en: "Big shaggy-moss" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Grosse mousse touffue aux pousses de 5 à 15 cm, sur des tiges rouges ramifiées irrégulièrement.\nFeuilles pâles et droites, jusqu'à 6 mm, écartées dans toutes les directions, sèches ou humides : les pousses ont l'air ébouriffées."
+      en: "Large bushy moss with shoots 5–15 cm long, on irregularly branched red stems.\nPale, straight leaves up to 6 mm long, sticking out in all directions, wet or dry: the shoots look shaggy."
+    habitat:
+      milieus: [broadleaf-forest, conifer-forest, grassland, coast]
+      text:
+        fr: "Sols calcaires des bois et sols acides des pinèdes, pelouses calcaires, dunes et cimetières."
+        en: "Lime-rich soils in woods and acid soils in pine woods, chalk grassland, sand dunes and churchyards."
+      sources:
+        - { title: "NatureSpot : Big Shaggy-moss, Rhytidiadelphus triquetrus", url: "https://www.naturespot.org/species/big-shaggy-moss" }
+
+  - id: sp-000289
+    inat_taxon: 123390 # Bryum argenteum
+    photos: [{observation: 389439877, photo: 713347134}, {observation: 37888530, photo: 60131664}] # coussinet argenté sur une pierre (Leipzig), puis une bande dans une fente de dalle
+    names: { fr: "Bryum argenté", en: "Silver-moss" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Petits coussinets ou plaques blanc argenté à vert pâle, aux pousses serrées de moins de 1 cm.\nPousses lisses et cylindriques, comme de minuscules chatons, même sèches.\nCapsules oblongues et pendantes, sur une courte soie, surtout de l'automne au printemps."
+      en: "Small silvery white to pale green cushions or patches, with crowded shoots under 1 cm tall.\nSmooth, cylindrical shoots, like tiny catkins, even when dry.\nOblong, hanging capsules on a short stalk, mostly from autumn to spring."
+    habitat:
+      milieus: [towns-gardens, farmland]
+      text:
+        fr: "Sols tassés, secs et riches : entre les pavés, bords des routes, champs, voies ferrées, murs, toits, béton et goudron ; aussi dunes et berges."
+        en: "Compacted, dry, nutrient-rich ground: between paving slabs, roadsides, fields, railway lines, walls, roofs, concrete and tarmac; also dunes and riverbanks."
+      sources:
+        - { title: "NatureSpot : Silver-moss, Bryum argenteum", url: "https://www.naturespot.org/species/silver-moss" }
+
+  # --- Hépatiques -------------------------------------------------------------------------------
+
+  - id: sp-000290
+    inat_taxon: 56406 # Marchantia polymorpha
+    photos: [{observation: 60685291, photo: 97055518}, {observation: 179365033, photo: 312251516}] # thalle aux corbeilles rondes (Hanovre), puis les ombrelles femelles sur pied (Autriche)
+    names: { fr: "Marchantie polymorphe", en: "Common liverwort" }
+    level: 1
+    region: europe
+    group: fougeres-mousses
+    status: reviewed
+    note:
+      fr: "Lames vertes, plates et charnues (le thalle), fourchues, jusqu'à 10 cm de long et 2 cm de large, collées au sol.\nPetites coupes rondes remplies de grains verts (corbeilles à propagules), posées sur le thalle.\nAu printemps, de petites ombrelles sur pied : en étoile à rayons chez les plantes femelles, en disque plat chez les mâles."
+      en: "Flat, fleshy, forked green straps (the thallus), up to 10 cm long and 2 cm wide, pressed to the ground.\nSmall round cups full of green grains (gemma cups) sitting on the thallus.\nIn spring, small stalked umbrellas: star-shaped with rays on female plants, a flat disc on males."
+    habitat:
+      milieus: [wetland, towns-gardens, fresh-water]
+      text:
+        fr: "Sols et rochers humides et ombragés, berges, marais et bas-marais ; elle colonise les sols brûlés après un incendie et pousse en mauvaise herbe dans les jardins, les allées et les serres."
+        en: "Damp, shady soil and rocks, banks, marshes and fens; it colonises burnt ground after a fire and grows as a weed in gardens, paths and greenhouses."
+      sources:
+        - { title: "NatureSpot : Common Liverwort, Marchantia polymorpha", url: "https://www.naturespot.org/species/marchantia-polymorpha" }
+        - { title: "Wikipedia : Marchantia polymorpha", url: "https://en.wikipedia.org/wiki/Marchantia_polymorpha" }
+    confusions:
+      - with: sp-000291
+        criterion:
+          fr: "Marchantie : corbeilles à propagules en coupes rondes ; au printemps, ombrelles sur pied.\nLunulaire : corbeilles en croissant de lune, ouvertes d'un côté ; thalle vert pâle et luisant."
+          en: "Common liverwort: round gemma cups; in spring, stalked umbrellas.\nCrescent-cup liverwort: crescent-shaped cups, open on one side; pale green, shiny thallus."
+        sources:
+          - { title: "NatureSpot : Crescent-cup Liverwort, Lunularia cruciata", url: "https://www.naturespot.org/species/crescent-cup-liverwort" }
+          - { title: "Wikipedia : Lunularia", url: "https://en.wikipedia.org/wiki/Lunularia" }
+          - { title: "Wikipedia : Marchantia", url: "https://en.wikipedia.org/wiki/Marchantia" }

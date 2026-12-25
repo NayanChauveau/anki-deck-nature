@@ -17,10 +17,14 @@ Aquifoliaceae: {fr: Aquifoliacées, en: holly family}
 Araliaceae: {fr: Araliacées, en: ivy family}
 Ardeidae: {fr: Ardéidés, en: herons}
 Asparagaceae: {fr: Asparagacées, en: asparagus family}
+Aspleniaceae: {fr: Aspléniacées, en: spleenwort family}
 Asteraceae: {fr: Astéracées, en: daisy family}
+Athyriaceae: {fr: Athyriacées, en: lady fern family}
 Auriculariaceae: {fr: Auriculariacées, en: jelly ear family}
 Betulaceae: {fr: Bétulacées, en: birch family}
+Blechnaceae: {fr: Blechnacées, en: hard fern family}
 Bovidae: {fr: Bovidés, en: bovids}
+Bryaceae: {fr: Bryacées, en: thread-moss family}
 Bufonidae: {fr: Bufonidés, en: true toads}
 Calopterygidae: {fr: Caloptérygidés, en: demoiselles}
 Canidae: {fr: Canidés, en: dogs and foxes}
@@ -43,9 +47,12 @@ Corvidae: {fr: Corvidés, en: crows}
 Cricetidae: {fr: Cricétidés, en: "voles, hamsters and muskrats"}
 Cupressaceae: {fr: Cupressacées, en: cypress family}
 Cyprinidae: {fr: Cyprinidés, en: carps and barbels}
+Dennstaedtiaceae: {fr: Dennstaedtiacées, en: bracken family}
 Discinaceae: {fr: Discinacées, en: false morel family}
+Dryopteridaceae: {fr: Dryoptéridacées, en: wood fern family}
 Echimyidae: {fr: Échimyidés, en: spiny rats and coypu}
 Emydidae: {fr: Émydidés, en: pond turtles}
+Equisetaceae: {fr: Équisétacées, en: horsetail family}
 Erebidae: {fr: Érébidés, en: "tiger moths, tussocks and allies"}
 Ericaceae: {fr: Éricacées, en: heath family}
 Erinaceidae: {fr: Érinacéidés, en: hedgehogs}
@@ -58,10 +65,12 @@ Fringillidae: {fr: Fringillidés, en: finches}
 Gasterosteidae: {fr: Gastérostéidés, en: sticklebacks}
 Gekkonidae: {fr: Gekkonidés, en: typical geckos}
 Gobionidae: {fr: Gobionidés, en: gudgeons}
+Grimmiaceae: {fr: Grimmiacées, en: grimmia family}
 Hirundinidae: {fr: Hirundinidés, en: swallows and martins}
 Hydnaceae: {fr: Hydnacées, en: chanterelle and hedgehog family}
 Hydnangiaceae: {fr: Hydnangiacées, en: deceiver family}
 Hylidae: {fr: Hylidés, en: tree frogs}
+Hylocomiaceae: {fr: Hylocomiacées, en: feather-moss family}
 Hymenogastraceae: {fr: Hyménogastracées, en: funeral bell family}
 Lacertidae: {fr: Lacertidés, en: wall lizards and relatives}
 Lamiaceae: {fr: Lamiacées, en: mint family}
@@ -70,11 +79,14 @@ Leporidae: {fr: Léporidés, en: hares and rabbits}
 Leuciscidae: {fr: Leuciscidés, en: "roach, bream, chub and allies"}
 Libellulidae: {fr: Libellulidés, en: "chasers, skimmers and darters"}
 Lucanidae: {fr: Lucanidés, en: stag beetles}
+Lunulariaceae: {fr: Lunulariacées, en: crescent-cup liverwort family}
 Lycaenidae: {fr: Lycénidés, en: "blues, coppers and hairstreaks"}
 Lycoperdaceae: {fr: Lycoperdacées, en: puffball family}
 Lythraceae: {fr: Lythracées, en: loosestrife family}
 Mantidae: {fr: Mantidés, en: mantises}
+Marchantiaceae: {fr: Marchantiacées, en: marchantia family}
 Meloidae: {fr: Méloïdés, en: blister and oil beetles}
+Mniaceae: {fr: Mniacées, en: thyme-moss family}
 Morchellaceae: {fr: Morchellacées, en: morel family}
 Motacillidae: {fr: Motacillidés, en: wagtails and pipits}
 Muridae: {fr: Muridés, en: mice and rats}
@@ -85,6 +97,7 @@ Notodontidae: {fr: Notodontidés, en: prominents and processionaries}
 Nymphalidae: {fr: Nymphalidés, en: brush-footed butterflies}
 Oleaceae: {fr: Oléacées, en: olive family}
 Omphalotaceae: {fr: Omphalotacées, en: jack-o'-lantern family}
+Osmundaceae: {fr: Osmondacées, en: royal fern family}
 Papaveraceae: {fr: Papavéracées, en: poppy family}
 Papilionidae: {fr: Papilionidés, en: swallowtails}
 Paridae: {fr: Paridés, en: tits}
@@ -99,9 +112,13 @@ Picidae: {fr: Picidés, en: woodpeckers}
 Pieridae: {fr: Piéridés, en: whites and yellows}
 Pinaceae: {fr: Pinacées, en: pine family}
 Plantaginaceae: {fr: Plantaginacées, en: plantain family}
+Polypodiaceae: {fr: Polypodiacées, en: polypody family}
 Polyporaceae: {fr: Polyporacées, en: polypore family}
+Polytrichaceae: {fr: Polytrichacées, en: haircap family}
+Pottiaceae: {fr: Pottiacées, en: screw-moss family}
 Primulaceae: {fr: Primulacées, en: primrose family}
 Psathyrellaceae: {fr: Psathyrellacées, en: brittlestem family}
+Pteridaceae: {fr: Ptéridacées, en: maidenhair fern family}
 Pyrrhocoridae: {fr: Pyrrhocoridés, en: firebugs}
 Rallidae: {fr: Rallidés, en: rails}
 Ranidae: {fr: Ranidés, en: true frogs}
@@ -125,6 +142,7 @@ Talpidae: {fr: Talpidés, en: moles}
 Taxaceae: {fr: Taxacées, en: yew family}
 Testudinidae: {fr: Testudinidés, en: tortoises}
 Tettigoniidae: {fr: Tettigoniidés, en: bush-crickets}
+Thuidiaceae: {fr: Thuidiacées, en: tamarisk-moss family}
 Tincidae: {fr: Tincidés, en: tench}
 Turdidae: {fr: Turdidés, en: thrushes}
 Upupidae: {fr: Upupidés, en: hoopoes}
