@@ -1,5 +1,7 @@
 # Deck Nature
 
+[![Follow on Engrami](https://engrami.app/badge/nayan/nature.svg)](https://engrami.app/fr/d/nayan/nature)
+
 Cartes Anki et engrami, en français et en anglais, pour apprendre à reconnaître la faune et la
 flore d'Europe : photo → nom, famille, indices de reconnaissance, habitat, pays où l'espèce vit,
 toxicité quand elle est dangereuse, confusions classiques. Le parcours se fait par niveaux : le
