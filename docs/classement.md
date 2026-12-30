@@ -1,64 +1,64 @@
-# Classement des candidats
+# Ranking of candidates
 
-`make propose` propose, pour une région et un groupe, des espèces à placer dans un niveau.
+`make propose` suggests, for a region and a group, species to place in a level.
 
-## Formule
+## Formula
 
-`score = pays courants × log10(1 + observations en Europe)`
+`score = common countries × log10(1 + observations in Europe)`
 
-- Un pays est « courant » pour une espèce quand les deux conditions suivantes sont vraies (voir « Pays courants » plus bas) : au moins 20 observations de qualité recherche (seuil `COMMON_THRESHOLD`), et une part des observations du pays au moins égale à 7 % (`RELATIVE_SHARE`) de la part de référence de l'espèce.
-- Les observations en Europe viennent de la région entière, hors individus captifs.
+- A country is « common » for a species when both of the following conditions are true (see « Common countries » below): at least 20 research-grade observations (threshold `COMMON_THRESHOLD`), and a share of the country's observations at least equal to 7% (`RELATIVE_SHARE`) of the species' reference share.
+- The observations in Europe come from the whole region, excluding captive individuals.
 
-## Pays courants
+## Common countries
 
-Le seuil de 20 observations seul compte aussi les pays qui observent énormément : la corneille mantelée, très présente à l'est, se retrouvait « courante » en France, en Espagne ou aux Pays-Bas, où quelques individus suffisent à dépasser 20 observations. La règle tient donc compte de l'effort d'observation du pays.
+The threshold of 20 observations alone also counts the countries that observe a huge amount: the hooded crow, very present in the east, ended up « common » in France, Spain or the Netherlands, where a few individuals are enough to pass 20 observations. So the rule takes the country's observation effort into account.
 
-Pour une espèce et un pays :
+For a species and a country:
 
-- `part = observations de l'espèce dans le pays / observations du pays`, où le total du pays est le nombre d'observations de qualité recherche, non captives, **tous taxons confondus** ;
-- `référence` de l'espèce = **médiane de ses 3 meilleures parts** parmi les pays dont le total atteint `MIN_COUNTRY_TOTAL` (500 000). Les petits pays (Féroé, Man, Vatican…) sont jugés mais ne servent jamais à construire la référence : une part énorme sur peu d'observations écraserait sinon tous les autres pays (c'est ce qui retirait la corneille mantelée d'Allemagne ou de Pologne). Si aucun pays n'atteint le total minimal, tous servent ;
-- le pays est courant si `observations ≥ COMMON_THRESHOLD` (20) **et** `part ≥ RELATIVE_SHARE (0,07) × référence`.
+- `share = observations of the species in the country / observations of the country`, where the country total is the number of research-grade, non-captive observations, **all taxa combined**;
+- the species' `reference` = **median of its 3 best shares** among the countries whose total reaches `MIN_COUNTRY_TOTAL` (500,000). Small countries (Faroe Islands, Isle of Man, Vatican…) are judged but never used to build the reference: otherwise a huge share on few observations would crush all the other countries (this is what removed the hooded crow from Germany or Poland). If no country reaches the minimum total, all countries are used;
+- the country is common if `observations ≥ COMMON_THRESHOLD` (20) **and** `share ≥ RELATIVE_SHARE (0.07) × reference`.
 
-Calibrage (comptes réels, `tests/fixtures/country_effort.json`, test `tests/test_country_rule.py`) : avec `MIN_COUNTRY_TOTAL` = 500 000, toutes les valeurs de `RELATIVE_SHARE` de 0,04 à 0,11 respectent les cas de référence ; on prend 0,07, au milieu. Rapport « part du pays / référence » : les pays attendus sont à 0,12 ou plus (République tchèque pour la corneille : 0,12 ; France pour le chêne : 0,14), les pays à exclure à 0,04 ou moins (France pour la corneille : 0,04).
+Calibration (real counts, `tests/fixtures/country_effort.json`, test `tests/test_country_rule.py`): with `MIN_COUNTRY_TOTAL` = 500,000, every value of `RELATIVE_SHARE` from 0.04 to 0.11 respects the reference cases; we take 0.07, in the middle. « Country share / reference » ratio: the expected countries are at 0.12 or more (Czech Republic for the crow: 0.12; France for the oak: 0.14), the countries to exclude at 0.04 or less (France for the crow: 0.04).
 
-Une seule fonction (`common_countries`, dans `nature/fetch.py`) applique la règle ; `make fetch`, `make propose` et `make release-check` l'utilisent, sans duplication. Les totaux des pays coûtent une requête par pays (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, lecture de `total_results`), faite une seule fois par exécution. Un pays sans aucune observation n'est jamais courant. Fonction pure testable : `select_common`.
+A single function (`common_countries`, in `nature/fetch.py`) applies the rule; `make fetch`, `make propose` and `make release-check` use it, with no duplication. The country totals cost one request per country (`GET /v1/observations?place_id=…&quality_grade=research&captive=false&per_page=0`, reading `total_results`), made only once per run. A country with no observations at all is never common. Testable pure function: `select_common`.
 
-### Correction éditoriale : `countries`
+### Editorial correction: `countries`
 
-Piège YAML : `no` (Norvège) non quoté est lu comme le booléen faux. Dans `native_in` et `countries.exclude/include`, écrire les codes entre guillemets (`"no"`) ; le chargement refuse sinon, en nommant le fichier et la fiche.
+YAML trap: an unquoted `no` (Norway) is read as the boolean false. In `native_in` and `countries.exclude/include`, write the codes in quotes (`"no"`); otherwise loading refuses, naming the file and the entry.
 
-Une fiche peut corriger la liste calculée : `countries: {exclude: [codes], include: [codes]}` (les deux listes sont facultatives). `exclude` retire des pays de la liste ; `include` en ajoute (un pays ajouté sans présence chez iNaturalist reçoit 0 observation, et n'est « introduit » que si les données le disent, `native_in` l'emportant toujours). Les codes doivent exister dans la région de l'espèce et ne peuvent figurer dans les deux listes. La correction s'applique là où le catalogue est construit (`make fetch`) et dans la comparaison de `make release-check` (pas de faux `countries-changed`). `make recountry` la réapplique à `data/catalog.yml` hors ligne (avec `native_in` : un drapeau « introduite » sur un pays listé devient faux), depuis les comptes déjà stockés ; si on retire une exclusion, il faut un `make fetch`, car les pays écartés ne sont pas gardés. `make validate` signale « catalogue périmé, lancer make fetch » quand le catalogue ne correspond pas aux corrections.
+An entry can correct the computed list: `countries: {exclude: [codes], include: [codes]}` (both lists are optional). `exclude` removes countries from the list; `include` adds some (a country added without presence on iNaturalist gets 0 observations, and is « introduced » only if the data say so, with `native_in` always taking precedence). The codes must exist in the species' region and cannot be in both lists. The correction applies where the catalog is built (`make fetch`) and in the comparison of `make release-check` (no false `countries-changed`). `make recountry` reapplies it to `data/catalog.yml` offline (with `native_in`: an « introduced » flag on a listed country becomes false), from the counts already stored; if you remove an exclusion, you need a `make fetch`, because the excluded countries are not kept. `make validate` reports « catalogue périmé, lancer make fetch » (stale catalog, run make fetch) when the catalog does not match the corrections.
 
-## Lot de candidats
+## Batch of candidates
 
-Le lot n'est plus seulement le haut de la région : c'est l'**union** de
-(a) les `limit` espèces les plus observées de la région (200 par défaut) et
-(b) les `per_country` espèces les plus observées du groupe dans **chaque pays** de la région
-(30 par défaut). Le haut de la région seul écartait les espèces très communes dans le sud mais
-moins photographiées au total (par exemple *Quercus ilex*) : biais vers le nord-ouest, contraire
-à l'anti-objectif de la spec (§ 2). Toutes les espèces du lot sont ensuite notées par la même
-formule ; une espèce n'y figure qu'une fois.
+The batch is no longer only the top of the region: it is the **union** of
+(a) the `limit` most observed species of the region (200 by default) and
+(b) the `per_country` most observed species of the group in **each country** of the region
+(30 by default). The top of the region alone left out species that are very common in the south but
+less photographed overall (for example *Quercus ilex*): a bias towards the north-west, against
+the anti-goal of the spec (§ 2). All the species in the batch are then scored with the same
+formula; a species appears in it only once.
 
-Requêtes (pour N pays, un lot de P espèces, E espèces ajoutées par les pays), toutes bornées et
-groupées :
+Requests (for N countries, a batch of P species, E species added by the countries), all bounded and
+grouped:
 
-- 1 pour le haut de la région ;
-- N pour les hauts par pays (`taxon_id` = taxons du groupe, `per_page` = `per_country`) ;
-- ⌈E / 100⌉ pour les totaux Europe des espèces ajoutées ;
-- N × ⌈P / 100⌉ pour compter les pays courants, plus N pour les totaux des pays ;
-- ⌈P / 30⌉ pour les noms.
+- 1 for the top of the region;
+- N for the tops per country (`taxon_id` = taxa of the group, `per_page` = `per_country`);
+- ⌈E / 100⌉ for the Europe totals of the added species;
+- N × ⌈P / 100⌉ to count the common countries, plus N for the country totals;
+- ⌈P / 30⌉ for the names.
 
-Avec 50 pays environ et P de l'ordre de 500, cela fait quelques centaines de requêtes : compter
-une dizaine de minutes au débit autorisé. `per_country=0` retrouve l'ancien comportement.
+With about 50 countries and P around 500, that makes a few hundred requests: count on
+about ten minutes at the allowed rate. `per_country=0` brings back the old behaviour.
 
-## Complexes d'espèces : `--include-complexes`
+## Species complexes: `--include-complexes`
 
-Les requêtes de comptes demandent `rank=species` : un taxon qu'iNaturalist observe surtout au rang « complexe » (rang `complex`, par exemple la renoncule âcre) n'y figure donc pas et n'est jamais proposé. `make propose ARGS="--group fleurs --include-complexes"` interroge aussi `rank=complex` (une requête de plus par appel de comptage) et garde ces taxons dans le CSV, marqués `complex` dans la colonne `rang taxonomique` (`species` sinon). Un complexe n'est pas une espèce du deck : l'humain choisit l'espèce membre à classer. Sans l'option, le comportement est inchangé. Le comportement réel de l'API pour ces taxons n'a pas pu être vérifié hors ligne (aucune fixture enregistrée) : vérifier à la prochaine proposition réelle.
+The count requests ask for `rank=species`: a taxon that iNaturalist observes mostly at « complex » rank (rank `complex`, for example meadow buttercup) is therefore not in them and is never suggested. `make propose ARGS="--group fleurs --include-complexes"` also queries `rank=complex` (one more request per count call) and keeps these taxa in the CSV, marked `complex` in the `rang taxonomique` column (`species` otherwise). A complex is not a deck species: the human chooses the member species to rank. Without the option, the behaviour is unchanged. The real behaviour of the API for these taxa could not be checked offline (no recorded fixture): check at the next real proposal.
 
-## Biais corrigé
+## Bias corrected
 
-Le simple nombre d'observations favorise les espèces très photographiées dans quelques pays (listes d'observateurs locaux très actifs). Multiplier par le nombre de pays courants fait passer devant une espèce répandue de partout une espèce abondante mais cantonnée à un seul pays. Le logarithme évite qu'un volume énorme écrase l'étendue.
+The plain number of observations favours species that are heavily photographed in a few countries (very active local observer lists). Multiplying by the number of common countries puts a species that is widespread everywhere ahead of a species that is abundant but confined to a single country. The logarithm keeps a huge volume from crushing the spread.
 
-## Ce que la proposition ne décide pas
+## What the proposal does not decide
 
-Le fichier CSV n'est qu'une aide. La sélection reste humaine et se fait dans `data/species/` : rien n'est ajouté ni retiré automatiquement. La colonne `inat_id` donne l'identifiant iNaturalist du taxon (à reporter dans `inat_taxon` de la fiche). La colonne « id existant » signale les espèces déjà dans la base.
+The CSV file is only an aid. The selection stays human and happens in `data/species/`: nothing is added or removed automatically. The `inat_id` column gives the iNaturalist identifier of the taxon (to copy into the entry's `inat_taxon`). The « id existant » (existing id) column flags the species already in the base.

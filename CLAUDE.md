@@ -1,1 +1,1 @@
-Lire AGENTS.md.
+Read AGENTS.md.
