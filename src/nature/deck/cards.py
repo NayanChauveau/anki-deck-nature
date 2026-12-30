@@ -5,6 +5,7 @@ from dataclasses import dataclass
 
 from nature.base.models import Base, Catalog, Photo, Species, Taxon, Text
 from nature.base.review import toxicity_state
+from nature.deck.lookalikes import shipped_ids
 from nature.deck.texts import TEXTS
 from nature.sources.inaturalist import observation_page, photo_page, photo_url
 
@@ -62,12 +63,9 @@ class _Generator:
         self.by_id = base.species_by_id()
         self.position = {s.id: i for i, s in enumerate(base.species)}
         self.group_order = {g.id: i for i, g in enumerate(base.groups)}
-        self.kept = [
-            s
-            for s in base.species
-            if s.role == "deck" and s.status == "reviewed" and toxicity_state(base, s) != "pending"
-        ]
-        self.kept_ids = {s.id for s in self.kept}
+        # Reviewed, toxicity approved, and never before a dangerous lookalike (see lookalikes.py).
+        self.kept_ids = shipped_ids(base)
+        self.kept = [s for s in base.species if s.id in self.kept_ids]
         self.country_names = {
             c.code: _text(c.name, lang) for region in base.regions for c in region.countries
         }

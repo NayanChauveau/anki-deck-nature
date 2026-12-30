@@ -15,6 +15,7 @@ from nature.base.validate import forbidden_in, validate
 from nature.deck.build import build_apkg, build_engrami, build_preview
 from nature.deck.cards import Card, generate
 from nature.deck.editions import EDITIONS
+from nature.deck.lookalikes import withheld
 from nature.fetch import fetch_catalog, load_catalog, recountry, save_catalog
 from nature.propose import propose, write_proposals
 from nature.release_check import release_check, write_report
@@ -73,6 +74,21 @@ def _validated(root: Path, base: Base) -> tuple[Catalog, dict[str, list[Card]]]:
     return catalog, cards
 
 
+def _print_withheld(base: Base, catalog: Catalog) -> None:
+    """Les espèces prêtes mais retenues : un sosie dangereux n'est pas encore dans le deck."""
+    held = withheld(base)
+
+    def label(species_id: str) -> str:
+        taxon = catalog.taxa.get(species_id)
+        return f"{species_id} ({taxon.name})" if taxon else species_id
+
+    plural = "s" if len(held) > 1 else ""
+    reason = "un sosie dangereux n'est pas encore dans le deck"
+    print(f"{len(held)} espèce{plural} retenue{plural} : {reason}")
+    for species_id, waits in held.items():
+        print(f"  {label(species_id)} attend {', '.join(label(w) for w in waits)}")
+
+
 def cmd_fetch(args) -> int:
     base = load_base(args.root)
     catalog = fetch_catalog(base, TRANSPORT_FACTORY(), date.today())
@@ -119,22 +135,24 @@ def cmd_propose(args) -> int:
 
 def cmd_validate(args) -> int:
     base = load_base(args.root)
-    _, cards = _validated(args.root, base)
+    catalog, cards = _validated(args.root, base)
     for lang, lang_cards in cards.items():
         print(f"{lang} : {len(lang_cards)} cartes")
+    _print_withheld(base, catalog)
     print(f"{len(base.species)} espèces, aucun problème")
     return 0
 
 
 def cmd_build(args) -> int:
     base = load_base(args.root)
-    _, all_cards = _validated(args.root, base)
+    catalog, all_cards = _validated(args.root, base)
     for lang, edition in EDITIONS.items():
         cards = all_cards[lang]
         build_apkg(cards, base, args.root, args.root / "dist", edition)
         build_engrami(cards, base, args.root, args.root / "dist" / "engrami", edition)
         build_preview(cards, base, args.root, args.root / "build" / "preview", edition)
         print(f"{lang} : {len(cards)} cartes")
+    _print_withheld(base, catalog)
     return 0
 
 

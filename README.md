@@ -86,6 +86,12 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
    exige `make fetch`. `make validate` signale « catalogue périmé » si le catalogue ne suit pas.
 4. Passer la fiche en `status: reviewed` : seules les fiches relues entrent dans le deck.
 
+Une espèce n'entre dans le deck qu'avec ses sosies dangereux : toute espèce qu'elle cite dans
+`confusions`, ou qui la cite, et qui a un bloc `toxicity`, doit être elle aussi relue, avec sa
+toxicité validée, et dans le même build. Sinon, elle est retenue avec toutes ses cartes, et
+revient d'elle-même une fois le sosie validé (une chaîne attend son dernier maillon).
+`make validate` et `make build` listent les espèces retenues et ce qu'elles attendent.
+
 ## Qui valide quoi
 
 - **Claude** rédige les brouillons des fiches à partir de sources citées.
@@ -100,9 +106,15 @@ Toutes passent par `make` (ou `uv run nature <commande> --root .`).
 
 ## Publier
 
-1. `make check` et `make release-check` doivent être verts (aucun problème bloquant).
-2. Créer et pousser un tag `v*` (par exemple `git tag v0.1.0 && git push origin v0.1.0`).
-3. La CI (`.github/workflows/release.yml`) relance les contrôles, construit le deck, le publie
-   sur engrami.app (secret `ENGRAMI_TOKEN`) et attache le `.apkg` à la release GitHub.
+Chaque push sur `main` publie le deck sur engrami.app (`.github/workflows/deck.yml`, le même
+workflow que les autres decks) : le job `build` lance `make check`, construit le deck et le
+vérifie, puis le job `publish` l'envoie, en source vérifiée (le dépôt est lié au deck, sans
+secret). Une pull request lance seulement `build`. Le workflow se lance aussi à la main (onglet
+Actions, **Run workflow** sur `main`).
 
-Les contrôles tournent aussi à chaque push (`check.yml`) et chaque semaine (`weekly.yml`).
+Une release GitHub reste possible pour les `.apkg` : `make release-check` vert, puis un tag `v*`
+(`git tag v0.14.0 && git push origin v0.14.0`). `.github/workflows/release.yml` relance les
+contrôles réseau et attache les `.apkg` à la release ; il ne publie pas sur engrami.app.
+
+Les contrôles réseau tournent aussi chaque semaine (`weekly.yml`), sans bloquer la publication :
+un échec prévient Nayan par GitHub.

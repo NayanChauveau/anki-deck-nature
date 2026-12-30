@@ -22,6 +22,7 @@ from nature.base.models import (
 )
 from nature.base.review import toxicity_hash
 from nature.deck.cards import generate
+from nature.deck.lookalikes import withheld
 from nature.deck.texts import TEXTS
 
 SOURCE = [{"title": "S", "url": "https://example.org/a"}]
@@ -529,3 +530,100 @@ def test_pair_sources_list_confusion_sources_before_taxon_links():
 def test_pair_without_confusion_sources_keeps_only_taxon_links():
     card = _pair_photo_fixture()
     assert len(card.sources) == 2 and all("inaturalist" in u for u in card.sources)
+
+
+# -- no species before its dangerous lookalikes (docs/decisions.md, "Règle générale de publication")
+
+
+def approved(*species: Species) -> dict[str, ToxicityReview]:
+    return {
+        s.id: ToxicityReview(by="n", on=date(2026, 12, 1), hash=toxicity_hash(s.toxicity))
+        for s in species
+        if s.toxicity is not None
+    }
+
+
+def shipped(cards) -> set[str]:
+    return {c.id.split("::")[1] for c in cards if c.kind != "pair"}
+
+
+def cites(n: int, other: int, **kw) -> Species:
+    return sp(n, confusions=[Confusion(with_=f"sp-{other:06d}", criterion=txt("C.", "C."))], **kw)
+
+
+def test_an_edible_species_waits_for_its_deadly_lookalike_to_be_approved():
+    edible = cites(1, 2)
+    deadly = sp(2, toxicity=tox())
+    base, cat = make([edible, deadly, sp(3)])
+    assert shipped(generate(base, cat, "fr")) == {"sp-000003"}
+    assert withheld(base) == {"sp-000001": ("sp-000002",)}
+
+
+def test_the_lookalike_counts_whichever_species_cites_the_other():
+    edible = sp(1)
+    deadly = cites(2, 1, toxicity=tox())
+    base, cat = make([edible, deadly])
+    assert shipped(generate(base, cat, "fr")) == set()
+    assert withheld(base) == {"sp-000001": ("sp-000002",)}
+
+
+def test_the_species_comes_back_once_its_lookalike_is_approved():
+    edible = cites(1, 2)
+    deadly = sp(2, toxicity=tox())
+    base, cat = make([edible, deadly], reviews=approved(deadly))
+    cards = generate(base, cat, "fr")
+    assert shipped(cards) == {"sp-000001", "sp-000002"}
+    assert [c.id for c in by_kind(cards, "pair")] == ["pair::sp-000001--sp-000002"]
+    assert withheld(base) == {}
+
+
+def test_a_draft_dangerous_lookalike_also_holds_the_species_back():
+    edible = cites(1, 2)
+    deadly = sp(2, toxicity=tox(), status="draft")
+    base, cat = make([edible, deadly], reviews=approved(deadly))
+    assert shipped(generate(base, cat, "fr")) == set()
+    assert withheld(base) == {"sp-000001": ("sp-000002",)}
+
+
+def test_a_harmless_lookalike_never_holds_a_species_back():
+    edible = cites(1, 2)
+    base, cat = make([edible, sp(2, status="draft")])
+    assert shipped(generate(base, cat, "fr")) == {"sp-000001"}
+    assert withheld(base) == {}
+
+
+def test_a_chain_of_lookalikes_waits_for_its_last_link():
+    # 1 (edible) looks like 2 (toxic, approved), which looks like 3 (deadly, pending).
+    toxic = cites(2, 3, toxicity=tox())
+    pending = sp(3, toxicity=tox())
+    base, cat = make([cites(1, 2), toxic, pending], reviews=approved(toxic))
+    assert shipped(generate(base, cat, "fr")) == set()
+    assert withheld(base) == {"sp-000001": ("sp-000002",), "sp-000002": ("sp-000003",)}
+    base, cat = make([cites(1, 2), toxic, pending], reviews=approved(toxic, pending))
+    assert shipped(generate(base, cat, "fr")) == {"sp-000001", "sp-000002", "sp-000003"}
+
+
+def test_dangerous_species_that_cite_each_other_ship_together():
+    a = cites(1, 2, toxicity=tox())
+    b = cites(2, 1, toxicity=tox())
+    base, cat = make([a, b], reviews=approved(a, b))
+    assert shipped(generate(base, cat, "fr")) == {"sp-000001", "sp-000002"}
+
+
+def test_a_loop_held_back_from_outside_ends():
+    a = cites(1, 2, toxicity=tox())
+    b = sp(
+        2,
+        toxicity=tox(),
+        confusions=[
+            Confusion(with_=other, criterion=txt("C.", "C."))
+            for other in ("sp-000001", "sp-000003")
+        ],
+    )
+    pending = sp(3, toxicity=tox())
+    base, cat = make([a, b, pending], reviews=approved(a, b))
+    assert shipped(generate(base, cat, "fr")) == set()
+    assert withheld(base) == {
+        "sp-000001": ("sp-000002",),
+        "sp-000002": ("sp-000001", "sp-000003"),
+    }

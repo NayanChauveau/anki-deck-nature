@@ -97,6 +97,38 @@ def test_build_writes_each_output_in_its_own_folder(root):
     json.loads((root / "dist" / "engrami" / "fr" / "deck.json").read_text(encoding="utf-8"))
 
 
+def _cite_the_pending_flower(root: Path) -> None:
+    """sp-000001, reviewed, names sp-000002 (toxicity awaiting review) as a lookalike."""
+    path = root / "data" / "species" / "arbres.yml"
+    text = path.read_text(encoding="utf-8")
+    text = text.replace("  - id: sp-000001\n", "  - id: sp-000001\n    status: reviewed\n", 1)
+    path.write_text(
+        text.replace(
+            "    confusions:\n",
+            "    confusions:\n"
+            "      - with: sp-000002\n"
+            '        criterion: { fr: "Feuilles lobées.", en: "Lobed leaves." }\n',
+            1,
+        ),
+        encoding="utf-8",
+    )
+
+
+def test_build_lists_the_species_held_back_by_a_dangerous_lookalike(root, capsys):
+    _cite_the_pending_flower(root)
+    assert run("build", "--root", root) == 0
+    out = capsys.readouterr().out
+    assert "1 espèce retenue : un sosie dangereux n'est pas encore dans le deck" in out
+    assert "sp-000001 (Quercus robur) attend sp-000002 (" in out
+    cards = json.loads((root / "dist" / "engrami" / "fr" / "deck.json").read_text("utf-8"))
+    assert "sp-000001" not in json.dumps(cards)
+
+
+def test_validate_says_when_no_species_is_held_back(root, capsys):
+    assert run("validate", "--root", root) == 0
+    assert "0 espèce retenue" in capsys.readouterr().out
+
+
 def test_build_refuses_an_invalid_base(root, capsys):
     (root / "data" / "retired-species.txt").write_text("sp-000001\n", encoding="utf-8")
     assert run("build", "--root", root) == 1
